@@ -1,0 +1,373 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "category": "One Hand Sword",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "One Hand Sword"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL0Jhc2V0eXBlcy8xSFN3b3JkMDYiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/65415c0254/1HSword06.png",
+   "name": "Sickle Sword",
+   "namespace": "ITEM",
+   "refName": "Sickle Sword",
+   "tags": [
+    "maraketh_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "One Hand Sword"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL0Jhc2V0eXBlcy8xSFN3b3JkMDYiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/65415c0254/1HSword06.png",
+    "name": "Sickle Sword",
+    "namespace": "ITEM",
+    "refName": "Sickle Sword",
+    "tags": [
+     "maraketh_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 9,
+  "name": "Sickle Sword",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name8",
+     "tags": [
+      "Attribute",
+      "Caster"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 4,
+       "unscalable": false,
+       "value": 23
+      },
+      "stat": {
+       "better": 1,
+       "id": "non_skill_base_elemental_damage_%_to_convert_to_cold",
+       "matchers": [
+        {
+         "string": "#% of Elemental Damage Converted to Cold Damage"
+        }
+       ],
+       "ref": "#% of Elemental Damage Converted to Cold Damage",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_210092264"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% of Elemental Damage Converted to Cold Damage"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name18",
+     "tags": [
+      "Resistance",
+      "Attribute"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 7,
+       "min": 4,
+       "unscalable": false,
+       "value": 6
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3394832998"
+         ],
+         "explicit": [
+          "explicit.stat_3394832998"
+         ],
+         "fractured": [
+          "fractured.stat_3394832998"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Item Class: One Hand Sword\nRarity: Magic\nReaver's Sickle Sword of Stunning\n--------\nPhysical Damage: 30-49\nElemental Damage: 26-35 (fire), 7-14 (cold)\nCritical Hit Chance: 7.52%\nAttacks per Second: 1.83\n--------\nRequires: Level 51, 43 Intelligence\n--------\nItem Level: 9\n--------\n{ Prefix Modifier \"Name8\" (Tier: 3) — Attribute, Caster }\n23(4-26)% of Elemental Damage Converted to Cold Damage\n{ Suffix Modifier \"Name18\" (Tier: 9) — Resistance, Attribute }\nNotable Passive Skills in Radius also grant 6(4-7)% faster start of Energy Shield Recharge",
+  "requires": {
+   "dex": 0,
+   "int": 43,
+   "level": 51,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 4,
+       "value": 23
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name8",
+        "tags": [
+         "Attribute",
+         "Caster"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 4,
+          "unscalable": false,
+          "value": 23
+         },
+         "stat": {
+          "better": 1,
+          "id": "non_skill_base_elemental_damage_%_to_convert_to_cold",
+          "matchers": [
+           {
+            "string": "#% of Elemental Damage Converted to Cold Damage"
+           }
+          ],
+          "ref": "#% of Elemental Damage Converted to Cold Damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_210092264"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% of Elemental Damage Converted to Cold Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 4,
+        "unscalable": false,
+        "value": 23
+       },
+       "stat": {
+        "better": 1,
+        "id": "non_skill_base_elemental_damage_%_to_convert_to_cold",
+        "matchers": [
+         {
+          "string": "#% of Elemental Damage Converted to Cold Damage"
+         }
+        ],
+        "ref": "#% of Elemental Damage Converted to Cold Damage",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_210092264"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% of Elemental Damage Converted to Cold Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "non_skill_base_elemental_damage_%_to_convert_to_cold",
+     "matchers": [
+      {
+       "string": "#% of Elemental Damage Converted to Cold Damage"
+      }
+     ],
+     "ref": "#% of Elemental Damage Converted to Cold Damage",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_210092264"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 7,
+       "min": 4,
+       "value": 6
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name18",
+        "tags": [
+         "Resistance",
+         "Attribute"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 7,
+          "min": 4,
+          "unscalable": false,
+          "value": 6
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3394832998"
+            ],
+            "explicit": [
+             "explicit.stat_3394832998"
+            ],
+            "fractured": [
+             "fractured.stat_3394832998"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 7,
+        "min": 4,
+        "unscalable": false,
+        "value": 6
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3394832998"
+          ],
+          "explicit": [
+           "explicit.stat_3394832998"
+          ],
+          "fractured": [
+           "fractured.stat_3394832998"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3394832998"
+       ],
+       "explicit": [
+        "explicit.stat_3394832998"
+       ],
+       "fractured": [
+        "fractured.stat_3394832998"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.83,
+  "weaponCRIT": 7.52,
+  "weaponELEMENTAL": 41,
+  "weaponPHYSICAL": 39.5
+ }
+}

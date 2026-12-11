@@ -1,0 +1,22 @@
+Item Class: Waystones
+Rarity: Rare
+Desolate Route
+Waystone (Tier 14)
+--------
+Revives Available: 4 (augmented)
+Pack Size: +38% (augmented)
+Magic Monsters: +42% (augmented)
+Rare Monsters: +24% (augmented)
+Waystone Drop Chance: +52% (augmented)
+Item Rarity: +24% (augmented)
+--------
+Item Level: 79
+--------
+{ Prefix Modifier "Name13" (Tier: 9) }
+Adds 18(16-22) to 20(12-26) Cold damage to Attacks
+{ Prefix Modifier "Name13" (Tier: 8) }
+Gain 4.5(2.2-8.1)% of Physical Damage as Extra Cold Damage
+{ Suffix Modifier "Name99" (Tier: 9) }
+Monsters Break Armour equal to 38(24-44)% of Physical Damage dealt
+{ Suffix Modifier "Name2" (Tier: 7) }
+Small Passive Skills in Radius also grant 37(27-46)% increased Accuracy Rating with Bows

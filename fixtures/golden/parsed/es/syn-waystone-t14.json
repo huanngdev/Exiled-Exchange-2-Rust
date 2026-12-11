@@ -1,0 +1,699 @@
+{
+ "ok": {
+  "baseType": "Piedra guía (grado 14)",
+  "category": "Map",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Map"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FbmRnYW1lTWFwcy9FbmRnYW1lTWFwMTQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/6038c7e458/EndgameMap14.png",
+   "map": {
+    "tier": 14
+   },
+   "name": "Piedra guía (grado 14)",
+   "namespace": "ITEM",
+   "refName": "Waystone (Tier 14)",
+   "tags": [
+    "high_level_map",
+    "map_key_high"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Map"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FbmRnYW1lTWFwcy9FbmRnYW1lTWFwMTQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/6038c7e458/EndgameMap14.png",
+    "map": {
+     "tier": 14
+    },
+    "name": "Piedra guía (grado 14)",
+    "namespace": "ITEM",
+    "refName": "Waystone (Tier 14)",
+    "tags": [
+     "high_level_map",
+     "map_key_high"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 71,
+  "mapDropChance": 106,
+  "mapItemRarity": 23,
+  "mapMagicMonsters": 49,
+  "mapPackSize": 20,
+  "mapRareMonsters": 41,
+  "mapRevives": 4,
+  "mapTier": 14,
+  "name": "Desolate Route",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name94",
+     "tags": [],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 17,
+       "min": 6,
+       "unscalable": false,
+       "value": 8
+      },
+      "stat": {
+       "better": 1,
+       "id": "physical_damage_taken_%_as_lightning",
+       "matchers": [
+        {
+         "string": "El #% del daño físico de los impactos se recibe como daño de rayo"
+        }
+       ],
+       "ref": "#% of Physical damage from Hits taken as Lightning damage",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_425242359"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "El #% del daño físico de los impactos se recibe como daño de rayo"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name33",
+     "tags": [],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 9,
+       "min": 8,
+       "unscalable": false,
+       "value": 8
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño aumentado un #% contra enemigos con la armadura completamente rota"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1834658952"
+         ],
+         "explicit": [
+          "explicit.stat_1834658952"
+         ],
+         "fractured": [
+          "fractured.stat_1834658952"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño aumentado un #% contra enemigos con la armadura completamente rota"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name52",
+     "tags": [],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 16,
+       "min": 6,
+       "unscalable": false,
+       "value": 10
+      },
+      "stat": {
+       "better": -1,
+       "id": "local_charges_used_+%",
+       "matchers": [
+        {
+         "string": "Cargas aumentadas un #% por cada uso"
+        },
+        {
+         "string": "Cargas aumentadas un #% por cada uso. -1% a este valor cuando lo usas"
+        },
+        {
+         "negate": true,
+         "string": "Cargas reducidas un #% por cada uso"
+        },
+        {
+         "negate": true,
+         "string": "Cargas reducidas un #% por cada uso. -1% a este valor cuando lo usas"
+        }
+       ],
+       "ref": "#% increased Charges per use",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_388617051"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Cargas aumentadas un #% por cada uso. -1% a este valor cuando lo usas"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name38",
+     "tags": [],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 9,
+       "min": 5,
+       "unscalable": false,
+       "value": 7
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño con impactos aumentado un #% contra los enemigos raros y únicos"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Damage with Hits against Rare and Unique Enemies",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_147764878"
+         ],
+         "explicit": [
+          "explicit.stat_147764878"
+         ],
+         "fractured": [
+          "fractured.stat_147764878"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño con impactos aumentado un #% contra los enemigos raros y únicos"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Clase de objeto: Waystones\nRareza: Raro\nDesolate Route\nPiedra guía (grado 14)\n--------\nResurrecciones disponibles: 4 (augmented)\nTamaño de los grupos de monstruos: +20% (augmented)\nMonstruos mágicos: +49% (augmented)\nMonstruos raros: +41% (augmented)\nProbabilidad de que caigan piedras guía: +106% (augmented)\nRareza de objetos: +23% (augmented)\n--------\nNivel de objeto: 71\n--------\n{ Mod. de prefijo \"Name94\" (Grado: 4) }\nEl 8(6-17)% del daño físico de los impactos se recibe como daño de rayo\n{ Mod. de prefijo \"Name33\" (Grado: 1) }\nLas habilidades pasivas pequeñas dentro del radio también otorgan Daño aumentado un 8(8-9)% contra enemigos con la armadura completamente rota\n{ Mod. de sufijo \"Name52\" (Grado: 6) }\nCargas aumentadas un 10(6-16)% por cada uso. -1% a este valor cuando lo usas\n{ Mod. de sufijo \"Name38\" (Grado: 2) }\nLas habilidades pasivas pequeñas dentro del radio también otorgan Daño con impactos aumentado un 7(5-9)% contra los enemigos raros y únicos",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 17,
+       "min": 6,
+       "value": 8
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name94",
+        "tags": [],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 17,
+          "min": 6,
+          "unscalable": false,
+          "value": 8
+         },
+         "stat": {
+          "better": 1,
+          "id": "physical_damage_taken_%_as_lightning",
+          "matchers": [
+           {
+            "string": "El #% del daño físico de los impactos se recibe como daño de rayo"
+           }
+          ],
+          "ref": "#% of Physical damage from Hits taken as Lightning damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_425242359"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "El #% del daño físico de los impactos se recibe como daño de rayo"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 17,
+        "min": 6,
+        "unscalable": false,
+        "value": 8
+       },
+       "stat": {
+        "better": 1,
+        "id": "physical_damage_taken_%_as_lightning",
+        "matchers": [
+         {
+          "string": "El #% del daño físico de los impactos se recibe como daño de rayo"
+         }
+        ],
+        "ref": "#% of Physical damage from Hits taken as Lightning damage",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_425242359"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "El #% del daño físico de los impactos se recibe como daño de rayo"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "physical_damage_taken_%_as_lightning",
+     "matchers": [
+      {
+       "string": "El #% del daño físico de los impactos se recibe como daño de rayo"
+      }
+     ],
+     "ref": "#% of Physical damage from Hits taken as Lightning damage",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_425242359"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 9,
+       "min": 8,
+       "value": 8
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name33",
+        "tags": [],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 9,
+          "min": 8,
+          "unscalable": false,
+          "value": 8
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño aumentado un #% contra enemigos con la armadura completamente rota"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1834658952"
+            ],
+            "explicit": [
+             "explicit.stat_1834658952"
+            ],
+            "fractured": [
+             "fractured.stat_1834658952"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño aumentado un #% contra enemigos con la armadura completamente rota"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 9,
+        "min": 8,
+        "unscalable": false,
+        "value": 8
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño aumentado un #% contra enemigos con la armadura completamente rota"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1834658952"
+          ],
+          "explicit": [
+           "explicit.stat_1834658952"
+          ],
+          "fractured": [
+           "fractured.stat_1834658952"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño aumentado un #% contra enemigos con la armadura completamente rota"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño aumentado un #% contra enemigos con la armadura completamente rota"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1834658952"
+       ],
+       "explicit": [
+        "explicit.stat_1834658952"
+       ],
+       "fractured": [
+        "fractured.stat_1834658952"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 16,
+       "min": 6,
+       "value": 10
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name52",
+        "tags": [],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 16,
+          "min": 6,
+          "unscalable": false,
+          "value": 10
+         },
+         "stat": {
+          "better": -1,
+          "id": "local_charges_used_+%",
+          "matchers": [
+           {
+            "string": "Cargas aumentadas un #% por cada uso"
+           },
+           {
+            "string": "Cargas aumentadas un #% por cada uso. -1% a este valor cuando lo usas"
+           },
+           {
+            "negate": true,
+            "string": "Cargas reducidas un #% por cada uso"
+           },
+           {
+            "negate": true,
+            "string": "Cargas reducidas un #% por cada uso. -1% a este valor cuando lo usas"
+           }
+          ],
+          "ref": "#% increased Charges per use",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_388617051"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Cargas aumentadas un #% por cada uso. -1% a este valor cuando lo usas"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 16,
+        "min": 6,
+        "unscalable": false,
+        "value": 10
+       },
+       "stat": {
+        "better": -1,
+        "id": "local_charges_used_+%",
+        "matchers": [
+         {
+          "string": "Cargas aumentadas un #% por cada uso"
+         },
+         {
+          "string": "Cargas aumentadas un #% por cada uso. -1% a este valor cuando lo usas"
+         },
+         {
+          "negate": true,
+          "string": "Cargas reducidas un #% por cada uso"
+         },
+         {
+          "negate": true,
+          "string": "Cargas reducidas un #% por cada uso. -1% a este valor cuando lo usas"
+         }
+        ],
+        "ref": "#% increased Charges per use",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_388617051"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Cargas aumentadas un #% por cada uso. -1% a este valor cuando lo usas"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": -1,
+     "id": "local_charges_used_+%",
+     "matchers": [
+      {
+       "string": "Cargas aumentadas un #% por cada uso"
+      },
+      {
+       "string": "Cargas aumentadas un #% por cada uso. -1% a este valor cuando lo usas"
+      },
+      {
+       "negate": true,
+       "string": "Cargas reducidas un #% por cada uso"
+      },
+      {
+       "negate": true,
+       "string": "Cargas reducidas un #% por cada uso. -1% a este valor cuando lo usas"
+      }
+     ],
+     "ref": "#% increased Charges per use",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_388617051"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 9,
+       "min": 5,
+       "value": 7
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name38",
+        "tags": [],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 9,
+          "min": 5,
+          "unscalable": false,
+          "value": 7
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño con impactos aumentado un #% contra los enemigos raros y únicos"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Damage with Hits against Rare and Unique Enemies",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_147764878"
+            ],
+            "explicit": [
+             "explicit.stat_147764878"
+            ],
+            "fractured": [
+             "fractured.stat_147764878"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño con impactos aumentado un #% contra los enemigos raros y únicos"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 9,
+        "min": 5,
+        "unscalable": false,
+        "value": 7
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño con impactos aumentado un #% contra los enemigos raros y únicos"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Damage with Hits against Rare and Unique Enemies",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_147764878"
+          ],
+          "explicit": [
+           "explicit.stat_147764878"
+          ],
+          "fractured": [
+           "fractured.stat_147764878"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño con impactos aumentado un #% contra los enemigos raros y únicos"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño con impactos aumentado un #% contra los enemigos raros y únicos"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Damage with Hits against Rare and Unique Enemies",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_147764878"
+       ],
+       "explicit": [
+        "explicit.stat_147764878"
+       ],
+       "fractured": [
+        "fractured.stat_147764878"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

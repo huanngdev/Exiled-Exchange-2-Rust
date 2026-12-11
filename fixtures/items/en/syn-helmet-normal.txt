@@ -1,0 +1,9 @@
+Item Class: Helmet
+Rarity: Normal
+Deerstalker Hood
+--------
+Evasion Rating: 270
+--------
+Requires: Level 67, 50 Intelligence
+--------
+Item Level: 56

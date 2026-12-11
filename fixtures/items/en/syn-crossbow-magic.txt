@@ -1,0 +1,21 @@
+Item Class: Crossbow
+Rarity: Magic
+Reaver's Blackfire Crossbow of Stunning
+--------
+Quality: +14% (augmented)
+Physical Damage: 7-74 (augmented)
+Elemental Damage: 29-55 (fire), 7-13 (cold)
+Critical Hit Chance: 7.52%
+Attacks per Second: 1.48
+Reload Time: 0.78
+--------
+Requires: Level 29, 145 Intelligence
+--------
+Sockets: S S
+--------
+Item Level: 2
+--------
+{ Prefix Modifier "Name70" (Tier: 4) — Caster, Elemental }
+41(27-52)% increased Mana Regeneration Rate while stationary
+{ Suffix Modifier "Name25" (Tier: 1) — Defences, Mana }
+Defend against Hits as though you had 13(12-14)% more Armour per 1% current Energy Shield

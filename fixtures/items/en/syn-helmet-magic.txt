@@ -1,0 +1,19 @@
+Item Class: Helmet
+Rarity: Magic
+Pulsing Hunter Hood of Nourishment
+--------
+Evasion Rating: 158
+--------
+Requires: Level 38, 147 Dexterity
+--------
+Item Level: 1
+--------
+{ Implicit Modifier — Life, Mana }
++25(22-27)% of Armour also applies to Elemental Damage
+--------
+{ Prefix Modifier "Name60" (Tier: 4) — Damage }
+32(15-38)% increased Mana Regeneration Rate while stationary
+{ Suffix Modifier "Name2" (Tier: 9) — Damage, Attribute }
+Small Passive Skills in Radius also grant 32.8(24.9-32.8)% increased Spell Damage
+--------
+Corrupted

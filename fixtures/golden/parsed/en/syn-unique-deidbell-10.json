@@ -1,0 +1,641 @@
+{
+ "ok": {
+  "baseType": "Runemastered Elite Greathelm",
+  "category": "Helmet",
+  "influences": [],
+  "info": {
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvRGVpZGJlbGwiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/bbe18732ac/Deidbell.png",
+   "name": "Deidbell",
+   "namespace": "UNIQUE",
+   "refName": "Deidbell",
+   "tags": [
+    "str_armour",
+    "vaal_basetype",
+    "runeforged"
+   ],
+   "unique": {
+    "base": "Runemastered Elite Greathelm"
+   },
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvRGVpZGJlbGwiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/bbe18732ac/Deidbell.png",
+    "name": "Deidbell",
+    "namespace": "UNIQUE",
+    "refName": "Deidbell",
+    "tags": [
+     "str_armour",
+     "vaal_basetype",
+     "runeforged"
+    ],
+    "unique": {
+     "base": "Runemastered Elite Greathelm"
+    },
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isFoil": true,
+  "isUnidentified": false,
+  "itemLevel": 12,
+  "name": "Deidbell",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Resistance",
+      "Attribute"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 32,
+       "min": 10,
+       "unscalable": false,
+       "value": 17
+      },
+      "stat": {
+       "better": 1,
+       "id": "unique_body_armour_maximum_energy_shield_override_is_%_of_strength",
+       "matchers": [
+        {
+         "string": "Your maximum Energy Shield is equal to #% of your Strength"
+        }
+       ],
+       "ref": "Your maximum Energy Shield is equal to #% of your Strength",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_758226825"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Your maximum Energy Shield is equal to #% of your Strength"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Speed",
+      "Life"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 41,
+       "min": 20,
+       "unscalable": false,
+       "value": 25
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_inflict_x_stacks_of_gruelling_madness_on_hit",
+       "matchers": [
+        {
+         "string": "Hits with this Weapon inflict # Gruelling Madness"
+        }
+       ],
+       "ref": "Hits with this Weapon inflict # Gruelling Madness",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2526112819"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Hits with this Weapon inflict # Gruelling Madness"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Caster",
+      "Attack"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 43.2,
+       "min": 19.5,
+       "unscalable": false,
+       "value": 42.9
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% increased Magnitude of Poison you inflict"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Magnitude of Poison you inflict",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_462424929"
+         ],
+         "explicit": [
+          "explicit.stat_462424929"
+         ],
+         "fractured": [
+          "fractured.stat_462424929"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% increased Magnitude of Poison you inflict"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Attribute",
+      "Mana"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 21,
+       "min": 10,
+       "unscalable": false,
+       "value": 11
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_incursion_vaal_beacon_extra_packs_+",
+       "matchers": [
+        {
+         "string": "# extra packs of Monsters around Vaal Beacons in Map"
+        },
+        {
+         "string": "# extra pack of Monsters around Vaal Beacons in Map",
+         "value": 1
+        }
+       ],
+       "ref": "# extra pack of Monsters around Vaal Beacons in Map",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3294218801"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# extra packs of Monsters around Vaal Beacons in Map"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Item Class: Helmet\nRarity: Unique\nDeidbell\nRunemastered Elite Greathelm\n--------\nArmour: 209 (augmented)\n--------\nItem Level: 12\n--------\n{ Unique Modifier — Resistance, Attribute }\nYour maximum Energy Shield is equal to 17(10-32)% of your Strength\n{ Unique Modifier — Speed, Life }\nHits with this Weapon inflict +25(20-41) Gruelling Madness\n{ Unique Modifier — Caster, Attack }\nNotable Passive Skills in Radius also grant 42.9(19.5-43.2)% increased Magnitude of Poison you inflict\n{ Unique Modifier — Attribute, Mana }\n11(10-21) extra packs of Monsters around Vaal Beacons in Map\n--------\nFoil Unique",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 32,
+       "min": 10,
+       "value": 17
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Resistance",
+         "Attribute"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 32,
+          "min": 10,
+          "unscalable": false,
+          "value": 17
+         },
+         "stat": {
+          "better": 1,
+          "id": "unique_body_armour_maximum_energy_shield_override_is_%_of_strength",
+          "matchers": [
+           {
+            "string": "Your maximum Energy Shield is equal to #% of your Strength"
+           }
+          ],
+          "ref": "Your maximum Energy Shield is equal to #% of your Strength",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_758226825"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Your maximum Energy Shield is equal to #% of your Strength"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 32,
+        "min": 10,
+        "unscalable": false,
+        "value": 17
+       },
+       "stat": {
+        "better": 1,
+        "id": "unique_body_armour_maximum_energy_shield_override_is_%_of_strength",
+        "matchers": [
+         {
+          "string": "Your maximum Energy Shield is equal to #% of your Strength"
+         }
+        ],
+        "ref": "Your maximum Energy Shield is equal to #% of your Strength",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_758226825"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Your maximum Energy Shield is equal to #% of your Strength"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "unique_body_armour_maximum_energy_shield_override_is_%_of_strength",
+     "matchers": [
+      {
+       "string": "Your maximum Energy Shield is equal to #% of your Strength"
+      }
+     ],
+     "ref": "Your maximum Energy Shield is equal to #% of your Strength",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_758226825"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 41,
+       "min": 20,
+       "value": 25
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Speed",
+         "Life"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 41,
+          "min": 20,
+          "unscalable": false,
+          "value": 25
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_inflict_x_stacks_of_gruelling_madness_on_hit",
+          "matchers": [
+           {
+            "string": "Hits with this Weapon inflict # Gruelling Madness"
+           }
+          ],
+          "ref": "Hits with this Weapon inflict # Gruelling Madness",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2526112819"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Hits with this Weapon inflict # Gruelling Madness"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 41,
+        "min": 20,
+        "unscalable": false,
+        "value": 25
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_inflict_x_stacks_of_gruelling_madness_on_hit",
+        "matchers": [
+         {
+          "string": "Hits with this Weapon inflict # Gruelling Madness"
+         }
+        ],
+        "ref": "Hits with this Weapon inflict # Gruelling Madness",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2526112819"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Hits with this Weapon inflict # Gruelling Madness"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_inflict_x_stacks_of_gruelling_madness_on_hit",
+     "matchers": [
+      {
+       "string": "Hits with this Weapon inflict # Gruelling Madness"
+      }
+     ],
+     "ref": "Hits with this Weapon inflict # Gruelling Madness",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2526112819"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 43.2,
+       "min": 19.5,
+       "value": 42.9
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Caster",
+         "Attack"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 43.2,
+          "min": 19.5,
+          "unscalable": false,
+          "value": 42.9
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% increased Magnitude of Poison you inflict"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Magnitude of Poison you inflict",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_462424929"
+            ],
+            "explicit": [
+             "explicit.stat_462424929"
+            ],
+            "fractured": [
+             "fractured.stat_462424929"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% increased Magnitude of Poison you inflict"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 43.2,
+        "min": 19.5,
+        "unscalable": false,
+        "value": 42.9
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% increased Magnitude of Poison you inflict"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Magnitude of Poison you inflict",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_462424929"
+          ],
+          "explicit": [
+           "explicit.stat_462424929"
+          ],
+          "fractured": [
+           "fractured.stat_462424929"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% increased Magnitude of Poison you inflict"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% increased Magnitude of Poison you inflict"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Magnitude of Poison you inflict",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_462424929"
+       ],
+       "explicit": [
+        "explicit.stat_462424929"
+       ],
+       "fractured": [
+        "fractured.stat_462424929"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 21,
+       "min": 10,
+       "value": 11
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute",
+         "Mana"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 21,
+          "min": 10,
+          "unscalable": false,
+          "value": 11
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_incursion_vaal_beacon_extra_packs_+",
+          "matchers": [
+           {
+            "string": "# extra packs of Monsters around Vaal Beacons in Map"
+           },
+           {
+            "string": "# extra pack of Monsters around Vaal Beacons in Map",
+            "value": 1
+           }
+          ],
+          "ref": "# extra pack of Monsters around Vaal Beacons in Map",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3294218801"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# extra packs of Monsters around Vaal Beacons in Map"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 21,
+        "min": 10,
+        "unscalable": false,
+        "value": 11
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_incursion_vaal_beacon_extra_packs_+",
+        "matchers": [
+         {
+          "string": "# extra packs of Monsters around Vaal Beacons in Map"
+         },
+         {
+          "string": "# extra pack of Monsters around Vaal Beacons in Map",
+          "value": 1
+         }
+        ],
+        "ref": "# extra pack of Monsters around Vaal Beacons in Map",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3294218801"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# extra packs of Monsters around Vaal Beacons in Map"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_incursion_vaal_beacon_extra_packs_+",
+     "matchers": [
+      {
+       "string": "# extra packs of Monsters around Vaal Beacons in Map"
+      },
+      {
+       "string": "# extra pack of Monsters around Vaal Beacons in Map",
+       "value": 1
+      }
+     ],
+     "ref": "# extra pack of Monsters around Vaal Beacons in Map",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3294218801"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

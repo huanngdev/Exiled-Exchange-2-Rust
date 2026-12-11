@@ -1,0 +1,627 @@
+{
+ "ok": {
+  "armourBLOCK": 26,
+  "armourEV": 79,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": 0,
+  "category": "Buckler",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ev": [
+     79,
+     79
+    ]
+   },
+   "craftable": {
+    "category": "Buckler"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL0J1Y2tsZXIwNyIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3e57ac46e5/Buckler07.png",
+   "name": "고리 버클러",
+   "namespace": "ITEM",
+   "refName": "Ringed Buckler",
+   "tags": [
+    "dex_armour",
+    "dex_shield",
+    "vaal_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ev": [
+      79,
+      79
+     ]
+    },
+    "craftable": {
+     "category": "Buckler"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL0J1Y2tsZXIwNyIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3e57ac46e5/Buckler07.png",
+    "name": "고리 버클러",
+    "namespace": "ITEM",
+    "refName": "Ringed Buckler",
+    "tags": [
+     "dex_armour",
+     "dex_shield",
+     "vaal_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 49,
+  "name": "고리 버클러",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Elemental",
+      "Attribute"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 43,
+       "min": 27,
+       "unscalable": false,
+       "value": 39
+      },
+      "stat": {
+       "better": 1,
+       "id": "damage_taken_goes_to_life_over_4_seconds_%",
+       "matchers": [
+        {
+         "string": "받은 피해의 #%를 생명력으로 회생"
+        }
+       ],
+       "ref": "#% of Damage taken Recouped as Life",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_1444556985"
+         ],
+         "desecrated": [
+          "desecrated.stat_1444556985"
+         ],
+         "enchant": [
+          "enchant.stat_1444556985"
+         ],
+         "explicit": [
+          "explicit.stat_1444556985"
+         ],
+         "fractured": [
+          "fractured.stat_1444556985"
+         ],
+         "implicit": [
+          "implicit.stat_1444556985"
+         ],
+         "rune": [
+          "rune.stat_1444556985"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "받은 피해의 #%를 생명력으로 회생"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name9",
+     "tags": [
+      "Life",
+      "Attack"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 7,
+       "min": 5,
+       "unscalable": false,
+       "value": 7
+      },
+      "stat": {
+       "better": 1,
+       "id": "fire_spell_skill_gem_level_+",
+       "matchers": [
+        {
+         "string": "모든 화염 주문 스킬 레벨 #"
+        }
+       ],
+       "ref": "# to Level of all Fire Spell Skills",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_591105508"
+         ],
+         "enchant": [
+          "enchant.stat_591105508"
+         ],
+         "explicit": [
+          "explicit.stat_591105508"
+         ],
+         "fractured": [
+          "fractured.stat_591105508"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "모든 화염 주문 스킬 레벨 #"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name42",
+     "tags": [
+      "Attack",
+      "Life"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 15,
+       "min": 5,
+       "unscalable": false,
+       "value": 11
+      },
+      "stat": {
+       "better": 1,
+       "id": "invocation_spell_chance_to_cost_half_energy_%",
+       "matchers": [
+        {
+         "string": "기원 주문이 #% 확률로 절반의 에너지 소모"
+        }
+       ],
+       "ref": "Invocated Spells have #% chance to consume half as much Energy",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3711973554"
+         ],
+         "explicit": [
+          "explicit.stat_3711973554"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "기원 주문이 #% 확률로 절반의 에너지 소모"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 2,
+  "rarity": "Magic",
+  "rawText": "아이템 종류: Buckler\n아이템 희귀도: 마법\nPulsing 고리 버클러 of Nourishment\n--------\n퀄리티: +2% (augmented)\n회피: 79\n막기 확률: 26%\n--------\n요구 사항: 레벨 36, 111 힘\n--------\n아이템 레벨: 49\n--------\n{ 고정 속성 부여 — Elemental, Attribute }\n받은 피해의 39(27-43)%를 생명력으로 회생\n--------\n{ 접두어 속성 부여 \"Name9\" (등급: 7) — Life, Attack }\n모든 화염 주문 스킬 레벨 +7(5-7)\n{ 접미어 속성 부여 \"Name42\" (등급: 4) — Attack, Life }\n기원 주문이 +11(5-15)% 확률로 절반의 에너지 소모",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 36,
+   "str": 111
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 43,
+       "min": 27,
+       "value": 39
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Elemental",
+         "Attribute"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 43,
+          "min": 27,
+          "unscalable": false,
+          "value": 39
+         },
+         "stat": {
+          "better": 1,
+          "id": "damage_taken_goes_to_life_over_4_seconds_%",
+          "matchers": [
+           {
+            "string": "받은 피해의 #%를 생명력으로 회생"
+           }
+          ],
+          "ref": "#% of Damage taken Recouped as Life",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_1444556985"
+            ],
+            "desecrated": [
+             "desecrated.stat_1444556985"
+            ],
+            "enchant": [
+             "enchant.stat_1444556985"
+            ],
+            "explicit": [
+             "explicit.stat_1444556985"
+            ],
+            "fractured": [
+             "fractured.stat_1444556985"
+            ],
+            "implicit": [
+             "implicit.stat_1444556985"
+            ],
+            "rune": [
+             "rune.stat_1444556985"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "받은 피해의 #%를 생명력으로 회생"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 43,
+        "min": 27,
+        "unscalable": false,
+        "value": 39
+       },
+       "stat": {
+        "better": 1,
+        "id": "damage_taken_goes_to_life_over_4_seconds_%",
+        "matchers": [
+         {
+          "string": "받은 피해의 #%를 생명력으로 회생"
+         }
+        ],
+        "ref": "#% of Damage taken Recouped as Life",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_1444556985"
+          ],
+          "desecrated": [
+           "desecrated.stat_1444556985"
+          ],
+          "enchant": [
+           "enchant.stat_1444556985"
+          ],
+          "explicit": [
+           "explicit.stat_1444556985"
+          ],
+          "fractured": [
+           "fractured.stat_1444556985"
+          ],
+          "implicit": [
+           "implicit.stat_1444556985"
+          ],
+          "rune": [
+           "rune.stat_1444556985"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "받은 피해의 #%를 생명력으로 회생"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "damage_taken_goes_to_life_over_4_seconds_%",
+     "matchers": [
+      {
+       "string": "받은 피해의 #%를 생명력으로 회생"
+      }
+     ],
+     "ref": "#% of Damage taken Recouped as Life",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_1444556985"
+       ],
+       "desecrated": [
+        "desecrated.stat_1444556985"
+       ],
+       "enchant": [
+        "enchant.stat_1444556985"
+       ],
+       "explicit": [
+        "explicit.stat_1444556985"
+       ],
+       "fractured": [
+        "fractured.stat_1444556985"
+       ],
+       "implicit": [
+        "implicit.stat_1444556985"
+       ],
+       "rune": [
+        "rune.stat_1444556985"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 7,
+       "min": 5,
+       "value": 7
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name9",
+        "tags": [
+         "Life",
+         "Attack"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 7,
+          "min": 5,
+          "unscalable": false,
+          "value": 7
+         },
+         "stat": {
+          "better": 1,
+          "id": "fire_spell_skill_gem_level_+",
+          "matchers": [
+           {
+            "string": "모든 화염 주문 스킬 레벨 #"
+           }
+          ],
+          "ref": "# to Level of all Fire Spell Skills",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_591105508"
+            ],
+            "enchant": [
+             "enchant.stat_591105508"
+            ],
+            "explicit": [
+             "explicit.stat_591105508"
+            ],
+            "fractured": [
+             "fractured.stat_591105508"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "모든 화염 주문 스킬 레벨 #"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 7,
+        "min": 5,
+        "unscalable": false,
+        "value": 7
+       },
+       "stat": {
+        "better": 1,
+        "id": "fire_spell_skill_gem_level_+",
+        "matchers": [
+         {
+          "string": "모든 화염 주문 스킬 레벨 #"
+         }
+        ],
+        "ref": "# to Level of all Fire Spell Skills",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_591105508"
+          ],
+          "enchant": [
+           "enchant.stat_591105508"
+          ],
+          "explicit": [
+           "explicit.stat_591105508"
+          ],
+          "fractured": [
+           "fractured.stat_591105508"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "모든 화염 주문 스킬 레벨 #"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "fire_spell_skill_gem_level_+",
+     "matchers": [
+      {
+       "string": "모든 화염 주문 스킬 레벨 #"
+      }
+     ],
+     "ref": "# to Level of all Fire Spell Skills",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_591105508"
+       ],
+       "enchant": [
+        "enchant.stat_591105508"
+       ],
+       "explicit": [
+        "explicit.stat_591105508"
+       ],
+       "fractured": [
+        "fractured.stat_591105508"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 15,
+       "min": 5,
+       "value": 11
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name42",
+        "tags": [
+         "Attack",
+         "Life"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 15,
+          "min": 5,
+          "unscalable": false,
+          "value": 11
+         },
+         "stat": {
+          "better": 1,
+          "id": "invocation_spell_chance_to_cost_half_energy_%",
+          "matchers": [
+           {
+            "string": "기원 주문이 #% 확률로 절반의 에너지 소모"
+           }
+          ],
+          "ref": "Invocated Spells have #% chance to consume half as much Energy",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3711973554"
+            ],
+            "explicit": [
+             "explicit.stat_3711973554"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "기원 주문이 #% 확률로 절반의 에너지 소모"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 15,
+        "min": 5,
+        "unscalable": false,
+        "value": 11
+       },
+       "stat": {
+        "better": 1,
+        "id": "invocation_spell_chance_to_cost_half_energy_%",
+        "matchers": [
+         {
+          "string": "기원 주문이 #% 확률로 절반의 에너지 소모"
+         }
+        ],
+        "ref": "Invocated Spells have #% chance to consume half as much Energy",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3711973554"
+          ],
+          "explicit": [
+           "explicit.stat_3711973554"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "기원 주문이 #% 확률로 절반의 에너지 소모"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "invocation_spell_chance_to_cost_half_energy_%",
+     "matchers": [
+      {
+       "string": "기원 주문이 #% 확률로 절반의 에너지 소모"
+      }
+     ],
+     "ref": "Invocated Spells have #% chance to consume half as much Energy",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3711973554"
+       ],
+       "explicit": [
+        "explicit.stat_3711973554"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

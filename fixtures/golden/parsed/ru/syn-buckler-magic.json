@@ -1,0 +1,620 @@
+{
+ "ok": {
+  "armourBLOCK": 34,
+  "armourEV": 124,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": null,
+  "category": "Buckler",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ev": [
+     124,
+     124
+    ]
+   },
+   "craftable": {
+    "category": "Buckler"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL0J1Y2tsZXIwNiIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b523f2b5bb/Buckler06.png",
+   "name": "Баклер с колющим шипом",
+   "namespace": "ITEM",
+   "refName": "Spikeward Buckler",
+   "tags": [
+    "dex_armour",
+    "dex_shield"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ev": [
+      124,
+      124
+     ]
+    },
+    "craftable": {
+     "category": "Buckler"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL0J1Y2tsZXIwNiIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b523f2b5bb/Buckler06.png",
+    "name": "Баклер с колющим шипом",
+    "namespace": "ITEM",
+    "refName": "Spikeward Buckler",
+    "tags": [
+     "dex_armour",
+     "dex_shield"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 4,
+  "name": "Баклер с колющим шипом",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Life",
+      "Caster"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 37,
+       "min": 12,
+       "unscalable": false,
+       "value": 31
+      },
+      "stat": {
+       "better": 1,
+       "id": "charm_charges_gained_+%",
+       "matchers": [
+        {
+         "string": "#% увеличение количества получаемых зарядов оберегов"
+        },
+        {
+         "negate": true,
+         "string": "#% уменьшение количества получаемых зарядов оберегов"
+        }
+       ],
+       "ref": "#% increased Charm Charges gained",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3585532255"
+         ],
+         "explicit": [
+          "explicit.stat_3585532255"
+         ],
+         "fractured": [
+          "fractured.stat_3585532255"
+         ],
+         "implicit": [
+          "implicit.stat_3585532255"
+         ],
+         "rune": [
+          "rune.stat_3585532255"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% увеличение количества получаемых зарядов оберегов"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name37",
+     "tags": [
+      "Life",
+      "Attribute"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 25.3,
+       "min": 22.9,
+       "unscalable": false,
+       "value": 23.4
+      },
+      "stat": {
+       "better": 1,
+       "id": "all_skill_gem_quality_+",
+       "matchers": [
+        {
+         "string": "#% к качеству всех умений"
+        }
+       ],
+       "ref": "#% to Quality of all Skills",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3655769732"
+         ],
+         "explicit": [
+          "explicit.stat_3655769732"
+         ],
+         "rune": [
+          "rune.stat_3655769732"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% к качеству всех умений"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name89",
+     "tags": [
+      "Attribute",
+      "Resistance"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 19,
+       "min": 3,
+       "unscalable": false,
+       "value": 5
+      },
+      "stat": {
+       "better": 1,
+       "fromAreaMods": true,
+       "id": "map_abyss_num_additional_rare_monsters",
+       "matchers": [
+        {
+         "string": "Из Бездн появляется дополнительных редких монстров: #"
+        },
+        {
+         "string": "Из Бездн на карте появляется дополнительных редких монстров: #"
+        }
+       ],
+       "ref": "# additional Rare Monsters are spawned from Abysses in Map",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_243380454"
+         ],
+         "explicit": [
+          "explicit.stat_243380454"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Из Бездн на карте появляется дополнительных редких монстров: #"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Класс предмета: Buckler\nРедкость: Волшебный\nPulsing Баклер с колющим шипом of Nourishment\n--------\nУклонение: 124\nШанс блока: 34%\n--------\nТребуется: Уровень 23, 44 Сила\n--------\nУровень предмета: 4\n--------\n{ Собственное свойство — Life, Caster }\n31(12-37)% увеличение количества получаемых зарядов оберегов\n--------\n{ Префикс \"Name37\" (Уровень: 2) — Life, Attribute }\n23.4(22.9-25.3)% к качеству всех умений\n{ Суффикс \"Name89\" (Уровень: 3) — Attribute, Resistance }\nИз Бездн на карте появляется дополнительных редких монстров: 5(3-19)",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 23,
+   "str": 44
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 37,
+       "min": 12,
+       "value": 31
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Life",
+         "Caster"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 37,
+          "min": 12,
+          "unscalable": false,
+          "value": 31
+         },
+         "stat": {
+          "better": 1,
+          "id": "charm_charges_gained_+%",
+          "matchers": [
+           {
+            "string": "#% увеличение количества получаемых зарядов оберегов"
+           },
+           {
+            "negate": true,
+            "string": "#% уменьшение количества получаемых зарядов оберегов"
+           }
+          ],
+          "ref": "#% increased Charm Charges gained",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3585532255"
+            ],
+            "explicit": [
+             "explicit.stat_3585532255"
+            ],
+            "fractured": [
+             "fractured.stat_3585532255"
+            ],
+            "implicit": [
+             "implicit.stat_3585532255"
+            ],
+            "rune": [
+             "rune.stat_3585532255"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% увеличение количества получаемых зарядов оберегов"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 37,
+        "min": 12,
+        "unscalable": false,
+        "value": 31
+       },
+       "stat": {
+        "better": 1,
+        "id": "charm_charges_gained_+%",
+        "matchers": [
+         {
+          "string": "#% увеличение количества получаемых зарядов оберегов"
+         },
+         {
+          "negate": true,
+          "string": "#% уменьшение количества получаемых зарядов оберегов"
+         }
+        ],
+        "ref": "#% increased Charm Charges gained",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3585532255"
+          ],
+          "explicit": [
+           "explicit.stat_3585532255"
+          ],
+          "fractured": [
+           "fractured.stat_3585532255"
+          ],
+          "implicit": [
+           "implicit.stat_3585532255"
+          ],
+          "rune": [
+           "rune.stat_3585532255"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% увеличение количества получаемых зарядов оберегов"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "charm_charges_gained_+%",
+     "matchers": [
+      {
+       "string": "#% увеличение количества получаемых зарядов оберегов"
+      },
+      {
+       "negate": true,
+       "string": "#% уменьшение количества получаемых зарядов оберегов"
+      }
+     ],
+     "ref": "#% increased Charm Charges gained",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3585532255"
+       ],
+       "explicit": [
+        "explicit.stat_3585532255"
+       ],
+       "fractured": [
+        "fractured.stat_3585532255"
+       ],
+       "implicit": [
+        "implicit.stat_3585532255"
+       ],
+       "rune": [
+        "rune.stat_3585532255"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 25.3,
+       "min": 22.9,
+       "value": 23.4
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name37",
+        "tags": [
+         "Life",
+         "Attribute"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 25.3,
+          "min": 22.9,
+          "unscalable": false,
+          "value": 23.4
+         },
+         "stat": {
+          "better": 1,
+          "id": "all_skill_gem_quality_+",
+          "matchers": [
+           {
+            "string": "#% к качеству всех умений"
+           }
+          ],
+          "ref": "#% to Quality of all Skills",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3655769732"
+            ],
+            "explicit": [
+             "explicit.stat_3655769732"
+            ],
+            "rune": [
+             "rune.stat_3655769732"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% к качеству всех умений"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 25.3,
+        "min": 22.9,
+        "unscalable": false,
+        "value": 23.4
+       },
+       "stat": {
+        "better": 1,
+        "id": "all_skill_gem_quality_+",
+        "matchers": [
+         {
+          "string": "#% к качеству всех умений"
+         }
+        ],
+        "ref": "#% to Quality of all Skills",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3655769732"
+          ],
+          "explicit": [
+           "explicit.stat_3655769732"
+          ],
+          "rune": [
+           "rune.stat_3655769732"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% к качеству всех умений"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "all_skill_gem_quality_+",
+     "matchers": [
+      {
+       "string": "#% к качеству всех умений"
+      }
+     ],
+     "ref": "#% to Quality of all Skills",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3655769732"
+       ],
+       "explicit": [
+        "explicit.stat_3655769732"
+       ],
+       "rune": [
+        "rune.stat_3655769732"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 19,
+       "min": 3,
+       "value": 5
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name89",
+        "tags": [
+         "Attribute",
+         "Resistance"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 19,
+          "min": 3,
+          "unscalable": false,
+          "value": 5
+         },
+         "stat": {
+          "better": 1,
+          "fromAreaMods": true,
+          "id": "map_abyss_num_additional_rare_monsters",
+          "matchers": [
+           {
+            "string": "Из Бездн появляется дополнительных редких монстров: #"
+           },
+           {
+            "string": "Из Бездн на карте появляется дополнительных редких монстров: #"
+           }
+          ],
+          "ref": "# additional Rare Monsters are spawned from Abysses in Map",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_243380454"
+            ],
+            "explicit": [
+             "explicit.stat_243380454"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Из Бездн на карте появляется дополнительных редких монстров: #"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 19,
+        "min": 3,
+        "unscalable": false,
+        "value": 5
+       },
+       "stat": {
+        "better": 1,
+        "fromAreaMods": true,
+        "id": "map_abyss_num_additional_rare_monsters",
+        "matchers": [
+         {
+          "string": "Из Бездн появляется дополнительных редких монстров: #"
+         },
+         {
+          "string": "Из Бездн на карте появляется дополнительных редких монстров: #"
+         }
+        ],
+        "ref": "# additional Rare Monsters are spawned from Abysses in Map",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_243380454"
+          ],
+          "explicit": [
+           "explicit.stat_243380454"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Из Бездн на карте появляется дополнительных редких монстров: #"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "fromAreaMods": true,
+     "id": "map_abyss_num_additional_rare_monsters",
+     "matchers": [
+      {
+       "string": "Из Бездн появляется дополнительных редких монстров: #"
+      },
+      {
+       "string": "Из Бездн на карте появляется дополнительных редких монстров: #"
+      }
+     ],
+     "ref": "# additional Rare Monsters are spawned from Abysses in Map",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_243380454"
+       ],
+       "explicit": [
+        "explicit.stat_243380454"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

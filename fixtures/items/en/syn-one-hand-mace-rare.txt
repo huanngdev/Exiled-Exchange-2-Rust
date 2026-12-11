@@ -1,0 +1,26 @@
+Item Class: One Hand Mace
+Rarity: Rare
+Doom Storm
+Jade Club
+--------
+Quality: +1% (augmented)
+Physical Damage: 14-92
+Elemental Damage: 20-55 (fire), 7-19 (cold)
+Critical Hit Chance: 6.16%
+Attacks per Second: 1.44
+--------
+Requires: Level 38, 32 Strength
+--------
+Item Level: 79
+--------
+{ Implicit Modifier — Defences, Resistance }
+15(12-27)% of Damage is taken from Mana before Life
+--------
+{ Prefix Modifier "Name24" (Tier: 9) — Mana, Speed }
+Gain 28(16-29)% of Elemental Damage as Extra Lightning Damage
+{ Suffix Modifier "Name44" (Tier: 6) — Attack, Speed }
+Remnants can be collected from +24(24-34)% further away
+{ Suffix Modifier "Name50" (Tier: 4) — Speed, Attack }
+Notable Passive Skills in Radius also grant 16.6(9.5-19.7)% increased Withered Magnitude
+{ Suffix Modifier "Name16" (Tier: 2) — Elemental, Mana }
+Small Passive Skills in Radius also grant 25(17-41)% chance to Blind Enemies on Hit with Attacks

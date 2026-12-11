@@ -1,0 +1,9 @@
+Clase de objeto: Miscellaneous Map Items
+Rareza: Normal
+Ultimátum inscrito
+--------
+Nivel del área: 67
+Número de pruebas: 2
+Victorioso
+--------
+Text.

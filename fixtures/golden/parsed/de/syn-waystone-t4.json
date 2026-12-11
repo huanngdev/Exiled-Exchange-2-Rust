@@ -1,0 +1,767 @@
+{
+ "ok": {
+  "baseType": "Wegstein (Level 4)",
+  "category": "Map",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Map"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FbmRnYW1lTWFwcy9FbmRnYW1lTWFwNCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d73d7cd359/EndgameMap4.png",
+   "map": {
+    "tier": 4
+   },
+   "name": "Wegstein (Level 4)",
+   "namespace": "ITEM",
+   "refName": "Waystone (Tier 4)",
+   "tags": [
+    "high_level_map",
+    "map_key_low"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Map"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FbmRnYW1lTWFwcy9FbmRnYW1lTWFwNCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d73d7cd359/EndgameMap4.png",
+    "map": {
+     "tier": 4
+    },
+    "name": "Wegstein (Level 4)",
+    "namespace": "ITEM",
+    "refName": "Waystone (Tier 4)",
+    "tags": [
+     "high_level_map",
+     "map_key_low"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 64,
+  "mapDropChance": 112,
+  "mapItemRarity": 7,
+  "mapMagicMonsters": 23,
+  "mapPackSize": 32,
+  "mapRareMonsters": 59,
+  "mapRevives": 4,
+  "mapTier": 4,
+  "name": "Desolate Route",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name83",
+     "tags": [],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 27,
+       "min": 16,
+       "unscalable": false,
+       "value": 25
+      },
+      "stat": {
+       "better": 1,
+       "id": "movement_velocity_+%_when_on_full_life",
+       "matchers": [
+        {
+         "string": "#% erhöhte Bewegungsgeschwindigkeit bei vollem Leben"
+        },
+        {
+         "negate": true,
+         "string": "#% verringerte Bewegungsgeschwindigkeit bei vollem Leben"
+        }
+       ],
+       "ref": "#% increased Movement Speed when on Full Life",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3393547195"
+         ],
+         "rune": [
+          "rune.stat_3393547195"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% erhöhte Bewegungsgeschwindigkeit bei vollem Leben"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name31",
+     "tags": [],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 25,
+       "min": 15,
+       "unscalable": false,
+       "value": 22
+      },
+      "stat": {
+       "better": 1,
+       "id": "cold_spell_skill_gem_level_+",
+       "matchers": [
+        {
+         "string": "# zur Stufe aller Kältezauber-Fertigkeiten"
+        }
+       ],
+       "ref": "# to Level of all Cold Spell Skills",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2254480358"
+         ],
+         "enchant": [
+          "enchant.stat_2254480358"
+         ],
+         "explicit": [
+          "explicit.stat_2254480358"
+         ],
+         "fractured": [
+          "fractured.stat_2254480358"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# zur Stufe aller Kältezauber-Fertigkeiten"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name56",
+     "tags": [],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 35,
+       "min": 13,
+       "unscalable": false,
+       "value": 14
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_breaches_num_additional_chests_to_spawn",
+       "matchers": [
+        {
+         "string": "Risse in Karte enthalten # zusätzliche Klammernde Hände"
+        },
+        {
+         "string": "Risse in Gebieten enthalten # zusätzliche klammernde Hände"
+        },
+        {
+         "string": "Risse in Euren Karten enthalten # zusätzliche klammernde Hände"
+        },
+        {
+         "string": "Risse in Karte enthalten # zusätzliche Klammernde Hand",
+         "value": 1
+        },
+        {
+         "string": "Risse in Gebieten enthalten # zusätzliche klammernde Hand",
+         "value": 1
+        },
+        {
+         "string": "Risse in Euren Karten enthalten # zusätzliche klammernde Hand",
+         "value": 1
+        }
+       ],
+       "ref": "Breaches in Map contain # additional Clasped Hand",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2224050171"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Risse in Gebieten enthalten # zusätzliche klammernde Hände"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name78",
+     "tags": [],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 36,
+       "min": 24,
+       "unscalable": false,
+       "value": 27
+      },
+      "stat": {
+       "better": 1,
+       "id": "unique_ryslathas_coil_maximum_physical_attack_damage_+%_final",
+       "matchers": [
+        {
+         "string": "#% mehr maximaler physischer Angriffsschaden"
+        },
+        {
+         "negate": true,
+         "string": "#% weniger maximaler physischer Angriffsschaden"
+        }
+       ],
+       "ref": "#% more maximum Physical Attack Damage",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3735888493"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% mehr maximaler physischer Angriffsschaden"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Gegenstandsklasse: Waystones\nSeltenheit: Selten\nDesolate Route\nWegstein (Level 4)\n--------\nWiederbelebungen verfügbar: 4 (augmented)\nMonstergruppengröße: +32% (augmented)\nMagische Monster: +23% (augmented)\nSeltene Monster: +59% (augmented)\nChance auf fallen gelassene Wegsteine: +112% (augmented)\nGegenstandsseltenheit: +7% (augmented)\n--------\nGegenstandsstufe: 64\n--------\n{ Präfix-Modifikator \"Name83\" (Level: 9) }\n25(16-27)% erhöhte Bewegungsgeschwindigkeit bei vollem Leben\n{ Präfix-Modifikator \"Name31\" (Level: 7) }\n+22(15-25) zur Stufe aller Kältezauber-Fertigkeiten\n{ Suffix-Modifikator \"Name56\" (Level: 6) }\nRisse in Gebieten enthalten 14(13-35) zusätzliche klammernde Hände\n{ Suffix-Modifikator \"Name78\" (Level: 5) }\n27(24-36)% mehr maximaler physischer Angriffsschaden",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 27,
+       "min": 16,
+       "value": 25
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name83",
+        "tags": [],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 27,
+          "min": 16,
+          "unscalable": false,
+          "value": 25
+         },
+         "stat": {
+          "better": 1,
+          "id": "movement_velocity_+%_when_on_full_life",
+          "matchers": [
+           {
+            "string": "#% erhöhte Bewegungsgeschwindigkeit bei vollem Leben"
+           },
+           {
+            "negate": true,
+            "string": "#% verringerte Bewegungsgeschwindigkeit bei vollem Leben"
+           }
+          ],
+          "ref": "#% increased Movement Speed when on Full Life",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3393547195"
+            ],
+            "rune": [
+             "rune.stat_3393547195"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% erhöhte Bewegungsgeschwindigkeit bei vollem Leben"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 27,
+        "min": 16,
+        "unscalable": false,
+        "value": 25
+       },
+       "stat": {
+        "better": 1,
+        "id": "movement_velocity_+%_when_on_full_life",
+        "matchers": [
+         {
+          "string": "#% erhöhte Bewegungsgeschwindigkeit bei vollem Leben"
+         },
+         {
+          "negate": true,
+          "string": "#% verringerte Bewegungsgeschwindigkeit bei vollem Leben"
+         }
+        ],
+        "ref": "#% increased Movement Speed when on Full Life",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3393547195"
+          ],
+          "rune": [
+           "rune.stat_3393547195"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% erhöhte Bewegungsgeschwindigkeit bei vollem Leben"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "movement_velocity_+%_when_on_full_life",
+     "matchers": [
+      {
+       "string": "#% erhöhte Bewegungsgeschwindigkeit bei vollem Leben"
+      },
+      {
+       "negate": true,
+       "string": "#% verringerte Bewegungsgeschwindigkeit bei vollem Leben"
+      }
+     ],
+     "ref": "#% increased Movement Speed when on Full Life",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3393547195"
+       ],
+       "rune": [
+        "rune.stat_3393547195"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 25,
+       "min": 15,
+       "value": 22
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name31",
+        "tags": [],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 25,
+          "min": 15,
+          "unscalable": false,
+          "value": 22
+         },
+         "stat": {
+          "better": 1,
+          "id": "cold_spell_skill_gem_level_+",
+          "matchers": [
+           {
+            "string": "# zur Stufe aller Kältezauber-Fertigkeiten"
+           }
+          ],
+          "ref": "# to Level of all Cold Spell Skills",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2254480358"
+            ],
+            "enchant": [
+             "enchant.stat_2254480358"
+            ],
+            "explicit": [
+             "explicit.stat_2254480358"
+            ],
+            "fractured": [
+             "fractured.stat_2254480358"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# zur Stufe aller Kältezauber-Fertigkeiten"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 25,
+        "min": 15,
+        "unscalable": false,
+        "value": 22
+       },
+       "stat": {
+        "better": 1,
+        "id": "cold_spell_skill_gem_level_+",
+        "matchers": [
+         {
+          "string": "# zur Stufe aller Kältezauber-Fertigkeiten"
+         }
+        ],
+        "ref": "# to Level of all Cold Spell Skills",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2254480358"
+          ],
+          "enchant": [
+           "enchant.stat_2254480358"
+          ],
+          "explicit": [
+           "explicit.stat_2254480358"
+          ],
+          "fractured": [
+           "fractured.stat_2254480358"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# zur Stufe aller Kältezauber-Fertigkeiten"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "cold_spell_skill_gem_level_+",
+     "matchers": [
+      {
+       "string": "# zur Stufe aller Kältezauber-Fertigkeiten"
+      }
+     ],
+     "ref": "# to Level of all Cold Spell Skills",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2254480358"
+       ],
+       "enchant": [
+        "enchant.stat_2254480358"
+       ],
+       "explicit": [
+        "explicit.stat_2254480358"
+       ],
+       "fractured": [
+        "fractured.stat_2254480358"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 35,
+       "min": 13,
+       "value": 14
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name56",
+        "tags": [],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 35,
+          "min": 13,
+          "unscalable": false,
+          "value": 14
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_breaches_num_additional_chests_to_spawn",
+          "matchers": [
+           {
+            "string": "Risse in Karte enthalten # zusätzliche Klammernde Hände"
+           },
+           {
+            "string": "Risse in Gebieten enthalten # zusätzliche klammernde Hände"
+           },
+           {
+            "string": "Risse in Euren Karten enthalten # zusätzliche klammernde Hände"
+           },
+           {
+            "string": "Risse in Karte enthalten # zusätzliche Klammernde Hand",
+            "value": 1
+           },
+           {
+            "string": "Risse in Gebieten enthalten # zusätzliche klammernde Hand",
+            "value": 1
+           },
+           {
+            "string": "Risse in Euren Karten enthalten # zusätzliche klammernde Hand",
+            "value": 1
+           }
+          ],
+          "ref": "Breaches in Map contain # additional Clasped Hand",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2224050171"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Risse in Gebieten enthalten # zusätzliche klammernde Hände"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 35,
+        "min": 13,
+        "unscalable": false,
+        "value": 14
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_breaches_num_additional_chests_to_spawn",
+        "matchers": [
+         {
+          "string": "Risse in Karte enthalten # zusätzliche Klammernde Hände"
+         },
+         {
+          "string": "Risse in Gebieten enthalten # zusätzliche klammernde Hände"
+         },
+         {
+          "string": "Risse in Euren Karten enthalten # zusätzliche klammernde Hände"
+         },
+         {
+          "string": "Risse in Karte enthalten # zusätzliche Klammernde Hand",
+          "value": 1
+         },
+         {
+          "string": "Risse in Gebieten enthalten # zusätzliche klammernde Hand",
+          "value": 1
+         },
+         {
+          "string": "Risse in Euren Karten enthalten # zusätzliche klammernde Hand",
+          "value": 1
+         }
+        ],
+        "ref": "Breaches in Map contain # additional Clasped Hand",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2224050171"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Risse in Gebieten enthalten # zusätzliche klammernde Hände"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_breaches_num_additional_chests_to_spawn",
+     "matchers": [
+      {
+       "string": "Risse in Karte enthalten # zusätzliche Klammernde Hände"
+      },
+      {
+       "string": "Risse in Gebieten enthalten # zusätzliche klammernde Hände"
+      },
+      {
+       "string": "Risse in Euren Karten enthalten # zusätzliche klammernde Hände"
+      },
+      {
+       "string": "Risse in Karte enthalten # zusätzliche Klammernde Hand",
+       "value": 1
+      },
+      {
+       "string": "Risse in Gebieten enthalten # zusätzliche klammernde Hand",
+       "value": 1
+      },
+      {
+       "string": "Risse in Euren Karten enthalten # zusätzliche klammernde Hand",
+       "value": 1
+      }
+     ],
+     "ref": "Breaches in Map contain # additional Clasped Hand",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2224050171"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 36,
+       "min": 24,
+       "value": 27
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name78",
+        "tags": [],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 36,
+          "min": 24,
+          "unscalable": false,
+          "value": 27
+         },
+         "stat": {
+          "better": 1,
+          "id": "unique_ryslathas_coil_maximum_physical_attack_damage_+%_final",
+          "matchers": [
+           {
+            "string": "#% mehr maximaler physischer Angriffsschaden"
+           },
+           {
+            "negate": true,
+            "string": "#% weniger maximaler physischer Angriffsschaden"
+           }
+          ],
+          "ref": "#% more maximum Physical Attack Damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3735888493"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% mehr maximaler physischer Angriffsschaden"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 36,
+        "min": 24,
+        "unscalable": false,
+        "value": 27
+       },
+       "stat": {
+        "better": 1,
+        "id": "unique_ryslathas_coil_maximum_physical_attack_damage_+%_final",
+        "matchers": [
+         {
+          "string": "#% mehr maximaler physischer Angriffsschaden"
+         },
+         {
+          "negate": true,
+          "string": "#% weniger maximaler physischer Angriffsschaden"
+         }
+        ],
+        "ref": "#% more maximum Physical Attack Damage",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3735888493"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% mehr maximaler physischer Angriffsschaden"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "unique_ryslathas_coil_maximum_physical_attack_damage_+%_final",
+     "matchers": [
+      {
+       "string": "#% mehr maximaler physischer Angriffsschaden"
+      },
+      {
+       "negate": true,
+       "string": "#% weniger maximaler physischer Angriffsschaden"
+      }
+     ],
+     "ref": "#% more maximum Physical Attack Damage",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3735888493"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

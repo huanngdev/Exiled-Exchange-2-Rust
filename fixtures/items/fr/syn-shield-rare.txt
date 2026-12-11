@@ -1,0 +1,24 @@
+Classe d'objet: Shield
+Rareté: Rare
+Doom Crest
+Écu augural
+--------
+Armure: 66
+Bouclier d'énergie: 20
+Chances de Blocage: 26%
+--------
+Prérequis : Niveau 30, 44 Dextérité
+--------
+Niveau de l'objet: 13
+--------
+{ Modificateur Implicite — Elemental, Life }
+31(29-49)% d'Augmentation du Mana maximal
+--------
+{ Préfixe : « "Name59" (Palier : 5) — Defences, Resistance }
+18(3-20)% d'Augmentation des Dégâts de Mêlée
+{ Préfixe : « "Name2" (Palier : 1) — Elemental }
+Les Attaques Ricochent +39(19-43) fois supplémentaires
+{ Préfixe : « "Name38" (Palier : 4) — Mana, Elemental }
+Vous subissez 28.9(17.1-30.9) % du coût en mana de vos aptitudes sous forme de dégâts physiques.
+{ Suffixe : « "Name47" (Palier : 5) — Speed, Damage }
+Vous gagnez des Dégâts d'Épines Physiques équivalents à +27(16-31)% - +18(15-39)% de votre Vie maximale

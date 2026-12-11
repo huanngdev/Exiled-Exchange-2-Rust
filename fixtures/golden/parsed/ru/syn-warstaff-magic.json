@@ -1,0 +1,375 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 0,
+   "empty": 2,
+   "normal": 2
+  },
+  "category": "Warstaff",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Warstaff"
+   },
+   "h": 4,
+   "icon": "%NOT_FOUND%",
+   "name": "Руннокованый готический боевой посох",
+   "namespace": "ITEM",
+   "refName": "Runeforged Gothic Quarterstaff",
+   "tags": [
+    "ezomyte_basetype",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Warstaff"
+    },
+    "h": 4,
+    "icon": "%NOT_FOUND%",
+    "name": "Руннокованый готический боевой посох",
+    "namespace": "ITEM",
+    "refName": "Runeforged Gothic Quarterstaff",
+    "tags": [
+     "ezomyte_basetype",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 55,
+  "name": "Руннокованый готический боевой посох",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name33",
+     "tags": [
+      "Caster",
+      "Defences"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 35,
+       "min": 22,
+       "unscalable": false,
+       "value": 34
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_base_maximum_life_+_per_rune_or_soul_core",
+       "matchers": [
+        {
+         "string": "# к максимуму здоровья за каждое заполненное гнездо"
+        }
+       ],
+       "ref": "# to maximum Life per Socket filled",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_150391334"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# к максимуму здоровья за каждое заполненное гнездо"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name19",
+     "tags": [
+      "Elemental",
+      "Defences"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 35,
+       "min": 18,
+       "unscalable": false,
+       "value": 28
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Значимые пассивные умения в радиусе также дают: #% ускорение начала перезарядки энергетического щита"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3394832998"
+         ],
+         "explicit": [
+          "explicit.stat_3394832998"
+         ],
+         "fractured": [
+          "fractured.stat_3394832998"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Значимые пассивные умения в радиусе также дают: #% ускорение начала перезарядки энергетического щита"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Класс предмета: Warstaff\nРедкость: Волшебный\nReaver's Руннокованый готический боевой посох of Stunning\n--------\nФизический урон: 14-126\nШанс крит. попадания: 9.85%\nАтак в секунду: 1.69\n--------\nТребуется: Уровень 6, 72 Интеллект\n--------\nУровень предмета: 55\n--------\n{ Префикс \"Name33\" (Уровень: 8) — Caster, Defences }\n34(22-35) к максимуму здоровья за каждое заполненное гнездо\n{ Суффикс \"Name19\" (Уровень: 8) — Elemental, Defences }\nЗначимые пассивные умения в радиусе также дают: 28(18-35)% ускорение начала перезарядки энергетического щита",
+  "requires": {
+   "dex": 0,
+   "int": 72,
+   "level": 6,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 35,
+       "min": 22,
+       "value": 34
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name33",
+        "tags": [
+         "Caster",
+         "Defences"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 35,
+          "min": 22,
+          "unscalable": false,
+          "value": 34
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_base_maximum_life_+_per_rune_or_soul_core",
+          "matchers": [
+           {
+            "string": "# к максимуму здоровья за каждое заполненное гнездо"
+           }
+          ],
+          "ref": "# to maximum Life per Socket filled",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_150391334"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# к максимуму здоровья за каждое заполненное гнездо"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 35,
+        "min": 22,
+        "unscalable": false,
+        "value": 34
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_base_maximum_life_+_per_rune_or_soul_core",
+        "matchers": [
+         {
+          "string": "# к максимуму здоровья за каждое заполненное гнездо"
+         }
+        ],
+        "ref": "# to maximum Life per Socket filled",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_150391334"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# к максимуму здоровья за каждое заполненное гнездо"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_base_maximum_life_+_per_rune_or_soul_core",
+     "matchers": [
+      {
+       "string": "# к максимуму здоровья за каждое заполненное гнездо"
+      }
+     ],
+     "ref": "# to maximum Life per Socket filled",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_150391334"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 35,
+       "min": 18,
+       "value": 28
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name19",
+        "tags": [
+         "Elemental",
+         "Defences"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 35,
+          "min": 18,
+          "unscalable": false,
+          "value": 28
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Значимые пассивные умения в радиусе также дают: #% ускорение начала перезарядки энергетического щита"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3394832998"
+            ],
+            "explicit": [
+             "explicit.stat_3394832998"
+            ],
+            "fractured": [
+             "fractured.stat_3394832998"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Значимые пассивные умения в радиусе также дают: #% ускорение начала перезарядки энергетического щита"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 35,
+        "min": 18,
+        "unscalable": false,
+        "value": 28
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Значимые пассивные умения в радиусе также дают: #% ускорение начала перезарядки энергетического щита"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3394832998"
+          ],
+          "explicit": [
+           "explicit.stat_3394832998"
+          ],
+          "fractured": [
+           "fractured.stat_3394832998"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Значимые пассивные умения в радиусе также дают: #% ускорение начала перезарядки энергетического щита"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Значимые пассивные умения в радиусе также дают: #% ускорение начала перезарядки энергетического щита"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3394832998"
+       ],
+       "explicit": [
+        "explicit.stat_3394832998"
+       ],
+       "fractured": [
+        "fractured.stat_3394832998"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.69,
+  "weaponCRIT": 9.85,
+  "weaponPHYSICAL": 70
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Currency"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9GaXJlRXNzZW5jZUxlc3NlciIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/2e190c2f7f/FireEssenceLesser.png",
+   "name": "Lesser Essence of Flames",
+   "namespace": "ITEM",
+   "refName": "Lesser Essence of Flames",
+   "tags": [
+    "essence"
+   ],
+   "tradeTag": "lesser-essence-of-flames",
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Currency"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9GaXJlRXNzZW5jZUxlc3NlciIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/2e190c2f7f/FireEssenceLesser.png",
+    "name": "Lesser Essence of Flames",
+    "namespace": "ITEM",
+    "refName": "Lesser Essence of Flames",
+    "tags": [
+     "essence"
+    ],
+    "tradeTag": "lesser-essence-of-flames",
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Lesser Essence of Flames",
+  "newMods": [],
+  "rawText": "Item Class: Stackable Currency\nRarity: Currency\nLesser Essence of Flames\n--------\nStack Size: 5 6/10\n--------\nSomething happens when used.",
+  "stackSize": {
+   "max": 10,
+   "value": 56
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

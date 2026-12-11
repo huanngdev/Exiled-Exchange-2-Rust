@@ -1,0 +1,23 @@
+Item Class: Sceptre
+Rarity: Rare
+Doom Storm
+Shrine Sceptre
+--------
+Quality: +9% (augmented)
+Spirit: 79
+--------
+Requires: Level 3, 105 Dexterity
+--------
+Item Level: 32
+--------
+{ Implicit Modifier — Mana, Speed }
+Excavated Chests have a 20(10-31)% chance to contain twice as many Items
+--------
+{ Prefix Modifier "Name66" (Tier: 7) — Attribute, Caster }
+Small Passive Skills in Radius also grant Minions have +31(27-43)% to Chaos Resistance
+{ Suffix Modifier "Name54" (Tier: 9) — Caster, Defences }
+Allies in your Presence Regenerate 25(21-26) Life per second
+{ Suffix Modifier "Name15" (Tier: 6) — Defences, Resistance }
+19(11-27)% to all maximum Resistances
+--------
+Corrupted

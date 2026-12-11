@@ -1,0 +1,18 @@
+Clase de objeto: Two Hand Sword
+Rareza: Mágico
+Reaver's Mandoble ancho of Stunning
+--------
+Daño físico: 25-77 (augmented)
+Probabilidad de impacto crítico: 5.25%
+Ataques por segundo: 1.94
+--------
+Requiere: Nivel 13, 92 Destreza
+--------
+Engarces: S S S
+--------
+Nivel de objeto: 4
+--------
+{ Mod. de prefijo "Name43" (Grado: 1) — Mana }
+Velocidad de intercambio de armas aumentada un 18(18-35)%
+{ Mod. de sufijo "Name59" (Grado: 6) — Life, Attribute }
+Daño de hechizos aumentado un 29(26-41)% mientras tengas el escudo de energía lleno

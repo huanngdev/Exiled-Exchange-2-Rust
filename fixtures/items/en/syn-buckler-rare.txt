@@ -1,0 +1,27 @@
+Item Class: Buckler
+Rarity: Rare
+Doom Crest
+Runeforged Ringed Buckler
+--------
+Evasion Rating: 79
+Block chance: 22%
+--------
+Requires: Level 59, 71 Intelligence
+--------
+Item Level: 45
+--------
+{ Implicit Modifier — Mana, Caster }
++33(28-39)% of Flask Recovery applied Instantly
+--------
+{ Prefix Modifier "Name75" (Tier: 9) — Elemental, Defences }
+29(29-37) to maximum Mana
+{ Prefix Modifier "Name81" (Tier: 7) — Attribute }
+Minions have +10(8-18)% to Chaos Resistance
+{ Prefix Modifier "Name38" (Tier: 1) — Mana, Damage }
+18(13-29) to Level of all Lightning Skills
+{ Suffix Modifier "Name42" (Tier: 8) — Speed, Resistance }
+32(28-51)% chance to gain Nature's Archon when your Plants Overgrow
+{ Suffix Modifier "Name14" (Tier: 6) — Attack, Defences }
+5(5-9)% increased Cold Damage
+{ Suffix Modifier "Name96" (Tier: 1) — Attack }
+Regenerate +31(17-39)% of maximum Life per second while Surrounded

@@ -1,0 +1,17 @@
+Gegenstandsklasse: Gloves
+Seltenheit: Magisch
+Pulsing Runengeschmiedete Wildleder-Armschienen of Nourishment
+--------
+Ausweichwert: 10
+--------
+Erfordert: Stufe 15, 28 Geschick 
+--------
+Gegenstandsstufe: 31
+--------
+{ Impliziter Modifikator — Attack, Damage }
+15(5-18)% erhöhte Magnitude von Bluten, das Ihr verursacht
+--------
+{ Präfix-Modifikator "Name84" (Level: 6) — Attribute }
+30(25-32)% erhöhter Blitzschaden
+{ Suffix-Modifikator "Name41" (Level: 8) — Mana, Defences }
++8.5(6.5-31.9)% erhöhtes Eiskristall-Leben

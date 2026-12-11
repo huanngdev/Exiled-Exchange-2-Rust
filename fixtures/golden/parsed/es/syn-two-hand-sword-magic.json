@@ -1,0 +1,420 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null,
+    null
+   ],
+   "current": 3,
+   "empty": 3,
+   "normal": 2
+  },
+  "category": "Two Hand Sword",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Two Hand Sword"
+   },
+   "h": 4,
+   "icon": "%NOT_FOUND%",
+   "name": "Mandoble ancho",
+   "namespace": "ITEM",
+   "refName": "Broad Greatsword",
+   "tags": [
+    "maraketh_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Two Hand Sword"
+    },
+    "h": 4,
+    "icon": "%NOT_FOUND%",
+    "name": "Mandoble ancho",
+    "namespace": "ITEM",
+    "refName": "Broad Greatsword",
+    "tags": [
+     "maraketh_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 4,
+  "name": "Mandoble ancho",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name43",
+     "tags": [
+      "Mana"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 35,
+       "min": 18,
+       "unscalable": false,
+       "value": 18
+      },
+      "stat": {
+       "better": 1,
+       "id": "weapon_swap_speed_+%",
+       "matchers": [
+        {
+         "string": "Velocidad de intercambio de armas aumentada un #%"
+        },
+        {
+         "negate": true,
+         "string": "Velocidad de intercambio de armas reducida un #%"
+        }
+       ],
+       "ref": "#% increased Weapon Swap Speed",
+       "trade": {
+        "ids": {
+         "enchant": [
+          "enchant.stat_3233599707"
+         ],
+         "explicit": [
+          "explicit.stat_3233599707"
+         ],
+         "fractured": [
+          "fractured.stat_3233599707"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Velocidad de intercambio de armas aumentada un #%"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name59",
+     "tags": [
+      "Life",
+      "Attribute"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 41,
+       "min": 26,
+       "unscalable": false,
+       "value": 29
+      },
+      "stat": {
+       "better": 1,
+       "id": "spell_damage_+%_while_es_full",
+       "matchers": [
+        {
+         "string": "Daño de hechizos aumentado un #% mientras tengas el escudo de energía lleno"
+        },
+        {
+         "negate": true,
+         "string": "Daño de hechizos reducido un #% mientras tengas el escudo de energía lleno"
+        }
+       ],
+       "ref": "#% increased Spell Damage while on Full Energy Shield",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3176481473"
+         ],
+         "explicit": [
+          "explicit.stat_3176481473"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Daño de hechizos aumentado un #% mientras tengas el escudo de energía lleno"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Clase de objeto: Two Hand Sword\nRareza: Mágico\nReaver's Mandoble ancho of Stunning\n--------\nDaño físico: 25-77 (augmented)\nProbabilidad de impacto crítico: 5.25%\nAtaques por segundo: 1.94\n--------\nRequiere: Nivel 13, 92 Destreza\n--------\nEngarces: S S S\n--------\nNivel de objeto: 4\n--------\n{ Mod. de prefijo \"Name43\" (Grado: 1) — Mana }\nVelocidad de intercambio de armas aumentada un 18(18-35)%\n{ Mod. de sufijo \"Name59\" (Grado: 6) — Life, Attribute }\nDaño de hechizos aumentado un 29(26-41)% mientras tengas el escudo de energía lleno",
+  "requires": {
+   "dex": 92,
+   "int": 0,
+   "level": 13,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 35,
+       "min": 18,
+       "value": 18
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name43",
+        "tags": [
+         "Mana"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 35,
+          "min": 18,
+          "unscalable": false,
+          "value": 18
+         },
+         "stat": {
+          "better": 1,
+          "id": "weapon_swap_speed_+%",
+          "matchers": [
+           {
+            "string": "Velocidad de intercambio de armas aumentada un #%"
+           },
+           {
+            "negate": true,
+            "string": "Velocidad de intercambio de armas reducida un #%"
+           }
+          ],
+          "ref": "#% increased Weapon Swap Speed",
+          "trade": {
+           "ids": {
+            "enchant": [
+             "enchant.stat_3233599707"
+            ],
+            "explicit": [
+             "explicit.stat_3233599707"
+            ],
+            "fractured": [
+             "fractured.stat_3233599707"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Velocidad de intercambio de armas aumentada un #%"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 35,
+        "min": 18,
+        "unscalable": false,
+        "value": 18
+       },
+       "stat": {
+        "better": 1,
+        "id": "weapon_swap_speed_+%",
+        "matchers": [
+         {
+          "string": "Velocidad de intercambio de armas aumentada un #%"
+         },
+         {
+          "negate": true,
+          "string": "Velocidad de intercambio de armas reducida un #%"
+         }
+        ],
+        "ref": "#% increased Weapon Swap Speed",
+        "trade": {
+         "ids": {
+          "enchant": [
+           "enchant.stat_3233599707"
+          ],
+          "explicit": [
+           "explicit.stat_3233599707"
+          ],
+          "fractured": [
+           "fractured.stat_3233599707"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Velocidad de intercambio de armas aumentada un #%"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "weapon_swap_speed_+%",
+     "matchers": [
+      {
+       "string": "Velocidad de intercambio de armas aumentada un #%"
+      },
+      {
+       "negate": true,
+       "string": "Velocidad de intercambio de armas reducida un #%"
+      }
+     ],
+     "ref": "#% increased Weapon Swap Speed",
+     "trade": {
+      "ids": {
+       "enchant": [
+        "enchant.stat_3233599707"
+       ],
+       "explicit": [
+        "explicit.stat_3233599707"
+       ],
+       "fractured": [
+        "fractured.stat_3233599707"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 41,
+       "min": 26,
+       "value": 29
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name59",
+        "tags": [
+         "Life",
+         "Attribute"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 41,
+          "min": 26,
+          "unscalable": false,
+          "value": 29
+         },
+         "stat": {
+          "better": 1,
+          "id": "spell_damage_+%_while_es_full",
+          "matchers": [
+           {
+            "string": "Daño de hechizos aumentado un #% mientras tengas el escudo de energía lleno"
+           },
+           {
+            "negate": true,
+            "string": "Daño de hechizos reducido un #% mientras tengas el escudo de energía lleno"
+           }
+          ],
+          "ref": "#% increased Spell Damage while on Full Energy Shield",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3176481473"
+            ],
+            "explicit": [
+             "explicit.stat_3176481473"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Daño de hechizos aumentado un #% mientras tengas el escudo de energía lleno"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 41,
+        "min": 26,
+        "unscalable": false,
+        "value": 29
+       },
+       "stat": {
+        "better": 1,
+        "id": "spell_damage_+%_while_es_full",
+        "matchers": [
+         {
+          "string": "Daño de hechizos aumentado un #% mientras tengas el escudo de energía lleno"
+         },
+         {
+          "negate": true,
+          "string": "Daño de hechizos reducido un #% mientras tengas el escudo de energía lleno"
+         }
+        ],
+        "ref": "#% increased Spell Damage while on Full Energy Shield",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3176481473"
+          ],
+          "explicit": [
+           "explicit.stat_3176481473"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Daño de hechizos aumentado un #% mientras tengas el escudo de energía lleno"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "spell_damage_+%_while_es_full",
+     "matchers": [
+      {
+       "string": "Daño de hechizos aumentado un #% mientras tengas el escudo de energía lleno"
+      },
+      {
+       "negate": true,
+       "string": "Daño de hechizos reducido un #% mientras tengas el escudo de energía lleno"
+      }
+     ],
+     "ref": "#% increased Spell Damage while on Full Energy Shield",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3176481473"
+       ],
+       "explicit": [
+        "explicit.stat_3176481473"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.94,
+  "weaponCRIT": 5.25,
+  "weaponPHYSICAL": 51
+ }
+}

@@ -1,0 +1,358 @@
+{
+ "ok": {
+  "baseType": "Runemastered Dyad Crossbow",
+  "category": "Crossbow",
+  "influences": [],
+  "info": {
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Dcm9zc2Jvd3MvVW5pcXVlcy9Eb3VibGVWaXNpb24iLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/7522fc1dfa/DoubleVision.png",
+   "name": "Double Vision",
+   "namespace": "UNIQUE",
+   "refName": "Double Vision",
+   "tags": [
+    "maraketh_basetype",
+    "runeforged"
+   ],
+   "unique": {
+    "base": "Runemastered Dyad Crossbow"
+   },
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Dcm9zc2Jvd3MvVW5pcXVlcy9Eb3VibGVWaXNpb24iLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/7522fc1dfa/DoubleVision.png",
+    "name": "Double Vision",
+    "namespace": "UNIQUE",
+    "refName": "Double Vision",
+    "tags": [
+     "maraketh_basetype",
+     "runeforged"
+    ],
+    "unique": {
+     "base": "Runemastered Dyad Crossbow"
+    },
+    "w": 2
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 21,
+  "name": "Double Vision",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Speed",
+      "Elemental"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 21.9,
+       "min": 12.5,
+       "unscalable": false,
+       "value": 13.3
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_gain_x_rage_on_hit",
+       "matchers": [
+        {
+         "string": "Gain # Rage on Hit"
+        }
+       ],
+       "ref": "Gain # Rage on Hit",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2258007247"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Gain # Rage on Hit"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Damage",
+      "Resistance"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 26.3,
+       "min": 20.5,
+       "unscalable": false,
+       "value": 24.2
+      },
+      "stat": {
+       "better": 1,
+       "id": "unique_redblade_banner_enemies_in_presence_monster_power_+%_final",
+       "matchers": [
+        {
+         "string": "Enemies in your Presence count as having #% more Power"
+        },
+        {
+         "negate": true,
+         "string": "Enemies in your Presence count as having #% less Power"
+        },
+        {
+         "string": "Enemies in your Presence count as having double Power",
+         "value": 100
+        }
+       ],
+       "ref": "Enemies in your Presence count as having double Power",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2836928993"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Enemies in your Presence count as having #% more Power"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Item Class: Crossbow\nRarity: Unique\nDouble Vision\nRunemastered Dyad Crossbow\n--------\nItem Level: 21\n--------\n{ Unique Modifier — Speed, Elemental }\nGain 13.3(12.5-21.9) Rage on Hit\n{ Unique Modifier — Damage, Resistance }\nEnemies in your Presence count as having 24.2(20.5-26.3)% more Power\n--------\nCorrupted",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 21.9,
+       "min": 12.5,
+       "value": 13.3
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Speed",
+         "Elemental"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 21.9,
+          "min": 12.5,
+          "unscalable": false,
+          "value": 13.3
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_gain_x_rage_on_hit",
+          "matchers": [
+           {
+            "string": "Gain # Rage on Hit"
+           }
+          ],
+          "ref": "Gain # Rage on Hit",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2258007247"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Gain # Rage on Hit"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 21.9,
+        "min": 12.5,
+        "unscalable": false,
+        "value": 13.3
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_gain_x_rage_on_hit",
+        "matchers": [
+         {
+          "string": "Gain # Rage on Hit"
+         }
+        ],
+        "ref": "Gain # Rage on Hit",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2258007247"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Gain # Rage on Hit"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_gain_x_rage_on_hit",
+     "matchers": [
+      {
+       "string": "Gain # Rage on Hit"
+      }
+     ],
+     "ref": "Gain # Rage on Hit",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2258007247"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26.3,
+       "min": 20.5,
+       "value": 24.2
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Damage",
+         "Resistance"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 26.3,
+          "min": 20.5,
+          "unscalable": false,
+          "value": 24.2
+         },
+         "stat": {
+          "better": 1,
+          "id": "unique_redblade_banner_enemies_in_presence_monster_power_+%_final",
+          "matchers": [
+           {
+            "string": "Enemies in your Presence count as having #% more Power"
+           },
+           {
+            "negate": true,
+            "string": "Enemies in your Presence count as having #% less Power"
+           },
+           {
+            "string": "Enemies in your Presence count as having double Power",
+            "value": 100
+           }
+          ],
+          "ref": "Enemies in your Presence count as having double Power",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2836928993"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Enemies in your Presence count as having #% more Power"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 26.3,
+        "min": 20.5,
+        "unscalable": false,
+        "value": 24.2
+       },
+       "stat": {
+        "better": 1,
+        "id": "unique_redblade_banner_enemies_in_presence_monster_power_+%_final",
+        "matchers": [
+         {
+          "string": "Enemies in your Presence count as having #% more Power"
+         },
+         {
+          "negate": true,
+          "string": "Enemies in your Presence count as having #% less Power"
+         },
+         {
+          "string": "Enemies in your Presence count as having double Power",
+          "value": 100
+         }
+        ],
+        "ref": "Enemies in your Presence count as having double Power",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2836928993"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Enemies in your Presence count as having #% more Power"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "unique_redblade_banner_enemies_in_presence_monster_power_+%_final",
+     "matchers": [
+      {
+       "string": "Enemies in your Presence count as having #% more Power"
+      },
+      {
+       "negate": true,
+       "string": "Enemies in your Presence count as having #% less Power"
+      },
+      {
+       "string": "Enemies in your Presence count as having double Power",
+       "value": 100
+      }
+     ],
+     "ref": "Enemies in your Presence count as having double Power",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2836928993"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

@@ -1,0 +1,628 @@
+{
+ "ok": {
+  "armourES": 12,
+  "armourEV": 38,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": null,
+  "category": "Gloves",
+  "influences": [],
+  "info": {
+   "armour": {
+    "es": [
+     12,
+     12
+    ],
+    "ev": [
+     38,
+     38
+    ]
+   },
+   "craftable": {
+    "category": "Gloves"
+   },
+   "h": 2,
+   "icon": "%NOT_FOUND%",
+   "name": "Runemastered Spiral Wraps",
+   "namespace": "ITEM",
+   "refName": "Runemastered Spiral Wraps",
+   "tags": [
+    "dex_int_armour",
+    "vaal_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "es": [
+      12,
+      12
+     ],
+     "ev": [
+      38,
+      38
+     ]
+    },
+    "craftable": {
+     "category": "Gloves"
+    },
+    "h": 2,
+    "icon": "%NOT_FOUND%",
+    "name": "Runemastered Spiral Wraps",
+    "namespace": "ITEM",
+    "refName": "Runemastered Spiral Wraps",
+    "tags": [
+     "dex_int_armour",
+     "vaal_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 50,
+  "name": "Runemastered Spiral Wraps",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Caster",
+      "Life"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 27,
+       "min": 8,
+       "unscalable": false,
+       "value": 12
+      },
+      "stat": {
+       "better": 1,
+       "id": "shock_effect_+%",
+       "matchers": [
+        {
+         "string": "#% increased Magnitude of Shock you inflict"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Magnitude of Shock you inflict"
+        }
+       ],
+       "ref": "#% increased Magnitude of Shock you inflict",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2527686725"
+         ],
+         "enchant": [
+          "enchant.stat_2527686725"
+         ],
+         "explicit": [
+          "explicit.stat_2527686725"
+         ],
+         "fractured": [
+          "fractured.stat_2527686725"
+         ],
+         "implicit": [
+          "implicit.stat_2527686725"
+         ],
+         "rune": [
+          "rune.stat_2527686725"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Magnitude of Shock you inflict"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name81",
+     "tags": [
+      "Speed",
+      "Life"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 34,
+       "min": 27,
+       "unscalable": false,
+       "value": 31
+      },
+      "stat": {
+       "better": 1,
+       "id": "recover_life_%_on_enemy_death_in_presence",
+       "matchers": [
+        {
+         "string": "Recover #% of your maximum Life when an Enemy dies in your Presence"
+        }
+       ],
+       "ref": "Recover #% of your maximum Life when an Enemy dies in your Presence",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3503117295"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Recover #% of your maximum Life when an Enemy dies in your Presence"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name64",
+     "tags": [
+      "Resistance",
+      "Attack"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 44,
+       "min": 28,
+       "unscalable": false,
+       "value": 35
+      },
+      "stat": {
+       "better": 1,
+       "id": "warcry_damage_+%",
+       "matchers": [
+        {
+         "string": "#% increased Damage with Warcries"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Damage with Warcries"
+        }
+       ],
+       "ref": "#% increased Damage with Warcries",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1594812856"
+         ],
+         "explicit": [
+          "explicit.stat_1594812856"
+         ],
+         "fractured": [
+          "fractured.stat_1594812856"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Damage with Warcries"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Item Class: Gloves\nRarity: Magic\nPulsing Runemastered Spiral Wraps of Nourishment\n--------\nEvasion Rating: 38\nEnergy Shield: 12\n--------\nRequires: Level 23, 39 Strength\n--------\nItem Level: 50\n--------\n{ Implicit Modifier — Caster, Life }\n12(8-27)% increased Magnitude of Shock you inflict\n--------\n{ Prefix Modifier \"Name81\" (Tier: 6) — Speed, Life }\nRecover +31(27-34)% of your maximum Life when an Enemy dies in your Presence\n{ Suffix Modifier \"Name64\" (Tier: 5) — Resistance, Attack }\n35(28-44)% increased Damage with Warcries",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 23,
+   "str": 39
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 27,
+       "min": 8,
+       "value": 12
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Caster",
+         "Life"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 27,
+          "min": 8,
+          "unscalable": false,
+          "value": 12
+         },
+         "stat": {
+          "better": 1,
+          "id": "shock_effect_+%",
+          "matchers": [
+           {
+            "string": "#% increased Magnitude of Shock you inflict"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Magnitude of Shock you inflict"
+           }
+          ],
+          "ref": "#% increased Magnitude of Shock you inflict",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2527686725"
+            ],
+            "enchant": [
+             "enchant.stat_2527686725"
+            ],
+            "explicit": [
+             "explicit.stat_2527686725"
+            ],
+            "fractured": [
+             "fractured.stat_2527686725"
+            ],
+            "implicit": [
+             "implicit.stat_2527686725"
+            ],
+            "rune": [
+             "rune.stat_2527686725"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Magnitude of Shock you inflict"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 27,
+        "min": 8,
+        "unscalable": false,
+        "value": 12
+       },
+       "stat": {
+        "better": 1,
+        "id": "shock_effect_+%",
+        "matchers": [
+         {
+          "string": "#% increased Magnitude of Shock you inflict"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Magnitude of Shock you inflict"
+         }
+        ],
+        "ref": "#% increased Magnitude of Shock you inflict",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2527686725"
+          ],
+          "enchant": [
+           "enchant.stat_2527686725"
+          ],
+          "explicit": [
+           "explicit.stat_2527686725"
+          ],
+          "fractured": [
+           "fractured.stat_2527686725"
+          ],
+          "implicit": [
+           "implicit.stat_2527686725"
+          ],
+          "rune": [
+           "rune.stat_2527686725"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Magnitude of Shock you inflict"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "shock_effect_+%",
+     "matchers": [
+      {
+       "string": "#% increased Magnitude of Shock you inflict"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Magnitude of Shock you inflict"
+      }
+     ],
+     "ref": "#% increased Magnitude of Shock you inflict",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2527686725"
+       ],
+       "enchant": [
+        "enchant.stat_2527686725"
+       ],
+       "explicit": [
+        "explicit.stat_2527686725"
+       ],
+       "fractured": [
+        "fractured.stat_2527686725"
+       ],
+       "implicit": [
+        "implicit.stat_2527686725"
+       ],
+       "rune": [
+        "rune.stat_2527686725"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 34,
+       "min": 27,
+       "value": 31
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name81",
+        "tags": [
+         "Speed",
+         "Life"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 34,
+          "min": 27,
+          "unscalable": false,
+          "value": 31
+         },
+         "stat": {
+          "better": 1,
+          "id": "recover_life_%_on_enemy_death_in_presence",
+          "matchers": [
+           {
+            "string": "Recover #% of your maximum Life when an Enemy dies in your Presence"
+           }
+          ],
+          "ref": "Recover #% of your maximum Life when an Enemy dies in your Presence",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3503117295"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Recover #% of your maximum Life when an Enemy dies in your Presence"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 34,
+        "min": 27,
+        "unscalable": false,
+        "value": 31
+       },
+       "stat": {
+        "better": 1,
+        "id": "recover_life_%_on_enemy_death_in_presence",
+        "matchers": [
+         {
+          "string": "Recover #% of your maximum Life when an Enemy dies in your Presence"
+         }
+        ],
+        "ref": "Recover #% of your maximum Life when an Enemy dies in your Presence",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3503117295"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Recover #% of your maximum Life when an Enemy dies in your Presence"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "recover_life_%_on_enemy_death_in_presence",
+     "matchers": [
+      {
+       "string": "Recover #% of your maximum Life when an Enemy dies in your Presence"
+      }
+     ],
+     "ref": "Recover #% of your maximum Life when an Enemy dies in your Presence",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3503117295"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 44,
+       "min": 28,
+       "value": 35
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name64",
+        "tags": [
+         "Resistance",
+         "Attack"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 44,
+          "min": 28,
+          "unscalable": false,
+          "value": 35
+         },
+         "stat": {
+          "better": 1,
+          "id": "warcry_damage_+%",
+          "matchers": [
+           {
+            "string": "#% increased Damage with Warcries"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Damage with Warcries"
+           }
+          ],
+          "ref": "#% increased Damage with Warcries",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1594812856"
+            ],
+            "explicit": [
+             "explicit.stat_1594812856"
+            ],
+            "fractured": [
+             "fractured.stat_1594812856"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Damage with Warcries"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 44,
+        "min": 28,
+        "unscalable": false,
+        "value": 35
+       },
+       "stat": {
+        "better": 1,
+        "id": "warcry_damage_+%",
+        "matchers": [
+         {
+          "string": "#% increased Damage with Warcries"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Damage with Warcries"
+         }
+        ],
+        "ref": "#% increased Damage with Warcries",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1594812856"
+          ],
+          "explicit": [
+           "explicit.stat_1594812856"
+          ],
+          "fractured": [
+           "fractured.stat_1594812856"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Damage with Warcries"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "warcry_damage_+%",
+     "matchers": [
+      {
+       "string": "#% increased Damage with Warcries"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Damage with Warcries"
+      }
+     ],
+     "ref": "#% increased Damage with Warcries",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1594812856"
+       ],
+       "explicit": [
+        "explicit.stat_1594812856"
+       ],
+       "fractured": [
+        "fractured.stat_1594812856"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

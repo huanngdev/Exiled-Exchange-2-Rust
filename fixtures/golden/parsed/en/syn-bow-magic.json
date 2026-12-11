@@ -1,0 +1,431 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null,
+    null
+   ],
+   "current": 3,
+   "empty": 3,
+   "normal": 2
+  },
+  "category": "Bow",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Bow"
+   },
+   "h": 4,
+   "icon": "%NOT_FOUND%",
+   "name": "Heavy Bow",
+   "namespace": "ITEM",
+   "refName": "Heavy Bow",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Bow"
+    },
+    "h": 4,
+    "icon": "%NOT_FOUND%",
+    "name": "Heavy Bow",
+    "namespace": "ITEM",
+    "refName": "Heavy Bow",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 63,
+  "name": "Heavy Bow",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name70",
+     "tags": [
+      "Resistance",
+      "Life"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 5,
+       "min": 5,
+       "unscalable": false,
+       "value": 5
+      },
+      "stat": {
+       "better": 1,
+       "id": "crossbow_damage_+%",
+       "matchers": [
+        {
+         "string": "#% increased Damage with Crossbows"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Damage with Crossbows"
+        }
+       ],
+       "ref": "#% increased Damage with Crossbows",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_427684353"
+         ],
+         "explicit": [
+          "explicit.stat_427684353"
+         ],
+         "fractured": [
+          "fractured.stat_427684353"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Damage with Crossbows"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name10",
+     "tags": [
+      "Attribute",
+      "Elemental"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 25.1,
+       "min": 7.7,
+       "unscalable": false,
+       "value": 9.9
+      },
+      "stat": {
+       "better": 1,
+       "id": "flask_mana_recovery_rate_+%",
+       "matchers": [
+        {
+         "string": "#% increased Flask Mana Recovery rate"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Flask Mana Recovery rate"
+        }
+       ],
+       "ref": "#% increased Flask Mana Recovery rate",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1412217137"
+         ],
+         "explicit": [
+          "explicit.stat_1412217137"
+         ],
+         "fractured": [
+          "fractured.stat_1412217137"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Flask Mana Recovery rate"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 19,
+  "rarity": "Magic",
+  "rawText": "Item Class: Bow\nRarity: Magic\nReaver's Heavy Bow of Stunning\n--------\nQuality: +19% (augmented)\nPhysical Damage: 26-125 (augmented)\nCritical Hit Chance: 5.53%\nAttacks per Second: 1.53\n--------\nRequires: Level 68, 95 Dexterity\n--------\nSockets: S S S\n--------\nItem Level: 63\n--------\n{ Prefix Modifier \"Name70\" (Tier: 2) — Resistance, Life }\n5(5-5)% increased Damage with Crossbows\n{ Suffix Modifier \"Name10\" (Tier: 7) — Attribute, Elemental }\n+9.9(7.7-25.1)% increased Flask Mana Recovery rate",
+  "requires": {
+   "dex": 95,
+   "int": 0,
+   "level": 68,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 5,
+       "min": 5,
+       "value": 5
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name70",
+        "tags": [
+         "Resistance",
+         "Life"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 5,
+          "min": 5,
+          "unscalable": false,
+          "value": 5
+         },
+         "stat": {
+          "better": 1,
+          "id": "crossbow_damage_+%",
+          "matchers": [
+           {
+            "string": "#% increased Damage with Crossbows"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Damage with Crossbows"
+           }
+          ],
+          "ref": "#% increased Damage with Crossbows",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_427684353"
+            ],
+            "explicit": [
+             "explicit.stat_427684353"
+            ],
+            "fractured": [
+             "fractured.stat_427684353"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Damage with Crossbows"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 5,
+        "min": 5,
+        "unscalable": false,
+        "value": 5
+       },
+       "stat": {
+        "better": 1,
+        "id": "crossbow_damage_+%",
+        "matchers": [
+         {
+          "string": "#% increased Damage with Crossbows"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Damage with Crossbows"
+         }
+        ],
+        "ref": "#% increased Damage with Crossbows",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_427684353"
+          ],
+          "explicit": [
+           "explicit.stat_427684353"
+          ],
+          "fractured": [
+           "fractured.stat_427684353"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Damage with Crossbows"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "crossbow_damage_+%",
+     "matchers": [
+      {
+       "string": "#% increased Damage with Crossbows"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Damage with Crossbows"
+      }
+     ],
+     "ref": "#% increased Damage with Crossbows",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_427684353"
+       ],
+       "explicit": [
+        "explicit.stat_427684353"
+       ],
+       "fractured": [
+        "fractured.stat_427684353"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 25.1,
+       "min": 7.7,
+       "value": 9.9
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name10",
+        "tags": [
+         "Attribute",
+         "Elemental"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 25.1,
+          "min": 7.7,
+          "unscalable": false,
+          "value": 9.9
+         },
+         "stat": {
+          "better": 1,
+          "id": "flask_mana_recovery_rate_+%",
+          "matchers": [
+           {
+            "string": "#% increased Flask Mana Recovery rate"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Flask Mana Recovery rate"
+           }
+          ],
+          "ref": "#% increased Flask Mana Recovery rate",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1412217137"
+            ],
+            "explicit": [
+             "explicit.stat_1412217137"
+            ],
+            "fractured": [
+             "fractured.stat_1412217137"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Flask Mana Recovery rate"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 25.1,
+        "min": 7.7,
+        "unscalable": false,
+        "value": 9.9
+       },
+       "stat": {
+        "better": 1,
+        "id": "flask_mana_recovery_rate_+%",
+        "matchers": [
+         {
+          "string": "#% increased Flask Mana Recovery rate"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Flask Mana Recovery rate"
+         }
+        ],
+        "ref": "#% increased Flask Mana Recovery rate",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1412217137"
+          ],
+          "explicit": [
+           "explicit.stat_1412217137"
+          ],
+          "fractured": [
+           "fractured.stat_1412217137"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Flask Mana Recovery rate"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "flask_mana_recovery_rate_+%",
+     "matchers": [
+      {
+       "string": "#% increased Flask Mana Recovery rate"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Flask Mana Recovery rate"
+      }
+     ],
+     "ref": "#% increased Flask Mana Recovery rate",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1412217137"
+       ],
+       "explicit": [
+        "explicit.stat_1412217137"
+       ],
+       "fractured": [
+        "fractured.stat_1412217137"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.53,
+  "weaponCRIT": 5.53,
+  "weaponPHYSICAL": 75.5
+ }
+}

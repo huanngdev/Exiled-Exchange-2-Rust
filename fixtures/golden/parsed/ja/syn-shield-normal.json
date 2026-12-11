@@ -1,0 +1,68 @@
+{
+ "ok": {
+  "armourAR": 223,
+  "armourBLOCK": 32,
+  "basePercentile": null,
+  "category": "Shield",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ar": [
+     223,
+     223
+    ]
+   },
+   "craftable": {
+    "category": "Shield"
+   },
+   "h": 4,
+   "icon": "%NOT_FOUND%",
+   "name": "氷河の要塞",
+   "namespace": "ITEM",
+   "refName": "Glacial Fortress",
+   "tags": [
+    "str_armour",
+    "str_shield"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ar": [
+      223,
+      223
+     ]
+    },
+    "craftable": {
+     "category": "Shield"
+    },
+    "h": 4,
+    "icon": "%NOT_FOUND%",
+    "name": "氷河の要塞",
+    "namespace": "ITEM",
+    "refName": "Glacial Fortress",
+    "tags": [
+     "str_armour",
+     "str_shield"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 60,
+  "name": "氷河の要塞",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "アイテムクラス: Shield\nレアリティ: ノーマル\nSuperior 氷河の要塞\n--------\nアーマー: 223\nブロック率: 32%\n--------\n装備条件：レベル 62, 66 筋力\n--------\nアイテムレベル: 60",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 62,
+   "str": 66
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

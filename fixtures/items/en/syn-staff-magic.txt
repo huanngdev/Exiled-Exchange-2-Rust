@@ -1,0 +1,16 @@
+Item Class: Staff
+Rarity: Magic
+Reaver's Reaping Staff of Stunning
+--------
+Quality: +6% (augmented)
+--------
+Requires: Level 70, 115 Intelligence
+--------
+Sockets: S S S
+--------
+Item Level: 47
+--------
+{ Prefix Modifier "Name66" (Tier: 8) — Attribute, Damage }
++30(19-40)% chance to Avoid Chaos Damage from Hits
+{ Suffix Modifier "Name22" (Tier: 3) — Elemental, Damage }
++27(22-30)% more Life Flask Recovery

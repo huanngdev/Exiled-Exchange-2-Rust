@@ -1,0 +1,361 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "category": "One Hand Sword",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "One Hand Sword"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL0Jhc2V0eXBlcy8xSFN3b3JkMDciLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a6ae95c57c/1HSword07.png",
+   "name": "언월도",
+   "namespace": "ITEM",
+   "refName": "Falchion",
+   "tags": [
+    "vaal_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "One Hand Sword"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL0Jhc2V0eXBlcy8xSFN3b3JkMDciLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a6ae95c57c/1HSword07.png",
+    "name": "언월도",
+    "namespace": "ITEM",
+    "refName": "Falchion",
+    "tags": [
+     "vaal_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 37,
+  "name": "언월도",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name2",
+     "tags": [
+      "Defences",
+      "Damage"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 40,
+       "min": 24,
+       "unscalable": false,
+       "value": 35
+      },
+      "stat": {
+       "better": 1,
+       "id": "onslaught_buff_duration_on_kill_ms",
+       "matchers": [
+        {
+         "string": "처치 시 #초 동안 맹공 획득"
+        }
+       ],
+       "ref": "You gain Onslaught for # seconds on Kill",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1195849808"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "처치 시 #초 동안 맹공 획득"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name92",
+     "tags": [
+      "Life",
+      "Attack"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 27,
+       "min": 17,
+       "unscalable": false,
+       "value": 26
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "반경 내 주요 패시브 스킬이 받은 피해의 #%를 마나로 회생도 부여"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% of Damage taken Recouped as Mana",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_85367160"
+         ],
+         "explicit": [
+          "explicit.stat_85367160"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "반경 내 주요 패시브 스킬이 받은 피해의 #%를 마나로 회생도 부여"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "아이템 종류: One Hand Sword\n아이템 희귀도: 마법\nReaver's 언월도 of Stunning\n--------\n물리 피해: 9-100\n원소 피해: 8-47 (fire), 3-15 (cold)\n치명타 명중 확률: 8.43%\n초당 공격 횟수: 1.72\n--------\n요구 사항: 레벨 52, 115 힘\n--------\n아이템 레벨: 37\n--------\n{ 접두어 속성 부여 \"Name2\" (등급: 5) — Defences, Damage }\n처치 시 +35(24-40)초 동안 맹공 획득\n{ 접미어 속성 부여 \"Name92\" (등급: 5) — Life, Attack }\n반경 내 주요 패시브 스킬이 받은 피해의 26(17-27)%를 마나로 회생도 부여",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 52,
+   "str": 115
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 40,
+       "min": 24,
+       "value": 35
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name2",
+        "tags": [
+         "Defences",
+         "Damage"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 40,
+          "min": 24,
+          "unscalable": false,
+          "value": 35
+         },
+         "stat": {
+          "better": 1,
+          "id": "onslaught_buff_duration_on_kill_ms",
+          "matchers": [
+           {
+            "string": "처치 시 #초 동안 맹공 획득"
+           }
+          ],
+          "ref": "You gain Onslaught for # seconds on Kill",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1195849808"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "처치 시 #초 동안 맹공 획득"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 40,
+        "min": 24,
+        "unscalable": false,
+        "value": 35
+       },
+       "stat": {
+        "better": 1,
+        "id": "onslaught_buff_duration_on_kill_ms",
+        "matchers": [
+         {
+          "string": "처치 시 #초 동안 맹공 획득"
+         }
+        ],
+        "ref": "You gain Onslaught for # seconds on Kill",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1195849808"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "처치 시 #초 동안 맹공 획득"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "onslaught_buff_duration_on_kill_ms",
+     "matchers": [
+      {
+       "string": "처치 시 #초 동안 맹공 획득"
+      }
+     ],
+     "ref": "You gain Onslaught for # seconds on Kill",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1195849808"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 27,
+       "min": 17,
+       "value": 26
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name92",
+        "tags": [
+         "Life",
+         "Attack"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 27,
+          "min": 17,
+          "unscalable": false,
+          "value": 26
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "반경 내 주요 패시브 스킬이 받은 피해의 #%를 마나로 회생도 부여"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% of Damage taken Recouped as Mana",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_85367160"
+            ],
+            "explicit": [
+             "explicit.stat_85367160"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "반경 내 주요 패시브 스킬이 받은 피해의 #%를 마나로 회생도 부여"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 27,
+        "min": 17,
+        "unscalable": false,
+        "value": 26
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "반경 내 주요 패시브 스킬이 받은 피해의 #%를 마나로 회생도 부여"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% of Damage taken Recouped as Mana",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_85367160"
+          ],
+          "explicit": [
+           "explicit.stat_85367160"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "반경 내 주요 패시브 스킬이 받은 피해의 #%를 마나로 회생도 부여"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "반경 내 주요 패시브 스킬이 받은 피해의 #%를 마나로 회생도 부여"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% of Damage taken Recouped as Mana",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_85367160"
+       ],
+       "explicit": [
+        "explicit.stat_85367160"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.72,
+  "weaponCRIT": 8.43,
+  "weaponELEMENTAL": 36.5,
+  "weaponPHYSICAL": 54.5
+ }
+}

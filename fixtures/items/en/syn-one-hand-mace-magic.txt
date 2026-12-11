@@ -1,0 +1,17 @@
+Item Class: One Hand Mace
+Rarity: Magic
+Reaver's Runeforged Kalguuran Forgehammer of Stunning
+--------
+Physical Damage: 35-108
+Elemental Damage: 30-31 (fire), 9-13 (cold)
+Critical Hit Chance: 6.50%
+Attacks per Second: 1.19
+--------
+Requires: Level 41, 108 Strength
+--------
+Item Level: 77
+--------
+{ Prefix Modifier "Name49" (Tier: 2) — Mana, Elemental }
+22(15-22)% increased Magnitude of Chill you inflict
+{ Suffix Modifier "Name45" (Tier: 9) — Elemental, Caster }
+Remnants can be collected from 25(25-41)% further away

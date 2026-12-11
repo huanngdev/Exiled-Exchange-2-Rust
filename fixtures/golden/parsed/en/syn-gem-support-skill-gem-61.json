@@ -1,0 +1,53 @@
+{
+ "ok": {
+  "category": "Gem",
+  "gemLevel": 11,
+  "gemSockets": {
+   "number": 3,
+   "white": 0
+  },
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Support Skill Gem"
+   },
+   "gem": {
+    "awakened": false,
+    "transfigured": false
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9Bcm1vdXJCcmVha1N1cHBvcnRHZW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/ba4518c466/ArmourBreakSupportGem.png",
+   "name": "Armour Break III",
+   "namespace": "GEM",
+   "refName": "Armour Break III",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Support Skill Gem"
+    },
+    "gem": {
+     "awakened": false,
+     "transfigured": false
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9Bcm1vdXJCcmVha1N1cHBvcnRHZW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/ba4518c466/ArmourBreakSupportGem.png",
+    "name": "Armour Break III",
+    "namespace": "GEM",
+    "refName": "Armour Break III",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Armour Break III",
+  "newMods": [],
+  "quality": 10,
+  "rawText": "Item Class: Skill Gems\nRarity: Gem\nArmour Break III\n--------\nSpell, AoE, Fire\nLevel: 11\nQuality: +10% (augmented)\n--------\nRequires: Level 71, 19 Intelligence\n--------\nDeals fire damage.\n--------\nSockets: G G G",
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

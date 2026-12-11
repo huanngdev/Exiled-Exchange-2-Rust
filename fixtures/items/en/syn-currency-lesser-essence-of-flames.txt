@@ -1,0 +1,7 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Lesser Essence of Flames
+--------
+Stack Size: 5 6/10
+--------
+Something happens when used.

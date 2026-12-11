@@ -1,0 +1,63 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 2,
+   "empty": 2,
+   "normal": 2
+  },
+  "category": "Warstaff",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Warstaff"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9XYXJTdGF2ZXMvV2Fyc3RhZmYwNyIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/10760714ba/Warstaff07.png",
+   "name": "Slicing Quarterstaff",
+   "namespace": "ITEM",
+   "refName": "Slicing Quarterstaff",
+   "tags": [
+    "vaal_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Warstaff"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9XYXJTdGF2ZXMvV2Fyc3RhZmYwNyIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/10760714ba/Warstaff07.png",
+    "name": "Slicing Quarterstaff",
+    "namespace": "ITEM",
+    "refName": "Slicing Quarterstaff",
+    "tags": [
+     "vaal_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 63,
+  "name": "Slicing Quarterstaff",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "Item Class: Warstaff\nRarity: Normal\nSlicing Quarterstaff\n--------\nPhysical Damage: 40-123 (augmented)\nCritical Hit Chance: 5.87%\nAttacks per Second: 1.70\n--------\nRequires: Level 47, 85 Dexterity\n--------\nSockets: S S\n--------\nItem Level: 63",
+  "requires": {
+   "dex": 85,
+   "int": 0,
+   "level": 47,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": [],
+  "weaponAS": 1.7,
+  "weaponCRIT": 5.87,
+  "weaponPHYSICAL": 81.5
+ }
+}

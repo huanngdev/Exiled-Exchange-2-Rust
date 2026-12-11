@@ -1,0 +1,614 @@
+{
+ "ok": {
+  "category": "Belt",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Belt"
+   },
+   "h": 1,
+   "icon": "%NOT_FOUND%",
+   "name": "Cinto Pesado Runimor",
+   "namespace": "ITEM",
+   "refName": "Runemastered Heavy Belt",
+   "tags": [
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Belt"
+    },
+    "h": 1,
+    "icon": "%NOT_FOUND%",
+    "name": "Cinto Pesado Runimor",
+    "namespace": "ITEM",
+    "refName": "Runemastered Heavy Belt",
+    "tags": [
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 30,
+  "name": "Cinto Pesado Runimor",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attribute",
+      "Mana"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 14,
+       "min": 6,
+       "unscalable": false,
+       "value": 14
+      },
+      "stat": {
+       "better": 1,
+       "id": "life_regeneration_rate_per_minute_%",
+       "matchers": [
+        {
+         "string": "Regenera #% de vida máxima por segundo"
+        }
+       ],
+       "ref": "Regenerate #% of maximum Life per second",
+       "trade": {
+        "ids": {
+         "enchant": [
+          "enchant.stat_836936635"
+         ],
+         "explicit": [
+          "explicit.stat_836936635"
+         ],
+         "implicit": [
+          "implicit.stat_836936635"
+         ],
+         "rune": [
+          "rune.stat_836936635"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Regenera #% de vida máxima por segundo"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name41",
+     "tags": [
+      "Attribute",
+      "Defences"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 39.7,
+       "min": 25.1,
+       "unscalable": false,
+       "value": 28.6
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_skill_cost_life_instead_of_mana_%",
+       "matchers": [
+        {
+         "string": "#% dos custos de mana da habilidade convertidos em custos de vida"
+        },
+        {
+         "string": "Custos de mana da habilidade convertidos em custos de vida",
+         "value": 100
+        }
+       ],
+       "ref": "#% of Skill Mana Costs Converted to Life Costs",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_2480498143"
+         ],
+         "desecrated": [
+          "desecrated.stat_2480498143"
+         ],
+         "explicit": [
+          "explicit.stat_2480498143"
+         ],
+         "fractured": [
+          "fractured.stat_2480498143"
+         ],
+         "rune": [
+          "rune.stat_2480498143"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% dos custos de mana da habilidade convertidos em custos de vida"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name92",
+     "tags": [
+      "Attribute",
+      "Attack"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 41,
+       "min": 22,
+       "unscalable": false,
+       "value": 40
+      },
+      "stat": {
+       "better": 1,
+       "id": "quarterstaff_damage_+%",
+       "matchers": [
+        {
+         "string": "Dano com bastões aumentado em #%"
+        },
+        {
+         "negate": true,
+         "string": "Dano com bastões reduzido em #%"
+        }
+       ],
+       "ref": "#% increased Damage with Quarterstaves",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_4045894391"
+         ],
+         "explicit": [
+          "explicit.stat_4045894391"
+         ],
+         "fractured": [
+          "fractured.stat_4045894391"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Dano com bastões aumentado em #%"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 14,
+  "rarity": "Magic",
+  "rawText": "Classe do Item: Belt\nRaridade: Mágico\nPulsing Cinto Pesado Runimor of Warmth\n--------\nQualidade: +14% (augmented)\nEspaços de Patuás: 1\n--------\nNível do Item: 30\n--------\n{ Modificador Implícito — Attribute, Mana }\nRegenera 14(6-14)% de vida máxima por segundo\n--------\n{ Modificador de Prefixo \"Name41\" (Nível: 3) — Attribute, Defences }\n+28.6(25.1-39.7)% dos custos de mana da habilidade convertidos em custos de vida\n{ Modificador de Sufixo \"Name92\" (Nível: 6) — Attribute, Attack }\nDano com bastões aumentado em 40(22-41)%",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 14,
+       "min": 6,
+       "value": 14
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute",
+         "Mana"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 14,
+          "min": 6,
+          "unscalable": false,
+          "value": 14
+         },
+         "stat": {
+          "better": 1,
+          "id": "life_regeneration_rate_per_minute_%",
+          "matchers": [
+           {
+            "string": "Regenera #% de vida máxima por segundo"
+           }
+          ],
+          "ref": "Regenerate #% of maximum Life per second",
+          "trade": {
+           "ids": {
+            "enchant": [
+             "enchant.stat_836936635"
+            ],
+            "explicit": [
+             "explicit.stat_836936635"
+            ],
+            "implicit": [
+             "implicit.stat_836936635"
+            ],
+            "rune": [
+             "rune.stat_836936635"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Regenera #% de vida máxima por segundo"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 14,
+        "min": 6,
+        "unscalable": false,
+        "value": 14
+       },
+       "stat": {
+        "better": 1,
+        "id": "life_regeneration_rate_per_minute_%",
+        "matchers": [
+         {
+          "string": "Regenera #% de vida máxima por segundo"
+         }
+        ],
+        "ref": "Regenerate #% of maximum Life per second",
+        "trade": {
+         "ids": {
+          "enchant": [
+           "enchant.stat_836936635"
+          ],
+          "explicit": [
+           "explicit.stat_836936635"
+          ],
+          "implicit": [
+           "implicit.stat_836936635"
+          ],
+          "rune": [
+           "rune.stat_836936635"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Regenera #% de vida máxima por segundo"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "life_regeneration_rate_per_minute_%",
+     "matchers": [
+      {
+       "string": "Regenera #% de vida máxima por segundo"
+      }
+     ],
+     "ref": "Regenerate #% of maximum Life per second",
+     "trade": {
+      "ids": {
+       "enchant": [
+        "enchant.stat_836936635"
+       ],
+       "explicit": [
+        "explicit.stat_836936635"
+       ],
+       "implicit": [
+        "implicit.stat_836936635"
+       ],
+       "rune": [
+        "rune.stat_836936635"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 39.7,
+       "min": 25.1,
+       "value": 28.6
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name41",
+        "tags": [
+         "Attribute",
+         "Defences"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 39.7,
+          "min": 25.1,
+          "unscalable": false,
+          "value": 28.6
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_skill_cost_life_instead_of_mana_%",
+          "matchers": [
+           {
+            "string": "#% dos custos de mana da habilidade convertidos em custos de vida"
+           },
+           {
+            "string": "Custos de mana da habilidade convertidos em custos de vida",
+            "value": 100
+           }
+          ],
+          "ref": "#% of Skill Mana Costs Converted to Life Costs",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_2480498143"
+            ],
+            "desecrated": [
+             "desecrated.stat_2480498143"
+            ],
+            "explicit": [
+             "explicit.stat_2480498143"
+            ],
+            "fractured": [
+             "fractured.stat_2480498143"
+            ],
+            "rune": [
+             "rune.stat_2480498143"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% dos custos de mana da habilidade convertidos em custos de vida"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 39.7,
+        "min": 25.1,
+        "unscalable": false,
+        "value": 28.6
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_skill_cost_life_instead_of_mana_%",
+        "matchers": [
+         {
+          "string": "#% dos custos de mana da habilidade convertidos em custos de vida"
+         },
+         {
+          "string": "Custos de mana da habilidade convertidos em custos de vida",
+          "value": 100
+         }
+        ],
+        "ref": "#% of Skill Mana Costs Converted to Life Costs",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_2480498143"
+          ],
+          "desecrated": [
+           "desecrated.stat_2480498143"
+          ],
+          "explicit": [
+           "explicit.stat_2480498143"
+          ],
+          "fractured": [
+           "fractured.stat_2480498143"
+          ],
+          "rune": [
+           "rune.stat_2480498143"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% dos custos de mana da habilidade convertidos em custos de vida"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_skill_cost_life_instead_of_mana_%",
+     "matchers": [
+      {
+       "string": "#% dos custos de mana da habilidade convertidos em custos de vida"
+      },
+      {
+       "string": "Custos de mana da habilidade convertidos em custos de vida",
+       "value": 100
+      }
+     ],
+     "ref": "#% of Skill Mana Costs Converted to Life Costs",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_2480498143"
+       ],
+       "desecrated": [
+        "desecrated.stat_2480498143"
+       ],
+       "explicit": [
+        "explicit.stat_2480498143"
+       ],
+       "fractured": [
+        "fractured.stat_2480498143"
+       ],
+       "rune": [
+        "rune.stat_2480498143"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 41,
+       "min": 22,
+       "value": 40
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name92",
+        "tags": [
+         "Attribute",
+         "Attack"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 41,
+          "min": 22,
+          "unscalable": false,
+          "value": 40
+         },
+         "stat": {
+          "better": 1,
+          "id": "quarterstaff_damage_+%",
+          "matchers": [
+           {
+            "string": "Dano com bastões aumentado em #%"
+           },
+           {
+            "negate": true,
+            "string": "Dano com bastões reduzido em #%"
+           }
+          ],
+          "ref": "#% increased Damage with Quarterstaves",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_4045894391"
+            ],
+            "explicit": [
+             "explicit.stat_4045894391"
+            ],
+            "fractured": [
+             "fractured.stat_4045894391"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Dano com bastões aumentado em #%"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 41,
+        "min": 22,
+        "unscalable": false,
+        "value": 40
+       },
+       "stat": {
+        "better": 1,
+        "id": "quarterstaff_damage_+%",
+        "matchers": [
+         {
+          "string": "Dano com bastões aumentado em #%"
+         },
+         {
+          "negate": true,
+          "string": "Dano com bastões reduzido em #%"
+         }
+        ],
+        "ref": "#% increased Damage with Quarterstaves",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_4045894391"
+          ],
+          "explicit": [
+           "explicit.stat_4045894391"
+          ],
+          "fractured": [
+           "fractured.stat_4045894391"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Dano com bastões aumentado em #%"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "quarterstaff_damage_+%",
+     "matchers": [
+      {
+       "string": "Dano com bastões aumentado em #%"
+      },
+      {
+       "negate": true,
+       "string": "Dano com bastões reduzido em #%"
+      }
+     ],
+     "ref": "#% increased Damage with Quarterstaves",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_4045894391"
+       ],
+       "explicit": [
+        "explicit.stat_4045894391"
+       ],
+       "fractured": [
+        "fractured.stat_4045894391"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

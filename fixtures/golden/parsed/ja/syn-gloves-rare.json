@@ -1,0 +1,817 @@
+{
+ "ok": {
+  "armourAR": 36,
+  "armourEV": 33,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": null,
+  "baseType": "ルーンマスターの研磨されたガントレット",
+  "category": "Gloves",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ar": [
+     36,
+     36
+    ],
+    "ev": [
+     33,
+     33
+    ]
+   },
+   "craftable": {
+    "category": "Gloves"
+   },
+   "h": 2,
+   "icon": "%NOT_FOUND%",
+   "name": "ルーンマスターの研磨されたガントレット",
+   "namespace": "ITEM",
+   "refName": "Runemastered Burnished Gauntlets",
+   "tags": [
+    "str_dex_armour",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ar": [
+      36,
+      36
+     ],
+     "ev": [
+      33,
+      33
+     ]
+    },
+    "craftable": {
+     "category": "Gloves"
+    },
+    "h": 2,
+    "icon": "%NOT_FOUND%",
+    "name": "ルーンマスターの研磨されたガントレット",
+    "namespace": "ITEM",
+    "refName": "Runemastered Burnished Gauntlets",
+    "tags": [
+     "str_dex_armour",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 71,
+  "name": "Doom Veil",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Life",
+      "Resistance"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 13,
+       "unscalable": false,
+       "value": 13
+      },
+      "stat": {
+       "better": 1,
+       "id": "ward_regeneration_rate_+%",
+       "matchers": [
+        {
+         "string": "ルーンワードの自動回復レートが#%増加する"
+        },
+        {
+         "negate": true,
+         "string": "ルーンワードの自動回復レートが#%減少する"
+        }
+       ],
+       "ref": "#% increased Runic Ward Regeneration Rate",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_2392260628"
+         ],
+         "explicit": [
+          "explicit.stat_2392260628"
+         ],
+         "implicit": [
+          "implicit.stat_2392260628"
+         ],
+         "rune": [
+          "rune.stat_2392260628"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "ルーンワードの自動回復レートが#%増加する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name19",
+     "tags": [
+      "Mana",
+      "Speed"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 22,
+       "min": 21,
+       "unscalable": false,
+       "value": 22
+      },
+      "stat": {
+       "better": 1,
+       "id": "item_found_rarity_+%_when_on_low_life",
+       "matchers": [
+        {
+         "string": "低ライフ時に見つかるアイテムのレアリティが#%増加する"
+        },
+        {
+         "negate": true,
+         "string": "低ライフ時に見つかるアイテムのレアリティが#%減少する"
+        }
+       ],
+       "ref": "#% increased Rarity of Items found when on Low Life",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2929867083"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "低ライフ時に見つかるアイテムのレアリティが#%増加する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name32",
+     "tags": [
+      "Life",
+      "Caster"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 42,
+       "min": 22,
+       "unscalable": false,
+       "value": 34
+      },
+      "stat": {
+       "better": 1,
+       "id": "using_mana_flask_grants_%_recovery_amount_as_guard_for_4s",
+       "matchers": [
+        {
+         "string": "マナフラスコを使用するとフラスコの回復量の#%と同量のガードを4秒間付与する"
+        }
+       ],
+       "ref": "Using a Mana Flask grants Guard equal to #% of Flask's recovery amount for 4 seconds",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2777675751"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "マナフラスコを使用するとフラスコの回復量の#%と同量のガードを4秒間付与する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name76",
+     "tags": [
+      "Elemental",
+      "Life"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 26,
+       "unscalable": false,
+       "value": 26
+      },
+      "stat": {
+       "better": 1,
+       "fromAreaMods": true,
+       "id": "map_extra_gold_piles_chance_%",
+       "matchers": [
+        {
+         "string": "マップで見つかるゴールドが#%増加する"
+        },
+        {
+         "string": "マップで見つかるゴールドの量が#%増加する"
+        },
+        {
+         "string": "エリアで見つかるゴールドの量が#%増加する"
+        },
+        {
+         "negate": true,
+         "string": "マップで見つかるゴールドが#%減少する"
+        },
+        {
+         "negate": true,
+         "string": "マップで見つかるゴールドの量が#%減少する"
+        },
+        {
+         "negate": true,
+         "string": "エリアで見つかるゴールドの量が#%減少する"
+        }
+       ],
+       "ref": "#% increased Gold found in Map",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1276056105",
+          "explicit.stat_1133965702"
+         ],
+         "fractured": [
+          "fractured.stat_1276056105"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "エリアで見つかるゴールドの量が#%増加する"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "アイテムクラス: Gloves\nレアリティ: レア\nDoom Veil\nルーンマスターの研磨されたガントレット\n--------\nアーマー: 36 (augmented)\n回避力: 33\n--------\n装備条件：レベル 6, 47 筋力\n--------\nアイテムレベル: 71\n--------\n{ 暗黙モッド — Life, Resistance }\nルーンワードの自動回復レートが+13(13-26)%増加する\n--------\n{ プレフィックスモッド \"Name19\" (ティア: 1) — Mana, Speed }\n低ライフ時に見つかるアイテムのレアリティが22(21-22)%増加する\n{ プレフィックスモッド \"Name32\" (ティア: 3) — Life, Caster }\nマナフラスコを使用するとフラスコの回復量の34(22-42)%と同量のガードを4秒間付与する\n{ サフィックスモッド \"Name76\" (ティア: 7) — Elemental, Life }\nエリアで見つかるゴールドの量が26(26-26)%増加する",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 6,
+   "str": 47
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 13,
+       "value": 13
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Life",
+         "Resistance"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 13,
+          "unscalable": false,
+          "value": 13
+         },
+         "stat": {
+          "better": 1,
+          "id": "ward_regeneration_rate_+%",
+          "matchers": [
+           {
+            "string": "ルーンワードの自動回復レートが#%増加する"
+           },
+           {
+            "negate": true,
+            "string": "ルーンワードの自動回復レートが#%減少する"
+           }
+          ],
+          "ref": "#% increased Runic Ward Regeneration Rate",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_2392260628"
+            ],
+            "explicit": [
+             "explicit.stat_2392260628"
+            ],
+            "implicit": [
+             "implicit.stat_2392260628"
+            ],
+            "rune": [
+             "rune.stat_2392260628"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "ルーンワードの自動回復レートが#%増加する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 13,
+        "unscalable": false,
+        "value": 13
+       },
+       "stat": {
+        "better": 1,
+        "id": "ward_regeneration_rate_+%",
+        "matchers": [
+         {
+          "string": "ルーンワードの自動回復レートが#%増加する"
+         },
+         {
+          "negate": true,
+          "string": "ルーンワードの自動回復レートが#%減少する"
+         }
+        ],
+        "ref": "#% increased Runic Ward Regeneration Rate",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_2392260628"
+          ],
+          "explicit": [
+           "explicit.stat_2392260628"
+          ],
+          "implicit": [
+           "implicit.stat_2392260628"
+          ],
+          "rune": [
+           "rune.stat_2392260628"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "ルーンワードの自動回復レートが#%増加する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "ward_regeneration_rate_+%",
+     "matchers": [
+      {
+       "string": "ルーンワードの自動回復レートが#%増加する"
+      },
+      {
+       "negate": true,
+       "string": "ルーンワードの自動回復レートが#%減少する"
+      }
+     ],
+     "ref": "#% increased Runic Ward Regeneration Rate",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_2392260628"
+       ],
+       "explicit": [
+        "explicit.stat_2392260628"
+       ],
+       "implicit": [
+        "implicit.stat_2392260628"
+       ],
+       "rune": [
+        "rune.stat_2392260628"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 22,
+       "min": 21,
+       "value": 22
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name19",
+        "tags": [
+         "Mana",
+         "Speed"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 22,
+          "min": 21,
+          "unscalable": false,
+          "value": 22
+         },
+         "stat": {
+          "better": 1,
+          "id": "item_found_rarity_+%_when_on_low_life",
+          "matchers": [
+           {
+            "string": "低ライフ時に見つかるアイテムのレアリティが#%増加する"
+           },
+           {
+            "negate": true,
+            "string": "低ライフ時に見つかるアイテムのレアリティが#%減少する"
+           }
+          ],
+          "ref": "#% increased Rarity of Items found when on Low Life",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2929867083"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "低ライフ時に見つかるアイテムのレアリティが#%増加する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 22,
+        "min": 21,
+        "unscalable": false,
+        "value": 22
+       },
+       "stat": {
+        "better": 1,
+        "id": "item_found_rarity_+%_when_on_low_life",
+        "matchers": [
+         {
+          "string": "低ライフ時に見つかるアイテムのレアリティが#%増加する"
+         },
+         {
+          "negate": true,
+          "string": "低ライフ時に見つかるアイテムのレアリティが#%減少する"
+         }
+        ],
+        "ref": "#% increased Rarity of Items found when on Low Life",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2929867083"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "低ライフ時に見つかるアイテムのレアリティが#%増加する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "item_found_rarity_+%_when_on_low_life",
+     "matchers": [
+      {
+       "string": "低ライフ時に見つかるアイテムのレアリティが#%増加する"
+      },
+      {
+       "negate": true,
+       "string": "低ライフ時に見つかるアイテムのレアリティが#%減少する"
+      }
+     ],
+     "ref": "#% increased Rarity of Items found when on Low Life",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2929867083"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 42,
+       "min": 22,
+       "value": 34
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name32",
+        "tags": [
+         "Life",
+         "Caster"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 42,
+          "min": 22,
+          "unscalable": false,
+          "value": 34
+         },
+         "stat": {
+          "better": 1,
+          "id": "using_mana_flask_grants_%_recovery_amount_as_guard_for_4s",
+          "matchers": [
+           {
+            "string": "マナフラスコを使用するとフラスコの回復量の#%と同量のガードを4秒間付与する"
+           }
+          ],
+          "ref": "Using a Mana Flask grants Guard equal to #% of Flask's recovery amount for 4 seconds",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2777675751"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "マナフラスコを使用するとフラスコの回復量の#%と同量のガードを4秒間付与する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 42,
+        "min": 22,
+        "unscalable": false,
+        "value": 34
+       },
+       "stat": {
+        "better": 1,
+        "id": "using_mana_flask_grants_%_recovery_amount_as_guard_for_4s",
+        "matchers": [
+         {
+          "string": "マナフラスコを使用するとフラスコの回復量の#%と同量のガードを4秒間付与する"
+         }
+        ],
+        "ref": "Using a Mana Flask grants Guard equal to #% of Flask's recovery amount for 4 seconds",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2777675751"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "マナフラスコを使用するとフラスコの回復量の#%と同量のガードを4秒間付与する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "using_mana_flask_grants_%_recovery_amount_as_guard_for_4s",
+     "matchers": [
+      {
+       "string": "マナフラスコを使用するとフラスコの回復量の#%と同量のガードを4秒間付与する"
+      }
+     ],
+     "ref": "Using a Mana Flask grants Guard equal to #% of Flask's recovery amount for 4 seconds",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2777675751"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 26,
+       "value": 26
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name76",
+        "tags": [
+         "Elemental",
+         "Life"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 26,
+          "unscalable": false,
+          "value": 26
+         },
+         "stat": {
+          "better": 1,
+          "fromAreaMods": true,
+          "id": "map_extra_gold_piles_chance_%",
+          "matchers": [
+           {
+            "string": "マップで見つかるゴールドが#%増加する"
+           },
+           {
+            "string": "マップで見つかるゴールドの量が#%増加する"
+           },
+           {
+            "string": "エリアで見つかるゴールドの量が#%増加する"
+           },
+           {
+            "negate": true,
+            "string": "マップで見つかるゴールドが#%減少する"
+           },
+           {
+            "negate": true,
+            "string": "マップで見つかるゴールドの量が#%減少する"
+           },
+           {
+            "negate": true,
+            "string": "エリアで見つかるゴールドの量が#%減少する"
+           }
+          ],
+          "ref": "#% increased Gold found in Map",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1276056105",
+             "explicit.stat_1133965702"
+            ],
+            "fractured": [
+             "fractured.stat_1276056105"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "エリアで見つかるゴールドの量が#%増加する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 26,
+        "unscalable": false,
+        "value": 26
+       },
+       "stat": {
+        "better": 1,
+        "fromAreaMods": true,
+        "id": "map_extra_gold_piles_chance_%",
+        "matchers": [
+         {
+          "string": "マップで見つかるゴールドが#%増加する"
+         },
+         {
+          "string": "マップで見つかるゴールドの量が#%増加する"
+         },
+         {
+          "string": "エリアで見つかるゴールドの量が#%増加する"
+         },
+         {
+          "negate": true,
+          "string": "マップで見つかるゴールドが#%減少する"
+         },
+         {
+          "negate": true,
+          "string": "マップで見つかるゴールドの量が#%減少する"
+         },
+         {
+          "negate": true,
+          "string": "エリアで見つかるゴールドの量が#%減少する"
+         }
+        ],
+        "ref": "#% increased Gold found in Map",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1276056105",
+           "explicit.stat_1133965702"
+          ],
+          "fractured": [
+           "fractured.stat_1276056105"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "エリアで見つかるゴールドの量が#%増加する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "fromAreaMods": true,
+     "id": "map_extra_gold_piles_chance_%",
+     "matchers": [
+      {
+       "string": "マップで見つかるゴールドが#%増加する"
+      },
+      {
+       "string": "マップで見つかるゴールドの量が#%増加する"
+      },
+      {
+       "string": "エリアで見つかるゴールドの量が#%増加する"
+      },
+      {
+       "negate": true,
+       "string": "マップで見つかるゴールドが#%減少する"
+      },
+      {
+       "negate": true,
+       "string": "マップで見つかるゴールドの量が#%減少する"
+      },
+      {
+       "negate": true,
+       "string": "エリアで見つかるゴールドの量が#%減少する"
+      }
+     ],
+     "ref": "#% increased Gold found in Map",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1276056105",
+        "explicit.stat_1133965702"
+       ],
+       "fractured": [
+        "fractured.stat_1276056105"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

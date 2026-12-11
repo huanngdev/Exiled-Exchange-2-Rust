@@ -1,0 +1,392 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null,
+    null
+   ],
+   "current": 3,
+   "empty": 3,
+   "normal": 2
+  },
+  "category": "Staff",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Staff"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvQmFzZXR5cGVzL1N0YWZmMDgiLCJ3IjoxLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/e2d0093de2/Staff08.png",
+   "name": "Reaping Staff",
+   "namespace": "ITEM",
+   "refName": "Reaping Staff",
+   "tags": [
+    "no_fire_spell_mods",
+    "no_cold_spell_mods",
+    "no_lightning_spell_mods",
+    "no_chaos_spell_mods",
+    "physical_implicit_skill"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Staff"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvQmFzZXR5cGVzL1N0YWZmMDgiLCJ3IjoxLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/e2d0093de2/Staff08.png",
+    "name": "Reaping Staff",
+    "namespace": "ITEM",
+    "refName": "Reaping Staff",
+    "tags": [
+     "no_fire_spell_mods",
+     "no_cold_spell_mods",
+     "no_lightning_spell_mods",
+     "no_chaos_spell_mods",
+     "physical_implicit_skill"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 47,
+  "name": "Reaping Staff",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name66",
+     "tags": [
+      "Attribute",
+      "Damage"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 40,
+       "min": 19,
+       "unscalable": false,
+       "value": 30
+      },
+      "stat": {
+       "better": 1,
+       "id": "avoid_chaos_damage_%",
+       "matchers": [
+        {
+         "string": "#% chance to Avoid Chaos Damage from Hits"
+        },
+        {
+         "string": "Avoid Chaos Damage from Hits",
+         "value": 100
+        }
+       ],
+       "ref": "#% chance to Avoid Chaos Damage from Hits",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1563503803"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% chance to Avoid Chaos Damage from Hits"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name22",
+     "tags": [
+      "Elemental",
+      "Damage"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 30,
+       "min": 22,
+       "unscalable": false,
+       "value": 27
+      },
+      "stat": {
+       "better": 1,
+       "id": "unique_body_armour_life_flask_life_recovery_+%_final",
+       "matchers": [
+        {
+         "string": "#% more Life Flask Recovery"
+        },
+        {
+         "negate": true,
+         "string": "#% less Life Flask Recovery"
+        }
+       ],
+       "ref": "#% more Life Flask Recovery",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1972661424"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% more Life Flask Recovery"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 6,
+  "rarity": "Magic",
+  "rawText": "Item Class: Staff\nRarity: Magic\nReaver's Reaping Staff of Stunning\n--------\nQuality: +6% (augmented)\n--------\nRequires: Level 70, 115 Intelligence\n--------\nSockets: S S S\n--------\nItem Level: 47\n--------\n{ Prefix Modifier \"Name66\" (Tier: 8) — Attribute, Damage }\n+30(19-40)% chance to Avoid Chaos Damage from Hits\n{ Suffix Modifier \"Name22\" (Tier: 3) — Elemental, Damage }\n+27(22-30)% more Life Flask Recovery",
+  "requires": {
+   "dex": 0,
+   "int": 115,
+   "level": 70,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 40,
+       "min": 19,
+       "value": 30
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name66",
+        "tags": [
+         "Attribute",
+         "Damage"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 40,
+          "min": 19,
+          "unscalable": false,
+          "value": 30
+         },
+         "stat": {
+          "better": 1,
+          "id": "avoid_chaos_damage_%",
+          "matchers": [
+           {
+            "string": "#% chance to Avoid Chaos Damage from Hits"
+           },
+           {
+            "string": "Avoid Chaos Damage from Hits",
+            "value": 100
+           }
+          ],
+          "ref": "#% chance to Avoid Chaos Damage from Hits",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1563503803"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% chance to Avoid Chaos Damage from Hits"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 40,
+        "min": 19,
+        "unscalable": false,
+        "value": 30
+       },
+       "stat": {
+        "better": 1,
+        "id": "avoid_chaos_damage_%",
+        "matchers": [
+         {
+          "string": "#% chance to Avoid Chaos Damage from Hits"
+         },
+         {
+          "string": "Avoid Chaos Damage from Hits",
+          "value": 100
+         }
+        ],
+        "ref": "#% chance to Avoid Chaos Damage from Hits",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1563503803"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% chance to Avoid Chaos Damage from Hits"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "avoid_chaos_damage_%",
+     "matchers": [
+      {
+       "string": "#% chance to Avoid Chaos Damage from Hits"
+      },
+      {
+       "string": "Avoid Chaos Damage from Hits",
+       "value": 100
+      }
+     ],
+     "ref": "#% chance to Avoid Chaos Damage from Hits",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1563503803"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 30,
+       "min": 22,
+       "value": 27
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name22",
+        "tags": [
+         "Elemental",
+         "Damage"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 30,
+          "min": 22,
+          "unscalable": false,
+          "value": 27
+         },
+         "stat": {
+          "better": 1,
+          "id": "unique_body_armour_life_flask_life_recovery_+%_final",
+          "matchers": [
+           {
+            "string": "#% more Life Flask Recovery"
+           },
+           {
+            "negate": true,
+            "string": "#% less Life Flask Recovery"
+           }
+          ],
+          "ref": "#% more Life Flask Recovery",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1972661424"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% more Life Flask Recovery"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 30,
+        "min": 22,
+        "unscalable": false,
+        "value": 27
+       },
+       "stat": {
+        "better": 1,
+        "id": "unique_body_armour_life_flask_life_recovery_+%_final",
+        "matchers": [
+         {
+          "string": "#% more Life Flask Recovery"
+         },
+         {
+          "negate": true,
+          "string": "#% less Life Flask Recovery"
+         }
+        ],
+        "ref": "#% more Life Flask Recovery",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1972661424"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% more Life Flask Recovery"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "unique_body_armour_life_flask_life_recovery_+%_final",
+     "matchers": [
+      {
+       "string": "#% more Life Flask Recovery"
+      },
+      {
+       "negate": true,
+       "string": "#% less Life Flask Recovery"
+      }
+     ],
+     "ref": "#% more Life Flask Recovery",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1972661424"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

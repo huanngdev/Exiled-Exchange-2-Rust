@@ -1,0 +1,82 @@
+{
+ "ok": {
+  "category": "Relic",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Relic"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL1JlbGljQmFzZTF4MiIsInciOjEsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/cb44400921/RelicBase1x2.png",
+   "name": "壷のレリック",
+   "namespace": "ITEM",
+   "refName": "Urn Relic",
+   "tags": [
+    "small_sanctum_relic"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Relic"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL1JlbGljQmFzZTF4MiIsInciOjEsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/cb44400921/RelicBase1x2.png",
+    "name": "壷のレリック",
+    "namespace": "ITEM",
+    "refName": "Urn Relic",
+    "tags": [
+     "small_sanctum_relic"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 22,
+  "name": "壷のレリック",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name3",
+     "tags": [
+      "Resistance",
+      "Mana"
+     ],
+     "tier": 6,
+     "type": "sanctum"
+    },
+    "stats": []
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name24",
+     "tags": [
+      "Attack",
+      "Defences"
+     ],
+     "tier": 7,
+     "type": "sanctum"
+    },
+    "stats": []
+   }
+  ],
+  "note": "~b/o 60 exalted",
+  "rarity": "Magic",
+  "rawText": "アイテムクラス: Relic\nレアリティ: マジック\nPulsing 壷のレリック of Warmth\n--------\nアイテムレベル: 22\n--------\n{ プレフィックスモッド \"Name3\" (ティア: 6) — Resistance, Mana }\nこの武器によるヒットは筋力25ごとに+39(28-41)%の確率でモルテンシャワーをトリガーする\n{ サフィックスモッド \"Name24\" (ティア: 7) — Attack, Defences }\n最大エナジーシールドの5(3-10)%と同量の追加状態異常閾値を獲得する\n--------\nメモ: ~b/o 60 exalted",
+  "statsByType": [],
+  "unknownModifiers": [
+   {
+    "text": "この武器によるヒットは筋力25ごとに+39(28-41)%の確率でモルテンシャワーをトリガーする",
+    "type": "sanctum"
+   },
+   {
+    "text": "最大エナジーシールドの5(3-10)%と同量の追加状態異常閾値を獲得する",
+    "type": "sanctum"
+   }
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+Item Class: Talisman
+Rarity: Rare
+Doom Storm
+Vicious Talisman
+--------
+Quality: +16% (augmented)
+Physical Damage: 28-45 (augmented)
+Critical Hit Chance: 9.17%
+Attacks per Second: 1.40
+--------
+Requires: Level 11, 88 Dexterity
+--------
+Sockets: S
+--------
+Item Level: 36
+--------
+{ Implicit Modifier — Life, Damage }
+19(10-26)% of Armour also applies to Elemental Damage
+--------
+{ Prefix Modifier "Name4" (Tier: 4) — Damage, Attribute }
++6(5-26)% chance to Poison on Hit with this weapon
+{ Prefix Modifier "Name36" (Tier: 2) — Elemental, Resistance }
+Regenerate +26(18-36)% of maximum Life per second while on Low Life
+{ Suffix Modifier "Name67" (Tier: 4) — Mana, Resistance }
+Melee Attack Skills have +10(6-12) to maximum number of Summoned Totems
+{ Suffix Modifier "Name31" (Tier: 5) — Caster, Life }
+1 to Maximum Spirit per 41(27-41) Maximum Life
+{ Suffix Modifier "Name80" (Tier: 8) — Attribute, Life }
+Gain 30(19-31) Rage when Hit by an Enemy during effect
+{ Desecrated Prefix Modifier "Name97" (Tier: 5) — Speed }
+Recover 31(14-39)% of your maximum Life when an Enemy dies in your Presence

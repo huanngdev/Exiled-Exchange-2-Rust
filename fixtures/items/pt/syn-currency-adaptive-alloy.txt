@@ -1,0 +1,7 @@
+Classe do Item: Stackable Currency
+Raridade: Moeda
+Liga Adaptativa
+--------
+Tamanho da Pilha: 8,6/40
+--------
+Something happens when used.

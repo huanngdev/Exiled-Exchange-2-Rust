@@ -1,0 +1,1472 @@
+{
+ "ok": {
+  "baseType": "Runemastered Heavy Belt",
+  "category": "Belt",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Belt"
+   },
+   "h": 1,
+   "icon": "%NOT_FOUND%",
+   "name": "Runemastered Heavy Belt",
+   "namespace": "ITEM",
+   "refName": "Runemastered Heavy Belt",
+   "tags": [
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Belt"
+    },
+    "h": 1,
+    "icon": "%NOT_FOUND%",
+    "name": "Runemastered Heavy Belt",
+    "namespace": "ITEM",
+    "refName": "Runemastered Heavy Belt",
+    "tags": [
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isFractured": true,
+  "isUnidentified": false,
+  "itemLevel": 5,
+  "name": "Doom Loop",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Mana",
+      "Attack"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 41.4,
+       "min": 23.2,
+       "unscalable": false,
+       "value": 35.6
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_arrow_speed_+%",
+       "matchers": [
+        {
+         "string": "#% increased Arrow Speed"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Arrow Speed"
+        }
+       ],
+       "ref": "#% increased Arrow Speed",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1207554355"
+         ],
+         "implicit": [
+          "implicit.stat_1207554355"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Arrow Speed"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name24",
+     "tags": [
+      "Life",
+      "Attack"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 43,
+       "min": 24,
+       "unscalable": false,
+       "value": 29
+      },
+      "stat": {
+       "better": 1,
+       "id": "offering_life_+%",
+       "matchers": [
+        {
+         "string": "Offerings have #% increased Maximum Life"
+        },
+        {
+         "negate": true,
+         "string": "Offerings have #% reduced Maximum Life"
+        }
+       ],
+       "ref": "Offerings have #% increased Maximum Life",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3787460122"
+         ],
+         "explicit": [
+          "explicit.stat_3787460122"
+         ],
+         "fractured": [
+          "fractured.stat_3787460122"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Offerings have #% increased Maximum Life"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name39",
+     "tags": [
+      "Speed",
+      "Life"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 34,
+       "min": 15,
+       "unscalable": false,
+       "value": 23
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_evasion_and_energy_shield_+%",
+       "matchers": [
+        {
+         "string": "#% increased Evasion and Energy Shield"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Evasion and Energy Shield"
+        }
+       ],
+       "ref": "#% increased Evasion and Energy Shield",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_1999113824"
+         ],
+         "desecrated": [
+          "desecrated.stat_1999113824"
+         ],
+         "enchant": [
+          "enchant.stat_1999113824"
+         ],
+         "explicit": [
+          "explicit.stat_1999113824"
+         ],
+         "fractured": [
+          "fractured.stat_1999113824"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Evasion and Energy Shield"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name16",
+     "tags": [
+      "Caster",
+      "Defences"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 53,
+       "min": 29,
+       "unscalable": false,
+       "value": 41
+      },
+      "stat": {
+       "better": 1,
+       "fromAreaMods": true,
+       "id": "map_monster_additional_undead_packs",
+       "matchers": [
+        {
+         "string": "Area contains # additional packs of Undead"
+        }
+       ],
+       "ref": "Area contains # additional packs of Undead",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_240445958"
+         ],
+         "explicit": [
+          "explicit.stat_240445958"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Area contains # additional packs of Undead"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name3",
+     "tags": [
+      "Resistance",
+      "Mana"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 20,
+       "min": 5,
+       "unscalable": false,
+       "value": 16
+      },
+      "stat": {
+       "better": 1,
+       "id": "grenade_skill_damage_+%",
+       "matchers": [
+        {
+         "string": "#% increased Grenade Damage"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Grenade Damage"
+        }
+       ],
+       "ref": "#% increased Grenade Damage",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3131442032"
+         ],
+         "explicit": [
+          "explicit.stat_3131442032"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Grenade Damage"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name42",
+     "tags": [
+      "Resistance",
+      "Damage"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "legacy": true,
+       "max": 23.2,
+       "min": 21.4,
+       "unscalable": false,
+       "value": 21.4
+      },
+      "stat": {
+       "better": 1,
+       "id": "maximum_life_+%_final_from_caster_weapon_runic_ward_socketable",
+       "matchers": [
+        {
+         "string": "#% more maximum Life"
+        },
+        {
+         "negate": true,
+         "string": "#% less maximum Life"
+        }
+       ],
+       "ref": "#% less maximum Life",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1633735772"
+         ],
+         "rune": [
+          "rune.stat_1020945697"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% more maximum Life"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name82",
+     "tags": [
+      "Mana",
+      "Life"
+     ],
+     "tier": 2,
+     "type": "fractured"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 37,
+       "min": 19,
+       "unscalable": false,
+       "value": 31
+      },
+      "stat": {
+       "better": 1,
+       "id": "attack_minimum_added_physical_damage",
+       "matchers": [
+        {
+         "string": "Adds # to # Physical Damage to Attacks"
+        }
+       ],
+       "ref": "Adds # to # Physical Damage to Attacks",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3032590688"
+         ],
+         "explicit": [
+          "explicit.stat_3032590688"
+         ],
+         "fractured": [
+          "fractured.stat_3032590688"
+         ],
+         "implicit": [
+          "implicit.stat_3032590688"
+         ],
+         "rune": [
+          "rune.stat_3032590688"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Adds # to # Physical Damage to Attacks"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name17",
+     "tags": [
+      "Elemental",
+      "Mana"
+     ],
+     "tier": 8,
+     "type": "crafted"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 19,
+       "min": 11,
+       "unscalable": false,
+       "value": 19
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Minions have #% to all Elemental Resistances"
+        }
+       ],
+       "ref": "Minions have #% to all Elemental Resistances",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1423639565"
+         ],
+         "explicit": [
+          "explicit.stat_1423639565"
+         ],
+         "fractured": [
+          "fractured.stat_1423639565"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Minions have #% to all Elemental Resistances"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "~b/o 44 exalted",
+  "quality": 8,
+  "rarity": "Rare",
+  "rawText": "Item Class: Belt\nRarity: Rare\nDoom Loop\nRunemastered Heavy Belt\n--------\nQuality: +8% (augmented)\nCharm Slots: 2\n--------\nItem Level: 5\n--------\n{ Implicit Modifier — Mana, Attack }\n35.6(23.2-41.4)% increased Arrow Speed\n--------\n{ Prefix Modifier \"Name24\" (Tier: 9) — Life, Attack }\nOfferings have 29(24-43)% increased Maximum Life\n{ Prefix Modifier \"Name39\" (Tier: 9) — Speed, Life }\n+23(15-34)% increased Evasion and Energy Shield\n{ Suffix Modifier \"Name16\" (Tier: 9) — Caster, Defences }\nArea contains 41(29-53) additional packs of Undead\n{ Suffix Modifier \"Name3\" (Tier: 2) — Resistance, Mana }\n16(5-20)% increased Grenade Damage\n{ Suffix Modifier \"Name42\" (Tier: 5) — Resistance, Damage }\n21.4(21.6-23.2)% more maximum Life\n{ Fractured Suffix Modifier \"Name82\" (Tier: 2) — Mana, Life }\nAdds 35(25-45) to 27(13-29) Physical Damage to Attacks\n{ Crafted Suffix Modifier \"Name17\" (Tier: 8) — Elemental, Mana }\nMinions have +19(11-19)% to all Elemental Resistances\n--------\nNote: ~b/o 44 exalted",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 41.4,
+       "min": 23.2,
+       "value": 35.6
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Mana",
+         "Attack"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 41.4,
+          "min": 23.2,
+          "unscalable": false,
+          "value": 35.6
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_arrow_speed_+%",
+          "matchers": [
+           {
+            "string": "#% increased Arrow Speed"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Arrow Speed"
+           }
+          ],
+          "ref": "#% increased Arrow Speed",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1207554355"
+            ],
+            "implicit": [
+             "implicit.stat_1207554355"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Arrow Speed"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 41.4,
+        "min": 23.2,
+        "unscalable": false,
+        "value": 35.6
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_arrow_speed_+%",
+        "matchers": [
+         {
+          "string": "#% increased Arrow Speed"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Arrow Speed"
+         }
+        ],
+        "ref": "#% increased Arrow Speed",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1207554355"
+          ],
+          "implicit": [
+           "implicit.stat_1207554355"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Arrow Speed"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_arrow_speed_+%",
+     "matchers": [
+      {
+       "string": "#% increased Arrow Speed"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Arrow Speed"
+      }
+     ],
+     "ref": "#% increased Arrow Speed",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1207554355"
+       ],
+       "implicit": [
+        "implicit.stat_1207554355"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 43,
+       "min": 24,
+       "value": 29
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name24",
+        "tags": [
+         "Life",
+         "Attack"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 43,
+          "min": 24,
+          "unscalable": false,
+          "value": 29
+         },
+         "stat": {
+          "better": 1,
+          "id": "offering_life_+%",
+          "matchers": [
+           {
+            "string": "Offerings have #% increased Maximum Life"
+           },
+           {
+            "negate": true,
+            "string": "Offerings have #% reduced Maximum Life"
+           }
+          ],
+          "ref": "Offerings have #% increased Maximum Life",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3787460122"
+            ],
+            "explicit": [
+             "explicit.stat_3787460122"
+            ],
+            "fractured": [
+             "fractured.stat_3787460122"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Offerings have #% increased Maximum Life"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 43,
+        "min": 24,
+        "unscalable": false,
+        "value": 29
+       },
+       "stat": {
+        "better": 1,
+        "id": "offering_life_+%",
+        "matchers": [
+         {
+          "string": "Offerings have #% increased Maximum Life"
+         },
+         {
+          "negate": true,
+          "string": "Offerings have #% reduced Maximum Life"
+         }
+        ],
+        "ref": "Offerings have #% increased Maximum Life",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3787460122"
+          ],
+          "explicit": [
+           "explicit.stat_3787460122"
+          ],
+          "fractured": [
+           "fractured.stat_3787460122"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Offerings have #% increased Maximum Life"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "offering_life_+%",
+     "matchers": [
+      {
+       "string": "Offerings have #% increased Maximum Life"
+      },
+      {
+       "negate": true,
+       "string": "Offerings have #% reduced Maximum Life"
+      }
+     ],
+     "ref": "Offerings have #% increased Maximum Life",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3787460122"
+       ],
+       "explicit": [
+        "explicit.stat_3787460122"
+       ],
+       "fractured": [
+        "fractured.stat_3787460122"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 34,
+       "min": 15,
+       "value": 23
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name39",
+        "tags": [
+         "Speed",
+         "Life"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 34,
+          "min": 15,
+          "unscalable": false,
+          "value": 23
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_evasion_and_energy_shield_+%",
+          "matchers": [
+           {
+            "string": "#% increased Evasion and Energy Shield"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Evasion and Energy Shield"
+           }
+          ],
+          "ref": "#% increased Evasion and Energy Shield",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_1999113824"
+            ],
+            "desecrated": [
+             "desecrated.stat_1999113824"
+            ],
+            "enchant": [
+             "enchant.stat_1999113824"
+            ],
+            "explicit": [
+             "explicit.stat_1999113824"
+            ],
+            "fractured": [
+             "fractured.stat_1999113824"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Evasion and Energy Shield"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 34,
+        "min": 15,
+        "unscalable": false,
+        "value": 23
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_evasion_and_energy_shield_+%",
+        "matchers": [
+         {
+          "string": "#% increased Evasion and Energy Shield"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Evasion and Energy Shield"
+         }
+        ],
+        "ref": "#% increased Evasion and Energy Shield",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_1999113824"
+          ],
+          "desecrated": [
+           "desecrated.stat_1999113824"
+          ],
+          "enchant": [
+           "enchant.stat_1999113824"
+          ],
+          "explicit": [
+           "explicit.stat_1999113824"
+          ],
+          "fractured": [
+           "fractured.stat_1999113824"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Evasion and Energy Shield"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_evasion_and_energy_shield_+%",
+     "matchers": [
+      {
+       "string": "#% increased Evasion and Energy Shield"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Evasion and Energy Shield"
+      }
+     ],
+     "ref": "#% increased Evasion and Energy Shield",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_1999113824"
+       ],
+       "desecrated": [
+        "desecrated.stat_1999113824"
+       ],
+       "enchant": [
+        "enchant.stat_1999113824"
+       ],
+       "explicit": [
+        "explicit.stat_1999113824"
+       ],
+       "fractured": [
+        "fractured.stat_1999113824"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 53,
+       "min": 29,
+       "value": 41
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name16",
+        "tags": [
+         "Caster",
+         "Defences"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 53,
+          "min": 29,
+          "unscalable": false,
+          "value": 41
+         },
+         "stat": {
+          "better": 1,
+          "fromAreaMods": true,
+          "id": "map_monster_additional_undead_packs",
+          "matchers": [
+           {
+            "string": "Area contains # additional packs of Undead"
+           }
+          ],
+          "ref": "Area contains # additional packs of Undead",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_240445958"
+            ],
+            "explicit": [
+             "explicit.stat_240445958"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Area contains # additional packs of Undead"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 53,
+        "min": 29,
+        "unscalable": false,
+        "value": 41
+       },
+       "stat": {
+        "better": 1,
+        "fromAreaMods": true,
+        "id": "map_monster_additional_undead_packs",
+        "matchers": [
+         {
+          "string": "Area contains # additional packs of Undead"
+         }
+        ],
+        "ref": "Area contains # additional packs of Undead",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_240445958"
+          ],
+          "explicit": [
+           "explicit.stat_240445958"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Area contains # additional packs of Undead"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "fromAreaMods": true,
+     "id": "map_monster_additional_undead_packs",
+     "matchers": [
+      {
+       "string": "Area contains # additional packs of Undead"
+      }
+     ],
+     "ref": "Area contains # additional packs of Undead",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_240445958"
+       ],
+       "explicit": [
+        "explicit.stat_240445958"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 20,
+       "min": 5,
+       "value": 16
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name3",
+        "tags": [
+         "Resistance",
+         "Mana"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 20,
+          "min": 5,
+          "unscalable": false,
+          "value": 16
+         },
+         "stat": {
+          "better": 1,
+          "id": "grenade_skill_damage_+%",
+          "matchers": [
+           {
+            "string": "#% increased Grenade Damage"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Grenade Damage"
+           }
+          ],
+          "ref": "#% increased Grenade Damage",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3131442032"
+            ],
+            "explicit": [
+             "explicit.stat_3131442032"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Grenade Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 20,
+        "min": 5,
+        "unscalable": false,
+        "value": 16
+       },
+       "stat": {
+        "better": 1,
+        "id": "grenade_skill_damage_+%",
+        "matchers": [
+         {
+          "string": "#% increased Grenade Damage"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Grenade Damage"
+         }
+        ],
+        "ref": "#% increased Grenade Damage",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3131442032"
+          ],
+          "explicit": [
+           "explicit.stat_3131442032"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Grenade Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "grenade_skill_damage_+%",
+     "matchers": [
+      {
+       "string": "#% increased Grenade Damage"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Grenade Damage"
+      }
+     ],
+     "ref": "#% increased Grenade Damage",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3131442032"
+       ],
+       "explicit": [
+        "explicit.stat_3131442032"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 23.2,
+       "min": 21.4,
+       "value": 21.4
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name42",
+        "tags": [
+         "Resistance",
+         "Damage"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "legacy": true,
+          "max": 23.2,
+          "min": 21.4,
+          "unscalable": false,
+          "value": 21.4
+         },
+         "stat": {
+          "better": 1,
+          "id": "maximum_life_+%_final_from_caster_weapon_runic_ward_socketable",
+          "matchers": [
+           {
+            "string": "#% more maximum Life"
+           },
+           {
+            "negate": true,
+            "string": "#% less maximum Life"
+           }
+          ],
+          "ref": "#% less maximum Life",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1633735772"
+            ],
+            "rune": [
+             "rune.stat_1020945697"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% more maximum Life"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "legacy": true,
+        "max": 23.2,
+        "min": 21.4,
+        "unscalable": false,
+        "value": 21.4
+       },
+       "stat": {
+        "better": 1,
+        "id": "maximum_life_+%_final_from_caster_weapon_runic_ward_socketable",
+        "matchers": [
+         {
+          "string": "#% more maximum Life"
+         },
+         {
+          "negate": true,
+          "string": "#% less maximum Life"
+         }
+        ],
+        "ref": "#% less maximum Life",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1633735772"
+          ],
+          "rune": [
+           "rune.stat_1020945697"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% more maximum Life"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "maximum_life_+%_final_from_caster_weapon_runic_ward_socketable",
+     "matchers": [
+      {
+       "string": "#% more maximum Life"
+      },
+      {
+       "negate": true,
+       "string": "#% less maximum Life"
+      }
+     ],
+     "ref": "#% less maximum Life",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1633735772"
+       ],
+       "rune": [
+        "rune.stat_1020945697"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 37,
+       "min": 19,
+       "value": 31
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name82",
+        "tags": [
+         "Mana",
+         "Life"
+        ],
+        "tier": 2,
+        "type": "fractured"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 37,
+          "min": 19,
+          "unscalable": false,
+          "value": 31
+         },
+         "stat": {
+          "better": 1,
+          "id": "attack_minimum_added_physical_damage",
+          "matchers": [
+           {
+            "string": "Adds # to # Physical Damage to Attacks"
+           }
+          ],
+          "ref": "Adds # to # Physical Damage to Attacks",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3032590688"
+            ],
+            "explicit": [
+             "explicit.stat_3032590688"
+            ],
+            "fractured": [
+             "fractured.stat_3032590688"
+            ],
+            "implicit": [
+             "implicit.stat_3032590688"
+            ],
+            "rune": [
+             "rune.stat_3032590688"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Adds # to # Physical Damage to Attacks"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 37,
+        "min": 19,
+        "unscalable": false,
+        "value": 31
+       },
+       "stat": {
+        "better": 1,
+        "id": "attack_minimum_added_physical_damage",
+        "matchers": [
+         {
+          "string": "Adds # to # Physical Damage to Attacks"
+         }
+        ],
+        "ref": "Adds # to # Physical Damage to Attacks",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3032590688"
+          ],
+          "explicit": [
+           "explicit.stat_3032590688"
+          ],
+          "fractured": [
+           "fractured.stat_3032590688"
+          ],
+          "implicit": [
+           "implicit.stat_3032590688"
+          ],
+          "rune": [
+           "rune.stat_3032590688"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Adds # to # Physical Damage to Attacks"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "attack_minimum_added_physical_damage",
+     "matchers": [
+      {
+       "string": "Adds # to # Physical Damage to Attacks"
+      }
+     ],
+     "ref": "Adds # to # Physical Damage to Attacks",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3032590688"
+       ],
+       "explicit": [
+        "explicit.stat_3032590688"
+       ],
+       "fractured": [
+        "fractured.stat_3032590688"
+       ],
+       "implicit": [
+        "implicit.stat_3032590688"
+       ],
+       "rune": [
+        "rune.stat_3032590688"
+       ]
+      }
+     }
+    },
+    "type": "fractured"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 19,
+       "min": 11,
+       "value": 19
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name17",
+        "tags": [
+         "Elemental",
+         "Mana"
+        ],
+        "tier": 8,
+        "type": "crafted"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 19,
+          "min": 11,
+          "unscalable": false,
+          "value": 19
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Minions have #% to all Elemental Resistances"
+           }
+          ],
+          "ref": "Minions have #% to all Elemental Resistances",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1423639565"
+            ],
+            "explicit": [
+             "explicit.stat_1423639565"
+            ],
+            "fractured": [
+             "fractured.stat_1423639565"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Minions have #% to all Elemental Resistances"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 19,
+        "min": 11,
+        "unscalable": false,
+        "value": 19
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Minions have #% to all Elemental Resistances"
+         }
+        ],
+        "ref": "Minions have #% to all Elemental Resistances",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1423639565"
+          ],
+          "explicit": [
+           "explicit.stat_1423639565"
+          ],
+          "fractured": [
+           "fractured.stat_1423639565"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Minions have #% to all Elemental Resistances"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Minions have #% to all Elemental Resistances"
+      }
+     ],
+     "ref": "Minions have #% to all Elemental Resistances",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1423639565"
+       ],
+       "explicit": [
+        "explicit.stat_1423639565"
+       ],
+       "fractured": [
+        "fractured.stat_1423639565"
+       ]
+      }
+     }
+    },
+    "type": "crafted"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

@@ -1,0 +1,18 @@
+Item Class: TowerAugment
+Rarity: Rare
+Doom Loop
+Abyss Tablet
+--------
+Item Level: 2
+--------
+{ Implicit Modifier — Resistance, Elemental }
+5(4-26)% increased Bolt Speed
+--------
+{ Prefix Modifier "Name36" (Tier: 3) — Life, Resistance }
+29(24-29)% increased Block chance per 100 total Item Armour on Equipped Armour Items
+{ Suffix Modifier "Name25" (Tier: 1) — Damage, Attack }
+Break 23(23-29)% increased Armour
+{ Suffix Modifier "Name62" (Tier: 1) — Speed, Caster }
+12(7-13)% increased Attack Speed with Quarterstaves
+{ Fractured Suffix Modifier "Name88" (Tier: 8) — Speed, Life }
+25(20-25) Physical Damage taken from Attack Hits

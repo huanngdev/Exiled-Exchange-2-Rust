@@ -1,0 +1,15 @@
+Item Class: Relic
+Rarity: Unique
+The Remembered Tales
+Coffer Relic
+--------
+Item Level: 79
+--------
+{ Unique Modifier — Damage, Speed }
+Notable Passive Skills in Radius also grant 23.2(15.6-36.9)% increased Stun Threshold while Parrying
+{ Unique Modifier — Life, Resistance }
+Notable Passive Skills in Radius also grant Minions have 13(10-31)% increased Critical Damage Bonus
+{ Unique Modifier — Attack, Speed }
+Conquered Small Passive Skills also grant 29.4(28.8-39.7)% increased Chaos damage
+--------
+Foil Unique

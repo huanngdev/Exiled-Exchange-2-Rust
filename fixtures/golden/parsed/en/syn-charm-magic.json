@@ -1,0 +1,594 @@
+{
+ "ok": {
+  "category": "Charm",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Charm"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL0Jhc2V0eXBlcy9TdG9uZUNoYXJtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/40ef89ccdb/StoneCharm.png",
+   "name": "Stone Charm",
+   "namespace": "ITEM",
+   "refName": "Stone Charm",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Charm"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL0Jhc2V0eXBlcy9TdG9uZUNoYXJtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/40ef89ccdb/StoneCharm.png",
+    "name": "Stone Charm",
+    "namespace": "ITEM",
+    "refName": "Stone Charm",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 84,
+  "name": "Stone Charm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attribute",
+      "Life"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 40,
+       "min": 25,
+       "unscalable": false,
+       "value": 25
+      },
+      "stat": {
+       "better": 1,
+       "id": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+       "matchers": [
+        {
+         "string": "#% chance for Spell Skills to fire 2 additional Projectiles"
+        }
+       ],
+       "ref": "#% chance for Spell Skills to fire 2 additional Projectiles",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2910761524"
+         ],
+         "explicit": [
+          "explicit.stat_2910761524"
+         ],
+         "implicit": [
+          "implicit.stat_2910761524"
+         ],
+         "rune": [
+          "rune.stat_2910761524"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% chance for Spell Skills to fire 2 additional Projectiles"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name61",
+     "tags": [
+      "Resistance",
+      "Attribute"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 18,
+       "min": 12,
+       "unscalable": false,
+       "value": 16
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus for Attack Damage"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus for Attack Damage",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_1352561456"
+         ],
+         "desecrated": [
+          "desecrated.stat_1352561456"
+         ],
+         "explicit": [
+          "explicit.stat_1352561456"
+         ],
+         "fractured": [
+          "fractured.stat_1352561456"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus for Attack Damage"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name58",
+     "tags": [
+      "Attack",
+      "Speed"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 28,
+       "min": 8,
+       "unscalable": false,
+       "value": 10
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_expedition_relics_+",
+       "matchers": [
+        {
+         "string": "Expeditions in Map have # Remnants"
+        },
+        {
+         "string": "Expeditions in Area have # Remnants"
+        },
+        {
+         "string": "Expeditions in your Maps have # Remnants"
+        },
+        {
+         "string": "Expeditions in Map have # Remnant",
+         "value": 1
+        },
+        {
+         "string": "Expeditions in your Maps have # Remnant",
+         "value": 1
+        }
+       ],
+       "ref": "Expeditions in Map have # Remnant",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3753446846"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Expeditions in Map have # Remnants"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 8,
+  "rarity": "Magic",
+  "rawText": "Item Class: Charm\nRarity: Magic\nPulsing Stone Charm of Warmth\n--------\nQuality: +8% (augmented)\n--------\nItem Level: 84\n--------\n{ Implicit Modifier — Attribute, Life }\n25(25-40)% chance for Spell Skills to fire 2 additional Projectiles\n--------\n{ Prefix Modifier \"Name61\" (Tier: 1) — Resistance, Attribute }\nNotable Passive Skills in Radius also grant 16(12-18)% increased Critical Damage Bonus for Attack Damage\n{ Suffix Modifier \"Name58\" (Tier: 7) — Attack, Speed }\nExpeditions in Map have 10(8-28) Remnants",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 40,
+       "min": 25,
+       "value": 25
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute",
+         "Life"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 40,
+          "min": 25,
+          "unscalable": false,
+          "value": 25
+         },
+         "stat": {
+          "better": 1,
+          "id": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+          "matchers": [
+           {
+            "string": "#% chance for Spell Skills to fire 2 additional Projectiles"
+           }
+          ],
+          "ref": "#% chance for Spell Skills to fire 2 additional Projectiles",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2910761524"
+            ],
+            "explicit": [
+             "explicit.stat_2910761524"
+            ],
+            "implicit": [
+             "implicit.stat_2910761524"
+            ],
+            "rune": [
+             "rune.stat_2910761524"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% chance for Spell Skills to fire 2 additional Projectiles"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 40,
+        "min": 25,
+        "unscalable": false,
+        "value": 25
+       },
+       "stat": {
+        "better": 1,
+        "id": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+        "matchers": [
+         {
+          "string": "#% chance for Spell Skills to fire 2 additional Projectiles"
+         }
+        ],
+        "ref": "#% chance for Spell Skills to fire 2 additional Projectiles",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2910761524"
+          ],
+          "explicit": [
+           "explicit.stat_2910761524"
+          ],
+          "implicit": [
+           "implicit.stat_2910761524"
+          ],
+          "rune": [
+           "rune.stat_2910761524"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% chance for Spell Skills to fire 2 additional Projectiles"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+     "matchers": [
+      {
+       "string": "#% chance for Spell Skills to fire 2 additional Projectiles"
+      }
+     ],
+     "ref": "#% chance for Spell Skills to fire 2 additional Projectiles",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2910761524"
+       ],
+       "explicit": [
+        "explicit.stat_2910761524"
+       ],
+       "implicit": [
+        "implicit.stat_2910761524"
+       ],
+       "rune": [
+        "rune.stat_2910761524"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 18,
+       "min": 12,
+       "value": 16
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name61",
+        "tags": [
+         "Resistance",
+         "Attribute"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 18,
+          "min": 12,
+          "unscalable": false,
+          "value": 16
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus for Attack Damage"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus for Attack Damage",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_1352561456"
+            ],
+            "desecrated": [
+             "desecrated.stat_1352561456"
+            ],
+            "explicit": [
+             "explicit.stat_1352561456"
+            ],
+            "fractured": [
+             "fractured.stat_1352561456"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus for Attack Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 18,
+        "min": 12,
+        "unscalable": false,
+        "value": 16
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus for Attack Damage"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus for Attack Damage",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_1352561456"
+          ],
+          "desecrated": [
+           "desecrated.stat_1352561456"
+          ],
+          "explicit": [
+           "explicit.stat_1352561456"
+          ],
+          "fractured": [
+           "fractured.stat_1352561456"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus for Attack Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus for Attack Damage"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus for Attack Damage",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_1352561456"
+       ],
+       "desecrated": [
+        "desecrated.stat_1352561456"
+       ],
+       "explicit": [
+        "explicit.stat_1352561456"
+       ],
+       "fractured": [
+        "fractured.stat_1352561456"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 28,
+       "min": 8,
+       "value": 10
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name58",
+        "tags": [
+         "Attack",
+         "Speed"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 28,
+          "min": 8,
+          "unscalable": false,
+          "value": 10
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_expedition_relics_+",
+          "matchers": [
+           {
+            "string": "Expeditions in Map have # Remnants"
+           },
+           {
+            "string": "Expeditions in Area have # Remnants"
+           },
+           {
+            "string": "Expeditions in your Maps have # Remnants"
+           },
+           {
+            "string": "Expeditions in Map have # Remnant",
+            "value": 1
+           },
+           {
+            "string": "Expeditions in your Maps have # Remnant",
+            "value": 1
+           }
+          ],
+          "ref": "Expeditions in Map have # Remnant",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3753446846"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Expeditions in Map have # Remnants"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 28,
+        "min": 8,
+        "unscalable": false,
+        "value": 10
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_expedition_relics_+",
+        "matchers": [
+         {
+          "string": "Expeditions in Map have # Remnants"
+         },
+         {
+          "string": "Expeditions in Area have # Remnants"
+         },
+         {
+          "string": "Expeditions in your Maps have # Remnants"
+         },
+         {
+          "string": "Expeditions in Map have # Remnant",
+          "value": 1
+         },
+         {
+          "string": "Expeditions in your Maps have # Remnant",
+          "value": 1
+         }
+        ],
+        "ref": "Expeditions in Map have # Remnant",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3753446846"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Expeditions in Map have # Remnants"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_expedition_relics_+",
+     "matchers": [
+      {
+       "string": "Expeditions in Map have # Remnants"
+      },
+      {
+       "string": "Expeditions in Area have # Remnants"
+      },
+      {
+       "string": "Expeditions in your Maps have # Remnants"
+      },
+      {
+       "string": "Expeditions in Map have # Remnant",
+       "value": 1
+      },
+      {
+       "string": "Expeditions in your Maps have # Remnant",
+       "value": 1
+      }
+     ],
+     "ref": "Expeditions in Map have # Remnant",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3753446846"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

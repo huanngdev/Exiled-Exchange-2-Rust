@@ -1,0 +1,541 @@
+{
+ "ok": {
+  "armourAR": 421,
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 0,
+   "empty": 2,
+   "normal": 2
+  },
+  "basePercentile": 0,
+  "category": "Body Armour",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ar": [
+     421,
+     421
+    ]
+   },
+   "craftable": {
+    "category": "Body Armour"
+   },
+   "h": 3,
+   "icon": "%NOT_FOUND%",
+   "name": "Runemastered Grasping Mail",
+   "namespace": "ITEM",
+   "refName": "Runemastered Grasping Mail",
+   "tags": [
+    "str_dex_int_armour",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ar": [
+      421,
+      421
+     ]
+    },
+    "craftable": {
+     "category": "Body Armour"
+    },
+    "h": 3,
+    "icon": "%NOT_FOUND%",
+    "name": "Runemastered Grasping Mail",
+    "namespace": "ITEM",
+    "refName": "Runemastered Grasping Mail",
+    "tags": [
+     "str_dex_int_armour",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 80,
+  "name": "Runemastered Grasping Mail",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Elemental",
+      "Speed"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 32.7,
+       "min": 11.5,
+       "unscalable": false,
+       "value": 28.2
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_expedition_number_of_monster_markers_+%",
+       "matchers": [
+        {
+         "string": "Area contains #% increased number of Monster Markers"
+        },
+        {
+         "negate": true,
+         "string": "Area contains #% reduced number of Monster Markers"
+        }
+       ],
+       "ref": "Area contains #% increased number of Monster Markers",
+       "trade": {
+        "ids": {
+         "implicit": [
+          "implicit.stat_1915989164"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Area contains #% increased number of Monster Markers"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name66",
+     "tags": [
+      "Mana",
+      "Life"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 38,
+       "min": 29,
+       "unscalable": false,
+       "value": 29
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% increased Slowing Potency of Debuffs on You"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Slowing Potency of Debuffs on You",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2580617872"
+         ],
+         "explicit": [
+          "explicit.stat_2580617872"
+         ],
+         "fractured": [
+          "fractured.stat_2580617872"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% increased Slowing Potency of Debuffs on You"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name1",
+     "tags": [
+      "Mana",
+      "Life"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 38.5,
+       "min": 26.5,
+       "unscalable": false,
+       "value": 31.5
+      },
+      "stat": {
+       "better": 1,
+       "id": "gain_min_physical_thorns_damage_equal_to_x_times_your_runic_tempering_stacks",
+       "matchers": [
+        {
+         "string": "# to # added Physical Thorns damage per Runic Plate"
+        }
+       ],
+       "ref": "# to # added Physical Thorns damage per Runic Plate",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3926910174"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to # added Physical Thorns damage per Runic Plate"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 18,
+  "rarity": "Magic",
+  "rawText": "Item Class: Body Armour\nRarity: Magic\nPulsing Runemastered Grasping Mail of Nourishment\n--------\nQuality: +18% (augmented)\nArmour: 421\n--------\nRequires: Level 60, 80 Dexterity\n--------\nItem Level: 80\n--------\n{ Implicit Modifier — Elemental, Speed }\nArea contains +28.2(11.5-32.7)% increased number of Monster Markers\n--------\n{ Prefix Modifier \"Name66\" (Tier: 9) — Mana, Life }\nNotable Passive Skills in Radius also grant 29(29-38)% increased Slowing Potency of Debuffs on You\n{ Suffix Modifier \"Name1\" (Tier: 3) — Mana, Life }\n27(27-29) to +36(26-48) added Physical Thorns damage per Runic Plate",
+  "requires": {
+   "dex": 80,
+   "int": 0,
+   "level": 60,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 32.7,
+       "min": 11.5,
+       "value": 28.2
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Elemental",
+         "Speed"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 32.7,
+          "min": 11.5,
+          "unscalable": false,
+          "value": 28.2
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_expedition_number_of_monster_markers_+%",
+          "matchers": [
+           {
+            "string": "Area contains #% increased number of Monster Markers"
+           },
+           {
+            "negate": true,
+            "string": "Area contains #% reduced number of Monster Markers"
+           }
+          ],
+          "ref": "Area contains #% increased number of Monster Markers",
+          "trade": {
+           "ids": {
+            "implicit": [
+             "implicit.stat_1915989164"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Area contains #% increased number of Monster Markers"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 32.7,
+        "min": 11.5,
+        "unscalable": false,
+        "value": 28.2
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_expedition_number_of_monster_markers_+%",
+        "matchers": [
+         {
+          "string": "Area contains #% increased number of Monster Markers"
+         },
+         {
+          "negate": true,
+          "string": "Area contains #% reduced number of Monster Markers"
+         }
+        ],
+        "ref": "Area contains #% increased number of Monster Markers",
+        "trade": {
+         "ids": {
+          "implicit": [
+           "implicit.stat_1915989164"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Area contains #% increased number of Monster Markers"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_expedition_number_of_monster_markers_+%",
+     "matchers": [
+      {
+       "string": "Area contains #% increased number of Monster Markers"
+      },
+      {
+       "negate": true,
+       "string": "Area contains #% reduced number of Monster Markers"
+      }
+     ],
+     "ref": "Area contains #% increased number of Monster Markers",
+     "trade": {
+      "ids": {
+       "implicit": [
+        "implicit.stat_1915989164"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 38,
+       "min": 29,
+       "value": 29
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name66",
+        "tags": [
+         "Mana",
+         "Life"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 38,
+          "min": 29,
+          "unscalable": false,
+          "value": 29
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% increased Slowing Potency of Debuffs on You"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Slowing Potency of Debuffs on You",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2580617872"
+            ],
+            "explicit": [
+             "explicit.stat_2580617872"
+            ],
+            "fractured": [
+             "fractured.stat_2580617872"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% increased Slowing Potency of Debuffs on You"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 38,
+        "min": 29,
+        "unscalable": false,
+        "value": 29
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% increased Slowing Potency of Debuffs on You"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Slowing Potency of Debuffs on You",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2580617872"
+          ],
+          "explicit": [
+           "explicit.stat_2580617872"
+          ],
+          "fractured": [
+           "fractured.stat_2580617872"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% increased Slowing Potency of Debuffs on You"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% increased Slowing Potency of Debuffs on You"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Slowing Potency of Debuffs on You",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2580617872"
+       ],
+       "explicit": [
+        "explicit.stat_2580617872"
+       ],
+       "fractured": [
+        "fractured.stat_2580617872"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 38.5,
+       "min": 26.5,
+       "value": 31.5
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name1",
+        "tags": [
+         "Mana",
+         "Life"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 38.5,
+          "min": 26.5,
+          "unscalable": false,
+          "value": 31.5
+         },
+         "stat": {
+          "better": 1,
+          "id": "gain_min_physical_thorns_damage_equal_to_x_times_your_runic_tempering_stacks",
+          "matchers": [
+           {
+            "string": "# to # added Physical Thorns damage per Runic Plate"
+           }
+          ],
+          "ref": "# to # added Physical Thorns damage per Runic Plate",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3926910174"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to # added Physical Thorns damage per Runic Plate"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 38.5,
+        "min": 26.5,
+        "unscalable": false,
+        "value": 31.5
+       },
+       "stat": {
+        "better": 1,
+        "id": "gain_min_physical_thorns_damage_equal_to_x_times_your_runic_tempering_stacks",
+        "matchers": [
+         {
+          "string": "# to # added Physical Thorns damage per Runic Plate"
+         }
+        ],
+        "ref": "# to # added Physical Thorns damage per Runic Plate",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3926910174"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to # added Physical Thorns damage per Runic Plate"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "gain_min_physical_thorns_damage_equal_to_x_times_your_runic_tempering_stacks",
+     "matchers": [
+      {
+       "string": "# to # added Physical Thorns damage per Runic Plate"
+      }
+     ],
+     "ref": "# to # added Physical Thorns damage per Runic Plate",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3926910174"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

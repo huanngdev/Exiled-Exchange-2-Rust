@@ -1,0 +1,668 @@
+{
+ "ok": {
+  "baseType": "Diamond",
+  "category": "Jewel",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Jewel"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0RpYW1vbmRKZXdlbCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/0c6491a0b2/DiamondJewel.png",
+   "name": "Diamond",
+   "namespace": "ITEM",
+   "refName": "Diamond",
+   "tags": [
+    "jewel",
+    "not_for_sale",
+    "strjewel",
+    "dexjewel",
+    "intjewel"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Jewel"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0RpYW1vbmRKZXdlbCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/0c6491a0b2/DiamondJewel.png",
+    "name": "Diamond",
+    "namespace": "ITEM",
+    "refName": "Diamond",
+    "tags": [
+     "jewel",
+     "not_for_sale",
+     "strjewel",
+     "dexjewel",
+     "intjewel"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isMirrored": true,
+  "isUnidentified": false,
+  "itemLevel": 26,
+  "name": "Doom Loop",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Defences",
+      "Attribute"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 32.4,
+       "min": 12.9,
+       "unscalable": false,
+       "value": 17.1
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_expedition_extra_relic_suffix_chance_%",
+       "matchers": [
+        {
+         "string": "Remnants have #% chance to have an additional Suffix Modifier"
+        },
+        {
+         "string": "Remnants in your Maps have #% chance to have an additional Suffix Modifier"
+        }
+       ],
+       "ref": "Remnants have #% chance to have an additional Suffix Modifier",
+       "trade": {
+        "ids": {
+         "implicit": [
+          "implicit.stat_1871805225"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Remnants in your Maps have #% chance to have an additional Suffix Modifier"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name30",
+     "tags": [
+      "Elemental",
+      "Damage"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 28,
+       "min": 5,
+       "unscalable": false,
+       "value": 9
+      },
+      "stat": {
+       "better": 1,
+       "id": "charm_possesed_by_stag_spirit_for_x_seconds_when_used",
+       "matchers": [
+        {
+         "string": "Possessed by Spirit Of The Stag for # seconds on use"
+        }
+       ],
+       "ref": "Possessed by Spirit Of The Stag for # seconds on use",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3685424517"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Possessed by Spirit Of The Stag for # seconds on use"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name50",
+     "tags": [
+      "Defences",
+      "Speed"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 49.3,
+       "min": 29.8,
+       "unscalable": false,
+       "value": 37.9
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_2969557004"
+         ],
+         "desecrated": [
+          "desecrated.stat_2969557004"
+         ],
+         "explicit": [
+          "explicit.stat_2969557004"
+         ],
+         "fractured": [
+          "fractured.stat_2969557004"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name33",
+     "tags": [
+      "Caster",
+      "Speed"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 45,
+       "min": 25,
+       "unscalable": false,
+       "value": 41
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% to Maximum Lightning Resistance"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% to Maximum Lightning Resistance",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2217513089"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% to Maximum Lightning Resistance"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 4,
+  "rarity": "Rare",
+  "rawText": "Item Class: Jewel\nRarity: Rare\nDoom Loop\nDiamond\n--------\nQuality: +4% (augmented)\n--------\nItem Level: 26\n--------\n{ Implicit Modifier — Defences, Attribute }\nRemnants in your Maps have +17.1(12.9-32.4)% chance to have an additional Suffix Modifier\n--------\n{ Prefix Modifier \"Name30\" (Tier: 4) — Elemental, Damage }\nPossessed by Spirit Of The Stag for +9(5-28) seconds on use\n{ Prefix Modifier \"Name50\" (Tier: 8) — Defences, Speed }\nNotable Passive Skills in Radius also grant Gain 37.9(29.8-49.3) Rage on Melee Hit\n{ Suffix Modifier \"Name33\" (Tier: 9) — Caster, Speed }\nNotable Passive Skills in Radius also grant 41(25-45)% to Maximum Lightning Resistance\n--------\nMirrored",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 32.4,
+       "min": 12.9,
+       "value": 17.1
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Defences",
+         "Attribute"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 32.4,
+          "min": 12.9,
+          "unscalable": false,
+          "value": 17.1
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_expedition_extra_relic_suffix_chance_%",
+          "matchers": [
+           {
+            "string": "Remnants have #% chance to have an additional Suffix Modifier"
+           },
+           {
+            "string": "Remnants in your Maps have #% chance to have an additional Suffix Modifier"
+           }
+          ],
+          "ref": "Remnants have #% chance to have an additional Suffix Modifier",
+          "trade": {
+           "ids": {
+            "implicit": [
+             "implicit.stat_1871805225"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Remnants in your Maps have #% chance to have an additional Suffix Modifier"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 32.4,
+        "min": 12.9,
+        "unscalable": false,
+        "value": 17.1
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_expedition_extra_relic_suffix_chance_%",
+        "matchers": [
+         {
+          "string": "Remnants have #% chance to have an additional Suffix Modifier"
+         },
+         {
+          "string": "Remnants in your Maps have #% chance to have an additional Suffix Modifier"
+         }
+        ],
+        "ref": "Remnants have #% chance to have an additional Suffix Modifier",
+        "trade": {
+         "ids": {
+          "implicit": [
+           "implicit.stat_1871805225"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Remnants in your Maps have #% chance to have an additional Suffix Modifier"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_expedition_extra_relic_suffix_chance_%",
+     "matchers": [
+      {
+       "string": "Remnants have #% chance to have an additional Suffix Modifier"
+      },
+      {
+       "string": "Remnants in your Maps have #% chance to have an additional Suffix Modifier"
+      }
+     ],
+     "ref": "Remnants have #% chance to have an additional Suffix Modifier",
+     "trade": {
+      "ids": {
+       "implicit": [
+        "implicit.stat_1871805225"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 28,
+       "min": 5,
+       "value": 9
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name30",
+        "tags": [
+         "Elemental",
+         "Damage"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 28,
+          "min": 5,
+          "unscalable": false,
+          "value": 9
+         },
+         "stat": {
+          "better": 1,
+          "id": "charm_possesed_by_stag_spirit_for_x_seconds_when_used",
+          "matchers": [
+           {
+            "string": "Possessed by Spirit Of The Stag for # seconds on use"
+           }
+          ],
+          "ref": "Possessed by Spirit Of The Stag for # seconds on use",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3685424517"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Possessed by Spirit Of The Stag for # seconds on use"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 28,
+        "min": 5,
+        "unscalable": false,
+        "value": 9
+       },
+       "stat": {
+        "better": 1,
+        "id": "charm_possesed_by_stag_spirit_for_x_seconds_when_used",
+        "matchers": [
+         {
+          "string": "Possessed by Spirit Of The Stag for # seconds on use"
+         }
+        ],
+        "ref": "Possessed by Spirit Of The Stag for # seconds on use",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3685424517"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Possessed by Spirit Of The Stag for # seconds on use"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "charm_possesed_by_stag_spirit_for_x_seconds_when_used",
+     "matchers": [
+      {
+       "string": "Possessed by Spirit Of The Stag for # seconds on use"
+      }
+     ],
+     "ref": "Possessed by Spirit Of The Stag for # seconds on use",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3685424517"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 49.3,
+       "min": 29.8,
+       "value": 37.9
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name50",
+        "tags": [
+         "Defences",
+         "Speed"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 49.3,
+          "min": 29.8,
+          "unscalable": false,
+          "value": 37.9
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_2969557004"
+            ],
+            "desecrated": [
+             "desecrated.stat_2969557004"
+            ],
+            "explicit": [
+             "explicit.stat_2969557004"
+            ],
+            "fractured": [
+             "fractured.stat_2969557004"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 49.3,
+        "min": 29.8,
+        "unscalable": false,
+        "value": 37.9
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_2969557004"
+          ],
+          "desecrated": [
+           "desecrated.stat_2969557004"
+          ],
+          "explicit": [
+           "explicit.stat_2969557004"
+          ],
+          "fractured": [
+           "fractured.stat_2969557004"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_2969557004"
+       ],
+       "desecrated": [
+        "desecrated.stat_2969557004"
+       ],
+       "explicit": [
+        "explicit.stat_2969557004"
+       ],
+       "fractured": [
+        "fractured.stat_2969557004"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 45,
+       "min": 25,
+       "value": 41
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name33",
+        "tags": [
+         "Caster",
+         "Speed"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 45,
+          "min": 25,
+          "unscalable": false,
+          "value": 41
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% to Maximum Lightning Resistance"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% to Maximum Lightning Resistance",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2217513089"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% to Maximum Lightning Resistance"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 45,
+        "min": 25,
+        "unscalable": false,
+        "value": 41
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% to Maximum Lightning Resistance"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% to Maximum Lightning Resistance",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2217513089"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% to Maximum Lightning Resistance"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% to Maximum Lightning Resistance"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% to Maximum Lightning Resistance",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2217513089"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

@@ -1,0 +1,1112 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null,
+    null
+   ],
+   "current": 3,
+   "empty": 3,
+   "normal": 1
+  },
+  "baseType": "Hardwood Spear",
+  "category": "Spear",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Spear"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzLzFIU3BlYXIwMSIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/84a2d1da16/1HSpear01.png",
+   "name": "Hardwood Spear",
+   "namespace": "ITEM",
+   "refName": "Hardwood Spear",
+   "tags": [
+    "ezomyte_basetype"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Spear"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzLzFIU3BlYXIwMSIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/84a2d1da16/1HSpear01.png",
+    "name": "Hardwood Spear",
+    "namespace": "ITEM",
+    "refName": "Hardwood Spear",
+    "tags": [
+     "ezomyte_basetype"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 28,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Resistance"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 24,
+       "min": 16.5,
+       "unscalable": false,
+       "value": 19
+      },
+      "stat": {
+       "better": 1,
+       "id": "attack_minimum_added_fire_damage",
+       "matchers": [
+        {
+         "string": "Adds # to # Fire damage to Attacks"
+        }
+       ],
+       "ref": "Adds # to # Fire damage to Attacks",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1573130764"
+         ],
+         "explicit": [
+          "explicit.stat_1573130764"
+         ],
+         "fractured": [
+          "fractured.stat_1573130764"
+         ],
+         "implicit": [
+          "implicit.stat_1573130764"
+         ],
+         "rune": [
+          "rune.stat_1573130764"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Adds # to # Fire damage to Attacks"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name50",
+     "tags": [
+      "Mana",
+      "Life"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 11,
+       "min": 5,
+       "unscalable": false,
+       "value": 8
+      },
+      "stat": {
+       "better": 1,
+       "id": "energy_shield_from_focus_+%",
+       "matchers": [
+        {
+         "string": "#% increased Energy Shield from Equipped Focus"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Energy Shield from Equipped Focus"
+        }
+       ],
+       "ref": "#% increased Energy Shield from Equipped Focus",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3174700878"
+         ],
+         "explicit": [
+          "explicit.stat_3174700878"
+         ],
+         "fractured": [
+          "fractured.stat_3174700878"
+         ],
+         "rune": [
+          "rune.stat_3174700878"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Energy Shield from Equipped Focus"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name15",
+     "tags": [
+      "Speed",
+      "Mana"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 18,
+       "unscalable": false,
+       "value": 23
+      },
+      "stat": {
+       "better": 1,
+       "id": "minion_resummon_speed_+%",
+       "matchers": [
+        {
+         "string": "Minions Revive #% faster"
+        },
+        {
+         "negate": true,
+         "string": "Minions Revive #% slower"
+        }
+       ],
+       "ref": "Minions Revive #% faster",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2639966148"
+         ],
+         "explicit": [
+          "explicit.stat_2639966148"
+         ],
+         "fractured": [
+          "fractured.stat_2639966148"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Minions Revive #% faster"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name30",
+     "tags": [
+      "Damage",
+      "Resistance"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 29,
+       "min": 28,
+       "unscalable": false,
+       "value": 29
+      },
+      "stat": {
+       "better": 1,
+       "id": "non_skill_base_all_damage_%_to_gain_as_cold_while_missing_ward",
+       "matchers": [
+        {
+         "string": "Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward"
+        }
+       ],
+       "ref": "Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_2888350852"
+         ],
+         "explicit": [
+          "explicit.stat_2888350852"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name60",
+     "tags": [
+      "Caster",
+      "Defences"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 42,
+       "min": 24,
+       "unscalable": false,
+       "value": 41
+      },
+      "stat": {
+       "better": 1,
+       "fromAreaMods": true,
+       "id": "map_monster_additional_ezomyte_packs",
+       "matchers": [
+        {
+         "string": "Area contains # additional packs of Ezomyte Monsters"
+        }
+       ],
+       "ref": "Area contains # additional packs of Ezomyte Monsters",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1436812886"
+         ],
+         "explicit": [
+          "explicit.stat_1436812886"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Area contains # additional packs of Ezomyte Monsters"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name33",
+     "tags": [
+      "Life",
+      "Mana"
+     ],
+     "tier": 4,
+     "type": "desecrated"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 28.5,
+       "min": 10.5,
+       "unscalable": false,
+       "value": 15.6
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant Herald Skills deal #% increased Damage"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant Herald Skills deal #% increased Damage",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3065378291"
+         ],
+         "explicit": [
+          "explicit.stat_3065378291"
+         ],
+         "fractured": [
+          "fractured.stat_3065378291"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant Herald Skills deal #% increased Damage"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: Spear\nRarity: Rare\nDoom Storm\nHardwood Spear\n--------\nPhysical Damage: 31-64 (augmented)\nElemental Damage: 7-51 (fire), 5-13 (cold)\nCritical Hit Chance: 9.01%\nAttacks per Second: 1.19\n--------\nRequires: Level 34, 113 Dexterity\n--------\nSockets: S S S\n--------\nItem Level: 28\n--------\n{ Implicit Modifier — Resistance }\nAdds 23(18-32) to 15(15-16) Fire damage to Attacks\n--------\n{ Prefix Modifier \"Name50\" (Tier: 9) — Mana, Life }\n8(5-11)% increased Energy Shield from Equipped Focus\n{ Suffix Modifier \"Name15\" (Tier: 3) — Speed, Mana }\nMinions Revive 23(18-26)% faster\n{ Suffix Modifier \"Name30\" (Tier: 1) — Damage, Resistance }\nGain +29(28-29)% of Damage as Extra Cold Damage while you are missing Runic Ward\n{ Suffix Modifier \"Name60\" (Tier: 4) — Caster, Defences }\nArea contains 41(24-42) additional packs of Ezomyte Monsters\n{ Desecrated Prefix Modifier \"Name33\" (Tier: 4) — Life, Mana }\nSmall Passive Skills in Radius also grant Herald Skills deal 15.6(10.5-28.5)% increased Damage",
+  "requires": {
+   "dex": 113,
+   "int": 0,
+   "level": 34,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 24,
+       "min": 16.5,
+       "value": 19
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Resistance"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 24,
+          "min": 16.5,
+          "unscalable": false,
+          "value": 19
+         },
+         "stat": {
+          "better": 1,
+          "id": "attack_minimum_added_fire_damage",
+          "matchers": [
+           {
+            "string": "Adds # to # Fire damage to Attacks"
+           }
+          ],
+          "ref": "Adds # to # Fire damage to Attacks",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1573130764"
+            ],
+            "explicit": [
+             "explicit.stat_1573130764"
+            ],
+            "fractured": [
+             "fractured.stat_1573130764"
+            ],
+            "implicit": [
+             "implicit.stat_1573130764"
+            ],
+            "rune": [
+             "rune.stat_1573130764"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Adds # to # Fire damage to Attacks"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 24,
+        "min": 16.5,
+        "unscalable": false,
+        "value": 19
+       },
+       "stat": {
+        "better": 1,
+        "id": "attack_minimum_added_fire_damage",
+        "matchers": [
+         {
+          "string": "Adds # to # Fire damage to Attacks"
+         }
+        ],
+        "ref": "Adds # to # Fire damage to Attacks",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1573130764"
+          ],
+          "explicit": [
+           "explicit.stat_1573130764"
+          ],
+          "fractured": [
+           "fractured.stat_1573130764"
+          ],
+          "implicit": [
+           "implicit.stat_1573130764"
+          ],
+          "rune": [
+           "rune.stat_1573130764"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Adds # to # Fire damage to Attacks"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "attack_minimum_added_fire_damage",
+     "matchers": [
+      {
+       "string": "Adds # to # Fire damage to Attacks"
+      }
+     ],
+     "ref": "Adds # to # Fire damage to Attacks",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1573130764"
+       ],
+       "explicit": [
+        "explicit.stat_1573130764"
+       ],
+       "fractured": [
+        "fractured.stat_1573130764"
+       ],
+       "implicit": [
+        "implicit.stat_1573130764"
+       ],
+       "rune": [
+        "rune.stat_1573130764"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 11,
+       "min": 5,
+       "value": 8
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name50",
+        "tags": [
+         "Mana",
+         "Life"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 11,
+          "min": 5,
+          "unscalable": false,
+          "value": 8
+         },
+         "stat": {
+          "better": 1,
+          "id": "energy_shield_from_focus_+%",
+          "matchers": [
+           {
+            "string": "#% increased Energy Shield from Equipped Focus"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Energy Shield from Equipped Focus"
+           }
+          ],
+          "ref": "#% increased Energy Shield from Equipped Focus",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3174700878"
+            ],
+            "explicit": [
+             "explicit.stat_3174700878"
+            ],
+            "fractured": [
+             "fractured.stat_3174700878"
+            ],
+            "rune": [
+             "rune.stat_3174700878"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Energy Shield from Equipped Focus"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 11,
+        "min": 5,
+        "unscalable": false,
+        "value": 8
+       },
+       "stat": {
+        "better": 1,
+        "id": "energy_shield_from_focus_+%",
+        "matchers": [
+         {
+          "string": "#% increased Energy Shield from Equipped Focus"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Energy Shield from Equipped Focus"
+         }
+        ],
+        "ref": "#% increased Energy Shield from Equipped Focus",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3174700878"
+          ],
+          "explicit": [
+           "explicit.stat_3174700878"
+          ],
+          "fractured": [
+           "fractured.stat_3174700878"
+          ],
+          "rune": [
+           "rune.stat_3174700878"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Energy Shield from Equipped Focus"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "energy_shield_from_focus_+%",
+     "matchers": [
+      {
+       "string": "#% increased Energy Shield from Equipped Focus"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Energy Shield from Equipped Focus"
+      }
+     ],
+     "ref": "#% increased Energy Shield from Equipped Focus",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3174700878"
+       ],
+       "explicit": [
+        "explicit.stat_3174700878"
+       ],
+       "fractured": [
+        "fractured.stat_3174700878"
+       ],
+       "rune": [
+        "rune.stat_3174700878"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 18,
+       "value": 23
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name15",
+        "tags": [
+         "Speed",
+         "Mana"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 18,
+          "unscalable": false,
+          "value": 23
+         },
+         "stat": {
+          "better": 1,
+          "id": "minion_resummon_speed_+%",
+          "matchers": [
+           {
+            "string": "Minions Revive #% faster"
+           },
+           {
+            "negate": true,
+            "string": "Minions Revive #% slower"
+           }
+          ],
+          "ref": "Minions Revive #% faster",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2639966148"
+            ],
+            "explicit": [
+             "explicit.stat_2639966148"
+            ],
+            "fractured": [
+             "fractured.stat_2639966148"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Minions Revive #% faster"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 18,
+        "unscalable": false,
+        "value": 23
+       },
+       "stat": {
+        "better": 1,
+        "id": "minion_resummon_speed_+%",
+        "matchers": [
+         {
+          "string": "Minions Revive #% faster"
+         },
+         {
+          "negate": true,
+          "string": "Minions Revive #% slower"
+         }
+        ],
+        "ref": "Minions Revive #% faster",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2639966148"
+          ],
+          "explicit": [
+           "explicit.stat_2639966148"
+          ],
+          "fractured": [
+           "fractured.stat_2639966148"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Minions Revive #% faster"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "minion_resummon_speed_+%",
+     "matchers": [
+      {
+       "string": "Minions Revive #% faster"
+      },
+      {
+       "negate": true,
+       "string": "Minions Revive #% slower"
+      }
+     ],
+     "ref": "Minions Revive #% faster",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2639966148"
+       ],
+       "explicit": [
+        "explicit.stat_2639966148"
+       ],
+       "fractured": [
+        "fractured.stat_2639966148"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 29,
+       "min": 28,
+       "value": 29
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name30",
+        "tags": [
+         "Damage",
+         "Resistance"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 29,
+          "min": 28,
+          "unscalable": false,
+          "value": 29
+         },
+         "stat": {
+          "better": 1,
+          "id": "non_skill_base_all_damage_%_to_gain_as_cold_while_missing_ward",
+          "matchers": [
+           {
+            "string": "Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward"
+           }
+          ],
+          "ref": "Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_2888350852"
+            ],
+            "explicit": [
+             "explicit.stat_2888350852"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 29,
+        "min": 28,
+        "unscalable": false,
+        "value": 29
+       },
+       "stat": {
+        "better": 1,
+        "id": "non_skill_base_all_damage_%_to_gain_as_cold_while_missing_ward",
+        "matchers": [
+         {
+          "string": "Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward"
+         }
+        ],
+        "ref": "Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_2888350852"
+          ],
+          "explicit": [
+           "explicit.stat_2888350852"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "non_skill_base_all_damage_%_to_gain_as_cold_while_missing_ward",
+     "matchers": [
+      {
+       "string": "Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward"
+      }
+     ],
+     "ref": "Gain #% of Damage as Extra Cold Damage while you are missing Runic Ward",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_2888350852"
+       ],
+       "explicit": [
+        "explicit.stat_2888350852"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 42,
+       "min": 24,
+       "value": 41
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name60",
+        "tags": [
+         "Caster",
+         "Defences"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 42,
+          "min": 24,
+          "unscalable": false,
+          "value": 41
+         },
+         "stat": {
+          "better": 1,
+          "fromAreaMods": true,
+          "id": "map_monster_additional_ezomyte_packs",
+          "matchers": [
+           {
+            "string": "Area contains # additional packs of Ezomyte Monsters"
+           }
+          ],
+          "ref": "Area contains # additional packs of Ezomyte Monsters",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1436812886"
+            ],
+            "explicit": [
+             "explicit.stat_1436812886"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Area contains # additional packs of Ezomyte Monsters"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 42,
+        "min": 24,
+        "unscalable": false,
+        "value": 41
+       },
+       "stat": {
+        "better": 1,
+        "fromAreaMods": true,
+        "id": "map_monster_additional_ezomyte_packs",
+        "matchers": [
+         {
+          "string": "Area contains # additional packs of Ezomyte Monsters"
+         }
+        ],
+        "ref": "Area contains # additional packs of Ezomyte Monsters",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1436812886"
+          ],
+          "explicit": [
+           "explicit.stat_1436812886"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Area contains # additional packs of Ezomyte Monsters"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "fromAreaMods": true,
+     "id": "map_monster_additional_ezomyte_packs",
+     "matchers": [
+      {
+       "string": "Area contains # additional packs of Ezomyte Monsters"
+      }
+     ],
+     "ref": "Area contains # additional packs of Ezomyte Monsters",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1436812886"
+       ],
+       "explicit": [
+        "explicit.stat_1436812886"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 28.5,
+       "min": 10.5,
+       "value": 15.6
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name33",
+        "tags": [
+         "Life",
+         "Mana"
+        ],
+        "tier": 4,
+        "type": "desecrated"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 28.5,
+          "min": 10.5,
+          "unscalable": false,
+          "value": 15.6
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant Herald Skills deal #% increased Damage"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant Herald Skills deal #% increased Damage",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3065378291"
+            ],
+            "explicit": [
+             "explicit.stat_3065378291"
+            ],
+            "fractured": [
+             "fractured.stat_3065378291"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant Herald Skills deal #% increased Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 28.5,
+        "min": 10.5,
+        "unscalable": false,
+        "value": 15.6
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant Herald Skills deal #% increased Damage"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant Herald Skills deal #% increased Damage",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3065378291"
+          ],
+          "explicit": [
+           "explicit.stat_3065378291"
+          ],
+          "fractured": [
+           "fractured.stat_3065378291"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant Herald Skills deal #% increased Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant Herald Skills deal #% increased Damage"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant Herald Skills deal #% increased Damage",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3065378291"
+       ],
+       "explicit": [
+        "explicit.stat_3065378291"
+       ],
+       "fractured": [
+        "fractured.stat_3065378291"
+       ]
+      }
+     }
+    },
+    "type": "desecrated"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.19,
+  "weaponCRIT": 9.01,
+  "weaponELEMENTAL": 38,
+  "weaponPHYSICAL": 47.5
+ }
+}

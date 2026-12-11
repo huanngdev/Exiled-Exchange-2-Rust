@@ -1,0 +1,380 @@
+{
+ "ok": {
+  "category": "Charm",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Charm"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL0Jhc2V0eXBlcy9TdG9uZUNoYXJtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/40ef89ccdb/StoneCharm.png",
+   "name": "돌 호신부",
+   "namespace": "ITEM",
+   "refName": "Stone Charm",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Charm"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL0Jhc2V0eXBlcy9TdG9uZUNoYXJtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/40ef89ccdb/StoneCharm.png",
+    "name": "돌 호신부",
+    "namespace": "ITEM",
+    "refName": "Stone Charm",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 17,
+  "name": "돌 호신부",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name46",
+     "tags": [
+      "Attack",
+      "Caster"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 41,
+       "min": 28,
+       "unscalable": false,
+       "value": 41
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "반경 내 소형 패시브 스킬이 공격 피해 #% 증가도 부여"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Attack Damage",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_1426522529"
+         ],
+         "desecrated": [
+          "desecrated.stat_1426522529"
+         ],
+         "explicit": [
+          "explicit.stat_1426522529"
+         ],
+         "fractured": [
+          "fractured.stat_1426522529"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "반경 내 소형 패시브 스킬이 공격 피해 #% 증가도 부여"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name93",
+     "tags": [
+      "Resistance",
+      "Mana"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 20,
+       "min": 10,
+       "unscalable": false,
+       "value": 14
+      },
+      "stat": {
+       "better": 1,
+       "id": "poison_effect_+%_vs_non_poisoned_enemies",
+       "matchers": [
+        {
+         "string": "중독되지 않은 대상에게 플레이어가 유발하는 중독의 강도 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "중독되지 않은 대상에게 플레이어가 유발하는 중독의 강도 #% 감소"
+        }
+       ],
+       "ref": "#% increased Magnitude of Poison you inflict on targets that are not Poisoned",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1864159246"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "중독되지 않은 대상에게 플레이어가 유발하는 중독의 강도 #% 증가"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 4,
+  "rarity": "Magic",
+  "rawText": "아이템 종류: Charm\n아이템 희귀도: 마법\nPulsing 돌 호신부 of Warmth\n--------\n퀄리티: +4% (augmented)\n--------\n아이템 레벨: 17\n--------\n{ 접두어 속성 부여 \"Name46\" (등급: 4) — Attack, Caster }\n반경 내 소형 패시브 스킬이 공격 피해 41(28-41)% 증가도 부여\n{ 접미어 속성 부여 \"Name93\" (등급: 2) — Resistance, Mana }\n중독되지 않은 대상에게 플레이어가 유발하는 중독의 강도 14(10-20)% 증가",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 41,
+       "min": 28,
+       "value": 41
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name46",
+        "tags": [
+         "Attack",
+         "Caster"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 41,
+          "min": 28,
+          "unscalable": false,
+          "value": 41
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "반경 내 소형 패시브 스킬이 공격 피해 #% 증가도 부여"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Attack Damage",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_1426522529"
+            ],
+            "desecrated": [
+             "desecrated.stat_1426522529"
+            ],
+            "explicit": [
+             "explicit.stat_1426522529"
+            ],
+            "fractured": [
+             "fractured.stat_1426522529"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "반경 내 소형 패시브 스킬이 공격 피해 #% 증가도 부여"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 41,
+        "min": 28,
+        "unscalable": false,
+        "value": 41
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "반경 내 소형 패시브 스킬이 공격 피해 #% 증가도 부여"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Attack Damage",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_1426522529"
+          ],
+          "desecrated": [
+           "desecrated.stat_1426522529"
+          ],
+          "explicit": [
+           "explicit.stat_1426522529"
+          ],
+          "fractured": [
+           "fractured.stat_1426522529"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "반경 내 소형 패시브 스킬이 공격 피해 #% 증가도 부여"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "반경 내 소형 패시브 스킬이 공격 피해 #% 증가도 부여"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Attack Damage",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_1426522529"
+       ],
+       "desecrated": [
+        "desecrated.stat_1426522529"
+       ],
+       "explicit": [
+        "explicit.stat_1426522529"
+       ],
+       "fractured": [
+        "fractured.stat_1426522529"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 20,
+       "min": 10,
+       "value": 14
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name93",
+        "tags": [
+         "Resistance",
+         "Mana"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 20,
+          "min": 10,
+          "unscalable": false,
+          "value": 14
+         },
+         "stat": {
+          "better": 1,
+          "id": "poison_effect_+%_vs_non_poisoned_enemies",
+          "matchers": [
+           {
+            "string": "중독되지 않은 대상에게 플레이어가 유발하는 중독의 강도 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "중독되지 않은 대상에게 플레이어가 유발하는 중독의 강도 #% 감소"
+           }
+          ],
+          "ref": "#% increased Magnitude of Poison you inflict on targets that are not Poisoned",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1864159246"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "중독되지 않은 대상에게 플레이어가 유발하는 중독의 강도 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 20,
+        "min": 10,
+        "unscalable": false,
+        "value": 14
+       },
+       "stat": {
+        "better": 1,
+        "id": "poison_effect_+%_vs_non_poisoned_enemies",
+        "matchers": [
+         {
+          "string": "중독되지 않은 대상에게 플레이어가 유발하는 중독의 강도 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "중독되지 않은 대상에게 플레이어가 유발하는 중독의 강도 #% 감소"
+         }
+        ],
+        "ref": "#% increased Magnitude of Poison you inflict on targets that are not Poisoned",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1864159246"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "중독되지 않은 대상에게 플레이어가 유발하는 중독의 강도 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "poison_effect_+%_vs_non_poisoned_enemies",
+     "matchers": [
+      {
+       "string": "중독되지 않은 대상에게 플레이어가 유발하는 중독의 강도 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "중독되지 않은 대상에게 플레이어가 유발하는 중독의 강도 #% 감소"
+      }
+     ],
+     "ref": "#% increased Magnitude of Poison you inflict on targets that are not Poisoned",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1864159246"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

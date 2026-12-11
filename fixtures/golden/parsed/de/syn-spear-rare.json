@@ -1,0 +1,910 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 2,
+   "empty": 2,
+   "normal": 1
+  },
+  "baseType": "Massiver Speer",
+  "category": "Spear",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Spear"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzLzFIU3BlYXIwOCIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5a253f3b56/1HSpear08.png",
+   "name": "Massiver Speer",
+   "namespace": "ITEM",
+   "refName": "Massive Spear",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Spear"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzLzFIU3BlYXIwOCIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5a253f3b56/1HSpear08.png",
+    "name": "Massiver Speer",
+    "namespace": "ITEM",
+    "refName": "Massive Spear",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 49,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Caster",
+      "Defences"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 21,
+       "min": 12,
+       "unscalable": false,
+       "value": 16.5
+      },
+      "stat": {
+       "better": 1,
+       "id": "attack_minimum_added_lightning_damage",
+       "matchers": [
+        {
+         "string": "Fügt Angriffen # bis # Blitzschaden hinzu"
+        }
+       ],
+       "ref": "Adds # to # Lightning damage to Attacks",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1754445556"
+         ],
+         "explicit": [
+          "explicit.stat_1754445556"
+         ],
+         "fractured": [
+          "fractured.stat_1754445556"
+         ],
+         "implicit": [
+          "implicit.stat_1754445556"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Fügt Angriffen # bis # Blitzschaden hinzu"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name11",
+     "tags": [
+      "Damage",
+      "Defences"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 13,
+       "min": 11,
+       "unscalable": false,
+       "value": 12
+      },
+      "stat": {
+       "better": 1,
+       "id": "all_skill_gem_level_+",
+       "matchers": [
+        {
+         "string": "# zur Stufe aller Fertigkeiten"
+        }
+       ],
+       "ref": "# to Level of all Skills",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_4283407333"
+         ],
+         "enchant": [
+          "enchant.stat_4283407333"
+         ],
+         "explicit": [
+          "explicit.stat_4283407333"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# zur Stufe aller Fertigkeiten"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name74",
+     "tags": [
+      "Life"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 41,
+       "min": 23,
+       "unscalable": false,
+       "value": 34
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_incursion_vaal_beacon_extra_packs_chance_%",
+       "matchers": [
+        {
+         "string": "#% Chance auf eine extra Gruppe von Monstern um Vaal-Leuchtfeuer in der Karte"
+        }
+       ],
+       "ref": "#% chance for an extra packs of Monsters around Vaal Beacons in Map",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1359775981"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% Chance auf eine extra Gruppe von Monstern um Vaal-Leuchtfeuer in der Karte"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name13",
+     "tags": [
+      "Attack",
+      "Resistance"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 21,
+       "min": 5,
+       "unscalable": false,
+       "value": 16
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% erhöhte erhaltene Manafläschchenfüllungen"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Mana Flask Charges gained",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3171212276"
+         ],
+         "explicit": [
+          "explicit.stat_3171212276"
+         ],
+         "fractured": [
+          "fractured.stat_3171212276"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% erhöhte erhaltene Manafläschchenfüllungen"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name12",
+     "tags": [
+      "Defences",
+      "Life"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 45,
+       "min": 26,
+       "unscalable": false,
+       "value": 34
+      },
+      "stat": {
+       "better": 1,
+       "id": "damage_removed_from_spectres_before_life_or_es_%",
+       "matchers": [
+        {
+         "string": "#% des Trefferschadens werden zuerst vom Leben Eurer Schemen abgezogen"
+        }
+       ],
+       "ref": "#% of Damage from Hits is taken from your Spectres' Life before you",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_54812069"
+         ],
+         "desecrated": [
+          "desecrated.stat_54812069"
+         ],
+         "explicit": [
+          "explicit.stat_54812069"
+         ],
+         "fractured": [
+          "fractured.stat_54812069"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% des Trefferschadens werden zuerst vom Leben Eurer Schemen abgezogen"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name83",
+     "tags": [
+      "Elemental",
+      "Caster"
+     ],
+     "tier": 9,
+     "type": "desecrated"
+    },
+    "stats": []
+   }
+  ],
+  "quality": 19,
+  "rarity": "Rare",
+  "rawText": "Gegenstandsklasse: Spear\nSeltenheit: Selten\nDoom Storm\nMassiver Speer\n--------\nQualität: +19% (augmented)\nPhysischer Schaden: 17-87\nElementarschaden: 20-40 (fire), 7-15 (cold)\nKritische Trefferchance: 9.63%\nAngriffe pro Sekunde: 1.46\n--------\nErfordert: Stufe 73, 114 Intelligenz\n--------\nFassungen: S S\n--------\nGegenstandsstufe: 49\n--------\n{ Impliziter Modifikator — Caster, Defences }\nFügt Angriffen 21(19-28) bis 12(5-14) Blitzschaden hinzu\n--------\n{ Präfix-Modifikator \"Name11\" (Level: 1) — Damage, Defences }\n12(11-13) zur Stufe aller Fertigkeiten\n{ Präfix-Modifikator \"Name74\" (Level: 5) — Life }\n34(23-41)% Chance auf eine extra Gruppe von Monstern um Vaal-Leuchtfeuer in der Karte\n{ Präfix-Modifikator \"Name13\" (Level: 6) — Attack, Resistance }\nBedeutende Passive Fertigkeiten im Radius gewähren auch 16(5-21)% erhöhte erhaltene Manafläschchenfüllungen\n{ Suffix-Modifikator \"Name12\" (Level: 8) — Defences, Life }\n34(26-45)% des Trefferschadens werden zuerst vom Leben Eurer Schemen abgezogen\n{ Entweiht Präfix-Modifikator \"Name83\" (Level: 9) — Elemental, Caster }\n8.9(7.7-8.3)% Chance, dass Ihr beim Erhalt von Rausch bei Treffer stattdessen bis zu maximalem Rausch erhaltet\n--------\nVerderbt",
+  "requires": {
+   "dex": 0,
+   "int": 114,
+   "level": 73,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 21,
+       "min": 12,
+       "value": 16.5
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Caster",
+         "Defences"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 21,
+          "min": 12,
+          "unscalable": false,
+          "value": 16.5
+         },
+         "stat": {
+          "better": 1,
+          "id": "attack_minimum_added_lightning_damage",
+          "matchers": [
+           {
+            "string": "Fügt Angriffen # bis # Blitzschaden hinzu"
+           }
+          ],
+          "ref": "Adds # to # Lightning damage to Attacks",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1754445556"
+            ],
+            "explicit": [
+             "explicit.stat_1754445556"
+            ],
+            "fractured": [
+             "fractured.stat_1754445556"
+            ],
+            "implicit": [
+             "implicit.stat_1754445556"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Fügt Angriffen # bis # Blitzschaden hinzu"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 21,
+        "min": 12,
+        "unscalable": false,
+        "value": 16.5
+       },
+       "stat": {
+        "better": 1,
+        "id": "attack_minimum_added_lightning_damage",
+        "matchers": [
+         {
+          "string": "Fügt Angriffen # bis # Blitzschaden hinzu"
+         }
+        ],
+        "ref": "Adds # to # Lightning damage to Attacks",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1754445556"
+          ],
+          "explicit": [
+           "explicit.stat_1754445556"
+          ],
+          "fractured": [
+           "fractured.stat_1754445556"
+          ],
+          "implicit": [
+           "implicit.stat_1754445556"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Fügt Angriffen # bis # Blitzschaden hinzu"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "attack_minimum_added_lightning_damage",
+     "matchers": [
+      {
+       "string": "Fügt Angriffen # bis # Blitzschaden hinzu"
+      }
+     ],
+     "ref": "Adds # to # Lightning damage to Attacks",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1754445556"
+       ],
+       "explicit": [
+        "explicit.stat_1754445556"
+       ],
+       "fractured": [
+        "fractured.stat_1754445556"
+       ],
+       "implicit": [
+        "implicit.stat_1754445556"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 13,
+       "min": 11,
+       "value": 12
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name11",
+        "tags": [
+         "Damage",
+         "Defences"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 13,
+          "min": 11,
+          "unscalable": false,
+          "value": 12
+         },
+         "stat": {
+          "better": 1,
+          "id": "all_skill_gem_level_+",
+          "matchers": [
+           {
+            "string": "# zur Stufe aller Fertigkeiten"
+           }
+          ],
+          "ref": "# to Level of all Skills",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_4283407333"
+            ],
+            "enchant": [
+             "enchant.stat_4283407333"
+            ],
+            "explicit": [
+             "explicit.stat_4283407333"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# zur Stufe aller Fertigkeiten"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 13,
+        "min": 11,
+        "unscalable": false,
+        "value": 12
+       },
+       "stat": {
+        "better": 1,
+        "id": "all_skill_gem_level_+",
+        "matchers": [
+         {
+          "string": "# zur Stufe aller Fertigkeiten"
+         }
+        ],
+        "ref": "# to Level of all Skills",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_4283407333"
+          ],
+          "enchant": [
+           "enchant.stat_4283407333"
+          ],
+          "explicit": [
+           "explicit.stat_4283407333"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# zur Stufe aller Fertigkeiten"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "all_skill_gem_level_+",
+     "matchers": [
+      {
+       "string": "# zur Stufe aller Fertigkeiten"
+      }
+     ],
+     "ref": "# to Level of all Skills",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_4283407333"
+       ],
+       "enchant": [
+        "enchant.stat_4283407333"
+       ],
+       "explicit": [
+        "explicit.stat_4283407333"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 41,
+       "min": 23,
+       "value": 34
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name74",
+        "tags": [
+         "Life"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 41,
+          "min": 23,
+          "unscalable": false,
+          "value": 34
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_incursion_vaal_beacon_extra_packs_chance_%",
+          "matchers": [
+           {
+            "string": "#% Chance auf eine extra Gruppe von Monstern um Vaal-Leuchtfeuer in der Karte"
+           }
+          ],
+          "ref": "#% chance for an extra packs of Monsters around Vaal Beacons in Map",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1359775981"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% Chance auf eine extra Gruppe von Monstern um Vaal-Leuchtfeuer in der Karte"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 41,
+        "min": 23,
+        "unscalable": false,
+        "value": 34
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_incursion_vaal_beacon_extra_packs_chance_%",
+        "matchers": [
+         {
+          "string": "#% Chance auf eine extra Gruppe von Monstern um Vaal-Leuchtfeuer in der Karte"
+         }
+        ],
+        "ref": "#% chance for an extra packs of Monsters around Vaal Beacons in Map",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1359775981"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% Chance auf eine extra Gruppe von Monstern um Vaal-Leuchtfeuer in der Karte"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_incursion_vaal_beacon_extra_packs_chance_%",
+     "matchers": [
+      {
+       "string": "#% Chance auf eine extra Gruppe von Monstern um Vaal-Leuchtfeuer in der Karte"
+      }
+     ],
+     "ref": "#% chance for an extra packs of Monsters around Vaal Beacons in Map",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1359775981"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 21,
+       "min": 5,
+       "value": 16
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name13",
+        "tags": [
+         "Attack",
+         "Resistance"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 21,
+          "min": 5,
+          "unscalable": false,
+          "value": 16
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% erhöhte erhaltene Manafläschchenfüllungen"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Mana Flask Charges gained",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3171212276"
+            ],
+            "explicit": [
+             "explicit.stat_3171212276"
+            ],
+            "fractured": [
+             "fractured.stat_3171212276"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% erhöhte erhaltene Manafläschchenfüllungen"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 21,
+        "min": 5,
+        "unscalable": false,
+        "value": 16
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% erhöhte erhaltene Manafläschchenfüllungen"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Mana Flask Charges gained",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3171212276"
+          ],
+          "explicit": [
+           "explicit.stat_3171212276"
+          ],
+          "fractured": [
+           "fractured.stat_3171212276"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% erhöhte erhaltene Manafläschchenfüllungen"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% erhöhte erhaltene Manafläschchenfüllungen"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Mana Flask Charges gained",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3171212276"
+       ],
+       "explicit": [
+        "explicit.stat_3171212276"
+       ],
+       "fractured": [
+        "fractured.stat_3171212276"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 45,
+       "min": 26,
+       "value": 34
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name12",
+        "tags": [
+         "Defences",
+         "Life"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 45,
+          "min": 26,
+          "unscalable": false,
+          "value": 34
+         },
+         "stat": {
+          "better": 1,
+          "id": "damage_removed_from_spectres_before_life_or_es_%",
+          "matchers": [
+           {
+            "string": "#% des Trefferschadens werden zuerst vom Leben Eurer Schemen abgezogen"
+           }
+          ],
+          "ref": "#% of Damage from Hits is taken from your Spectres' Life before you",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_54812069"
+            ],
+            "desecrated": [
+             "desecrated.stat_54812069"
+            ],
+            "explicit": [
+             "explicit.stat_54812069"
+            ],
+            "fractured": [
+             "fractured.stat_54812069"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% des Trefferschadens werden zuerst vom Leben Eurer Schemen abgezogen"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 45,
+        "min": 26,
+        "unscalable": false,
+        "value": 34
+       },
+       "stat": {
+        "better": 1,
+        "id": "damage_removed_from_spectres_before_life_or_es_%",
+        "matchers": [
+         {
+          "string": "#% des Trefferschadens werden zuerst vom Leben Eurer Schemen abgezogen"
+         }
+        ],
+        "ref": "#% of Damage from Hits is taken from your Spectres' Life before you",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_54812069"
+          ],
+          "desecrated": [
+           "desecrated.stat_54812069"
+          ],
+          "explicit": [
+           "explicit.stat_54812069"
+          ],
+          "fractured": [
+           "fractured.stat_54812069"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% des Trefferschadens werden zuerst vom Leben Eurer Schemen abgezogen"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "damage_removed_from_spectres_before_life_or_es_%",
+     "matchers": [
+      {
+       "string": "#% des Trefferschadens werden zuerst vom Leben Eurer Schemen abgezogen"
+      }
+     ],
+     "ref": "#% of Damage from Hits is taken from your Spectres' Life before you",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_54812069"
+       ],
+       "desecrated": [
+        "desecrated.stat_54812069"
+       ],
+       "explicit": [
+        "explicit.stat_54812069"
+       ],
+       "fractured": [
+        "fractured.stat_54812069"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [
+   {
+    "text": "8.9(7.7-8.3)% Chance, dass Ihr beim Erhalt von Rausch bei Treffer stattdessen bis zu maximalem Rausch erhaltet",
+    "type": "desecrated"
+   }
+  ],
+  "weaponAS": 1.46,
+  "weaponCRIT": 9.63,
+  "weaponELEMENTAL": 41,
+  "weaponPHYSICAL": 52
+ }
+}

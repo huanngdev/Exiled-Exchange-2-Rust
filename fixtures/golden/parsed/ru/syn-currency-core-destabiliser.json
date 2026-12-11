@@ -1,0 +1,49 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Currency"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSW5jdXJzaW9uQ3JhZnRpbmdPcmJzL0luY3Vyc2lvbkNvcmVEZXN0YWJsaXNlciIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e613c14ed7/IncursionCoreDestabliser.png",
+   "name": "Дестабилизатор ядра",
+   "namespace": "ITEM",
+   "refName": "Core Destabiliser",
+   "tags": [
+    "incursion_currency"
+   ],
+   "tradeTag": "core-destabiliser",
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Currency"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSW5jdXJzaW9uQ3JhZnRpbmdPcmJzL0luY3Vyc2lvbkNvcmVEZXN0YWJsaXNlciIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e613c14ed7/IncursionCoreDestabliser.png",
+    "name": "Дестабилизатор ядра",
+    "namespace": "ITEM",
+    "refName": "Core Destabiliser",
+    "tags": [
+     "incursion_currency"
+    ],
+    "tradeTag": "core-destabiliser",
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Дестабилизатор ядра",
+  "newMods": [],
+  "rawText": "Класс предмета: Stackable Currency\nРедкость: Валюта\nДестабилизатор ядра\n--------\nРазмер стопки: 4 3/20\n--------\nSomething happens when used.",
+  "stackSize": {
+   "max": 20,
+   "value": 43
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

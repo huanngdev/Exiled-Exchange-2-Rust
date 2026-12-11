@@ -1,0 +1,970 @@
+{
+ "ok": {
+  "armourAR": 725,
+  "armourES": 206,
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 0,
+   "empty": 2,
+   "normal": 2
+  },
+  "basePercentile": null,
+  "baseType": "Runemastered Ornate Ringmail",
+  "category": "Body Armour",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ar": [
+     725,
+     725
+    ],
+    "es": [
+     206,
+     206
+    ]
+   },
+   "craftable": {
+    "category": "Body Armour"
+   },
+   "h": 3,
+   "icon": "%NOT_FOUND%",
+   "name": "Runemastered Ornate Ringmail",
+   "namespace": "ITEM",
+   "refName": "Runemastered Ornate Ringmail",
+   "tags": [
+    "str_int_armour",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ar": [
+      725,
+      725
+     ],
+     "es": [
+      206,
+      206
+     ]
+    },
+    "craftable": {
+     "category": "Body Armour"
+    },
+    "h": 3,
+    "icon": "%NOT_FOUND%",
+    "name": "Runemastered Ornate Ringmail",
+    "namespace": "ITEM",
+    "refName": "Runemastered Ornate Ringmail",
+    "tags": [
+     "str_int_armour",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 65,
+  "name": "Doom Grip",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Resistance",
+      "Attack"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 28.7,
+       "min": 15.5,
+       "unscalable": false,
+       "value": 16.4
+      },
+      "stat": {
+       "better": 1,
+       "dp": true,
+       "id": "generate_x_charges_for_any_flask_per_minute",
+       "matchers": [
+        {
+         "string": "Flasks gain # charges per Second"
+        }
+       ],
+       "ref": "Flasks gain # charges per Second",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_731781020"
+         ],
+         "explicit": [
+          "explicit.stat_731781020"
+         ],
+         "implicit": [
+          "implicit.stat_731781020"
+         ],
+         "rune": [
+          "rune.stat_731781020"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Flasks gain # charges per Second"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name46",
+     "tags": [
+      "Mana"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 9,
+       "min": 9,
+       "unscalable": false,
+       "value": 9
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_chaos_penetration_%",
+       "matchers": [
+        {
+         "string": "Attacks with this Weapon Penetrate #% Chaos Resistance"
+        }
+       ],
+       "ref": "Attacks with this Weapon Penetrate #% Chaos Resistance",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3762412853"
+         ],
+         "explicit": [
+          "explicit.stat_3762412853"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Attacks with this Weapon Penetrate #% Chaos Resistance"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name84",
+     "tags": [
+      "Defences"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 19,
+       "min": 5,
+       "unscalable": false,
+       "value": 18
+      },
+      "stat": {
+       "better": 1,
+       "id": "archon_duration_+%",
+       "matchers": [
+        {
+         "string": "#% increased Archon Buff duration"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Archon Buff duration"
+        }
+       ],
+       "ref": "#% increased Archon Buff duration",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_2158617060"
+         ],
+         "desecrated": [
+          "desecrated.stat_2158617060"
+         ],
+         "explicit": [
+          "explicit.stat_2158617060"
+         ],
+         "fractured": [
+          "fractured.stat_2158617060"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Archon Buff duration"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name70",
+     "tags": [
+      "Defences",
+      "Elemental"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 25,
+       "min": 11,
+       "unscalable": false,
+       "value": 18
+      },
+      "stat": {
+       "better": 1,
+       "dp": true,
+       "id": "local_life_leech_from_physical_damage_permyriad",
+       "matchers": [
+        {
+         "string": "Leeches #% of Physical Damage as Life"
+        }
+       ],
+       "ref": "Leeches #% of Physical Damage as Life",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_55876295"
+         ],
+         "explicit": [
+          "explicit.stat_55876295"
+         ],
+         "fractured": [
+          "fractured.stat_55876295"
+         ],
+         "rune": [
+          "rune.stat_55876295"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Leeches #% of Physical Damage as Life"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name61",
+     "tags": [
+      "Attribute",
+      "Attack"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 20,
+       "min": 11,
+       "unscalable": false,
+       "value": 20
+      },
+      "stat": {
+       "better": 1,
+       "id": "mana_regeneration_rate_+%_while_stationary",
+       "matchers": [
+        {
+         "string": "#% increased Mana Regeneration Rate while stationary"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Mana Regeneration Rate while stationary"
+        }
+       ],
+       "ref": "#% increased Mana Regeneration Rate while stationary",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3308030688"
+         ],
+         "explicit": [
+          "explicit.stat_3308030688"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Mana Regeneration Rate while stationary"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: Body Armour\nRarity: Rare\nDoom Grip\nRunemastered Ornate Ringmail\n--------\nArmour: 725\nEnergy Shield: 206\n--------\nRequires: Level 56, 65 Intelligence\n--------\nItem Level: 65\n--------\n{ Implicit Modifier — Resistance, Attack }\nFlasks gain 16.4(15.5-28.7) charges per Second\n--------\n{ Prefix Modifier \"Name46\" (Tier: 7) — Mana }\nAttacks with this Weapon Penetrate 9(9-9)% Chaos Resistance\n{ Prefix Modifier \"Name84\" (Tier: 2) — Defences }\n+18(5-19)% increased Archon Buff duration\n{ Prefix Modifier \"Name70\" (Tier: 9) — Defences, Elemental }\nLeeches 18(11-25)% of Physical Damage as Life\n{ Suffix Modifier \"Name61\" (Tier: 7) — Attribute, Attack }\n20(11-20)% increased Mana Regeneration Rate while stationary",
+  "requires": {
+   "dex": 0,
+   "int": 65,
+   "level": 56,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 28.7,
+       "min": 15.5,
+       "value": 16.4
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Resistance",
+         "Attack"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 28.7,
+          "min": 15.5,
+          "unscalable": false,
+          "value": 16.4
+         },
+         "stat": {
+          "better": 1,
+          "dp": true,
+          "id": "generate_x_charges_for_any_flask_per_minute",
+          "matchers": [
+           {
+            "string": "Flasks gain # charges per Second"
+           }
+          ],
+          "ref": "Flasks gain # charges per Second",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_731781020"
+            ],
+            "explicit": [
+             "explicit.stat_731781020"
+            ],
+            "implicit": [
+             "implicit.stat_731781020"
+            ],
+            "rune": [
+             "rune.stat_731781020"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Flasks gain # charges per Second"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 28.7,
+        "min": 15.5,
+        "unscalable": false,
+        "value": 16.4
+       },
+       "stat": {
+        "better": 1,
+        "dp": true,
+        "id": "generate_x_charges_for_any_flask_per_minute",
+        "matchers": [
+         {
+          "string": "Flasks gain # charges per Second"
+         }
+        ],
+        "ref": "Flasks gain # charges per Second",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_731781020"
+          ],
+          "explicit": [
+           "explicit.stat_731781020"
+          ],
+          "implicit": [
+           "implicit.stat_731781020"
+          ],
+          "rune": [
+           "rune.stat_731781020"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Flasks gain # charges per Second"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "dp": true,
+     "id": "generate_x_charges_for_any_flask_per_minute",
+     "matchers": [
+      {
+       "string": "Flasks gain # charges per Second"
+      }
+     ],
+     "ref": "Flasks gain # charges per Second",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_731781020"
+       ],
+       "explicit": [
+        "explicit.stat_731781020"
+       ],
+       "implicit": [
+        "implicit.stat_731781020"
+       ],
+       "rune": [
+        "rune.stat_731781020"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 9,
+       "min": 9,
+       "value": 9
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name46",
+        "tags": [
+         "Mana"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 9,
+          "min": 9,
+          "unscalable": false,
+          "value": 9
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_chaos_penetration_%",
+          "matchers": [
+           {
+            "string": "Attacks with this Weapon Penetrate #% Chaos Resistance"
+           }
+          ],
+          "ref": "Attacks with this Weapon Penetrate #% Chaos Resistance",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3762412853"
+            ],
+            "explicit": [
+             "explicit.stat_3762412853"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Attacks with this Weapon Penetrate #% Chaos Resistance"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 9,
+        "min": 9,
+        "unscalable": false,
+        "value": 9
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_chaos_penetration_%",
+        "matchers": [
+         {
+          "string": "Attacks with this Weapon Penetrate #% Chaos Resistance"
+         }
+        ],
+        "ref": "Attacks with this Weapon Penetrate #% Chaos Resistance",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3762412853"
+          ],
+          "explicit": [
+           "explicit.stat_3762412853"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Attacks with this Weapon Penetrate #% Chaos Resistance"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_chaos_penetration_%",
+     "matchers": [
+      {
+       "string": "Attacks with this Weapon Penetrate #% Chaos Resistance"
+      }
+     ],
+     "ref": "Attacks with this Weapon Penetrate #% Chaos Resistance",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3762412853"
+       ],
+       "explicit": [
+        "explicit.stat_3762412853"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 19,
+       "min": 5,
+       "value": 18
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name84",
+        "tags": [
+         "Defences"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 19,
+          "min": 5,
+          "unscalable": false,
+          "value": 18
+         },
+         "stat": {
+          "better": 1,
+          "id": "archon_duration_+%",
+          "matchers": [
+           {
+            "string": "#% increased Archon Buff duration"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Archon Buff duration"
+           }
+          ],
+          "ref": "#% increased Archon Buff duration",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_2158617060"
+            ],
+            "desecrated": [
+             "desecrated.stat_2158617060"
+            ],
+            "explicit": [
+             "explicit.stat_2158617060"
+            ],
+            "fractured": [
+             "fractured.stat_2158617060"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Archon Buff duration"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 19,
+        "min": 5,
+        "unscalable": false,
+        "value": 18
+       },
+       "stat": {
+        "better": 1,
+        "id": "archon_duration_+%",
+        "matchers": [
+         {
+          "string": "#% increased Archon Buff duration"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Archon Buff duration"
+         }
+        ],
+        "ref": "#% increased Archon Buff duration",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_2158617060"
+          ],
+          "desecrated": [
+           "desecrated.stat_2158617060"
+          ],
+          "explicit": [
+           "explicit.stat_2158617060"
+          ],
+          "fractured": [
+           "fractured.stat_2158617060"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Archon Buff duration"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "archon_duration_+%",
+     "matchers": [
+      {
+       "string": "#% increased Archon Buff duration"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Archon Buff duration"
+      }
+     ],
+     "ref": "#% increased Archon Buff duration",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_2158617060"
+       ],
+       "desecrated": [
+        "desecrated.stat_2158617060"
+       ],
+       "explicit": [
+        "explicit.stat_2158617060"
+       ],
+       "fractured": [
+        "fractured.stat_2158617060"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 25,
+       "min": 11,
+       "value": 18
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name70",
+        "tags": [
+         "Defences",
+         "Elemental"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 25,
+          "min": 11,
+          "unscalable": false,
+          "value": 18
+         },
+         "stat": {
+          "better": 1,
+          "dp": true,
+          "id": "local_life_leech_from_physical_damage_permyriad",
+          "matchers": [
+           {
+            "string": "Leeches #% of Physical Damage as Life"
+           }
+          ],
+          "ref": "Leeches #% of Physical Damage as Life",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_55876295"
+            ],
+            "explicit": [
+             "explicit.stat_55876295"
+            ],
+            "fractured": [
+             "fractured.stat_55876295"
+            ],
+            "rune": [
+             "rune.stat_55876295"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Leeches #% of Physical Damage as Life"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 25,
+        "min": 11,
+        "unscalable": false,
+        "value": 18
+       },
+       "stat": {
+        "better": 1,
+        "dp": true,
+        "id": "local_life_leech_from_physical_damage_permyriad",
+        "matchers": [
+         {
+          "string": "Leeches #% of Physical Damage as Life"
+         }
+        ],
+        "ref": "Leeches #% of Physical Damage as Life",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_55876295"
+          ],
+          "explicit": [
+           "explicit.stat_55876295"
+          ],
+          "fractured": [
+           "fractured.stat_55876295"
+          ],
+          "rune": [
+           "rune.stat_55876295"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Leeches #% of Physical Damage as Life"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "dp": true,
+     "id": "local_life_leech_from_physical_damage_permyriad",
+     "matchers": [
+      {
+       "string": "Leeches #% of Physical Damage as Life"
+      }
+     ],
+     "ref": "Leeches #% of Physical Damage as Life",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_55876295"
+       ],
+       "explicit": [
+        "explicit.stat_55876295"
+       ],
+       "fractured": [
+        "fractured.stat_55876295"
+       ],
+       "rune": [
+        "rune.stat_55876295"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 20,
+       "min": 11,
+       "value": 20
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name61",
+        "tags": [
+         "Attribute",
+         "Attack"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 20,
+          "min": 11,
+          "unscalable": false,
+          "value": 20
+         },
+         "stat": {
+          "better": 1,
+          "id": "mana_regeneration_rate_+%_while_stationary",
+          "matchers": [
+           {
+            "string": "#% increased Mana Regeneration Rate while stationary"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Mana Regeneration Rate while stationary"
+           }
+          ],
+          "ref": "#% increased Mana Regeneration Rate while stationary",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3308030688"
+            ],
+            "explicit": [
+             "explicit.stat_3308030688"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Mana Regeneration Rate while stationary"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 20,
+        "min": 11,
+        "unscalable": false,
+        "value": 20
+       },
+       "stat": {
+        "better": 1,
+        "id": "mana_regeneration_rate_+%_while_stationary",
+        "matchers": [
+         {
+          "string": "#% increased Mana Regeneration Rate while stationary"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Mana Regeneration Rate while stationary"
+         }
+        ],
+        "ref": "#% increased Mana Regeneration Rate while stationary",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3308030688"
+          ],
+          "explicit": [
+           "explicit.stat_3308030688"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Mana Regeneration Rate while stationary"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "mana_regeneration_rate_+%_while_stationary",
+     "matchers": [
+      {
+       "string": "#% increased Mana Regeneration Rate while stationary"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Mana Regeneration Rate while stationary"
+      }
+     ],
+     "ref": "#% increased Mana Regeneration Rate while stationary",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3308030688"
+       ],
+       "explicit": [
+        "explicit.stat_3308030688"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

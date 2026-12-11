@@ -1,0 +1,57 @@
+{
+ "ok": {
+  "category": "Gem",
+  "gemLevel": 2,
+  "gemSockets": {
+   "number": 2,
+   "white": 0
+  },
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Active Skill Gem"
+   },
+   "gem": {
+    "awakened": false,
+    "transfigured": false
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvRXhwZWRpdGlvbkZyYWdtZW50c29mdGhlUGFzdEdlbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/eaddad91c3/ExpeditionFragmentsofthePastGem.png",
+   "name": "Фрагменты прошлого",
+   "namespace": "GEM",
+   "refName": "Fragments Of The Past",
+   "tags": [
+    "runeforged"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Active Skill Gem"
+    },
+    "gem": {
+     "awakened": false,
+     "transfigured": false
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvRXhwZWRpdGlvbkZyYWdtZW50c29mdGhlUGFzdEdlbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/eaddad91c3/ExpeditionFragmentsofthePastGem.png",
+    "name": "Фрагменты прошлого",
+    "namespace": "GEM",
+    "refName": "Fragments Of The Past",
+    "tags": [
+     "runeforged"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Фрагменты прошлого",
+  "newMods": [],
+  "quality": 14,
+  "rawText": "Класс предмета: Skill Gems\nРедкость: Камень\nФрагменты прошлого\n--------\nSpell, AoE, Fire\nУровень: 2\nКачество: +14% (augmented)\n--------\nТребуется: Уровень 32, 103 Интеллект\n--------\nDeals fire damage.\n--------\nГнезда: G G",
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

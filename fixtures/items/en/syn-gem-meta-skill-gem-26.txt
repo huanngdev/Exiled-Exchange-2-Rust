@@ -1,0 +1,13 @@
+Item Class: Skill Gems
+Rarity: Gem
+Cast on Elemental Ailment
+--------
+Spell, AoE, Fire
+Level: 11
+Quality: +12% (augmented)
+--------
+Requires: Level 24, 14 Intelligence
+--------
+Deals fire damage.
+--------
+Sockets: G G

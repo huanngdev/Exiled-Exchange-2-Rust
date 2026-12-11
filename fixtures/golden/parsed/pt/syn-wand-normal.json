@@ -1,0 +1,60 @@
+{
+ "ok": {
+  "category": "Wand",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Wand"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9CYXNldHlwZXMvV2FuZDA2IiwidyI6MSwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/ade4b84c31/Wand06.png",
+   "name": "Varinha Galvânica",
+   "namespace": "ITEM",
+   "refName": "Galvanic Wand",
+   "tags": [
+    "no_fire_spell_mods",
+    "no_cold_spell_mods",
+    "no_chaos_spell_mods",
+    "no_physical_spell_mods",
+    "lightning_implicit_skill"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Wand"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9CYXNldHlwZXMvV2FuZDA2IiwidyI6MSwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/ade4b84c31/Wand06.png",
+    "name": "Varinha Galvânica",
+    "namespace": "ITEM",
+    "refName": "Galvanic Wand",
+    "tags": [
+     "no_fire_spell_mods",
+     "no_cold_spell_mods",
+     "no_chaos_spell_mods",
+     "no_physical_spell_mods",
+     "lightning_implicit_skill"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 30,
+  "name": "Varinha Galvânica",
+  "newMods": [],
+  "quality": 11,
+  "rarity": "Normal",
+  "rawText": "Classe do Item: Wand\nRaridade: Normal\nVarinha Galvânica\n--------\nQualidade: +11% (augmented)\n--------\nRequer: Nível 16, 150 Inteligência\n--------\nNível do Item: 30",
+  "requires": {
+   "dex": 0,
+   "int": 150,
+   "level": 16,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "ok": {
+  "category": "Talisman",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Talisman"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9UYWxpc21hbnMvUmFiaWRUYWxpc21hbiIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/848a8c92de/RabidTalisman.png",
+   "name": "Fury Talisman",
+   "namespace": "ITEM",
+   "refName": "Fury Talisman",
+   "tags": [
+    "vaal_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Talisman"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9UYWxpc21hbnMvUmFiaWRUYWxpc21hbiIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/848a8c92de/RabidTalisman.png",
+    "name": "Fury Talisman",
+    "namespace": "ITEM",
+    "refName": "Fury Talisman",
+    "tags": [
+     "vaal_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 26,
+  "name": "Fury Talisman",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "Item Class: Talisman\nRarity: Normal\nFury Talisman\n--------\nPhysical Damage: 7-129\nCritical Hit Chance: 7.19%\nAttacks per Second: 1.36\n--------\nRequires: Level 63, 35 Intelligence\n--------\nItem Level: 26",
+  "requires": {
+   "dex": 0,
+   "int": 35,
+   "level": 63,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": [],
+  "weaponAS": 1.36,
+  "weaponCRIT": 7.19,
+  "weaponPHYSICAL": 68
+ }
+}

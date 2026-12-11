@@ -1,0 +1,9 @@
+Classe do Item: Gloves
+Raridade: Normal
+Superior Braçais Imponentes Runiforjados
+--------
+Evasão: 109
+--------
+Requer: Nível 67, 133 Inteligência
+--------
+Nível do Item: 38

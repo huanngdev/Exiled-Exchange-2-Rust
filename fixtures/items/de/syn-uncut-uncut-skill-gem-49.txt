@@ -1,0 +1,7 @@
+Gegenstandsklasse: Uncut Skill Gems
+Seltenheit: Währung
+Ungeschnittene Fertigkeitengemme (Level 8)
+--------
+Creates a Skill Gem
+--------
+Right click.

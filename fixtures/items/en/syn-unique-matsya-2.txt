@@ -1,0 +1,17 @@
+Item Class: Warstaff
+Rarity: Unique
+Matsya
+Runeforged Crescent Quarterstaff
+--------
+Item Level: 84
+--------
+{ Unique Modifier — Resistance }
+Regenerate 20.1(7.2-31.2) Life per second per Maximum Energy Shield
+{ Unique Modifier — Defences, Life }
+Abyssal Wasting also applies +32(30-44)% to Fire Resistance
+{ Unique Modifier — Life }
+42(20-43)% to Cold and Chaos Resistances
+{ Unique Modifier — Elemental, Mana }
+Small Passive Skills in Radius also grant Minions have +18(18-24)% to all Elemental Resistances
+{ Unique Modifier — Elemental, Caster }
+Small Passive Skills in Radius also grant 27.5(26.2-32.3)% increased Charm Effect Duration

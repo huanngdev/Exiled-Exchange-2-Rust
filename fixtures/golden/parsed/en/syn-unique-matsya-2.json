@@ -1,0 +1,804 @@
+{
+ "ok": {
+  "baseType": "Runeforged Crescent Quarterstaff",
+  "category": "Warstaff",
+  "influences": [],
+  "info": {
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9XYXJTdGF2ZXMvVW5pcXVlcy9NYXRzeWEiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8bdeb43831/Matsya.png",
+   "name": "Matsya",
+   "namespace": "UNIQUE",
+   "refName": "Matsya",
+   "tags": [
+    "maraketh_basetype",
+    "runeforged"
+   ],
+   "unique": {
+    "base": "Runeforged Crescent Quarterstaff"
+   },
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9XYXJTdGF2ZXMvVW5pcXVlcy9NYXRzeWEiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8bdeb43831/Matsya.png",
+    "name": "Matsya",
+    "namespace": "UNIQUE",
+    "refName": "Matsya",
+    "tags": [
+     "maraketh_basetype",
+     "runeforged"
+    ],
+    "unique": {
+     "base": "Runeforged Crescent Quarterstaff"
+    },
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 84,
+  "name": "Matsya",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Resistance"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 31.2,
+       "min": 7.2,
+       "unscalable": false,
+       "value": 20.1
+      },
+      "stat": {
+       "better": 1,
+       "dp": true,
+       "id": "life_regeneration_per_minute_per_maximum_energy_shield",
+       "matchers": [
+        {
+         "string": "Regenerate # Life per second per Maximum Energy Shield"
+        }
+       ],
+       "ref": "Regenerate # Life per second per Maximum Energy Shield",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3276271783"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Regenerate # Life per second per Maximum Energy Shield"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Defences",
+      "Life"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 44,
+       "min": 30,
+       "unscalable": false,
+       "value": 32
+      },
+      "stat": {
+       "better": 1,
+       "id": "abyssal_wasting_fire_resistance_%",
+       "matchers": [
+        {
+         "string": "Abyssal Wasting also applies #% to Fire Resistance"
+        }
+       ],
+       "ref": "Abyssal Wasting also applies #% to Fire Resistance",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2991563371"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Abyssal Wasting also applies #% to Fire Resistance"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Life"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 43,
+       "min": 20,
+       "unscalable": false,
+       "value": 42
+      },
+      "stat": {
+       "better": 1,
+       "id": "cold_and_chaos_damage_resistance_%",
+       "matchers": [
+        {
+         "string": "#% to Cold and Chaos Resistances"
+        }
+       ],
+       "ref": "#% to Cold and Chaos Resistances",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3393628375"
+         ],
+         "explicit": [
+          "explicit.stat_3393628375"
+         ],
+         "fractured": [
+          "fractured.stat_3393628375"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% to Cold and Chaos Resistances"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Elemental",
+      "Mana"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 24,
+       "min": 18,
+       "unscalable": false,
+       "value": 18
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant Minions have #% to all Elemental Resistances"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant Minions have #% to all Elemental Resistances",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3225608889"
+         ],
+         "explicit": [
+          "explicit.stat_3225608889"
+         ],
+         "fractured": [
+          "fractured.stat_3225608889"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant Minions have #% to all Elemental Resistances"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Elemental",
+      "Caster"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 32.3,
+       "min": 26.2,
+       "unscalable": false,
+       "value": 27.5
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant #% increased Charm Effect Duration"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Charm Effect Duration",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3088348485"
+         ],
+         "explicit": [
+          "explicit.stat_3088348485"
+         ],
+         "fractured": [
+          "fractured.stat_3088348485"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant #% increased Charm Effect Duration"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Item Class: Warstaff\nRarity: Unique\nMatsya\nRuneforged Crescent Quarterstaff\n--------\nItem Level: 84\n--------\n{ Unique Modifier — Resistance }\nRegenerate 20.1(7.2-31.2) Life per second per Maximum Energy Shield\n{ Unique Modifier — Defences, Life }\nAbyssal Wasting also applies +32(30-44)% to Fire Resistance\n{ Unique Modifier — Life }\n42(20-43)% to Cold and Chaos Resistances\n{ Unique Modifier — Elemental, Mana }\nSmall Passive Skills in Radius also grant Minions have +18(18-24)% to all Elemental Resistances\n{ Unique Modifier — Elemental, Caster }\nSmall Passive Skills in Radius also grant 27.5(26.2-32.3)% increased Charm Effect Duration",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 31.2,
+       "min": 7.2,
+       "value": 20.1
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Resistance"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 31.2,
+          "min": 7.2,
+          "unscalable": false,
+          "value": 20.1
+         },
+         "stat": {
+          "better": 1,
+          "dp": true,
+          "id": "life_regeneration_per_minute_per_maximum_energy_shield",
+          "matchers": [
+           {
+            "string": "Regenerate # Life per second per Maximum Energy Shield"
+           }
+          ],
+          "ref": "Regenerate # Life per second per Maximum Energy Shield",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3276271783"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Regenerate # Life per second per Maximum Energy Shield"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 31.2,
+        "min": 7.2,
+        "unscalable": false,
+        "value": 20.1
+       },
+       "stat": {
+        "better": 1,
+        "dp": true,
+        "id": "life_regeneration_per_minute_per_maximum_energy_shield",
+        "matchers": [
+         {
+          "string": "Regenerate # Life per second per Maximum Energy Shield"
+         }
+        ],
+        "ref": "Regenerate # Life per second per Maximum Energy Shield",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3276271783"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Regenerate # Life per second per Maximum Energy Shield"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "dp": true,
+     "id": "life_regeneration_per_minute_per_maximum_energy_shield",
+     "matchers": [
+      {
+       "string": "Regenerate # Life per second per Maximum Energy Shield"
+      }
+     ],
+     "ref": "Regenerate # Life per second per Maximum Energy Shield",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3276271783"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 44,
+       "min": 30,
+       "value": 32
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Defences",
+         "Life"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 44,
+          "min": 30,
+          "unscalable": false,
+          "value": 32
+         },
+         "stat": {
+          "better": 1,
+          "id": "abyssal_wasting_fire_resistance_%",
+          "matchers": [
+           {
+            "string": "Abyssal Wasting also applies #% to Fire Resistance"
+           }
+          ],
+          "ref": "Abyssal Wasting also applies #% to Fire Resistance",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2991563371"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Abyssal Wasting also applies #% to Fire Resistance"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 44,
+        "min": 30,
+        "unscalable": false,
+        "value": 32
+       },
+       "stat": {
+        "better": 1,
+        "id": "abyssal_wasting_fire_resistance_%",
+        "matchers": [
+         {
+          "string": "Abyssal Wasting also applies #% to Fire Resistance"
+         }
+        ],
+        "ref": "Abyssal Wasting also applies #% to Fire Resistance",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2991563371"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Abyssal Wasting also applies #% to Fire Resistance"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "abyssal_wasting_fire_resistance_%",
+     "matchers": [
+      {
+       "string": "Abyssal Wasting also applies #% to Fire Resistance"
+      }
+     ],
+     "ref": "Abyssal Wasting also applies #% to Fire Resistance",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2991563371"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 43,
+       "min": 20,
+       "value": 42
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Life"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 43,
+          "min": 20,
+          "unscalable": false,
+          "value": 42
+         },
+         "stat": {
+          "better": 1,
+          "id": "cold_and_chaos_damage_resistance_%",
+          "matchers": [
+           {
+            "string": "#% to Cold and Chaos Resistances"
+           }
+          ],
+          "ref": "#% to Cold and Chaos Resistances",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3393628375"
+            ],
+            "explicit": [
+             "explicit.stat_3393628375"
+            ],
+            "fractured": [
+             "fractured.stat_3393628375"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% to Cold and Chaos Resistances"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 43,
+        "min": 20,
+        "unscalable": false,
+        "value": 42
+       },
+       "stat": {
+        "better": 1,
+        "id": "cold_and_chaos_damage_resistance_%",
+        "matchers": [
+         {
+          "string": "#% to Cold and Chaos Resistances"
+         }
+        ],
+        "ref": "#% to Cold and Chaos Resistances",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3393628375"
+          ],
+          "explicit": [
+           "explicit.stat_3393628375"
+          ],
+          "fractured": [
+           "fractured.stat_3393628375"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% to Cold and Chaos Resistances"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "cold_and_chaos_damage_resistance_%",
+     "matchers": [
+      {
+       "string": "#% to Cold and Chaos Resistances"
+      }
+     ],
+     "ref": "#% to Cold and Chaos Resistances",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3393628375"
+       ],
+       "explicit": [
+        "explicit.stat_3393628375"
+       ],
+       "fractured": [
+        "fractured.stat_3393628375"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 24,
+       "min": 18,
+       "value": 18
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Elemental",
+         "Mana"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 24,
+          "min": 18,
+          "unscalable": false,
+          "value": 18
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant Minions have #% to all Elemental Resistances"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant Minions have #% to all Elemental Resistances",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3225608889"
+            ],
+            "explicit": [
+             "explicit.stat_3225608889"
+            ],
+            "fractured": [
+             "fractured.stat_3225608889"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant Minions have #% to all Elemental Resistances"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 24,
+        "min": 18,
+        "unscalable": false,
+        "value": 18
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant Minions have #% to all Elemental Resistances"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant Minions have #% to all Elemental Resistances",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3225608889"
+          ],
+          "explicit": [
+           "explicit.stat_3225608889"
+          ],
+          "fractured": [
+           "fractured.stat_3225608889"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant Minions have #% to all Elemental Resistances"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant Minions have #% to all Elemental Resistances"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant Minions have #% to all Elemental Resistances",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3225608889"
+       ],
+       "explicit": [
+        "explicit.stat_3225608889"
+       ],
+       "fractured": [
+        "fractured.stat_3225608889"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 32.3,
+       "min": 26.2,
+       "value": 27.5
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Elemental",
+         "Caster"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 32.3,
+          "min": 26.2,
+          "unscalable": false,
+          "value": 27.5
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant #% increased Charm Effect Duration"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Charm Effect Duration",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3088348485"
+            ],
+            "explicit": [
+             "explicit.stat_3088348485"
+            ],
+            "fractured": [
+             "fractured.stat_3088348485"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant #% increased Charm Effect Duration"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 32.3,
+        "min": 26.2,
+        "unscalable": false,
+        "value": 27.5
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant #% increased Charm Effect Duration"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Charm Effect Duration",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3088348485"
+          ],
+          "explicit": [
+           "explicit.stat_3088348485"
+          ],
+          "fractured": [
+           "fractured.stat_3088348485"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant #% increased Charm Effect Duration"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant #% increased Charm Effect Duration"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Charm Effect Duration",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3088348485"
+       ],
+       "explicit": [
+        "explicit.stat_3088348485"
+       ],
+       "fractured": [
+        "fractured.stat_3088348485"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

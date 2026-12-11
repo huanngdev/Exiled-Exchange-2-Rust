@@ -1,0 +1,10 @@
+Item Class: MiscMapItem
+Rarity: Currency
+Test of Will Barya
+--------
+Stack Size: 2/10
+--------
+Area Level: 69
+Number of Trials: 2
+--------
+Use it somewhere.

@@ -1,0 +1,49 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "TowerAugment"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRCcmVhY2giLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/b45b6e660e/PrecursorTabletBreach.png",
+   "name": "Tablilla de fisura",
+   "namespace": "ITEM",
+   "refName": "Breach Tablet",
+   "tags": [
+    "tower_augment_breach",
+    "tower_augment"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "TowerAugment"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRCcmVhY2giLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/b45b6e660e/PrecursorTabletBreach.png",
+    "name": "Tablilla de fisura",
+    "namespace": "ITEM",
+    "refName": "Breach Tablet",
+    "tags": [
+     "tower_augment_breach",
+     "tower_augment"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Tablilla de fisura",
+  "newMods": [],
+  "rawText": "Clase de objeto: TowerAugment\nRareza: Objetos monetarios\nTablilla de fisura\n--------\nTamaño de la pila: 1/10\n--------\nNivel del área: 73\nNúmero de pruebas: 4\n--------\nUse it somewhere.",
+  "stackSize": {
+   "max": 10,
+   "value": 1
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

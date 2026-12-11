@@ -1,0 +1,15 @@
+Classe do Item: Spear
+Raridade: Normal
+Lança de Guerra Runiforjada
+--------
+Qualidade: +13% (augmented)
+Dano Físico: 6-76 (augmented)
+Dano Elemental: 15-55 (fire), 5-16 (cold)
+Chance de Golpe Crítico: 7.60%
+Ataques por Segundo: 1.67
+--------
+Requer: Nível 17, 102 Inteligência
+--------
+Encaixes: S S S
+--------
+Nível do Item: 66

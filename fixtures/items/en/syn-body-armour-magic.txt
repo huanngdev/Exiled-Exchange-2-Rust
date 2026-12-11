@@ -1,0 +1,18 @@
+Item Class: Body Armour
+Rarity: Magic
+Pulsing Runemastered Grasping Mail of Nourishment
+--------
+Quality: +18% (augmented)
+Armour: 421
+--------
+Requires: Level 60, 80 Dexterity
+--------
+Item Level: 80
+--------
+{ Implicit Modifier — Elemental, Speed }
+Area contains +28.2(11.5-32.7)% increased number of Monster Markers
+--------
+{ Prefix Modifier "Name66" (Tier: 9) — Mana, Life }
+Notable Passive Skills in Radius also grant 29(29-38)% increased Slowing Potency of Debuffs on You
+{ Suffix Modifier "Name1" (Tier: 3) — Mana, Life }
+27(27-29) to +36(26-48) added Physical Thorns damage per Runic Plate

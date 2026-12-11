@@ -1,0 +1,568 @@
+{
+ "ok": {
+  "category": "Charm",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Charm"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL0Jhc2V0eXBlcy9Hb2xkZW5DaGFybSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3a4530590e/GoldenCharm.png",
+   "name": "Золотой оберег",
+   "namespace": "ITEM",
+   "refName": "Golden Charm",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Charm"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL0Jhc2V0eXBlcy9Hb2xkZW5DaGFybSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3a4530590e/GoldenCharm.png",
+    "name": "Золотой оберег",
+    "namespace": "ITEM",
+    "refName": "Golden Charm",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 62,
+  "name": "Золотой оберег",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attack"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 30,
+       "min": 19,
+       "unscalable": false,
+       "value": 24
+      },
+      "stat": {
+       "better": 1,
+       "id": "flask_charges_gained_+%",
+       "matchers": [
+        {
+         "string": "#% увеличение количества получаемых зарядов флакона"
+        },
+        {
+         "negate": true,
+         "string": "#% уменьшение количества получаемых зарядов флакона"
+        }
+       ],
+       "ref": "#% increased Flask Charges gained",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1836676211"
+         ],
+         "explicit": [
+          "explicit.stat_1836676211"
+         ],
+         "fractured": [
+          "fractured.stat_1836676211"
+         ],
+         "implicit": [
+          "implicit.stat_1836676211"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% увеличение количества получаемых зарядов флакона"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name81",
+     "tags": [
+      "Caster",
+      "Elemental"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 34,
+       "min": 16,
+       "unscalable": false,
+       "value": 23
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_base_evasion_rating",
+       "matchers": [
+        {
+         "string": "# к уклонению"
+        }
+       ],
+       "ref": "# to Evasion Rating",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2144192055",
+          "desecrated.stat_53045048"
+         ],
+         "explicit": [
+          "explicit.stat_2144192055",
+          "explicit.stat_53045048"
+         ],
+         "fractured": [
+          "fractured.stat_2144192055",
+          "fractured.stat_53045048"
+         ],
+         "rune": [
+          "rune.stat_53045048"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# к уклонению"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name59",
+     "tags": [
+      "Caster",
+      "Attack"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 2,
+       "unscalable": false,
+       "value": 22
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_base_maximum_life_+_per_rune_or_soul_core",
+       "matchers": [
+        {
+         "string": "# к максимуму здоровья за каждое заполненное гнездо"
+        }
+       ],
+       "ref": "# to maximum Life per Socket filled",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_150391334"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# к максимуму здоровья за каждое заполненное гнездо"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 7,
+  "rarity": "Magic",
+  "rawText": "Класс предмета: Charm\nРедкость: Волшебный\nPulsing Золотой оберег of Warmth\n--------\nКачество: +7% (augmented)\n--------\nУровень предмета: 62\n--------\n{ Собственное свойство — Attack }\n24(19-30)% увеличение количества получаемых зарядов флакона\n--------\n{ Префикс \"Name81\" (Уровень: 1) — Caster, Elemental }\n+23(16-34) к уклонению\n{ Суффикс \"Name59\" (Уровень: 3) — Caster, Attack }\n22(2-26) к максимуму здоровья за каждое заполненное гнездо",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 30,
+       "min": 19,
+       "value": 24
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attack"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 30,
+          "min": 19,
+          "unscalable": false,
+          "value": 24
+         },
+         "stat": {
+          "better": 1,
+          "id": "flask_charges_gained_+%",
+          "matchers": [
+           {
+            "string": "#% увеличение количества получаемых зарядов флакона"
+           },
+           {
+            "negate": true,
+            "string": "#% уменьшение количества получаемых зарядов флакона"
+           }
+          ],
+          "ref": "#% increased Flask Charges gained",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1836676211"
+            ],
+            "explicit": [
+             "explicit.stat_1836676211"
+            ],
+            "fractured": [
+             "fractured.stat_1836676211"
+            ],
+            "implicit": [
+             "implicit.stat_1836676211"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% увеличение количества получаемых зарядов флакона"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 30,
+        "min": 19,
+        "unscalable": false,
+        "value": 24
+       },
+       "stat": {
+        "better": 1,
+        "id": "flask_charges_gained_+%",
+        "matchers": [
+         {
+          "string": "#% увеличение количества получаемых зарядов флакона"
+         },
+         {
+          "negate": true,
+          "string": "#% уменьшение количества получаемых зарядов флакона"
+         }
+        ],
+        "ref": "#% increased Flask Charges gained",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1836676211"
+          ],
+          "explicit": [
+           "explicit.stat_1836676211"
+          ],
+          "fractured": [
+           "fractured.stat_1836676211"
+          ],
+          "implicit": [
+           "implicit.stat_1836676211"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% увеличение количества получаемых зарядов флакона"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "flask_charges_gained_+%",
+     "matchers": [
+      {
+       "string": "#% увеличение количества получаемых зарядов флакона"
+      },
+      {
+       "negate": true,
+       "string": "#% уменьшение количества получаемых зарядов флакона"
+      }
+     ],
+     "ref": "#% increased Flask Charges gained",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1836676211"
+       ],
+       "explicit": [
+        "explicit.stat_1836676211"
+       ],
+       "fractured": [
+        "fractured.stat_1836676211"
+       ],
+       "implicit": [
+        "implicit.stat_1836676211"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 34,
+       "min": 16,
+       "value": 23
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name81",
+        "tags": [
+         "Caster",
+         "Elemental"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 34,
+          "min": 16,
+          "unscalable": false,
+          "value": 23
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_base_evasion_rating",
+          "matchers": [
+           {
+            "string": "# к уклонению"
+           }
+          ],
+          "ref": "# to Evasion Rating",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2144192055",
+             "desecrated.stat_53045048"
+            ],
+            "explicit": [
+             "explicit.stat_2144192055",
+             "explicit.stat_53045048"
+            ],
+            "fractured": [
+             "fractured.stat_2144192055",
+             "fractured.stat_53045048"
+            ],
+            "rune": [
+             "rune.stat_53045048"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# к уклонению"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 34,
+        "min": 16,
+        "unscalable": false,
+        "value": 23
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_base_evasion_rating",
+        "matchers": [
+         {
+          "string": "# к уклонению"
+         }
+        ],
+        "ref": "# to Evasion Rating",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2144192055",
+           "desecrated.stat_53045048"
+          ],
+          "explicit": [
+           "explicit.stat_2144192055",
+           "explicit.stat_53045048"
+          ],
+          "fractured": [
+           "fractured.stat_2144192055",
+           "fractured.stat_53045048"
+          ],
+          "rune": [
+           "rune.stat_53045048"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# к уклонению"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_base_evasion_rating",
+     "matchers": [
+      {
+       "string": "# к уклонению"
+      }
+     ],
+     "ref": "# to Evasion Rating",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2144192055",
+        "desecrated.stat_53045048"
+       ],
+       "explicit": [
+        "explicit.stat_2144192055",
+        "explicit.stat_53045048"
+       ],
+       "fractured": [
+        "fractured.stat_2144192055",
+        "fractured.stat_53045048"
+       ],
+       "rune": [
+        "rune.stat_53045048"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 2,
+       "value": 22
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name59",
+        "tags": [
+         "Caster",
+         "Attack"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 2,
+          "unscalable": false,
+          "value": 22
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_base_maximum_life_+_per_rune_or_soul_core",
+          "matchers": [
+           {
+            "string": "# к максимуму здоровья за каждое заполненное гнездо"
+           }
+          ],
+          "ref": "# to maximum Life per Socket filled",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_150391334"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# к максимуму здоровья за каждое заполненное гнездо"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 2,
+        "unscalable": false,
+        "value": 22
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_base_maximum_life_+_per_rune_or_soul_core",
+        "matchers": [
+         {
+          "string": "# к максимуму здоровья за каждое заполненное гнездо"
+         }
+        ],
+        "ref": "# to maximum Life per Socket filled",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_150391334"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# к максимуму здоровья за каждое заполненное гнездо"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_base_maximum_life_+_per_rune_or_soul_core",
+     "matchers": [
+      {
+       "string": "# к максимуму здоровья за каждое заполненное гнездо"
+      }
+     ],
+     "ref": "# to maximum Life per Socket filled",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_150391334"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

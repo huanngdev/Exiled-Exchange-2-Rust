@@ -1,0 +1,12 @@
+Item Class: Shield
+Rarity: Normal
+Runeforged Avian Targe
+--------
+Quality: +10% (augmented)
+Armour: 86 (augmented)
+Evasion Rating: 78
+Block chance: 34%
+--------
+Requires: Level 28, 52 Intelligence
+--------
+Item Level: 68

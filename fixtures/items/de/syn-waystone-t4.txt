@@ -1,0 +1,22 @@
+Gegenstandsklasse: Waystones
+Seltenheit: Selten
+Desolate Route
+Wegstein (Level 4)
+--------
+Wiederbelebungen verfügbar: 4 (augmented)
+Monstergruppengröße: +32% (augmented)
+Magische Monster: +23% (augmented)
+Seltene Monster: +59% (augmented)
+Chance auf fallen gelassene Wegsteine: +112% (augmented)
+Gegenstandsseltenheit: +7% (augmented)
+--------
+Gegenstandsstufe: 64
+--------
+{ Präfix-Modifikator "Name83" (Level: 9) }
+25(16-27)% erhöhte Bewegungsgeschwindigkeit bei vollem Leben
+{ Präfix-Modifikator "Name31" (Level: 7) }
++22(15-25) zur Stufe aller Kältezauber-Fertigkeiten
+{ Suffix-Modifikator "Name56" (Level: 6) }
+Risse in Gebieten enthalten 14(13-35) zusätzliche klammernde Hände
+{ Suffix-Modifikator "Name78" (Level: 5) }
+27(24-36)% mehr maximaler physischer Angriffsschaden

@@ -1,0 +1,685 @@
+{
+ "ok": {
+  "armourES": 23,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": null,
+  "category": "Focus",
+  "influences": [],
+  "info": {
+   "armour": {
+    "es": [
+     23,
+     23
+    ]
+   },
+   "craftable": {
+    "category": "Focus"
+   },
+   "h": 3,
+   "icon": "%NOT_FOUND%",
+   "name": "Runemastered Woven Focus",
+   "namespace": "ITEM",
+   "refName": "Runemastered Woven Focus",
+   "tags": [
+    "int_armour",
+    "ezomyte_basetype",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "es": [
+      23,
+      23
+     ]
+    },
+    "craftable": {
+     "category": "Focus"
+    },
+    "h": 3,
+    "icon": "%NOT_FOUND%",
+    "name": "Runemastered Woven Focus",
+    "namespace": "ITEM",
+    "refName": "Runemastered Woven Focus",
+    "tags": [
+     "int_armour",
+     "ezomyte_basetype",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 48,
+  "name": "Runemastered Woven Focus",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attack",
+      "Defences"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 25,
+       "min": 14,
+       "unscalable": false,
+       "value": 16
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_spirit",
+       "matchers": [
+        {
+         "string": "# to Spirit"
+        }
+       ],
+       "ref": "# to Spirit",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3981240776"
+         ],
+         "desecrated": [
+          "desecrated.stat_2704225257",
+          "desecrated.stat_3981240776"
+         ],
+         "enchant": [
+          "enchant.stat_3981240776"
+         ],
+         "explicit": [
+          "explicit.stat_2704225257",
+          "explicit.stat_3981240776"
+         ],
+         "fractured": [
+          "fractured.stat_2704225257",
+          "fractured.stat_3981240776"
+         ],
+         "implicit": [
+          "implicit.stat_3981240776"
+         ],
+         "rune": [
+          "rune.stat_2704225257",
+          "rune.stat_3981240776"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to Spirit"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name49",
+     "tags": [
+      "Elemental",
+      "Life"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 19.8,
+       "min": 11.7,
+       "unscalable": false,
+       "value": 12.3
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant Minions have #% increased maximum Life"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant Minions have #% increased maximum Life",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_378796798"
+         ],
+         "explicit": [
+          "explicit.stat_378796798"
+         ],
+         "fractured": [
+          "fractured.stat_378796798"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant Minions have #% increased maximum Life"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name2",
+     "tags": [
+      "Attack",
+      "Mana"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 35,
+       "min": 25,
+       "unscalable": false,
+       "value": 34
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_maximum_mana",
+       "matchers": [
+        {
+         "string": "# to maximum Mana"
+        }
+       ],
+       "ref": "# to maximum Mana",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_1050105434"
+         ],
+         "desecrated": [
+          "desecrated.stat_1050105434"
+         ],
+         "enchant": [
+          "enchant.stat_1050105434"
+         ],
+         "explicit": [
+          "explicit.stat_1050105434"
+         ],
+         "fractured": [
+          "fractured.stat_1050105434"
+         ],
+         "implicit": [
+          "implicit.stat_1050105434"
+         ],
+         "rune": [
+          "rune.stat_1050105434"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to maximum Mana"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Item Class: Focus\nRarity: Magic\nPulsing Runemastered Woven Focus of Nourishment\n--------\nEnergy Shield: 23\n--------\nRequires: Level 47, 108 Dexterity\n--------\nItem Level: 48\n--------\n{ Implicit Modifier — Attack, Defences }\n16(14-25) to Spirit\n--------\n{ Prefix Modifier \"Name49\" (Tier: 6) — Elemental, Life }\nSmall Passive Skills in Radius also grant Minions have +12.3(11.7-19.8)% increased maximum Life\n{ Suffix Modifier \"Name2\" (Tier: 3) — Attack, Mana }\n34(25-35) to maximum Mana",
+  "requires": {
+   "dex": 108,
+   "int": 0,
+   "level": 47,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 25,
+       "min": 14,
+       "value": 16
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attack",
+         "Defences"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 25,
+          "min": 14,
+          "unscalable": false,
+          "value": 16
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_spirit",
+          "matchers": [
+           {
+            "string": "# to Spirit"
+           }
+          ],
+          "ref": "# to Spirit",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3981240776"
+            ],
+            "desecrated": [
+             "desecrated.stat_2704225257",
+             "desecrated.stat_3981240776"
+            ],
+            "enchant": [
+             "enchant.stat_3981240776"
+            ],
+            "explicit": [
+             "explicit.stat_2704225257",
+             "explicit.stat_3981240776"
+            ],
+            "fractured": [
+             "fractured.stat_2704225257",
+             "fractured.stat_3981240776"
+            ],
+            "implicit": [
+             "implicit.stat_3981240776"
+            ],
+            "rune": [
+             "rune.stat_2704225257",
+             "rune.stat_3981240776"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Spirit"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 25,
+        "min": 14,
+        "unscalable": false,
+        "value": 16
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_spirit",
+        "matchers": [
+         {
+          "string": "# to Spirit"
+         }
+        ],
+        "ref": "# to Spirit",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3981240776"
+          ],
+          "desecrated": [
+           "desecrated.stat_2704225257",
+           "desecrated.stat_3981240776"
+          ],
+          "enchant": [
+           "enchant.stat_3981240776"
+          ],
+          "explicit": [
+           "explicit.stat_2704225257",
+           "explicit.stat_3981240776"
+          ],
+          "fractured": [
+           "fractured.stat_2704225257",
+           "fractured.stat_3981240776"
+          ],
+          "implicit": [
+           "implicit.stat_3981240776"
+          ],
+          "rune": [
+           "rune.stat_2704225257",
+           "rune.stat_3981240776"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to Spirit"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_spirit",
+     "matchers": [
+      {
+       "string": "# to Spirit"
+      }
+     ],
+     "ref": "# to Spirit",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3981240776"
+       ],
+       "desecrated": [
+        "desecrated.stat_2704225257",
+        "desecrated.stat_3981240776"
+       ],
+       "enchant": [
+        "enchant.stat_3981240776"
+       ],
+       "explicit": [
+        "explicit.stat_2704225257",
+        "explicit.stat_3981240776"
+       ],
+       "fractured": [
+        "fractured.stat_2704225257",
+        "fractured.stat_3981240776"
+       ],
+       "implicit": [
+        "implicit.stat_3981240776"
+       ],
+       "rune": [
+        "rune.stat_2704225257",
+        "rune.stat_3981240776"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 19.8,
+       "min": 11.7,
+       "value": 12.3
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name49",
+        "tags": [
+         "Elemental",
+         "Life"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 19.8,
+          "min": 11.7,
+          "unscalable": false,
+          "value": 12.3
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant Minions have #% increased maximum Life"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant Minions have #% increased maximum Life",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_378796798"
+            ],
+            "explicit": [
+             "explicit.stat_378796798"
+            ],
+            "fractured": [
+             "fractured.stat_378796798"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant Minions have #% increased maximum Life"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 19.8,
+        "min": 11.7,
+        "unscalable": false,
+        "value": 12.3
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant Minions have #% increased maximum Life"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant Minions have #% increased maximum Life",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_378796798"
+          ],
+          "explicit": [
+           "explicit.stat_378796798"
+          ],
+          "fractured": [
+           "fractured.stat_378796798"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant Minions have #% increased maximum Life"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant Minions have #% increased maximum Life"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant Minions have #% increased maximum Life",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_378796798"
+       ],
+       "explicit": [
+        "explicit.stat_378796798"
+       ],
+       "fractured": [
+        "fractured.stat_378796798"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 35,
+       "min": 25,
+       "value": 34
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name2",
+        "tags": [
+         "Attack",
+         "Mana"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 35,
+          "min": 25,
+          "unscalable": false,
+          "value": 34
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_maximum_mana",
+          "matchers": [
+           {
+            "string": "# to maximum Mana"
+           }
+          ],
+          "ref": "# to maximum Mana",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_1050105434"
+            ],
+            "desecrated": [
+             "desecrated.stat_1050105434"
+            ],
+            "enchant": [
+             "enchant.stat_1050105434"
+            ],
+            "explicit": [
+             "explicit.stat_1050105434"
+            ],
+            "fractured": [
+             "fractured.stat_1050105434"
+            ],
+            "implicit": [
+             "implicit.stat_1050105434"
+            ],
+            "rune": [
+             "rune.stat_1050105434"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to maximum Mana"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 35,
+        "min": 25,
+        "unscalable": false,
+        "value": 34
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_maximum_mana",
+        "matchers": [
+         {
+          "string": "# to maximum Mana"
+         }
+        ],
+        "ref": "# to maximum Mana",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_1050105434"
+          ],
+          "desecrated": [
+           "desecrated.stat_1050105434"
+          ],
+          "enchant": [
+           "enchant.stat_1050105434"
+          ],
+          "explicit": [
+           "explicit.stat_1050105434"
+          ],
+          "fractured": [
+           "fractured.stat_1050105434"
+          ],
+          "implicit": [
+           "implicit.stat_1050105434"
+          ],
+          "rune": [
+           "rune.stat_1050105434"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to maximum Mana"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_maximum_mana",
+     "matchers": [
+      {
+       "string": "# to maximum Mana"
+      }
+     ],
+     "ref": "# to maximum Mana",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_1050105434"
+       ],
+       "desecrated": [
+        "desecrated.stat_1050105434"
+       ],
+       "enchant": [
+        "enchant.stat_1050105434"
+       ],
+       "explicit": [
+        "explicit.stat_1050105434"
+       ],
+       "fractured": [
+        "fractured.stat_1050105434"
+       ],
+       "implicit": [
+        "implicit.stat_1050105434"
+       ],
+       "rune": [
+        "rune.stat_1050105434"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

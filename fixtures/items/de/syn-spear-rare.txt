@@ -1,0 +1,32 @@
+Gegenstandsklasse: Spear
+Seltenheit: Selten
+Doom Storm
+Massiver Speer
+--------
+Qualität: +19% (augmented)
+Physischer Schaden: 17-87
+Elementarschaden: 20-40 (fire), 7-15 (cold)
+Kritische Trefferchance: 9.63%
+Angriffe pro Sekunde: 1.46
+--------
+Erfordert: Stufe 73, 114 Intelligenz
+--------
+Fassungen: S S
+--------
+Gegenstandsstufe: 49
+--------
+{ Impliziter Modifikator — Caster, Defences }
+Fügt Angriffen 21(19-28) bis 12(5-14) Blitzschaden hinzu
+--------
+{ Präfix-Modifikator "Name11" (Level: 1) — Damage, Defences }
+12(11-13) zur Stufe aller Fertigkeiten
+{ Präfix-Modifikator "Name74" (Level: 5) — Life }
+34(23-41)% Chance auf eine extra Gruppe von Monstern um Vaal-Leuchtfeuer in der Karte
+{ Präfix-Modifikator "Name13" (Level: 6) — Attack, Resistance }
+Bedeutende Passive Fertigkeiten im Radius gewähren auch 16(5-21)% erhöhte erhaltene Manafläschchenfüllungen
+{ Suffix-Modifikator "Name12" (Level: 8) — Defences, Life }
+34(26-45)% des Trefferschadens werden zuerst vom Leben Eurer Schemen abgezogen
+{ Entweiht Präfix-Modifikator "Name83" (Level: 9) — Elemental, Caster }
+8.9(7.7-8.3)% Chance, dass Ihr beim Erhalt von Rausch bei Treffer stattdessen bis zu maximalem Rausch erhaltet
+--------
+Verderbt

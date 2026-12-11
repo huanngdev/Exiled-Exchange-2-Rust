@@ -1,0 +1,405 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "category": "One Hand Axe",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "One Hand Axe"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kQXhlcy9CYXNldHlwZXMvMUhBeGUwOCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3995fe89e5/1HAxe08.png",
+   "name": "Opferaxt",
+   "namespace": "ITEM",
+   "refName": "Sacrificial Axe",
+   "tags": [
+    "vaal_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "One Hand Axe"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kQXhlcy9CYXNldHlwZXMvMUhBeGUwOCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3995fe89e5/1HAxe08.png",
+    "name": "Opferaxt",
+    "namespace": "ITEM",
+    "refName": "Sacrificial Axe",
+    "tags": [
+     "vaal_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 54,
+  "name": "Opferaxt",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name63",
+     "tags": [
+      "Damage"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 30.5,
+       "min": 13.8,
+       "unscalable": false,
+       "value": 24.1
+      },
+      "stat": {
+       "better": 1,
+       "id": "melee_damage_+%",
+       "matchers": [
+        {
+         "string": "#% erhöhter Nahkampfschaden"
+        },
+        {
+         "negate": true,
+         "string": "#% verringerter Nahkampfschaden"
+        }
+       ],
+       "ref": "#% increased Melee Damage",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1002362373"
+         ],
+         "explicit": [
+          "explicit.stat_1002362373"
+         ],
+         "fractured": [
+          "fractured.stat_1002362373"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% erhöhter Nahkampfschaden"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name54",
+     "tags": [
+      "Life"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 32.8,
+       "min": 14.2,
+       "unscalable": false,
+       "value": 32.3
+      },
+      "stat": {
+       "better": 1,
+       "id": "evasion_rating_+%_if_sprinting",
+       "matchers": [
+        {
+         "string": "#% erhöhter Ausweichwert während des Sprintens"
+        },
+        {
+         "negate": true,
+         "string": "#% verringerter Ausweichwert während des Sprintens"
+        }
+       ],
+       "ref": "#% increased Evasion Rating while Sprinting",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1586136369"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% erhöhter Ausweichwert während des Sprintens"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 5,
+  "rarity": "Magic",
+  "rawText": "Gegenstandsklasse: One Hand Axe\nSeltenheit: Magisch\nReaver's Opferaxt of Stunning\n--------\nQualität: +5% (augmented)\nPhysischer Schaden: 14-90\nKritische Trefferchance: 7.67%\nAngriffe pro Sekunde: 1.70\n--------\nErfordert: Stufe 3, 58 Intelligenz\n--------\nGegenstandsstufe: 54\n--------\n{ Präfix-Modifikator \"Name63\" (Level: 7) — Damage }\n24.1(13.8-30.5)% erhöhter Nahkampfschaden\n{ Suffix-Modifikator \"Name54\" (Level: 5) — Life }\n32.3(14.2-32.8)% erhöhter Ausweichwert während des Sprintens",
+  "requires": {
+   "dex": 0,
+   "int": 58,
+   "level": 3,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 30.5,
+       "min": 13.8,
+       "value": 24.1
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name63",
+        "tags": [
+         "Damage"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 30.5,
+          "min": 13.8,
+          "unscalable": false,
+          "value": 24.1
+         },
+         "stat": {
+          "better": 1,
+          "id": "melee_damage_+%",
+          "matchers": [
+           {
+            "string": "#% erhöhter Nahkampfschaden"
+           },
+           {
+            "negate": true,
+            "string": "#% verringerter Nahkampfschaden"
+           }
+          ],
+          "ref": "#% increased Melee Damage",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1002362373"
+            ],
+            "explicit": [
+             "explicit.stat_1002362373"
+            ],
+            "fractured": [
+             "fractured.stat_1002362373"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% erhöhter Nahkampfschaden"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 30.5,
+        "min": 13.8,
+        "unscalable": false,
+        "value": 24.1
+       },
+       "stat": {
+        "better": 1,
+        "id": "melee_damage_+%",
+        "matchers": [
+         {
+          "string": "#% erhöhter Nahkampfschaden"
+         },
+         {
+          "negate": true,
+          "string": "#% verringerter Nahkampfschaden"
+         }
+        ],
+        "ref": "#% increased Melee Damage",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1002362373"
+          ],
+          "explicit": [
+           "explicit.stat_1002362373"
+          ],
+          "fractured": [
+           "fractured.stat_1002362373"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% erhöhter Nahkampfschaden"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "melee_damage_+%",
+     "matchers": [
+      {
+       "string": "#% erhöhter Nahkampfschaden"
+      },
+      {
+       "negate": true,
+       "string": "#% verringerter Nahkampfschaden"
+      }
+     ],
+     "ref": "#% increased Melee Damage",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1002362373"
+       ],
+       "explicit": [
+        "explicit.stat_1002362373"
+       ],
+       "fractured": [
+        "fractured.stat_1002362373"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 32.8,
+       "min": 14.2,
+       "value": 32.3
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name54",
+        "tags": [
+         "Life"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 32.8,
+          "min": 14.2,
+          "unscalable": false,
+          "value": 32.3
+         },
+         "stat": {
+          "better": 1,
+          "id": "evasion_rating_+%_if_sprinting",
+          "matchers": [
+           {
+            "string": "#% erhöhter Ausweichwert während des Sprintens"
+           },
+           {
+            "negate": true,
+            "string": "#% verringerter Ausweichwert während des Sprintens"
+           }
+          ],
+          "ref": "#% increased Evasion Rating while Sprinting",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1586136369"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% erhöhter Ausweichwert während des Sprintens"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 32.8,
+        "min": 14.2,
+        "unscalable": false,
+        "value": 32.3
+       },
+       "stat": {
+        "better": 1,
+        "id": "evasion_rating_+%_if_sprinting",
+        "matchers": [
+         {
+          "string": "#% erhöhter Ausweichwert während des Sprintens"
+         },
+         {
+          "negate": true,
+          "string": "#% verringerter Ausweichwert während des Sprintens"
+         }
+        ],
+        "ref": "#% increased Evasion Rating while Sprinting",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1586136369"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% erhöhter Ausweichwert während des Sprintens"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "evasion_rating_+%_if_sprinting",
+     "matchers": [
+      {
+       "string": "#% erhöhter Ausweichwert während des Sprintens"
+      },
+      {
+       "negate": true,
+       "string": "#% verringerter Ausweichwert während des Sprintens"
+      }
+     ],
+     "ref": "#% increased Evasion Rating while Sprinting",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1586136369"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.7,
+  "weaponCRIT": 7.67,
+  "weaponPHYSICAL": 52
+ }
+}

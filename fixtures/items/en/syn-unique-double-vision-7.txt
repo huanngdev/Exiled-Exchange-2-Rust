@@ -1,0 +1,13 @@
+Item Class: Crossbow
+Rarity: Unique
+Double Vision
+Runemastered Dyad Crossbow
+--------
+Item Level: 21
+--------
+{ Unique Modifier — Speed, Elemental }
+Gain 13.3(12.5-21.9) Rage on Hit
+{ Unique Modifier — Damage, Resistance }
+Enemies in your Presence count as having 24.2(20.5-26.3)% more Power
+--------
+Corrupted

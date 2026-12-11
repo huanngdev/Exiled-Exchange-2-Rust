@@ -1,0 +1,13 @@
+Classe do Item: Skill Gems
+Raridade: Gema
+Conjurar ao Eletrificar
+--------
+Spell, AoE, Fire
+Nível: 3 (Max)
+Qualidade: +4% (augmented)
+--------
+Requer: Nível 58, 106 Inteligência
+--------
+Deals fire damage.
+--------
+Encaixes: G G G

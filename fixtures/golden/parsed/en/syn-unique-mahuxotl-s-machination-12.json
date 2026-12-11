@@ -1,0 +1,416 @@
+{
+ "ok": {
+  "baseType": "Omen Crest Shield",
+  "category": "Shield",
+  "influences": [],
+  "info": {
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvTWFodXhvdGxzTWFjaGluYXRpb24iLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1d32df0ae5/MahuxotlsMachination.png",
+   "name": "Mahuxotl's Machination",
+   "namespace": "UNIQUE",
+   "refName": "Mahuxotl's Machination",
+   "tags": [
+    "str_int_armour",
+    "str_int_shield",
+    "vaal_basetype"
+   ],
+   "unique": {
+    "base": "Omen Crest Shield"
+   },
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1VuaXF1ZXMvTWFodXhvdGxzTWFjaGluYXRpb24iLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1d32df0ae5/MahuxotlsMachination.png",
+    "name": "Mahuxotl's Machination",
+    "namespace": "UNIQUE",
+    "refName": "Mahuxotl's Machination",
+    "tags": [
+     "str_int_armour",
+     "str_int_shield",
+     "vaal_basetype"
+    ],
+    "unique": {
+     "base": "Omen Crest Shield"
+    },
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 14,
+  "name": "Mahuxotl's Machination",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Caster",
+      "Resistance"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 45,
+       "min": 28,
+       "unscalable": false,
+       "value": 32
+      },
+      "stat": {
+       "better": -1,
+       "id": "map_ritual_rewards_reroll_cost_+%_final",
+       "matchers": [
+        {
+         "string": "Rerolling Favours at Ritual Altars costs #% increased Tribute"
+        },
+        {
+         "string": "Rerolling Favours at Ritual Altars in Map costs #% increased Tribute"
+        },
+        {
+         "string": "Rerolling Favours at Ritual Altars in Area costs #% increased Tribute"
+        },
+        {
+         "negate": true,
+         "string": "Rerolling Favours at Ritual Altars costs #% reduced Tribute"
+        },
+        {
+         "negate": true,
+         "string": "Rerolling Favours at Ritual Altars in Map costs #% reduced Tribute"
+        },
+        {
+         "negate": true,
+         "string": "Rerolling Favours at Ritual Altars in Area costs #% reduced Tribute"
+        }
+       ],
+       "ref": "Rerolling Favours at Ritual Altars in Map costs #% increased Tribute",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2282052746"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Rerolling Favours at Ritual Altars costs #% increased Tribute"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Defences",
+      "Life"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 19,
+       "min": 7,
+       "unscalable": false,
+       "value": 12
+      },
+      "stat": {
+       "better": 1,
+       "id": "skill_cost_efficiency_+%_if_consumed_power_charge_recently",
+       "matchers": [
+        {
+         "string": "#% increased Cost Efficiency of Skills if you've consumed a Power Charge Recently"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Cost Efficiency of Skills if you've consumed a Power Charge Recently"
+        }
+       ],
+       "ref": "#% increased Cost Efficiency of Skills if you've consumed a Power Charge Recently",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2369495153"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Cost Efficiency of Skills if you've consumed a Power Charge Recently"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Item Class: Shield\nRarity: Unique\nMahuxotl's Machination\nOmen Crest Shield\n--------\nArmour: 66 (augmented)\nEnergy Shield: 20\n--------\nItem Level: 14\n--------\n{ Unique Modifier — Caster, Resistance }\nRerolling Favours at Ritual Altars costs 32(28-45)% increased Tribute\n{ Unique Modifier — Defences, Life }\n12(7-19)% increased Cost Efficiency of Skills if you've consumed a Power Charge Recently",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 45,
+       "min": 28,
+       "value": 32
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Caster",
+         "Resistance"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 45,
+          "min": 28,
+          "unscalable": false,
+          "value": 32
+         },
+         "stat": {
+          "better": -1,
+          "id": "map_ritual_rewards_reroll_cost_+%_final",
+          "matchers": [
+           {
+            "string": "Rerolling Favours at Ritual Altars costs #% increased Tribute"
+           },
+           {
+            "string": "Rerolling Favours at Ritual Altars in Map costs #% increased Tribute"
+           },
+           {
+            "string": "Rerolling Favours at Ritual Altars in Area costs #% increased Tribute"
+           },
+           {
+            "negate": true,
+            "string": "Rerolling Favours at Ritual Altars costs #% reduced Tribute"
+           },
+           {
+            "negate": true,
+            "string": "Rerolling Favours at Ritual Altars in Map costs #% reduced Tribute"
+           },
+           {
+            "negate": true,
+            "string": "Rerolling Favours at Ritual Altars in Area costs #% reduced Tribute"
+           }
+          ],
+          "ref": "Rerolling Favours at Ritual Altars in Map costs #% increased Tribute",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2282052746"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Rerolling Favours at Ritual Altars costs #% increased Tribute"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 45,
+        "min": 28,
+        "unscalable": false,
+        "value": 32
+       },
+       "stat": {
+        "better": -1,
+        "id": "map_ritual_rewards_reroll_cost_+%_final",
+        "matchers": [
+         {
+          "string": "Rerolling Favours at Ritual Altars costs #% increased Tribute"
+         },
+         {
+          "string": "Rerolling Favours at Ritual Altars in Map costs #% increased Tribute"
+         },
+         {
+          "string": "Rerolling Favours at Ritual Altars in Area costs #% increased Tribute"
+         },
+         {
+          "negate": true,
+          "string": "Rerolling Favours at Ritual Altars costs #% reduced Tribute"
+         },
+         {
+          "negate": true,
+          "string": "Rerolling Favours at Ritual Altars in Map costs #% reduced Tribute"
+         },
+         {
+          "negate": true,
+          "string": "Rerolling Favours at Ritual Altars in Area costs #% reduced Tribute"
+         }
+        ],
+        "ref": "Rerolling Favours at Ritual Altars in Map costs #% increased Tribute",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2282052746"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Rerolling Favours at Ritual Altars costs #% increased Tribute"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": -1,
+     "id": "map_ritual_rewards_reroll_cost_+%_final",
+     "matchers": [
+      {
+       "string": "Rerolling Favours at Ritual Altars costs #% increased Tribute"
+      },
+      {
+       "string": "Rerolling Favours at Ritual Altars in Map costs #% increased Tribute"
+      },
+      {
+       "string": "Rerolling Favours at Ritual Altars in Area costs #% increased Tribute"
+      },
+      {
+       "negate": true,
+       "string": "Rerolling Favours at Ritual Altars costs #% reduced Tribute"
+      },
+      {
+       "negate": true,
+       "string": "Rerolling Favours at Ritual Altars in Map costs #% reduced Tribute"
+      },
+      {
+       "negate": true,
+       "string": "Rerolling Favours at Ritual Altars in Area costs #% reduced Tribute"
+      }
+     ],
+     "ref": "Rerolling Favours at Ritual Altars in Map costs #% increased Tribute",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2282052746"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 19,
+       "min": 7,
+       "value": 12
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Defences",
+         "Life"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 19,
+          "min": 7,
+          "unscalable": false,
+          "value": 12
+         },
+         "stat": {
+          "better": 1,
+          "id": "skill_cost_efficiency_+%_if_consumed_power_charge_recently",
+          "matchers": [
+           {
+            "string": "#% increased Cost Efficiency of Skills if you've consumed a Power Charge Recently"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Cost Efficiency of Skills if you've consumed a Power Charge Recently"
+           }
+          ],
+          "ref": "#% increased Cost Efficiency of Skills if you've consumed a Power Charge Recently",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2369495153"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Cost Efficiency of Skills if you've consumed a Power Charge Recently"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 19,
+        "min": 7,
+        "unscalable": false,
+        "value": 12
+       },
+       "stat": {
+        "better": 1,
+        "id": "skill_cost_efficiency_+%_if_consumed_power_charge_recently",
+        "matchers": [
+         {
+          "string": "#% increased Cost Efficiency of Skills if you've consumed a Power Charge Recently"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Cost Efficiency of Skills if you've consumed a Power Charge Recently"
+         }
+        ],
+        "ref": "#% increased Cost Efficiency of Skills if you've consumed a Power Charge Recently",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2369495153"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Cost Efficiency of Skills if you've consumed a Power Charge Recently"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "skill_cost_efficiency_+%_if_consumed_power_charge_recently",
+     "matchers": [
+      {
+       "string": "#% increased Cost Efficiency of Skills if you've consumed a Power Charge Recently"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Cost Efficiency of Skills if you've consumed a Power Charge Recently"
+      }
+     ],
+     "ref": "#% increased Cost Efficiency of Skills if you've consumed a Power Charge Recently",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2369495153"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

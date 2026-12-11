@@ -1,0 +1,60 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 1,
+   "empty": 1,
+   "normal": 2
+  },
+  "category": "Two Hand Sword",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Two Hand Sword"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL0Jhc2V0eXBlcy8ySFN3b3JkMTIiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/cca7bbb17a/2HSword12.png",
+   "name": "예복 장검",
+   "namespace": "ITEM",
+   "refName": "Regalia Longsword",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Two Hand Sword"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL0Jhc2V0eXBlcy8ySFN3b3JkMTIiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/cca7bbb17a/2HSword12.png",
+    "name": "예복 장검",
+    "namespace": "ITEM",
+    "refName": "Regalia Longsword",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 4,
+  "name": "예복 장검",
+  "newMods": [],
+  "quality": 18,
+  "rarity": "Normal",
+  "rawText": "아이템 종류: Two Hand Sword\n아이템 희귀도: 일반\n예복 장검\n--------\n퀄리티: +18% (augmented)\n물리 피해: 36-130 (augmented)\n원소 피해: 24-34 (fire), 5-12 (cold)\n치명타 명중 확률: 7.79%\n초당 공격 횟수: 1.28\n--------\n요구 사항: 레벨 75, 67 민첩\n--------\n홈: S\n--------\n아이템 레벨: 4\n--------\n타락",
+  "requires": {
+   "dex": 67,
+   "int": 0,
+   "level": 75,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": [],
+  "weaponAS": 1.28,
+  "weaponCRIT": 7.79,
+  "weaponELEMENTAL": 37.5,
+  "weaponPHYSICAL": 83
+ }
+}

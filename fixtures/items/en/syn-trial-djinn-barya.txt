@@ -1,0 +1,9 @@
+Item Class: Miscellaneous Map Items
+Rarity: Normal
+Djinn Barya
+--------
+Area Level: 78
+Number of Trials: 1
+
+--------
+Text.

@@ -1,0 +1,580 @@
+{
+ "ok": {
+  "baseType": "Vase Relic",
+  "category": "Relic",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Relic"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL1JlbGljQmFzZTF4NCIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/9b2fc780e6/RelicBase1x4.png",
+   "name": "Vase Relic",
+   "namespace": "ITEM",
+   "refName": "Vase Relic",
+   "tags": [
+    "large_sanctum_relic"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Relic"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL1JlbGljQmFzZTF4NCIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/9b2fc780e6/RelicBase1x4.png",
+    "name": "Vase Relic",
+    "namespace": "ITEM",
+    "refName": "Vase Relic",
+    "tags": [
+     "large_sanctum_relic"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 2,
+  "name": "Doom Loop",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Life",
+      "Caster"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 20,
+       "min": 14,
+       "unscalable": false,
+       "value": 15
+      },
+      "stat": {
+       "better": 1,
+       "id": "additional_maximum_all_elemental_resistances_%",
+       "matchers": [
+        {
+         "string": "#% to all Maximum Elemental Resistances"
+        }
+       ],
+       "ref": "#% to all Maximum Elemental Resistances",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1978899297"
+         ],
+         "enchant": [
+          "enchant.stat_1978899297"
+         ],
+         "explicit": [
+          "explicit.stat_1978899297"
+         ],
+         "fractured": [
+          "fractured.stat_1978899297"
+         ],
+         "implicit": [
+          "implicit.stat_1978899297"
+         ],
+         "rune": [
+          "rune.stat_1978899297"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% to all Maximum Elemental Resistances"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name57",
+     "tags": [
+      "Caster",
+      "Attack"
+     ],
+     "tier": 9,
+     "type": "sanctum"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 3,
+       "unscalable": false,
+       "value": 19
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_4142814612"
+         ],
+         "explicit": [
+          "explicit.stat_4142814612"
+         ],
+         "fractured": [
+          "fractured.stat_4142814612"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name41",
+     "tags": [
+      "Elemental",
+      "Resistance"
+     ],
+     "tier": 8,
+     "type": "sanctum"
+    },
+    "stats": []
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name36",
+     "tags": [
+      "Speed",
+      "Attribute"
+     ],
+     "tier": 7,
+     "type": "sanctum"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 31,
+       "min": 28,
+       "unscalable": false,
+       "value": 28
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant #% increased Weapon Swap Speed"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Weapon Swap Speed",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1129429646"
+         ],
+         "fractured": [
+          "fractured.stat_1129429646"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant #% increased Weapon Swap Speed"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: Relic\nRarity: Rare\nDoom Loop\nVase Relic\n--------\nItem Level: 2\n--------\n{ Implicit Modifier — Life, Caster }\n15(14-20)% to all Maximum Elemental Resistances\n--------\n{ Prefix Modifier \"Name57\" (Tier: 9) — Caster, Attack }\nSmall Passive Skills in Radius also grant Banner Skills have 19(3-26)% increased Area of Effect\n{ Suffix Modifier \"Name41\" (Tier: 8) — Elemental, Resistance }\nEnemies in your Presence count as having 26(14-29)% more Power\n{ Suffix Modifier \"Name36\" (Tier: 7) — Speed, Attribute }\nSmall Passive Skills in Radius also grant 28(28-31)% increased Weapon Swap Speed",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 20,
+       "min": 14,
+       "value": 15
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Life",
+         "Caster"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 20,
+          "min": 14,
+          "unscalable": false,
+          "value": 15
+         },
+         "stat": {
+          "better": 1,
+          "id": "additional_maximum_all_elemental_resistances_%",
+          "matchers": [
+           {
+            "string": "#% to all Maximum Elemental Resistances"
+           }
+          ],
+          "ref": "#% to all Maximum Elemental Resistances",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1978899297"
+            ],
+            "enchant": [
+             "enchant.stat_1978899297"
+            ],
+            "explicit": [
+             "explicit.stat_1978899297"
+            ],
+            "fractured": [
+             "fractured.stat_1978899297"
+            ],
+            "implicit": [
+             "implicit.stat_1978899297"
+            ],
+            "rune": [
+             "rune.stat_1978899297"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% to all Maximum Elemental Resistances"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 20,
+        "min": 14,
+        "unscalable": false,
+        "value": 15
+       },
+       "stat": {
+        "better": 1,
+        "id": "additional_maximum_all_elemental_resistances_%",
+        "matchers": [
+         {
+          "string": "#% to all Maximum Elemental Resistances"
+         }
+        ],
+        "ref": "#% to all Maximum Elemental Resistances",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1978899297"
+          ],
+          "enchant": [
+           "enchant.stat_1978899297"
+          ],
+          "explicit": [
+           "explicit.stat_1978899297"
+          ],
+          "fractured": [
+           "fractured.stat_1978899297"
+          ],
+          "implicit": [
+           "implicit.stat_1978899297"
+          ],
+          "rune": [
+           "rune.stat_1978899297"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% to all Maximum Elemental Resistances"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "additional_maximum_all_elemental_resistances_%",
+     "matchers": [
+      {
+       "string": "#% to all Maximum Elemental Resistances"
+      }
+     ],
+     "ref": "#% to all Maximum Elemental Resistances",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1978899297"
+       ],
+       "enchant": [
+        "enchant.stat_1978899297"
+       ],
+       "explicit": [
+        "explicit.stat_1978899297"
+       ],
+       "fractured": [
+        "fractured.stat_1978899297"
+       ],
+       "implicit": [
+        "implicit.stat_1978899297"
+       ],
+       "rune": [
+        "rune.stat_1978899297"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 3,
+       "value": 19
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name57",
+        "tags": [
+         "Caster",
+         "Attack"
+        ],
+        "tier": 9,
+        "type": "sanctum"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 3,
+          "unscalable": false,
+          "value": 19
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_4142814612"
+            ],
+            "explicit": [
+             "explicit.stat_4142814612"
+            ],
+            "fractured": [
+             "fractured.stat_4142814612"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 3,
+        "unscalable": false,
+        "value": 19
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_4142814612"
+          ],
+          "explicit": [
+           "explicit.stat_4142814612"
+          ],
+          "fractured": [
+           "fractured.stat_4142814612"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_4142814612"
+       ],
+       "explicit": [
+        "explicit.stat_4142814612"
+       ],
+       "fractured": [
+        "fractured.stat_4142814612"
+       ]
+      }
+     }
+    },
+    "type": "sanctum"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 31,
+       "min": 28,
+       "value": 28
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name36",
+        "tags": [
+         "Speed",
+         "Attribute"
+        ],
+        "tier": 7,
+        "type": "sanctum"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 31,
+          "min": 28,
+          "unscalable": false,
+          "value": 28
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant #% increased Weapon Swap Speed"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Weapon Swap Speed",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1129429646"
+            ],
+            "fractured": [
+             "fractured.stat_1129429646"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant #% increased Weapon Swap Speed"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 31,
+        "min": 28,
+        "unscalable": false,
+        "value": 28
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant #% increased Weapon Swap Speed"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Weapon Swap Speed",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1129429646"
+          ],
+          "fractured": [
+           "fractured.stat_1129429646"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant #% increased Weapon Swap Speed"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant #% increased Weapon Swap Speed"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Weapon Swap Speed",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1129429646"
+       ],
+       "fractured": [
+        "fractured.stat_1129429646"
+       ]
+      }
+     }
+    },
+    "type": "sanctum"
+   }
+  ],
+  "unknownModifiers": [
+   {
+    "text": "Enemies in your Presence count as having 26(14-29)% more Power",
+    "type": "sanctum"
+   }
+  ]
+ }
+}

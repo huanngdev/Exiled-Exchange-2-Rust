@@ -1,0 +1,17 @@
+Item Class: Body Armour
+Rarity: Unique
+Coat of Red
+Chain Mail
+--------
+Armour: 25 (augmented)
+--------
+Item Level: 31
+--------
+{ Unique Modifier — Attribute, Speed }
+Delirium Fog in Area dissipates 20(9-31)% faster
+{ Unique Modifier — Elemental, Damage }
+15(10-23)% increased Arrow Speed
+{ Unique Modifier — Attribute, Defences }
+Monsters have 36.8(20.7-36.9)% increased Stun Threshold
+{ Unique Modifier — Mana, Attribute }
+When you Consume a Charge Trigger Chaotic Surge to gain 25(25-25) Chaos Surges

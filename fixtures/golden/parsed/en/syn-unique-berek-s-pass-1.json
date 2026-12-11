@@ -1,0 +1,988 @@
+{
+ "ok": {
+  "baseType": "Two-Stone Ring",
+  "category": "Ring",
+  "influences": [],
+  "info": {
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9CZXJla3NQYXNzIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/a1ff602207/BereksPass.png",
+   "name": "Berek's Pass",
+   "namespace": "UNIQUE",
+   "refName": "Berek's Pass",
+   "tags": [],
+   "unique": {
+    "base": "Two-Stone Ring"
+   },
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9CZXJla3NQYXNzIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/a1ff602207/BereksPass.png",
+    "name": "Berek's Pass",
+    "namespace": "UNIQUE",
+    "refName": "Berek's Pass",
+    "tags": [],
+    "unique": {
+     "base": "Two-Stone Ring"
+    },
+    "w": 1
+   },
+   {
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9CZXJla3NQYXNzIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/a1ff602207/BereksPass.png",
+    "name": "Berek's Pass",
+    "namespace": "UNIQUE",
+    "refName": "Berek's Pass",
+    "tags": [],
+    "unique": {
+     "base": "Two-Stone Ring"
+    },
+    "w": 1
+   },
+   {
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVW5pcXVlcy9CZXJla3NQYXNzIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/a1ff602207/BereksPass.png",
+    "name": "Berek's Pass",
+    "namespace": "UNIQUE",
+    "refName": "Berek's Pass",
+    "tags": [],
+    "unique": {
+     "base": "Two-Stone Ring"
+    },
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 40,
+  "name": "Berek's Pass",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Mana"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 23.4,
+       "min": 18.5,
+       "unscalable": false,
+       "value": 20.2
+      },
+      "stat": {
+       "better": 1,
+       "id": "maximum_mana_+%",
+       "matchers": [
+        {
+         "string": "#% increased maximum Mana"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced maximum Mana"
+        }
+       ],
+       "ref": "#% increased maximum Mana",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_2748665614"
+         ],
+         "desecrated": [
+          "desecrated.stat_2748665614"
+         ],
+         "explicit": [
+          "explicit.stat_2748665614"
+         ],
+         "fractured": [
+          "fractured.stat_2748665614"
+         ],
+         "implicit": [
+          "implicit.stat_2748665614"
+         ],
+         "rune": [
+          "rune.stat_2748665614"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased maximum Mana"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Attack",
+      "Speed"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 23,
+       "min": 18,
+       "unscalable": false,
+       "value": 20
+      },
+      "stat": {
+       "better": 1,
+       "dp": true,
+       "id": "base_thorns_critical_strike_chance",
+       "matchers": [
+        {
+         "string": "#% to Thorns Critical Hit Chance"
+        }
+       ],
+       "ref": "#% to Thorns Critical Hit Chance",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2715190555"
+         ],
+         "explicit": [
+          "explicit.stat_2715190555"
+         ],
+         "rune": [
+          "rune.stat_2715190555"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% to Thorns Critical Hit Chance"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Defences",
+      "Resistance"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 19,
+       "min": 18,
+       "unscalable": false,
+       "value": 18
+      },
+      "stat": {
+       "better": 1,
+       "id": "lightning_damage_+%_if_lightning_infusion_collected_last_8_seconds",
+       "matchers": [
+        {
+         "string": "#% increased Lightning Damage if you've collected a Lightning Infusion in the last 8 seconds"
+        }
+       ],
+       "ref": "#% increased Lightning Damage if you've collected a Lightning Infusion in the last 8 seconds",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_797289402"
+         ],
+         "desecrated": [
+          "desecrated.stat_797289402"
+         ],
+         "explicit": [
+          "explicit.stat_797289402"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Lightning Damage if you've collected a Lightning Infusion in the last 8 seconds"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Speed",
+      "Elemental"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 18,
+       "min": 14,
+       "unscalable": false,
+       "value": 16
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_ritual_rare_monsters_+%",
+       "matchers": [
+        {
+         "string": "Revived Monsters from Ritual Altars have #% increased chance to be Rare"
+        },
+        {
+         "string": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare"
+        },
+        {
+         "string": "Revived Monsters from Ritual Altars in Area have #% increased chance to be Rare"
+        },
+        {
+         "negate": true,
+         "string": "Revived Monsters from Ritual Altars have #% reduced chance to be Rare"
+        },
+        {
+         "negate": true,
+         "string": "Revived Monsters from Ritual Altars in Map have #% reduced chance to be Rare"
+        },
+        {
+         "negate": true,
+         "string": "Revived Monsters from Ritual Altars in Area have #% reduced chance to be Rare"
+        }
+       ],
+       "ref": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3979184174"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Revived Monsters from Ritual Altars have #% increased chance to be Rare"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Elemental",
+      "Resistance"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 36,
+       "min": 23,
+       "unscalable": false,
+       "value": 26
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% increased Movement Speed"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Movement Speed",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_844449513"
+         ],
+         "desecrated": [
+          "desecrated.stat_844449513"
+         ],
+         "explicit": [
+          "explicit.stat_844449513"
+         ],
+         "fractured": [
+          "fractured.stat_844449513"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% increased Movement Speed"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Item Class: Ring\nRarity: Unique\nBerek's Pass\nTwo-Stone Ring\n--------\nItem Level: 40\n--------\n{ Unique Modifier — Mana }\n20.2(18.5-23.4)% increased maximum Mana\n{ Unique Modifier — Attack, Speed }\n+20(18-23)% to Thorns Critical Hit Chance\n{ Unique Modifier — Defences, Resistance }\n+18(18-19)% increased Lightning Damage if you've collected a Lightning Infusion in the last 8 seconds\n{ Unique Modifier — Speed, Elemental }\nRevived Monsters from Ritual Altars have 16(14-18)% increased chance to be Rare\n{ Unique Modifier — Elemental, Resistance }\nNotable Passive Skills in Radius also grant 26(23-36)% increased Movement Speed",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 23.4,
+       "min": 18.5,
+       "value": 20.2
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Mana"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 23.4,
+          "min": 18.5,
+          "unscalable": false,
+          "value": 20.2
+         },
+         "stat": {
+          "better": 1,
+          "id": "maximum_mana_+%",
+          "matchers": [
+           {
+            "string": "#% increased maximum Mana"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced maximum Mana"
+           }
+          ],
+          "ref": "#% increased maximum Mana",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_2748665614"
+            ],
+            "desecrated": [
+             "desecrated.stat_2748665614"
+            ],
+            "explicit": [
+             "explicit.stat_2748665614"
+            ],
+            "fractured": [
+             "fractured.stat_2748665614"
+            ],
+            "implicit": [
+             "implicit.stat_2748665614"
+            ],
+            "rune": [
+             "rune.stat_2748665614"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased maximum Mana"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 23.4,
+        "min": 18.5,
+        "unscalable": false,
+        "value": 20.2
+       },
+       "stat": {
+        "better": 1,
+        "id": "maximum_mana_+%",
+        "matchers": [
+         {
+          "string": "#% increased maximum Mana"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced maximum Mana"
+         }
+        ],
+        "ref": "#% increased maximum Mana",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_2748665614"
+          ],
+          "desecrated": [
+           "desecrated.stat_2748665614"
+          ],
+          "explicit": [
+           "explicit.stat_2748665614"
+          ],
+          "fractured": [
+           "fractured.stat_2748665614"
+          ],
+          "implicit": [
+           "implicit.stat_2748665614"
+          ],
+          "rune": [
+           "rune.stat_2748665614"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased maximum Mana"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "maximum_mana_+%",
+     "matchers": [
+      {
+       "string": "#% increased maximum Mana"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced maximum Mana"
+      }
+     ],
+     "ref": "#% increased maximum Mana",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_2748665614"
+       ],
+       "desecrated": [
+        "desecrated.stat_2748665614"
+       ],
+       "explicit": [
+        "explicit.stat_2748665614"
+       ],
+       "fractured": [
+        "fractured.stat_2748665614"
+       ],
+       "implicit": [
+        "implicit.stat_2748665614"
+       ],
+       "rune": [
+        "rune.stat_2748665614"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 23,
+       "min": 18,
+       "value": 20
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attack",
+         "Speed"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 23,
+          "min": 18,
+          "unscalable": false,
+          "value": 20
+         },
+         "stat": {
+          "better": 1,
+          "dp": true,
+          "id": "base_thorns_critical_strike_chance",
+          "matchers": [
+           {
+            "string": "#% to Thorns Critical Hit Chance"
+           }
+          ],
+          "ref": "#% to Thorns Critical Hit Chance",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2715190555"
+            ],
+            "explicit": [
+             "explicit.stat_2715190555"
+            ],
+            "rune": [
+             "rune.stat_2715190555"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% to Thorns Critical Hit Chance"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 23,
+        "min": 18,
+        "unscalable": false,
+        "value": 20
+       },
+       "stat": {
+        "better": 1,
+        "dp": true,
+        "id": "base_thorns_critical_strike_chance",
+        "matchers": [
+         {
+          "string": "#% to Thorns Critical Hit Chance"
+         }
+        ],
+        "ref": "#% to Thorns Critical Hit Chance",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2715190555"
+          ],
+          "explicit": [
+           "explicit.stat_2715190555"
+          ],
+          "rune": [
+           "rune.stat_2715190555"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% to Thorns Critical Hit Chance"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "dp": true,
+     "id": "base_thorns_critical_strike_chance",
+     "matchers": [
+      {
+       "string": "#% to Thorns Critical Hit Chance"
+      }
+     ],
+     "ref": "#% to Thorns Critical Hit Chance",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2715190555"
+       ],
+       "explicit": [
+        "explicit.stat_2715190555"
+       ],
+       "rune": [
+        "rune.stat_2715190555"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 19,
+       "min": 18,
+       "value": 18
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Defences",
+         "Resistance"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 19,
+          "min": 18,
+          "unscalable": false,
+          "value": 18
+         },
+         "stat": {
+          "better": 1,
+          "id": "lightning_damage_+%_if_lightning_infusion_collected_last_8_seconds",
+          "matchers": [
+           {
+            "string": "#% increased Lightning Damage if you've collected a Lightning Infusion in the last 8 seconds"
+           }
+          ],
+          "ref": "#% increased Lightning Damage if you've collected a Lightning Infusion in the last 8 seconds",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_797289402"
+            ],
+            "desecrated": [
+             "desecrated.stat_797289402"
+            ],
+            "explicit": [
+             "explicit.stat_797289402"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Lightning Damage if you've collected a Lightning Infusion in the last 8 seconds"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 19,
+        "min": 18,
+        "unscalable": false,
+        "value": 18
+       },
+       "stat": {
+        "better": 1,
+        "id": "lightning_damage_+%_if_lightning_infusion_collected_last_8_seconds",
+        "matchers": [
+         {
+          "string": "#% increased Lightning Damage if you've collected a Lightning Infusion in the last 8 seconds"
+         }
+        ],
+        "ref": "#% increased Lightning Damage if you've collected a Lightning Infusion in the last 8 seconds",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_797289402"
+          ],
+          "desecrated": [
+           "desecrated.stat_797289402"
+          ],
+          "explicit": [
+           "explicit.stat_797289402"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Lightning Damage if you've collected a Lightning Infusion in the last 8 seconds"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "lightning_damage_+%_if_lightning_infusion_collected_last_8_seconds",
+     "matchers": [
+      {
+       "string": "#% increased Lightning Damage if you've collected a Lightning Infusion in the last 8 seconds"
+      }
+     ],
+     "ref": "#% increased Lightning Damage if you've collected a Lightning Infusion in the last 8 seconds",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_797289402"
+       ],
+       "desecrated": [
+        "desecrated.stat_797289402"
+       ],
+       "explicit": [
+        "explicit.stat_797289402"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 18,
+       "min": 14,
+       "value": 16
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Speed",
+         "Elemental"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 18,
+          "min": 14,
+          "unscalable": false,
+          "value": 16
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_ritual_rare_monsters_+%",
+          "matchers": [
+           {
+            "string": "Revived Monsters from Ritual Altars have #% increased chance to be Rare"
+           },
+           {
+            "string": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare"
+           },
+           {
+            "string": "Revived Monsters from Ritual Altars in Area have #% increased chance to be Rare"
+           },
+           {
+            "negate": true,
+            "string": "Revived Monsters from Ritual Altars have #% reduced chance to be Rare"
+           },
+           {
+            "negate": true,
+            "string": "Revived Monsters from Ritual Altars in Map have #% reduced chance to be Rare"
+           },
+           {
+            "negate": true,
+            "string": "Revived Monsters from Ritual Altars in Area have #% reduced chance to be Rare"
+           }
+          ],
+          "ref": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3979184174"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Revived Monsters from Ritual Altars have #% increased chance to be Rare"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 18,
+        "min": 14,
+        "unscalable": false,
+        "value": 16
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_ritual_rare_monsters_+%",
+        "matchers": [
+         {
+          "string": "Revived Monsters from Ritual Altars have #% increased chance to be Rare"
+         },
+         {
+          "string": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare"
+         },
+         {
+          "string": "Revived Monsters from Ritual Altars in Area have #% increased chance to be Rare"
+         },
+         {
+          "negate": true,
+          "string": "Revived Monsters from Ritual Altars have #% reduced chance to be Rare"
+         },
+         {
+          "negate": true,
+          "string": "Revived Monsters from Ritual Altars in Map have #% reduced chance to be Rare"
+         },
+         {
+          "negate": true,
+          "string": "Revived Monsters from Ritual Altars in Area have #% reduced chance to be Rare"
+         }
+        ],
+        "ref": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3979184174"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Revived Monsters from Ritual Altars have #% increased chance to be Rare"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_ritual_rare_monsters_+%",
+     "matchers": [
+      {
+       "string": "Revived Monsters from Ritual Altars have #% increased chance to be Rare"
+      },
+      {
+       "string": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare"
+      },
+      {
+       "string": "Revived Monsters from Ritual Altars in Area have #% increased chance to be Rare"
+      },
+      {
+       "negate": true,
+       "string": "Revived Monsters from Ritual Altars have #% reduced chance to be Rare"
+      },
+      {
+       "negate": true,
+       "string": "Revived Monsters from Ritual Altars in Map have #% reduced chance to be Rare"
+      },
+      {
+       "negate": true,
+       "string": "Revived Monsters from Ritual Altars in Area have #% reduced chance to be Rare"
+      }
+     ],
+     "ref": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3979184174"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 36,
+       "min": 23,
+       "value": 26
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Elemental",
+         "Resistance"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 36,
+          "min": 23,
+          "unscalable": false,
+          "value": 26
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% increased Movement Speed"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Movement Speed",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_844449513"
+            ],
+            "desecrated": [
+             "desecrated.stat_844449513"
+            ],
+            "explicit": [
+             "explicit.stat_844449513"
+            ],
+            "fractured": [
+             "fractured.stat_844449513"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% increased Movement Speed"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 36,
+        "min": 23,
+        "unscalable": false,
+        "value": 26
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% increased Movement Speed"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Movement Speed",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_844449513"
+          ],
+          "desecrated": [
+           "desecrated.stat_844449513"
+          ],
+          "explicit": [
+           "explicit.stat_844449513"
+          ],
+          "fractured": [
+           "fractured.stat_844449513"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% increased Movement Speed"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% increased Movement Speed"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Movement Speed",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_844449513"
+       ],
+       "desecrated": [
+        "desecrated.stat_844449513"
+       ],
+       "explicit": [
+        "explicit.stat_844449513"
+       ],
+       "fractured": [
+        "fractured.stat_844449513"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

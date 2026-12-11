@@ -1,0 +1,15 @@
+Classe d'objet: Flail
+Rareté: Normal
+Fléau d'armes élancé
+--------
+Dégâts Physiques: 35-63 (augmented)
+Chances de Touche critique: 5.91%
+Attaques par seconde: 1.39
+--------
+Prérequis : Niveau 64, 25 Force
+--------
+Châsses: S S S
+--------
+Niveau de l'objet: 3
+--------
+Corrompu

@@ -1,0 +1,925 @@
+{
+ "ok": {
+  "baseType": "룬숙련 무거운 허리띠",
+  "category": "Belt",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Belt"
+   },
+   "h": 1,
+   "icon": "%NOT_FOUND%",
+   "name": "룬숙련 무거운 허리띠",
+   "namespace": "ITEM",
+   "refName": "Runemastered Heavy Belt",
+   "tags": [
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Belt"
+    },
+    "h": 1,
+    "icon": "%NOT_FOUND%",
+    "name": "룬숙련 무거운 허리띠",
+    "namespace": "ITEM",
+    "refName": "Runemastered Heavy Belt",
+    "tags": [
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 82,
+  "name": "Doom Loop",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name12",
+     "tags": [
+      "Elemental",
+      "Life"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 21,
+       "min": 4,
+       "unscalable": false,
+       "value": 16
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_affliction_encounter_boss_chance_+%",
+       "matchers": [
+        {
+         "string": "지도 내 환영 인카운터의 고유 보스 등장 확률 #% 증폭"
+        },
+        {
+         "string": "지역 내 환영 인카운터의 고유 보스 등장 확률 #% 증폭"
+        },
+        {
+         "string": "환영 안개 내에서 추가 고유 보스 파편이 출현할 확률 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "지도 내 환영 인카운터의 고유 보스 등장 확률 #% 감폭"
+        },
+        {
+         "negate": true,
+         "string": "지역 내 환영 인카운터의 고유 보스 등장 확률 #% 감폭"
+        },
+        {
+         "negate": true,
+         "string": "환영 안개 내에서 추가 고유 보스 파편이 출현할 확률 #% 감소"
+        }
+       ],
+       "ref": "Delirium Encounters in Map are #% more likely to spawn Unique Bosses",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3962960008"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "지역 내 환영 인카운터의 고유 보스 등장 확률 #% 증폭"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name9",
+     "tags": [
+      "Speed",
+      "Attack"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 47,
+       "min": 30,
+       "unscalable": false,
+       "value": 36
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_unique_flask_life_loss_%_per_minute_while_you_have_no_runic_ward_during_flask_effect",
+       "matchers": [
+        {
+         "string": "룬 수호가 없는 상태로 효과를 받는 동안 1초마다 생명력 #% 상실"
+        }
+       ],
+       "ref": "Lose #% Life per second while you have no Runic Ward during Effect",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1147913864"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "룬 수호가 없는 상태로 효과를 받는 동안 1초마다 생명력 #% 상실"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name33",
+     "tags": [
+      "Caster",
+      "Attribute"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 22,
+       "min": 19,
+       "unscalable": false,
+       "value": 20
+      },
+      "stat": {
+       "better": 1,
+       "id": "spell_damage_+%_per_100_max_life",
+       "matchers": [
+        {
+         "string": "생명력 최대치 100당 주문 피해 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "생명력 최대치 100당 주문 피해 #% 감소"
+        }
+       ],
+       "ref": "#% increased Spell Damage per 100 Maximum Life",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3491815140"
+         ],
+         "explicit": [
+          "explicit.stat_3491815140"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "생명력 최대치 100당 주문 피해 #% 증가"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name19",
+     "tags": [
+      "Life",
+      "Caster"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 47,
+       "min": 29,
+       "unscalable": false,
+       "value": 36
+      },
+      "stat": {
+       "better": 1,
+       "id": "minion_critical_strike_chance_+%",
+       "matchers": [
+        {
+         "string": "소환수의 치명타 명중 확률 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "소환수의 치명타 명중 확률 #% 감소"
+        }
+       ],
+       "ref": "Minions have #% increased Critical Hit Chance",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_491450213"
+         ],
+         "explicit": [
+          "explicit.stat_491450213"
+         ],
+         "fractured": [
+          "fractured.stat_491450213"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "소환수의 치명타 명중 확률 #% 증가"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name96",
+     "tags": [
+      "Damage",
+      "Elemental"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 42,
+       "min": 23,
+       "unscalable": false,
+       "value": 35
+      },
+      "stat": {
+       "better": 1,
+       "id": "you_and_allies_in_presence_accuracy_rating_+%",
+       "matchers": [
+        {
+         "string": "플레이어 및 접근해 있는 동료들의 정확도 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "플레이어 및 접근해 있는 동료들의 정확도 #% 감소"
+        }
+       ],
+       "ref": "You and Allies in your Presence have #% increased Accuracy Rating",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3429986699"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "플레이어 및 접근해 있는 동료들의 정확도 #% 증가"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 14,
+  "rarity": "Rare",
+  "rawText": "아이템 종류: Belt\n아이템 희귀도: 희귀\nDoom Loop\n룬숙련 무거운 허리띠\n--------\n퀄리티: +14% (augmented)\n호신부 슬롯: 3\n--------\n아이템 레벨: 82\n--------\n{ 접두어 속성 부여 \"Name12\" (등급: 5) — Elemental, Life }\n지역 내 환영 인카운터의 고유 보스 등장 확률 16(4-21)% 증폭\n{ 접두어 속성 부여 \"Name9\" (등급: 9) — Speed, Attack }\n룬 수호가 없는 상태로 효과를 받는 동안 1초마다 생명력 +36(30-47)% 상실\n{ 접미어 속성 부여 \"Name33\" (등급: 8) — Caster, Attribute }\n생명력 최대치 100당 주문 피해 +20(19-22)% 증가\n{ 접미어 속성 부여 \"Name19\" (등급: 7) — Life, Caster }\n소환수의 치명타 명중 확률 36(29-47)% 증가\n{ 접미어 속성 부여 \"Name96\" (등급: 1) — Damage, Elemental }\n플레이어 및 접근해 있는 동료들의 정확도 35(23-42)% 증가",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 21,
+       "min": 4,
+       "value": 16
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name12",
+        "tags": [
+         "Elemental",
+         "Life"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 21,
+          "min": 4,
+          "unscalable": false,
+          "value": 16
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_affliction_encounter_boss_chance_+%",
+          "matchers": [
+           {
+            "string": "지도 내 환영 인카운터의 고유 보스 등장 확률 #% 증폭"
+           },
+           {
+            "string": "지역 내 환영 인카운터의 고유 보스 등장 확률 #% 증폭"
+           },
+           {
+            "string": "환영 안개 내에서 추가 고유 보스 파편이 출현할 확률 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "지도 내 환영 인카운터의 고유 보스 등장 확률 #% 감폭"
+           },
+           {
+            "negate": true,
+            "string": "지역 내 환영 인카운터의 고유 보스 등장 확률 #% 감폭"
+           },
+           {
+            "negate": true,
+            "string": "환영 안개 내에서 추가 고유 보스 파편이 출현할 확률 #% 감소"
+           }
+          ],
+          "ref": "Delirium Encounters in Map are #% more likely to spawn Unique Bosses",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3962960008"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "지역 내 환영 인카운터의 고유 보스 등장 확률 #% 증폭"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 21,
+        "min": 4,
+        "unscalable": false,
+        "value": 16
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_affliction_encounter_boss_chance_+%",
+        "matchers": [
+         {
+          "string": "지도 내 환영 인카운터의 고유 보스 등장 확률 #% 증폭"
+         },
+         {
+          "string": "지역 내 환영 인카운터의 고유 보스 등장 확률 #% 증폭"
+         },
+         {
+          "string": "환영 안개 내에서 추가 고유 보스 파편이 출현할 확률 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "지도 내 환영 인카운터의 고유 보스 등장 확률 #% 감폭"
+         },
+         {
+          "negate": true,
+          "string": "지역 내 환영 인카운터의 고유 보스 등장 확률 #% 감폭"
+         },
+         {
+          "negate": true,
+          "string": "환영 안개 내에서 추가 고유 보스 파편이 출현할 확률 #% 감소"
+         }
+        ],
+        "ref": "Delirium Encounters in Map are #% more likely to spawn Unique Bosses",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3962960008"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "지역 내 환영 인카운터의 고유 보스 등장 확률 #% 증폭"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_affliction_encounter_boss_chance_+%",
+     "matchers": [
+      {
+       "string": "지도 내 환영 인카운터의 고유 보스 등장 확률 #% 증폭"
+      },
+      {
+       "string": "지역 내 환영 인카운터의 고유 보스 등장 확률 #% 증폭"
+      },
+      {
+       "string": "환영 안개 내에서 추가 고유 보스 파편이 출현할 확률 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "지도 내 환영 인카운터의 고유 보스 등장 확률 #% 감폭"
+      },
+      {
+       "negate": true,
+       "string": "지역 내 환영 인카운터의 고유 보스 등장 확률 #% 감폭"
+      },
+      {
+       "negate": true,
+       "string": "환영 안개 내에서 추가 고유 보스 파편이 출현할 확률 #% 감소"
+      }
+     ],
+     "ref": "Delirium Encounters in Map are #% more likely to spawn Unique Bosses",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3962960008"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 47,
+       "min": 30,
+       "value": 36
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name9",
+        "tags": [
+         "Speed",
+         "Attack"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 47,
+          "min": 30,
+          "unscalable": false,
+          "value": 36
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_unique_flask_life_loss_%_per_minute_while_you_have_no_runic_ward_during_flask_effect",
+          "matchers": [
+           {
+            "string": "룬 수호가 없는 상태로 효과를 받는 동안 1초마다 생명력 #% 상실"
+           }
+          ],
+          "ref": "Lose #% Life per second while you have no Runic Ward during Effect",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1147913864"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "룬 수호가 없는 상태로 효과를 받는 동안 1초마다 생명력 #% 상실"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 47,
+        "min": 30,
+        "unscalable": false,
+        "value": 36
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_unique_flask_life_loss_%_per_minute_while_you_have_no_runic_ward_during_flask_effect",
+        "matchers": [
+         {
+          "string": "룬 수호가 없는 상태로 효과를 받는 동안 1초마다 생명력 #% 상실"
+         }
+        ],
+        "ref": "Lose #% Life per second while you have no Runic Ward during Effect",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1147913864"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "룬 수호가 없는 상태로 효과를 받는 동안 1초마다 생명력 #% 상실"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_unique_flask_life_loss_%_per_minute_while_you_have_no_runic_ward_during_flask_effect",
+     "matchers": [
+      {
+       "string": "룬 수호가 없는 상태로 효과를 받는 동안 1초마다 생명력 #% 상실"
+      }
+     ],
+     "ref": "Lose #% Life per second while you have no Runic Ward during Effect",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1147913864"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 22,
+       "min": 19,
+       "value": 20
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name33",
+        "tags": [
+         "Caster",
+         "Attribute"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 22,
+          "min": 19,
+          "unscalable": false,
+          "value": 20
+         },
+         "stat": {
+          "better": 1,
+          "id": "spell_damage_+%_per_100_max_life",
+          "matchers": [
+           {
+            "string": "생명력 최대치 100당 주문 피해 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "생명력 최대치 100당 주문 피해 #% 감소"
+           }
+          ],
+          "ref": "#% increased Spell Damage per 100 Maximum Life",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3491815140"
+            ],
+            "explicit": [
+             "explicit.stat_3491815140"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "생명력 최대치 100당 주문 피해 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 22,
+        "min": 19,
+        "unscalable": false,
+        "value": 20
+       },
+       "stat": {
+        "better": 1,
+        "id": "spell_damage_+%_per_100_max_life",
+        "matchers": [
+         {
+          "string": "생명력 최대치 100당 주문 피해 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "생명력 최대치 100당 주문 피해 #% 감소"
+         }
+        ],
+        "ref": "#% increased Spell Damage per 100 Maximum Life",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3491815140"
+          ],
+          "explicit": [
+           "explicit.stat_3491815140"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "생명력 최대치 100당 주문 피해 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "spell_damage_+%_per_100_max_life",
+     "matchers": [
+      {
+       "string": "생명력 최대치 100당 주문 피해 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "생명력 최대치 100당 주문 피해 #% 감소"
+      }
+     ],
+     "ref": "#% increased Spell Damage per 100 Maximum Life",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3491815140"
+       ],
+       "explicit": [
+        "explicit.stat_3491815140"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 47,
+       "min": 29,
+       "value": 36
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name19",
+        "tags": [
+         "Life",
+         "Caster"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 47,
+          "min": 29,
+          "unscalable": false,
+          "value": 36
+         },
+         "stat": {
+          "better": 1,
+          "id": "minion_critical_strike_chance_+%",
+          "matchers": [
+           {
+            "string": "소환수의 치명타 명중 확률 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "소환수의 치명타 명중 확률 #% 감소"
+           }
+          ],
+          "ref": "Minions have #% increased Critical Hit Chance",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_491450213"
+            ],
+            "explicit": [
+             "explicit.stat_491450213"
+            ],
+            "fractured": [
+             "fractured.stat_491450213"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "소환수의 치명타 명중 확률 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 47,
+        "min": 29,
+        "unscalable": false,
+        "value": 36
+       },
+       "stat": {
+        "better": 1,
+        "id": "minion_critical_strike_chance_+%",
+        "matchers": [
+         {
+          "string": "소환수의 치명타 명중 확률 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "소환수의 치명타 명중 확률 #% 감소"
+         }
+        ],
+        "ref": "Minions have #% increased Critical Hit Chance",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_491450213"
+          ],
+          "explicit": [
+           "explicit.stat_491450213"
+          ],
+          "fractured": [
+           "fractured.stat_491450213"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "소환수의 치명타 명중 확률 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "minion_critical_strike_chance_+%",
+     "matchers": [
+      {
+       "string": "소환수의 치명타 명중 확률 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "소환수의 치명타 명중 확률 #% 감소"
+      }
+     ],
+     "ref": "Minions have #% increased Critical Hit Chance",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_491450213"
+       ],
+       "explicit": [
+        "explicit.stat_491450213"
+       ],
+       "fractured": [
+        "fractured.stat_491450213"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 42,
+       "min": 23,
+       "value": 35
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name96",
+        "tags": [
+         "Damage",
+         "Elemental"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 42,
+          "min": 23,
+          "unscalable": false,
+          "value": 35
+         },
+         "stat": {
+          "better": 1,
+          "id": "you_and_allies_in_presence_accuracy_rating_+%",
+          "matchers": [
+           {
+            "string": "플레이어 및 접근해 있는 동료들의 정확도 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "플레이어 및 접근해 있는 동료들의 정확도 #% 감소"
+           }
+          ],
+          "ref": "You and Allies in your Presence have #% increased Accuracy Rating",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3429986699"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "플레이어 및 접근해 있는 동료들의 정확도 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 42,
+        "min": 23,
+        "unscalable": false,
+        "value": 35
+       },
+       "stat": {
+        "better": 1,
+        "id": "you_and_allies_in_presence_accuracy_rating_+%",
+        "matchers": [
+         {
+          "string": "플레이어 및 접근해 있는 동료들의 정확도 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "플레이어 및 접근해 있는 동료들의 정확도 #% 감소"
+         }
+        ],
+        "ref": "You and Allies in your Presence have #% increased Accuracy Rating",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3429986699"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "플레이어 및 접근해 있는 동료들의 정확도 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "you_and_allies_in_presence_accuracy_rating_+%",
+     "matchers": [
+      {
+       "string": "플레이어 및 접근해 있는 동료들의 정확도 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "플레이어 및 접근해 있는 동료들의 정확도 #% 감소"
+      }
+     ],
+     "ref": "You and Allies in your Presence have #% increased Accuracy Rating",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3429986699"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

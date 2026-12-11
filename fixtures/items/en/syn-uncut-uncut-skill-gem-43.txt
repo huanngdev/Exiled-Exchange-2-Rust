@@ -1,0 +1,7 @@
+Item Class: Uncut Skill Gems
+Rarity: Currency
+Uncut Skill Gem (Level 16)
+--------
+Creates a Skill Gem
+--------
+Right click.

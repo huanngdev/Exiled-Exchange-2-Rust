@@ -1,0 +1,498 @@
+{
+ "ok": {
+  "baseType": "Bearded Axe",
+  "category": "One Hand Axe",
+  "influences": [],
+  "info": {
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kQXhlcy9CYXNldHlwZXMvMUhBeGUwNCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/14f4c34acd/1HAxe04.png",
+   "name": "INCOMPLETE",
+   "namespace": "UNIQUE",
+   "refName": "INCOMPLETE",
+   "tags": [
+    "ezomyte_basetype"
+   ],
+   "unique": {
+    "base": "Bearded Axe"
+   },
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kQXhlcy9CYXNldHlwZXMvMUhBeGUwNCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/14f4c34acd/1HAxe04.png",
+    "name": "INCOMPLETE",
+    "namespace": "UNIQUE",
+    "refName": "INCOMPLETE",
+    "tags": [
+     "ezomyte_basetype"
+    ],
+    "unique": {
+     "base": "Bearded Axe"
+    },
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 68,
+  "name": "INCOMPLETE",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Speed",
+      "Defences"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 31,
+       "min": 21,
+       "unscalable": false,
+       "value": 28
+      },
+      "stat": {
+       "better": 1,
+       "id": "unique_body_armour_maximum_energy_shield_override_is_%_of_strength",
+       "matchers": [
+        {
+         "string": "Your maximum Energy Shield is equal to #% of your Strength"
+        }
+       ],
+       "ref": "Your maximum Energy Shield is equal to #% of your Strength",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_758226825"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Your maximum Energy Shield is equal to #% of your Strength"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Attribute",
+      "Damage"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 47,
+       "min": 22,
+       "unscalable": false,
+       "value": 25
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% increased Knockback Distance"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Knockback Distance",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2976476845"
+         ],
+         "explicit": [
+          "explicit.stat_2976476845"
+         ],
+         "fractured": [
+          "fractured.stat_2976476845"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% increased Knockback Distance"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Elemental",
+      "Damage"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 37,
+       "min": 13,
+       "unscalable": false,
+       "value": 13
+      },
+      "stat": {
+       "better": 1,
+       "id": "gain_x_fragile_regrowth_per_second",
+       "matchers": [
+        {
+         "string": "Gain # Fragile Regrowth each second"
+        },
+        {
+         "negate": true,
+         "string": "Lose # Fragile Regrowth each second"
+        }
+       ],
+       "ref": "Gain # Fragile Regrowth each second",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3841984913"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Gain # Fragile Regrowth each second"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Item Class: One Hand Axe\nRarity: Unique\nINCOMPLETE\nBearded Axe\n--------\nItem Level: 68\n--------\n{ Unique Modifier — Speed, Defences }\nYour maximum Energy Shield is equal to 28(21-31)% of your Strength\n{ Unique Modifier — Attribute, Damage }\nNotable Passive Skills in Radius also grant +25(22-47)% increased Knockback Distance\n{ Unique Modifier — Elemental, Damage }\nGain 13(13-37) Fragile Regrowth each second",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 31,
+       "min": 21,
+       "value": 28
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Speed",
+         "Defences"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 31,
+          "min": 21,
+          "unscalable": false,
+          "value": 28
+         },
+         "stat": {
+          "better": 1,
+          "id": "unique_body_armour_maximum_energy_shield_override_is_%_of_strength",
+          "matchers": [
+           {
+            "string": "Your maximum Energy Shield is equal to #% of your Strength"
+           }
+          ],
+          "ref": "Your maximum Energy Shield is equal to #% of your Strength",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_758226825"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Your maximum Energy Shield is equal to #% of your Strength"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 31,
+        "min": 21,
+        "unscalable": false,
+        "value": 28
+       },
+       "stat": {
+        "better": 1,
+        "id": "unique_body_armour_maximum_energy_shield_override_is_%_of_strength",
+        "matchers": [
+         {
+          "string": "Your maximum Energy Shield is equal to #% of your Strength"
+         }
+        ],
+        "ref": "Your maximum Energy Shield is equal to #% of your Strength",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_758226825"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Your maximum Energy Shield is equal to #% of your Strength"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "unique_body_armour_maximum_energy_shield_override_is_%_of_strength",
+     "matchers": [
+      {
+       "string": "Your maximum Energy Shield is equal to #% of your Strength"
+      }
+     ],
+     "ref": "Your maximum Energy Shield is equal to #% of your Strength",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_758226825"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 47,
+       "min": 22,
+       "value": 25
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute",
+         "Damage"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 47,
+          "min": 22,
+          "unscalable": false,
+          "value": 25
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% increased Knockback Distance"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Knockback Distance",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2976476845"
+            ],
+            "explicit": [
+             "explicit.stat_2976476845"
+            ],
+            "fractured": [
+             "fractured.stat_2976476845"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% increased Knockback Distance"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 47,
+        "min": 22,
+        "unscalable": false,
+        "value": 25
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% increased Knockback Distance"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Knockback Distance",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2976476845"
+          ],
+          "explicit": [
+           "explicit.stat_2976476845"
+          ],
+          "fractured": [
+           "fractured.stat_2976476845"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% increased Knockback Distance"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% increased Knockback Distance"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Knockback Distance",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2976476845"
+       ],
+       "explicit": [
+        "explicit.stat_2976476845"
+       ],
+       "fractured": [
+        "fractured.stat_2976476845"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 37,
+       "min": 13,
+       "value": 13
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Elemental",
+         "Damage"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 37,
+          "min": 13,
+          "unscalable": false,
+          "value": 13
+         },
+         "stat": {
+          "better": 1,
+          "id": "gain_x_fragile_regrowth_per_second",
+          "matchers": [
+           {
+            "string": "Gain # Fragile Regrowth each second"
+           },
+           {
+            "negate": true,
+            "string": "Lose # Fragile Regrowth each second"
+           }
+          ],
+          "ref": "Gain # Fragile Regrowth each second",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3841984913"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Gain # Fragile Regrowth each second"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 37,
+        "min": 13,
+        "unscalable": false,
+        "value": 13
+       },
+       "stat": {
+        "better": 1,
+        "id": "gain_x_fragile_regrowth_per_second",
+        "matchers": [
+         {
+          "string": "Gain # Fragile Regrowth each second"
+         },
+         {
+          "negate": true,
+          "string": "Lose # Fragile Regrowth each second"
+         }
+        ],
+        "ref": "Gain # Fragile Regrowth each second",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3841984913"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Gain # Fragile Regrowth each second"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "gain_x_fragile_regrowth_per_second",
+     "matchers": [
+      {
+       "string": "Gain # Fragile Regrowth each second"
+      },
+      {
+       "negate": true,
+       "string": "Lose # Fragile Regrowth each second"
+      }
+     ],
+     "ref": "Gain # Fragile Regrowth each second",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3841984913"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

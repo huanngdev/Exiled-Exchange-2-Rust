@@ -1,0 +1,22 @@
+Item Class: Flask
+Rarity: Rare
+Doom Loop
+Gargantuan Life Flask
+--------
+Quality: +17% (augmented)
+--------
+Item Level: 17
+--------
+{ Implicit Modifier — Attribute, Caster }
+15(2-26) to maximum Energy Shield
+--------
+{ Prefix Modifier "Name23" (Tier: 9) — Damage, Elemental }
+Meta Skills gain +27(25-30)% increased Energy while on Full Mana
+{ Suffix Modifier "Name78" (Tier: 7) — Speed, Attribute }
+Recover 21(19-26)% of maximum Life per Poison affecting Enemies you Kill
+{ Fractured Suffix Modifier "Name82" (Tier: 9) — Caster, Mana }
+Small Passive Skills in Radius also grant 41(29-45)% increased Damage if you have Consumed a Corpse Recently
+{ Crafted Suffix Modifier "Name14" (Tier: 3) — Attribute, Defences }
+Enemies in your Presence have at least 30(12-31)% of Life Reserved
+--------
+Mirrored

@@ -1,0 +1,391 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 0,
+   "empty": 2,
+   "normal": 2
+  },
+  "category": "Two Hand Mace",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Two Hand Mace"
+   },
+   "h": 4,
+   "icon": "%NOT_FOUND%",
+   "name": "Огромный молот",
+   "namespace": "ITEM",
+   "refName": "Giant Maul",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Two Hand Mace"
+    },
+    "h": 4,
+    "icon": "%NOT_FOUND%",
+    "name": "Огромный молот",
+    "namespace": "ITEM",
+    "refName": "Giant Maul",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 59,
+  "name": "Огромный молот",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name83",
+     "tags": [
+      "Elemental",
+      "Defences"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 23,
+       "min": 22,
+       "unscalable": false,
+       "value": 22
+      },
+      "stat": {
+       "better": 1,
+       "id": "banner_resource_maximum_+",
+       "matchers": [
+        {
+         "string": "# к максимуму доблести"
+        }
+       ],
+       "ref": "# to maximum Valour",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1896726125"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# к максимуму доблести"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name82",
+     "tags": [
+      "Defences",
+      "Damage"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 21,
+       "min": 15,
+       "unscalable": false,
+       "value": 20
+      },
+      "stat": {
+       "better": 1,
+       "id": "spear_attack_speed_+%",
+       "matchers": [
+        {
+         "string": "#% повышение скорости атаки копьями"
+        },
+        {
+         "negate": true,
+         "string": "#% снижение скорости атаки копьями"
+        }
+       ],
+       "ref": "#% increased Attack Speed with Spears",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1165163804"
+         ],
+         "explicit": [
+          "explicit.stat_1165163804"
+         ],
+         "fractured": [
+          "fractured.stat_1165163804"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% повышение скорости атаки копьями"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 1,
+  "rarity": "Magic",
+  "rawText": "Класс предмета: Two Hand Mace\nРедкость: Волшебный\nReaver's Огромный молот of Stunning\n--------\nКачество: +1% (augmented)\nФизический урон: 16-96\nУрон от стихий: 12-55 (fire), 7-16 (cold)\nШанс крит. попадания: 6.15%\nАтак в секунду: 1.69\n--------\nТребуется: Уровень 68, 75 Сила\n--------\nУровень предмета: 59\n--------\n{ Префикс \"Name83\" (Уровень: 6) — Elemental, Defences }\n22(22-23) к максимуму доблести\n{ Суффикс \"Name82\" (Уровень: 7) — Defences, Damage }\n20(15-21)% повышение скорости атаки копьями",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 68,
+   "str": 75
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 23,
+       "min": 22,
+       "value": 22
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name83",
+        "tags": [
+         "Elemental",
+         "Defences"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 23,
+          "min": 22,
+          "unscalable": false,
+          "value": 22
+         },
+         "stat": {
+          "better": 1,
+          "id": "banner_resource_maximum_+",
+          "matchers": [
+           {
+            "string": "# к максимуму доблести"
+           }
+          ],
+          "ref": "# to maximum Valour",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1896726125"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# к максимуму доблести"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 23,
+        "min": 22,
+        "unscalable": false,
+        "value": 22
+       },
+       "stat": {
+        "better": 1,
+        "id": "banner_resource_maximum_+",
+        "matchers": [
+         {
+          "string": "# к максимуму доблести"
+         }
+        ],
+        "ref": "# to maximum Valour",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1896726125"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# к максимуму доблести"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "banner_resource_maximum_+",
+     "matchers": [
+      {
+       "string": "# к максимуму доблести"
+      }
+     ],
+     "ref": "# to maximum Valour",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1896726125"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 21,
+       "min": 15,
+       "value": 20
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name82",
+        "tags": [
+         "Defences",
+         "Damage"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 21,
+          "min": 15,
+          "unscalable": false,
+          "value": 20
+         },
+         "stat": {
+          "better": 1,
+          "id": "spear_attack_speed_+%",
+          "matchers": [
+           {
+            "string": "#% повышение скорости атаки копьями"
+           },
+           {
+            "negate": true,
+            "string": "#% снижение скорости атаки копьями"
+           }
+          ],
+          "ref": "#% increased Attack Speed with Spears",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1165163804"
+            ],
+            "explicit": [
+             "explicit.stat_1165163804"
+            ],
+            "fractured": [
+             "fractured.stat_1165163804"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% повышение скорости атаки копьями"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 21,
+        "min": 15,
+        "unscalable": false,
+        "value": 20
+       },
+       "stat": {
+        "better": 1,
+        "id": "spear_attack_speed_+%",
+        "matchers": [
+         {
+          "string": "#% повышение скорости атаки копьями"
+         },
+         {
+          "negate": true,
+          "string": "#% снижение скорости атаки копьями"
+         }
+        ],
+        "ref": "#% increased Attack Speed with Spears",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1165163804"
+          ],
+          "explicit": [
+           "explicit.stat_1165163804"
+          ],
+          "fractured": [
+           "fractured.stat_1165163804"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% повышение скорости атаки копьями"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "spear_attack_speed_+%",
+     "matchers": [
+      {
+       "string": "#% повышение скорости атаки копьями"
+      },
+      {
+       "negate": true,
+       "string": "#% снижение скорости атаки копьями"
+      }
+     ],
+     "ref": "#% increased Attack Speed with Spears",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1165163804"
+       ],
+       "explicit": [
+        "explicit.stat_1165163804"
+       ],
+       "fractured": [
+        "fractured.stat_1165163804"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.69,
+  "weaponCRIT": 6.15,
+  "weaponELEMENTAL": 45,
+  "weaponPHYSICAL": 56
+ }
+}

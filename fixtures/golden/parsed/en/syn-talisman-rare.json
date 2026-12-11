@@ -1,0 +1,1163 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 1,
+   "empty": 2,
+   "normal": 2
+  },
+  "baseType": "Vicious Talisman",
+  "category": "Talisman",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Talisman"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9UYWxpc21hbnMvVmljaW91c1RhbGlzbWFuIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/10e044a5b7/ViciousTalisman.png",
+   "name": "Vicious Talisman",
+   "namespace": "ITEM",
+   "refName": "Vicious Talisman",
+   "tags": [
+    "vaal_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Talisman"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9UYWxpc21hbnMvVmljaW91c1RhbGlzbWFuIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/10e044a5b7/ViciousTalisman.png",
+    "name": "Vicious Talisman",
+    "namespace": "ITEM",
+    "refName": "Vicious Talisman",
+    "tags": [
+     "vaal_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 36,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Life",
+      "Damage"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 10,
+       "unscalable": false,
+       "value": 19
+      },
+      "stat": {
+       "better": 1,
+       "id": "armour_%_applies_to_fire_cold_lightning_damage",
+       "matchers": [
+        {
+         "string": "#% of Armour also applies to Elemental Damage"
+        }
+       ],
+       "ref": "#% of Armour also applies to Elemental Damage",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3362812763"
+         ],
+         "explicit": [
+          "explicit.stat_3362812763"
+         ],
+         "fractured": [
+          "fractured.stat_3362812763"
+         ],
+         "implicit": [
+          "implicit.stat_3362812763"
+         ],
+         "rune": [
+          "rune.stat_3362812763"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% of Armour also applies to Elemental Damage"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name4",
+     "tags": [
+      "Damage",
+      "Attribute"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 5,
+       "unscalable": false,
+       "value": 6
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_poison_on_hit_%",
+       "matchers": [
+        {
+         "string": "#% chance to Poison on Hit with this weapon"
+        },
+        {
+         "string": "Always Poison on Hit with this weapon",
+         "value": 100
+        }
+       ],
+       "ref": "#% chance to Poison on Hit with this weapon",
+       "trade": {
+        "ids": {
+         "enchant": [
+          "enchant.stat_3885634897"
+         ],
+         "explicit": [
+          "explicit.stat_3885634897"
+         ],
+         "rune": [
+          "rune.stat_3885634897"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% chance to Poison on Hit with this weapon"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name36",
+     "tags": [
+      "Elemental",
+      "Resistance"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 36,
+       "min": 18,
+       "unscalable": false,
+       "value": 26
+      },
+      "stat": {
+       "better": 1,
+       "id": "life_regeneration_rate_per_minute_%_when_on_low_life",
+       "matchers": [
+        {
+         "string": "Regenerate #% of maximum Life per second while on Low Life"
+        }
+       ],
+       "ref": "Regenerate #% of maximum Life per second while on Low Life",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3942946753"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Regenerate #% of maximum Life per second while on Low Life"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name67",
+     "tags": [
+      "Mana",
+      "Resistance"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 12,
+       "min": 6,
+       "unscalable": false,
+       "value": 10
+      },
+      "stat": {
+       "better": 1,
+       "id": "melee_attack_skills_additional_totems_allowed",
+       "matchers": [
+        {
+         "string": "Melee Attack Skills have # to maximum number of Summoned Totems"
+        }
+       ],
+       "ref": "Melee Attack Skills have # to maximum number of Summoned Totems",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2013356568"
+         ],
+         "explicit": [
+          "explicit.stat_2013356568"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Melee Attack Skills have # to maximum number of Summoned Totems"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name31",
+     "tags": [
+      "Caster",
+      "Life"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 41,
+       "min": 27,
+       "unscalable": false,
+       "value": 41
+      },
+      "stat": {
+       "better": 1,
+       "id": "unique_prism_guardian_spirit_+_per_X_maximum_life",
+       "matchers": [
+        {
+         "string": "1 to Maximum Spirit per # Maximum Life"
+        }
+       ],
+       "ref": "+1 to Maximum Spirit per # Maximum Life",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1345486764"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "1 to Maximum Spirit per # Maximum Life"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name80",
+     "tags": [
+      "Attribute",
+      "Life"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 31,
+       "min": 19,
+       "unscalable": false,
+       "value": 30
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_flask_gain_x_rage_when_hit_during_effect",
+       "matchers": [
+        {
+         "string": "Gain # Rage when Hit by an Enemy during effect"
+        }
+       ],
+       "ref": "Gain # Rage when Hit by an Enemy during effect",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_555311715"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Gain # Rage when Hit by an Enemy during effect"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name97",
+     "tags": [
+      "Speed"
+     ],
+     "tier": 5,
+     "type": "desecrated"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 39,
+       "min": 14,
+       "unscalable": false,
+       "value": 31
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Recover #% of your maximum Life when an Enemy dies in your Presence"
+        }
+       ],
+       "ref": "Recover #% of your maximum Life when an Enemy dies in your Presence",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3503117295"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Recover #% of your maximum Life when an Enemy dies in your Presence"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 16,
+  "rarity": "Rare",
+  "rawText": "Item Class: Talisman\nRarity: Rare\nDoom Storm\nVicious Talisman\n--------\nQuality: +16% (augmented)\nPhysical Damage: 28-45 (augmented)\nCritical Hit Chance: 9.17%\nAttacks per Second: 1.40\n--------\nRequires: Level 11, 88 Dexterity\n--------\nSockets: S\n--------\nItem Level: 36\n--------\n{ Implicit Modifier — Life, Damage }\n19(10-26)% of Armour also applies to Elemental Damage\n--------\n{ Prefix Modifier \"Name4\" (Tier: 4) — Damage, Attribute }\n+6(5-26)% chance to Poison on Hit with this weapon\n{ Prefix Modifier \"Name36\" (Tier: 2) — Elemental, Resistance }\nRegenerate +26(18-36)% of maximum Life per second while on Low Life\n{ Suffix Modifier \"Name67\" (Tier: 4) — Mana, Resistance }\nMelee Attack Skills have +10(6-12) to maximum number of Summoned Totems\n{ Suffix Modifier \"Name31\" (Tier: 5) — Caster, Life }\n1 to Maximum Spirit per 41(27-41) Maximum Life\n{ Suffix Modifier \"Name80\" (Tier: 8) — Attribute, Life }\nGain 30(19-31) Rage when Hit by an Enemy during effect\n{ Desecrated Prefix Modifier \"Name97\" (Tier: 5) — Speed }\nRecover 31(14-39)% of your maximum Life when an Enemy dies in your Presence",
+  "requires": {
+   "dex": 88,
+   "int": 0,
+   "level": 11,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 10,
+       "value": 19
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Life",
+         "Damage"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 10,
+          "unscalable": false,
+          "value": 19
+         },
+         "stat": {
+          "better": 1,
+          "id": "armour_%_applies_to_fire_cold_lightning_damage",
+          "matchers": [
+           {
+            "string": "#% of Armour also applies to Elemental Damage"
+           }
+          ],
+          "ref": "#% of Armour also applies to Elemental Damage",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3362812763"
+            ],
+            "explicit": [
+             "explicit.stat_3362812763"
+            ],
+            "fractured": [
+             "fractured.stat_3362812763"
+            ],
+            "implicit": [
+             "implicit.stat_3362812763"
+            ],
+            "rune": [
+             "rune.stat_3362812763"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% of Armour also applies to Elemental Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 10,
+        "unscalable": false,
+        "value": 19
+       },
+       "stat": {
+        "better": 1,
+        "id": "armour_%_applies_to_fire_cold_lightning_damage",
+        "matchers": [
+         {
+          "string": "#% of Armour also applies to Elemental Damage"
+         }
+        ],
+        "ref": "#% of Armour also applies to Elemental Damage",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3362812763"
+          ],
+          "explicit": [
+           "explicit.stat_3362812763"
+          ],
+          "fractured": [
+           "fractured.stat_3362812763"
+          ],
+          "implicit": [
+           "implicit.stat_3362812763"
+          ],
+          "rune": [
+           "rune.stat_3362812763"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% of Armour also applies to Elemental Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "armour_%_applies_to_fire_cold_lightning_damage",
+     "matchers": [
+      {
+       "string": "#% of Armour also applies to Elemental Damage"
+      }
+     ],
+     "ref": "#% of Armour also applies to Elemental Damage",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3362812763"
+       ],
+       "explicit": [
+        "explicit.stat_3362812763"
+       ],
+       "fractured": [
+        "fractured.stat_3362812763"
+       ],
+       "implicit": [
+        "implicit.stat_3362812763"
+       ],
+       "rune": [
+        "rune.stat_3362812763"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 5,
+       "value": 6
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name4",
+        "tags": [
+         "Damage",
+         "Attribute"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 5,
+          "unscalable": false,
+          "value": 6
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_poison_on_hit_%",
+          "matchers": [
+           {
+            "string": "#% chance to Poison on Hit with this weapon"
+           },
+           {
+            "string": "Always Poison on Hit with this weapon",
+            "value": 100
+           }
+          ],
+          "ref": "#% chance to Poison on Hit with this weapon",
+          "trade": {
+           "ids": {
+            "enchant": [
+             "enchant.stat_3885634897"
+            ],
+            "explicit": [
+             "explicit.stat_3885634897"
+            ],
+            "rune": [
+             "rune.stat_3885634897"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% chance to Poison on Hit with this weapon"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 5,
+        "unscalable": false,
+        "value": 6
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_poison_on_hit_%",
+        "matchers": [
+         {
+          "string": "#% chance to Poison on Hit with this weapon"
+         },
+         {
+          "string": "Always Poison on Hit with this weapon",
+          "value": 100
+         }
+        ],
+        "ref": "#% chance to Poison on Hit with this weapon",
+        "trade": {
+         "ids": {
+          "enchant": [
+           "enchant.stat_3885634897"
+          ],
+          "explicit": [
+           "explicit.stat_3885634897"
+          ],
+          "rune": [
+           "rune.stat_3885634897"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% chance to Poison on Hit with this weapon"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_poison_on_hit_%",
+     "matchers": [
+      {
+       "string": "#% chance to Poison on Hit with this weapon"
+      },
+      {
+       "string": "Always Poison on Hit with this weapon",
+       "value": 100
+      }
+     ],
+     "ref": "#% chance to Poison on Hit with this weapon",
+     "trade": {
+      "ids": {
+       "enchant": [
+        "enchant.stat_3885634897"
+       ],
+       "explicit": [
+        "explicit.stat_3885634897"
+       ],
+       "rune": [
+        "rune.stat_3885634897"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 36,
+       "min": 18,
+       "value": 26
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name36",
+        "tags": [
+         "Elemental",
+         "Resistance"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 36,
+          "min": 18,
+          "unscalable": false,
+          "value": 26
+         },
+         "stat": {
+          "better": 1,
+          "id": "life_regeneration_rate_per_minute_%_when_on_low_life",
+          "matchers": [
+           {
+            "string": "Regenerate #% of maximum Life per second while on Low Life"
+           }
+          ],
+          "ref": "Regenerate #% of maximum Life per second while on Low Life",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3942946753"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Regenerate #% of maximum Life per second while on Low Life"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 36,
+        "min": 18,
+        "unscalable": false,
+        "value": 26
+       },
+       "stat": {
+        "better": 1,
+        "id": "life_regeneration_rate_per_minute_%_when_on_low_life",
+        "matchers": [
+         {
+          "string": "Regenerate #% of maximum Life per second while on Low Life"
+         }
+        ],
+        "ref": "Regenerate #% of maximum Life per second while on Low Life",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3942946753"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Regenerate #% of maximum Life per second while on Low Life"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "life_regeneration_rate_per_minute_%_when_on_low_life",
+     "matchers": [
+      {
+       "string": "Regenerate #% of maximum Life per second while on Low Life"
+      }
+     ],
+     "ref": "Regenerate #% of maximum Life per second while on Low Life",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3942946753"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 12,
+       "min": 6,
+       "value": 10
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name67",
+        "tags": [
+         "Mana",
+         "Resistance"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 12,
+          "min": 6,
+          "unscalable": false,
+          "value": 10
+         },
+         "stat": {
+          "better": 1,
+          "id": "melee_attack_skills_additional_totems_allowed",
+          "matchers": [
+           {
+            "string": "Melee Attack Skills have # to maximum number of Summoned Totems"
+           }
+          ],
+          "ref": "Melee Attack Skills have # to maximum number of Summoned Totems",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2013356568"
+            ],
+            "explicit": [
+             "explicit.stat_2013356568"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Melee Attack Skills have # to maximum number of Summoned Totems"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 12,
+        "min": 6,
+        "unscalable": false,
+        "value": 10
+       },
+       "stat": {
+        "better": 1,
+        "id": "melee_attack_skills_additional_totems_allowed",
+        "matchers": [
+         {
+          "string": "Melee Attack Skills have # to maximum number of Summoned Totems"
+         }
+        ],
+        "ref": "Melee Attack Skills have # to maximum number of Summoned Totems",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2013356568"
+          ],
+          "explicit": [
+           "explicit.stat_2013356568"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Melee Attack Skills have # to maximum number of Summoned Totems"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "melee_attack_skills_additional_totems_allowed",
+     "matchers": [
+      {
+       "string": "Melee Attack Skills have # to maximum number of Summoned Totems"
+      }
+     ],
+     "ref": "Melee Attack Skills have # to maximum number of Summoned Totems",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2013356568"
+       ],
+       "explicit": [
+        "explicit.stat_2013356568"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 41,
+       "min": 27,
+       "value": 41
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name31",
+        "tags": [
+         "Caster",
+         "Life"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 41,
+          "min": 27,
+          "unscalable": false,
+          "value": 41
+         },
+         "stat": {
+          "better": 1,
+          "id": "unique_prism_guardian_spirit_+_per_X_maximum_life",
+          "matchers": [
+           {
+            "string": "1 to Maximum Spirit per # Maximum Life"
+           }
+          ],
+          "ref": "+1 to Maximum Spirit per # Maximum Life",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1345486764"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "1 to Maximum Spirit per # Maximum Life"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 41,
+        "min": 27,
+        "unscalable": false,
+        "value": 41
+       },
+       "stat": {
+        "better": 1,
+        "id": "unique_prism_guardian_spirit_+_per_X_maximum_life",
+        "matchers": [
+         {
+          "string": "1 to Maximum Spirit per # Maximum Life"
+         }
+        ],
+        "ref": "+1 to Maximum Spirit per # Maximum Life",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1345486764"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "1 to Maximum Spirit per # Maximum Life"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "unique_prism_guardian_spirit_+_per_X_maximum_life",
+     "matchers": [
+      {
+       "string": "1 to Maximum Spirit per # Maximum Life"
+      }
+     ],
+     "ref": "+1 to Maximum Spirit per # Maximum Life",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1345486764"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 31,
+       "min": 19,
+       "value": 30
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name80",
+        "tags": [
+         "Attribute",
+         "Life"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 31,
+          "min": 19,
+          "unscalable": false,
+          "value": 30
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_flask_gain_x_rage_when_hit_during_effect",
+          "matchers": [
+           {
+            "string": "Gain # Rage when Hit by an Enemy during effect"
+           }
+          ],
+          "ref": "Gain # Rage when Hit by an Enemy during effect",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_555311715"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Gain # Rage when Hit by an Enemy during effect"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 31,
+        "min": 19,
+        "unscalable": false,
+        "value": 30
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_flask_gain_x_rage_when_hit_during_effect",
+        "matchers": [
+         {
+          "string": "Gain # Rage when Hit by an Enemy during effect"
+         }
+        ],
+        "ref": "Gain # Rage when Hit by an Enemy during effect",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_555311715"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Gain # Rage when Hit by an Enemy during effect"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_flask_gain_x_rage_when_hit_during_effect",
+     "matchers": [
+      {
+       "string": "Gain # Rage when Hit by an Enemy during effect"
+      }
+     ],
+     "ref": "Gain # Rage when Hit by an Enemy during effect",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_555311715"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 39,
+       "min": 14,
+       "value": 31
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name97",
+        "tags": [
+         "Speed"
+        ],
+        "tier": 5,
+        "type": "desecrated"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 39,
+          "min": 14,
+          "unscalable": false,
+          "value": 31
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Recover #% of your maximum Life when an Enemy dies in your Presence"
+           }
+          ],
+          "ref": "Recover #% of your maximum Life when an Enemy dies in your Presence",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3503117295"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Recover #% of your maximum Life when an Enemy dies in your Presence"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 39,
+        "min": 14,
+        "unscalable": false,
+        "value": 31
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Recover #% of your maximum Life when an Enemy dies in your Presence"
+         }
+        ],
+        "ref": "Recover #% of your maximum Life when an Enemy dies in your Presence",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3503117295"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Recover #% of your maximum Life when an Enemy dies in your Presence"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Recover #% of your maximum Life when an Enemy dies in your Presence"
+      }
+     ],
+     "ref": "Recover #% of your maximum Life when an Enemy dies in your Presence",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3503117295"
+       ]
+      }
+     }
+    },
+    "type": "desecrated"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.4,
+  "weaponCRIT": 9.17,
+  "weaponPHYSICAL": 36.5
+ }
+}

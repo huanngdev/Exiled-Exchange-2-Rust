@@ -1,0 +1,22 @@
+Gegenstandsklasse: Waystones
+Seltenheit: Selten
+Desolate Route
+Wegstein (Level 14)
+--------
+Wiederbelebungen verfügbar: 0 (augmented)
+Monstergruppengröße: +33% (augmented)
+Magische Monster: +12% (augmented)
+Seltene Monster: +53% (augmented)
+Chance auf fallen gelassene Wegsteine: +53% (augmented)
+Gegenstandsseltenheit: +18% (augmented)
+--------
+Gegenstandsstufe: 60
+--------
+{ Präfix-Modifikator "Name55" (Level: 9) }
+Gefährten verursachen 24(17-31)% erhöhten Schaden gegen Eure Maltragenden Ziele
+{ Präfix-Modifikator "Name86" (Level: 5) }
++23(19-28)% Chance, Untoter Archon zu erhalten, wenn Ihr ein Opfer erstellt
+{ Suffix-Modifikator "Name80" (Level: 3) }
+Verursacht 28(17-29)% des Elementarschadens als extra Kälteschaden
+{ Suffix-Modifikator "Name51" (Level: 5) }
+Monster verursachen 30(29-35)% des Schadens als extra Blitzschaden

@@ -1,0 +1,17 @@
+Item Class: Spear
+Rarity: Magic
+Reaver's Sword Spear of Stunning
+--------
+Quality: +13% (augmented)
+Physical Damage: 38-48 (augmented)
+Critical Hit Chance: 6.66%
+Attacks per Second: 1.30
+--------
+Requires: Level 27, 40 Intelligence
+--------
+Item Level: 43
+--------
+{ Prefix Modifier "Name38" (Tier: 8) — Mana, Elemental }
+12(2-14)% increased Minion Duration
+{ Suffix Modifier "Name51" (Tier: 5) — Attack, Defences }
+31(9-33) to Ailment Threshold

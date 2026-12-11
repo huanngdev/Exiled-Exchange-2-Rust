@@ -1,0 +1,19 @@
+Item Class: Dagger
+Rarity: Magic
+Reaver's Bloodletting Dagger of Stunning
+--------
+Physical Damage: 11-53
+Elemental Damage: 22-34 (fire), 9-10 (cold)
+Critical Hit Chance: 8.46%
+Attacks per Second: 1.13
+--------
+Requires: Level 30, 92 Intelligence
+--------
+Sockets: S
+--------
+Item Level: 14
+--------
+{ Prefix Modifier "Name75" (Tier: 6) — Defences, Life }
+Base Critical Hit Chance for Attacks with Weapons is +30(29-43)%
+{ Suffix Modifier "Name50" (Tier: 5) — Attribute, Caster }
+8(6-10)% increased chance to inflict Ailments

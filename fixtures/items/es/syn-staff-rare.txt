@@ -1,0 +1,22 @@
+Clase de objeto: Staff
+Rareza: Raro
+Doom Storm
+Báculo pirofórico
+--------
+Requiere: Nivel 1, 30 Inteligencia
+--------
+Nivel de objeto: 2
+--------
+{ Mod. implícito — Elemental, Defences }
+Los gritos de guerra potencian +29(28-43) ataques adicionales
+--------
+{ Mod. de prefijo "Name98" (Grado: 7) — Elemental, Attack }
+El 11(10-12)% del daño de fuego se recibe como daño de hielo
+{ Mod. de sufijo "Name44" (Grado: 6) — Defences, Attack }
+Te posee el  Espíritu del gato durante +41(19-42) segundos cuando se usa
+{ Mod. de sufijo "Name41" (Grado: 4) — Speed, Life }
+Velocidades de ataque y lanzamiento de hechizos aumentadas un 20(19-24)%
+{ Mod. de sufijo "Name43" (Grado: 8) — Elemental, Speed }
+Probabilidad de encontrar objetos monetarios profanados aumentada un 34(29-35)%
+{ profanado Mod. de prefijo "Name16" (Grado: 1) — Damage, Attack }
+Los monstruos que reviven en los altares de ritual del área tienen la probabilidad de ser mágicos aumentada un +20(9-27)%

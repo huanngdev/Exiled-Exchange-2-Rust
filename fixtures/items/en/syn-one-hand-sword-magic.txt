@@ -1,0 +1,17 @@
+Item Class: One Hand Sword
+Rarity: Magic
+Reaver's Sickle Sword of Stunning
+--------
+Physical Damage: 30-49
+Elemental Damage: 26-35 (fire), 7-14 (cold)
+Critical Hit Chance: 7.52%
+Attacks per Second: 1.83
+--------
+Requires: Level 51, 43 Intelligence
+--------
+Item Level: 9
+--------
+{ Prefix Modifier "Name8" (Tier: 3) — Attribute, Caster }
+23(4-26)% of Elemental Damage Converted to Cold Damage
+{ Suffix Modifier "Name18" (Tier: 9) — Resistance, Attribute }
+Notable Passive Skills in Radius also grant 6(4-7)% faster start of Energy Shield Recharge

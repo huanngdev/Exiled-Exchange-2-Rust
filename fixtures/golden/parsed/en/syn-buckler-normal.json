@@ -1,0 +1,69 @@
+{
+ "ok": {
+  "armourBLOCK": 21,
+  "armourEV": 148,
+  "basePercentile": 100,
+  "category": "Buckler",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ev": [
+     120,
+     120
+    ]
+   },
+   "craftable": {
+    "category": "Buckler"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL0J1Y2tsZXIwMyIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/42cd057891/Buckler03.png",
+   "name": "Ornate Buckler",
+   "namespace": "ITEM",
+   "refName": "Ornate Buckler",
+   "tags": [
+    "dex_armour",
+    "dex_shield"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ev": [
+      120,
+      120
+     ]
+    },
+    "craftable": {
+     "category": "Buckler"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL0J1Y2tsZXIwMyIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/42cd057891/Buckler03.png",
+    "name": "Ornate Buckler",
+    "namespace": "ITEM",
+    "refName": "Ornate Buckler",
+    "tags": [
+     "dex_armour",
+     "dex_shield"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 35,
+  "name": "Ornate Buckler",
+  "newMods": [],
+  "quality": 18,
+  "rarity": "Normal",
+  "rawText": "Item Class: Buckler\nRarity: Normal\nSuperior Ornate Buckler\n--------\nQuality: +18% (augmented)\nEvasion Rating: 148\nBlock chance: 21%\n--------\nRequires: Level 72, 84 Strength\n--------\nItem Level: 35",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 72,
+   "str": 84
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

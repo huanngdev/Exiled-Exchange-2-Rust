@@ -1,0 +1,863 @@
+{
+ "ok": {
+  "baseType": "惡兆護身符",
+  "category": "Amulet",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Amulet"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9CYXNldHlwZXMvUG9ydGVudEFtdWxldCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/a24206a3df/PortentAmulet.png",
+   "name": "惡兆護身符",
+   "namespace": "ITEM",
+   "refName": "Portent Amulet",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Amulet"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9CYXNldHlwZXMvUG9ydGVudEFtdWxldCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/a24206a3df/PortentAmulet.png",
+    "name": "惡兆護身符",
+    "namespace": "ITEM",
+    "refName": "Portent Amulet",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 47,
+  "name": "Doom Charm",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Odd",
+     "tags": [
+      "Misc"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "stat": {
+       "better": 1,
+       "id": "deal_no_elemental_damage",
+       "matchers": [
+        {
+         "string": "不能造成元素傷害"
+        }
+       ],
+       "ref": "Deal no Elemental Damage",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2998305364"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "不能造成元素傷害"
+      }
+     },
+     {
+      "stat": {
+       "better": 1,
+       "id": "charm_gain_onslaught_during_effect",
+       "matchers": [
+        {
+         "string": "在效果期間賦予猛攻"
+        }
+       ],
+       "ref": "Grants Onslaught during effect",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_618665892"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "在效果期間賦予猛攻"
+      }
+     },
+     {
+      "roll": {
+       "dp": false,
+       "max": 1,
+       "min": 1,
+       "option": 1,
+       "unscalable": false,
+       "value": 1
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_jewel_display_radius_change",
+       "matchers": [
+        {
+         "string": "升級範圍至中",
+         "value": 1
+        },
+        {
+         "string": "升級範圍至大",
+         "value": 2
+        },
+        {
+         "string": "將範圍升級至非常大",
+         "value": 3
+        }
+       ],
+       "ref": "Upgrades Radius to #",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3891355829"
+         ],
+         "desecrated": [
+          "desecrated.stat_3891355829"
+         ],
+         "explicit": [
+          "explicit.stat_3891355829"
+         ],
+         "fractured": [
+          "fractured.stat_3891355829"
+         ]
+        },
+        "option": true
+       }
+      },
+      "translation": {
+       "string": "升級範圍至中",
+       "value": 1
+      }
+     },
+     {
+      "roll": {
+       "dp": false,
+       "max": 1,
+       "min": 1,
+       "option": 1,
+       "unscalable": false,
+       "value": 1
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_jewel_display_radius_change",
+       "matchers": [
+        {
+         "string": "升級範圍至中",
+         "value": 1
+        },
+        {
+         "string": "升級範圍至大",
+         "value": 2
+        },
+        {
+         "string": "將範圍升級至非常大",
+         "value": 3
+        }
+       ],
+       "ref": "Upgrades Radius to #",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3891355829"
+         ],
+         "desecrated": [
+          "desecrated.stat_3891355829"
+         ],
+         "explicit": [
+          "explicit.stat_3891355829"
+         ],
+         "fractured": [
+          "fractured.stat_3891355829"
+         ]
+        },
+        "option": true
+       }
+      },
+      "translation": {
+       "string": "升級範圍至中",
+       "value": 1
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "物品種類: Amulets\n稀有度: 稀有\nDoom Charm\n惡兆護身符\n--------\n物品等級: 47\n--------\n{ 前綴 \"Odd\" (階層：3) — Misc }\n不能造成元素傷害\n在效果期間賦予猛攻\n升級範圍至中\n升級範圍至中",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Odd",
+        "tags": [
+         "Misc"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "stat": {
+          "better": 1,
+          "id": "deal_no_elemental_damage",
+          "matchers": [
+           {
+            "string": "不能造成元素傷害"
+           }
+          ],
+          "ref": "Deal no Elemental Damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2998305364"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "不能造成元素傷害"
+         }
+        },
+        {
+         "stat": {
+          "better": 1,
+          "id": "charm_gain_onslaught_during_effect",
+          "matchers": [
+           {
+            "string": "在效果期間賦予猛攻"
+           }
+          ],
+          "ref": "Grants Onslaught during effect",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_618665892"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "在效果期間賦予猛攻"
+         }
+        },
+        {
+         "roll": {
+          "dp": false,
+          "max": 1,
+          "min": 1,
+          "option": 1,
+          "unscalable": false,
+          "value": 1
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_jewel_display_radius_change",
+          "matchers": [
+           {
+            "string": "升級範圍至中",
+            "value": 1
+           },
+           {
+            "string": "升級範圍至大",
+            "value": 2
+           },
+           {
+            "string": "將範圍升級至非常大",
+            "value": 3
+           }
+          ],
+          "ref": "Upgrades Radius to #",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3891355829"
+            ],
+            "desecrated": [
+             "desecrated.stat_3891355829"
+            ],
+            "explicit": [
+             "explicit.stat_3891355829"
+            ],
+            "fractured": [
+             "fractured.stat_3891355829"
+            ]
+           },
+           "option": true
+          }
+         },
+         "translation": {
+          "string": "升級範圍至中",
+          "value": 1
+         }
+        },
+        {
+         "roll": {
+          "dp": false,
+          "max": 1,
+          "min": 1,
+          "option": 1,
+          "unscalable": false,
+          "value": 1
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_jewel_display_radius_change",
+          "matchers": [
+           {
+            "string": "升級範圍至中",
+            "value": 1
+           },
+           {
+            "string": "升級範圍至大",
+            "value": 2
+           },
+           {
+            "string": "將範圍升級至非常大",
+            "value": 3
+           }
+          ],
+          "ref": "Upgrades Radius to #",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3891355829"
+            ],
+            "desecrated": [
+             "desecrated.stat_3891355829"
+            ],
+            "explicit": [
+             "explicit.stat_3891355829"
+            ],
+            "fractured": [
+             "fractured.stat_3891355829"
+            ]
+           },
+           "option": true
+          }
+         },
+         "translation": {
+          "string": "升級範圍至中",
+          "value": 1
+         }
+        }
+       ]
+      },
+      "stat": {
+       "stat": {
+        "better": 1,
+        "id": "deal_no_elemental_damage",
+        "matchers": [
+         {
+          "string": "不能造成元素傷害"
+         }
+        ],
+        "ref": "Deal no Elemental Damage",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2998305364"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "不能造成元素傷害"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "deal_no_elemental_damage",
+     "matchers": [
+      {
+       "string": "不能造成元素傷害"
+      }
+     ],
+     "ref": "Deal no Elemental Damage",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2998305364"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Odd",
+        "tags": [
+         "Misc"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "stat": {
+          "better": 1,
+          "id": "deal_no_elemental_damage",
+          "matchers": [
+           {
+            "string": "不能造成元素傷害"
+           }
+          ],
+          "ref": "Deal no Elemental Damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2998305364"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "不能造成元素傷害"
+         }
+        },
+        {
+         "stat": {
+          "better": 1,
+          "id": "charm_gain_onslaught_during_effect",
+          "matchers": [
+           {
+            "string": "在效果期間賦予猛攻"
+           }
+          ],
+          "ref": "Grants Onslaught during effect",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_618665892"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "在效果期間賦予猛攻"
+         }
+        },
+        {
+         "roll": {
+          "dp": false,
+          "max": 1,
+          "min": 1,
+          "option": 1,
+          "unscalable": false,
+          "value": 1
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_jewel_display_radius_change",
+          "matchers": [
+           {
+            "string": "升級範圍至中",
+            "value": 1
+           },
+           {
+            "string": "升級範圍至大",
+            "value": 2
+           },
+           {
+            "string": "將範圍升級至非常大",
+            "value": 3
+           }
+          ],
+          "ref": "Upgrades Radius to #",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3891355829"
+            ],
+            "desecrated": [
+             "desecrated.stat_3891355829"
+            ],
+            "explicit": [
+             "explicit.stat_3891355829"
+            ],
+            "fractured": [
+             "fractured.stat_3891355829"
+            ]
+           },
+           "option": true
+          }
+         },
+         "translation": {
+          "string": "升級範圍至中",
+          "value": 1
+         }
+        },
+        {
+         "roll": {
+          "dp": false,
+          "max": 1,
+          "min": 1,
+          "option": 1,
+          "unscalable": false,
+          "value": 1
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_jewel_display_radius_change",
+          "matchers": [
+           {
+            "string": "升級範圍至中",
+            "value": 1
+           },
+           {
+            "string": "升級範圍至大",
+            "value": 2
+           },
+           {
+            "string": "將範圍升級至非常大",
+            "value": 3
+           }
+          ],
+          "ref": "Upgrades Radius to #",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3891355829"
+            ],
+            "desecrated": [
+             "desecrated.stat_3891355829"
+            ],
+            "explicit": [
+             "explicit.stat_3891355829"
+            ],
+            "fractured": [
+             "fractured.stat_3891355829"
+            ]
+           },
+           "option": true
+          }
+         },
+         "translation": {
+          "string": "升級範圍至中",
+          "value": 1
+         }
+        }
+       ]
+      },
+      "stat": {
+       "stat": {
+        "better": 1,
+        "id": "charm_gain_onslaught_during_effect",
+        "matchers": [
+         {
+          "string": "在效果期間賦予猛攻"
+         }
+        ],
+        "ref": "Grants Onslaught during effect",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_618665892"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "在效果期間賦予猛攻"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "charm_gain_onslaught_during_effect",
+     "matchers": [
+      {
+       "string": "在效果期間賦予猛攻"
+      }
+     ],
+     "ref": "Grants Onslaught during effect",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_618665892"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 1,
+       "min": 1,
+       "option": 1,
+       "value": 1
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Odd",
+        "tags": [
+         "Misc"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "stat": {
+          "better": 1,
+          "id": "deal_no_elemental_damage",
+          "matchers": [
+           {
+            "string": "不能造成元素傷害"
+           }
+          ],
+          "ref": "Deal no Elemental Damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2998305364"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "不能造成元素傷害"
+         }
+        },
+        {
+         "stat": {
+          "better": 1,
+          "id": "charm_gain_onslaught_during_effect",
+          "matchers": [
+           {
+            "string": "在效果期間賦予猛攻"
+           }
+          ],
+          "ref": "Grants Onslaught during effect",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_618665892"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "在效果期間賦予猛攻"
+         }
+        },
+        {
+         "roll": {
+          "dp": false,
+          "max": 1,
+          "min": 1,
+          "option": 1,
+          "unscalable": false,
+          "value": 1
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_jewel_display_radius_change",
+          "matchers": [
+           {
+            "string": "升級範圍至中",
+            "value": 1
+           },
+           {
+            "string": "升級範圍至大",
+            "value": 2
+           },
+           {
+            "string": "將範圍升級至非常大",
+            "value": 3
+           }
+          ],
+          "ref": "Upgrades Radius to #",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3891355829"
+            ],
+            "desecrated": [
+             "desecrated.stat_3891355829"
+            ],
+            "explicit": [
+             "explicit.stat_3891355829"
+            ],
+            "fractured": [
+             "fractured.stat_3891355829"
+            ]
+           },
+           "option": true
+          }
+         },
+         "translation": {
+          "string": "升級範圍至中",
+          "value": 1
+         }
+        },
+        {
+         "roll": {
+          "dp": false,
+          "max": 1,
+          "min": 1,
+          "option": 1,
+          "unscalable": false,
+          "value": 1
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_jewel_display_radius_change",
+          "matchers": [
+           {
+            "string": "升級範圍至中",
+            "value": 1
+           },
+           {
+            "string": "升級範圍至大",
+            "value": 2
+           },
+           {
+            "string": "將範圍升級至非常大",
+            "value": 3
+           }
+          ],
+          "ref": "Upgrades Radius to #",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3891355829"
+            ],
+            "desecrated": [
+             "desecrated.stat_3891355829"
+            ],
+            "explicit": [
+             "explicit.stat_3891355829"
+            ],
+            "fractured": [
+             "fractured.stat_3891355829"
+            ]
+           },
+           "option": true
+          }
+         },
+         "translation": {
+          "string": "升級範圍至中",
+          "value": 1
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 1,
+        "min": 1,
+        "option": 1,
+        "unscalable": false,
+        "value": 1
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_jewel_display_radius_change",
+        "matchers": [
+         {
+          "string": "升級範圍至中",
+          "value": 1
+         },
+         {
+          "string": "升級範圍至大",
+          "value": 2
+         },
+         {
+          "string": "將範圍升級至非常大",
+          "value": 3
+         }
+        ],
+        "ref": "Upgrades Radius to #",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3891355829"
+          ],
+          "desecrated": [
+           "desecrated.stat_3891355829"
+          ],
+          "explicit": [
+           "explicit.stat_3891355829"
+          ],
+          "fractured": [
+           "fractured.stat_3891355829"
+          ]
+         },
+         "option": true
+        }
+       },
+       "translation": {
+        "string": "升級範圍至中",
+        "value": 1
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_jewel_display_radius_change",
+     "matchers": [
+      {
+       "string": "升級範圍至中",
+       "value": 1
+      },
+      {
+       "string": "升級範圍至大",
+       "value": 2
+      },
+      {
+       "string": "將範圍升級至非常大",
+       "value": 3
+      }
+     ],
+     "ref": "Upgrades Radius to #",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3891355829"
+       ],
+       "desecrated": [
+        "desecrated.stat_3891355829"
+       ],
+       "explicit": [
+        "explicit.stat_3891355829"
+       ],
+       "fractured": [
+        "fractured.stat_3891355829"
+       ]
+      },
+      "option": true
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

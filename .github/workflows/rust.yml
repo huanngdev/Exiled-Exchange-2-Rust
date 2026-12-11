@@ -11,6 +11,9 @@ on:
       - 'Cargo.lock'
       - 'rust-toolchain.toml'
       - 'crates/**'
+      - 'fixtures/**'
+      - 'renderer/public/data/**'
+      - 'renderer/specs/data/**'
       - '.github/workflows/rust.yml'
   pull_request:
     paths:
@@ -18,6 +21,9 @@ on:
       - 'Cargo.lock'
       - 'rust-toolchain.toml'
       - 'crates/**'
+      - 'fixtures/**'
+      - 'renderer/public/data/**'
+      - 'renderer/specs/data/**'
       - '.github/workflows/rust.yml'
   workflow_dispatch:
 
@@ -55,4 +61,4 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
       # ee2-win and the spike's Win32 code are `cfg(windows)`; only the pure logic is tested here.
-      - run: cargo test -p ee2-ipc -p spike-overlay
+      - run: cargo test -p ee2-ipc -p spike-overlay -p ee2-data -p ee2-parser

@@ -1,0 +1,17 @@
+Gegenstandsklasse: Spear
+Seltenheit: Magisch
+Reaver's Flinker Speer of Stunning
+--------
+Qualität: +16% (augmented)
+Physischer Schaden: 36-72 (augmented)
+Kritische Trefferchance: 6.85%
+Angriffe pro Sekunde: 1.73
+--------
+Erfordert: Stufe 29, 136 Intelligenz
+--------
+Gegenstandsstufe: 47
+--------
+{ Präfix-Modifikator "Name33" (Level: 9) — Caster, Attack }
+Regeneriert 4.2(2.8-4.5)% des Lebens pro Sekunde, während Ihr umzingelt seid
+{ Suffix-Modifikator "Name47" (Level: 7) — Elemental }
+26(24-34)% des Blitzschadens werden in Kälteschaden umgewandelt

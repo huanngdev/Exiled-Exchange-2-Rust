@@ -1,0 +1,22 @@
+Clase de objeto: Waystones
+Rareza: Raro
+Desolate Route
+Piedra guía (grado 14)
+--------
+Resurrecciones disponibles: 4 (augmented)
+Tamaño de los grupos de monstruos: +20% (augmented)
+Monstruos mágicos: +49% (augmented)
+Monstruos raros: +41% (augmented)
+Probabilidad de que caigan piedras guía: +106% (augmented)
+Rareza de objetos: +23% (augmented)
+--------
+Nivel de objeto: 71
+--------
+{ Mod. de prefijo "Name94" (Grado: 4) }
+El 8(6-17)% del daño físico de los impactos se recibe como daño de rayo
+{ Mod. de prefijo "Name33" (Grado: 1) }
+Las habilidades pasivas pequeñas dentro del radio también otorgan Daño aumentado un 8(8-9)% contra enemigos con la armadura completamente rota
+{ Mod. de sufijo "Name52" (Grado: 6) }
+Cargas aumentadas un 10(6-16)% por cada uso. -1% a este valor cuando lo usas
+{ Mod. de sufijo "Name38" (Grado: 2) }
+Las habilidades pasivas pequeñas dentro del radio también otorgan Daño con impactos aumentado un 7(5-9)% contra los enemigos raros y únicos

@@ -1,0 +1,13 @@
+Item Class: Warstaff
+Rarity: Normal
+Slicing Quarterstaff
+--------
+Physical Damage: 40-123 (augmented)
+Critical Hit Chance: 5.87%
+Attacks per Second: 1.70
+--------
+Requires: Level 47, 85 Dexterity
+--------
+Sockets: S S
+--------
+Item Level: 63

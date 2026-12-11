@@ -1,0 +1,23 @@
+Item Class: Body Armour
+Rarity: Rare
+Doom Grip
+Runemastered Ornate Ringmail
+--------
+Armour: 725
+Energy Shield: 206
+--------
+Requires: Level 56, 65 Intelligence
+--------
+Item Level: 65
+--------
+{ Implicit Modifier — Resistance, Attack }
+Flasks gain 16.4(15.5-28.7) charges per Second
+--------
+{ Prefix Modifier "Name46" (Tier: 7) — Mana }
+Attacks with this Weapon Penetrate 9(9-9)% Chaos Resistance
+{ Prefix Modifier "Name84" (Tier: 2) — Defences }
++18(5-19)% increased Archon Buff duration
+{ Prefix Modifier "Name70" (Tier: 9) — Defences, Elemental }
+Leeches 18(11-25)% of Physical Damage as Life
+{ Suffix Modifier "Name61" (Tier: 7) — Attribute, Attack }
+20(11-20)% increased Mana Regeneration Rate while stationary

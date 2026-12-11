@@ -1,0 +1,13 @@
+Item Class: TowerAugment
+Rarity: Unique
+Mastered Domain
+Irradiated Tablet
+--------
+Item Level: 36
+--------
+{ Unique Modifier — Resistance, Attribute }
+Recover 24(14-24) Life when Used
+{ Unique Modifier — Attribute, Attack }
++19(19-37) to 27(13-30) Physical Thorns damage
+--------
+Corrupted

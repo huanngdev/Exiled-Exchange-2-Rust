@@ -1,0 +1,65 @@
+{
+ "ok": {
+  "armourEV": 270,
+  "basePercentile": null,
+  "category": "Helmet",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ev": [
+     270,
+     270
+    ]
+   },
+   "craftable": {
+    "category": "Helmet"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0Jhc2V0eXBlcy9IZWxtZXREZXgwNSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/367615d8a8/HelmetDex05.png",
+   "name": "Deerstalker Hood",
+   "namespace": "ITEM",
+   "refName": "Deerstalker Hood",
+   "tags": [
+    "dex_armour"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ev": [
+      270,
+      270
+     ]
+    },
+    "craftable": {
+     "category": "Helmet"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0Jhc2V0eXBlcy9IZWxtZXREZXgwNSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/367615d8a8/HelmetDex05.png",
+    "name": "Deerstalker Hood",
+    "namespace": "ITEM",
+    "refName": "Deerstalker Hood",
+    "tags": [
+     "dex_armour"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 56,
+  "name": "Deerstalker Hood",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "Item Class: Helmet\nRarity: Normal\nDeerstalker Hood\n--------\nEvasion Rating: 270\n--------\nRequires: Level 67, 50 Intelligence\n--------\nItem Level: 56",
+  "requires": {
+   "dex": 0,
+   "int": 50,
+   "level": 67,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

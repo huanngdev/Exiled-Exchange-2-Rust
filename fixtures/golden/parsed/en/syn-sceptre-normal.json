@@ -1,0 +1,52 @@
+{
+ "ok": {
+  "category": "Sceptre",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Sceptre"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9CYXNldHlwZXMvU2NlcHRyZTAxIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2dc4b05095/Sceptre01.png",
+   "name": "Rattling Sceptre",
+   "namespace": "ITEM",
+   "refName": "Rattling Sceptre",
+   "tags": [
+    "physical_implicit_skill"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Sceptre"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9CYXNldHlwZXMvU2NlcHRyZTAxIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2dc4b05095/Sceptre01.png",
+    "name": "Rattling Sceptre",
+    "namespace": "ITEM",
+    "refName": "Rattling Sceptre",
+    "tags": [
+     "physical_implicit_skill"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 32,
+  "name": "Rattling Sceptre",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "Item Class: Sceptre\nRarity: Normal\nRattling Sceptre\n--------\nSpirit: 77\n--------\nRequires: Level 13, 136 Dexterity\n--------\nItem Level: 32",
+  "requires": {
+   "dex": 136,
+   "int": 0,
+   "level": 13,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": [],
+  "weaponSPIRIT": 77
+ }
+}

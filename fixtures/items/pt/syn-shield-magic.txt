@@ -1,0 +1,20 @@
+Classe do Item: Shield
+Raridade: Mágico
+Pulsing Escudo-brasão da Revelação of Nourishment
+--------
+Qualidade: +12% (augmented)
+Armadura: 89
+Escudo de Energia: 26
+Chance de Bloqueio: 32%
+--------
+Requer: Nível 27, 66 Destreza
+--------
+Nível do Item: 32
+--------
+{ Modificador Implícito — Attack, Damage }
+Tem +39(26-45) espaços de patuá
+--------
+{ Modificador de Prefixo "Name53" (Nível: 7) — Elemental, Mana }
+ㅤ+1 de espírito máximo por 29(11-34) de vida máxima
+{ Modificador de Sufixo "Name44" (Nível: 2) — Speed, Damage }
+Efeito de Fúria Arcana em você aumentado em 29(24-42)%

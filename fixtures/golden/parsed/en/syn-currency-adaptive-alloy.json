@@ -1,0 +1,49 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Currency"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvQ2hpcHBlZFZlcmlzaXVtIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/5795b74448/ChippedVerisium.png",
+   "name": "Adaptive Alloy",
+   "namespace": "ITEM",
+   "refName": "Adaptive Alloy",
+   "tags": [
+    "verisium_common"
+   ],
+   "tradeTag": "adaptive-alloy",
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Currency"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvQ2hpcHBlZFZlcmlzaXVtIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/5795b74448/ChippedVerisium.png",
+    "name": "Adaptive Alloy",
+    "namespace": "ITEM",
+    "refName": "Adaptive Alloy",
+    "tags": [
+     "verisium_common"
+    ],
+    "tradeTag": "adaptive-alloy",
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Adaptive Alloy",
+  "newMods": [],
+  "rawText": "Item Class: Stackable Currency\nRarity: Currency\nAdaptive Alloy\n--------\nStack Size: 6,2/10\n--------\nSomething happens when used.",
+  "stackSize": {
+   "max": 10,
+   "value": 62
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

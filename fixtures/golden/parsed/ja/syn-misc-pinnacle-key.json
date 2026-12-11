@@ -1,0 +1,45 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "PinnacleKey"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9VYmVyUGlubmFjbGVLZXkzIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/29665daa60/UberPinnacleKey3.png",
+   "name": "第三の災厄のフラグメント",
+   "namespace": "ITEM",
+   "refName": "Tertiary Calamity Fragment",
+   "tags": [],
+   "tradeTag": "tertiary-calamity-fragment",
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "PinnacleKey"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9VYmVyUGlubmFjbGVLZXkzIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/29665daa60/UberPinnacleKey3.png",
+    "name": "第三の災厄のフラグメント",
+    "namespace": "ITEM",
+    "refName": "Tertiary Calamity Fragment",
+    "tags": [],
+    "tradeTag": "tertiary-calamity-fragment",
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "第三の災厄のフラグメント",
+  "newMods": [],
+  "rawText": "アイテムクラス: PinnacleKey\nレアリティ: カレンシー\n第三の災厄のフラグメント\n--------\nスタック数: 2/10\n--------\nエリアレベル: 79\n試練数: 1\n--------\nUse it somewhere.",
+  "stackSize": {
+   "max": 10,
+   "value": 2
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

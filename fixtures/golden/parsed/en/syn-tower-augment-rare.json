@@ -1,0 +1,869 @@
+{
+ "ok": {
+  "baseType": "Abyss Tablet",
+  "category": "TowerAugment",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "TowerAugment"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRBYnlzcyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/478e9f6ae2/PrecursorTabletAbyss.png",
+   "name": "Abyss Tablet",
+   "namespace": "ITEM",
+   "refName": "Abyss Tablet",
+   "tags": [
+    "tower_augment_abyss",
+    "tower_augment"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "TowerAugment"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRBYnlzcyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/478e9f6ae2/PrecursorTabletAbyss.png",
+    "name": "Abyss Tablet",
+    "namespace": "ITEM",
+    "refName": "Abyss Tablet",
+    "tags": [
+     "tower_augment_abyss",
+     "tower_augment"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isFractured": true,
+  "isUnidentified": false,
+  "itemLevel": 2,
+  "name": "Doom Loop",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Resistance",
+      "Elemental"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 4,
+       "unscalable": false,
+       "value": 5
+      },
+      "stat": {
+       "better": 1,
+       "id": "projectile_speed_+%_with_crossbow_skills",
+       "matchers": [
+        {
+         "string": "#% increased Bolt Speed"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Bolt Speed"
+        }
+       ],
+       "ref": "#% increased Bolt Speed",
+       "trade": {
+        "ids": {
+         "implicit": [
+          "implicit.stat_1803308202"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Bolt Speed"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name36",
+     "tags": [
+      "Life",
+      "Resistance"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 29,
+       "min": 24,
+       "unscalable": false,
+       "value": 29
+      },
+      "stat": {
+       "better": 1,
+       "id": "block_chance_+X%_per_100_base_armour_on_armours",
+       "matchers": [
+        {
+         "string": "#% increased Block chance per 100 total Item Armour on Equipped Armour Items"
+        }
+       ],
+       "ref": "#% increased Block chance per 100 total Item Armour on Equipped Armour Items",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2531622767"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Block chance per 100 total Item Armour on Equipped Armour Items"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name25",
+     "tags": [
+      "Damage",
+      "Attack"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 29,
+       "min": 23,
+       "unscalable": false,
+       "value": 23
+      },
+      "stat": {
+       "better": 1,
+       "id": "armour_break_amount_+%",
+       "matchers": [
+        {
+         "string": "Break #% increased Armour"
+        },
+        {
+         "negate": true,
+         "string": "Break #% reduced Armour"
+        }
+       ],
+       "ref": "Break #% increased Armour",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1776411443"
+         ],
+         "enchant": [
+          "enchant.stat_1776411443"
+         ],
+         "explicit": [
+          "explicit.stat_1776411443"
+         ],
+         "fractured": [
+          "fractured.stat_1776411443"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Break #% increased Armour"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name62",
+     "tags": [
+      "Speed",
+      "Caster"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 13,
+       "min": 7,
+       "unscalable": false,
+       "value": 12
+      },
+      "stat": {
+       "better": 1,
+       "id": "quarterstaff_attack_speed_+%",
+       "matchers": [
+        {
+         "string": "#% increased Attack Speed with Quarterstaves"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Attack Speed with Quarterstaves"
+        }
+       ],
+       "ref": "#% increased Attack Speed with Quarterstaves",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3283482523"
+         ],
+         "explicit": [
+          "explicit.stat_3283482523"
+         ],
+         "fractured": [
+          "fractured.stat_3283482523"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Attack Speed with Quarterstaves"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name88",
+     "tags": [
+      "Speed",
+      "Life"
+     ],
+     "tier": 8,
+     "type": "fractured"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 25,
+       "min": 20,
+       "unscalable": false,
+       "value": 25
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "# Physical Damage taken from Attack Hits"
+        }
+       ],
+       "ref": "# Physical Damage taken from Attack Hits",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3441651621"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# Physical Damage taken from Attack Hits"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: TowerAugment\nRarity: Rare\nDoom Loop\nAbyss Tablet\n--------\nItem Level: 2\n--------\n{ Implicit Modifier — Resistance, Elemental }\n5(4-26)% increased Bolt Speed\n--------\n{ Prefix Modifier \"Name36\" (Tier: 3) — Life, Resistance }\n29(24-29)% increased Block chance per 100 total Item Armour on Equipped Armour Items\n{ Suffix Modifier \"Name25\" (Tier: 1) — Damage, Attack }\nBreak 23(23-29)% increased Armour\n{ Suffix Modifier \"Name62\" (Tier: 1) — Speed, Caster }\n12(7-13)% increased Attack Speed with Quarterstaves\n{ Fractured Suffix Modifier \"Name88\" (Tier: 8) — Speed, Life }\n25(20-25) Physical Damage taken from Attack Hits",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 4,
+       "value": 5
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Resistance",
+         "Elemental"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 4,
+          "unscalable": false,
+          "value": 5
+         },
+         "stat": {
+          "better": 1,
+          "id": "projectile_speed_+%_with_crossbow_skills",
+          "matchers": [
+           {
+            "string": "#% increased Bolt Speed"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Bolt Speed"
+           }
+          ],
+          "ref": "#% increased Bolt Speed",
+          "trade": {
+           "ids": {
+            "implicit": [
+             "implicit.stat_1803308202"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Bolt Speed"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 4,
+        "unscalable": false,
+        "value": 5
+       },
+       "stat": {
+        "better": 1,
+        "id": "projectile_speed_+%_with_crossbow_skills",
+        "matchers": [
+         {
+          "string": "#% increased Bolt Speed"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Bolt Speed"
+         }
+        ],
+        "ref": "#% increased Bolt Speed",
+        "trade": {
+         "ids": {
+          "implicit": [
+           "implicit.stat_1803308202"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Bolt Speed"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "projectile_speed_+%_with_crossbow_skills",
+     "matchers": [
+      {
+       "string": "#% increased Bolt Speed"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Bolt Speed"
+      }
+     ],
+     "ref": "#% increased Bolt Speed",
+     "trade": {
+      "ids": {
+       "implicit": [
+        "implicit.stat_1803308202"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 29,
+       "min": 24,
+       "value": 29
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name36",
+        "tags": [
+         "Life",
+         "Resistance"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 29,
+          "min": 24,
+          "unscalable": false,
+          "value": 29
+         },
+         "stat": {
+          "better": 1,
+          "id": "block_chance_+X%_per_100_base_armour_on_armours",
+          "matchers": [
+           {
+            "string": "#% increased Block chance per 100 total Item Armour on Equipped Armour Items"
+           }
+          ],
+          "ref": "#% increased Block chance per 100 total Item Armour on Equipped Armour Items",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2531622767"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Block chance per 100 total Item Armour on Equipped Armour Items"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 29,
+        "min": 24,
+        "unscalable": false,
+        "value": 29
+       },
+       "stat": {
+        "better": 1,
+        "id": "block_chance_+X%_per_100_base_armour_on_armours",
+        "matchers": [
+         {
+          "string": "#% increased Block chance per 100 total Item Armour on Equipped Armour Items"
+         }
+        ],
+        "ref": "#% increased Block chance per 100 total Item Armour on Equipped Armour Items",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2531622767"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Block chance per 100 total Item Armour on Equipped Armour Items"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "block_chance_+X%_per_100_base_armour_on_armours",
+     "matchers": [
+      {
+       "string": "#% increased Block chance per 100 total Item Armour on Equipped Armour Items"
+      }
+     ],
+     "ref": "#% increased Block chance per 100 total Item Armour on Equipped Armour Items",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2531622767"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 29,
+       "min": 23,
+       "value": 23
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name25",
+        "tags": [
+         "Damage",
+         "Attack"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 29,
+          "min": 23,
+          "unscalable": false,
+          "value": 23
+         },
+         "stat": {
+          "better": 1,
+          "id": "armour_break_amount_+%",
+          "matchers": [
+           {
+            "string": "Break #% increased Armour"
+           },
+           {
+            "negate": true,
+            "string": "Break #% reduced Armour"
+           }
+          ],
+          "ref": "Break #% increased Armour",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1776411443"
+            ],
+            "enchant": [
+             "enchant.stat_1776411443"
+            ],
+            "explicit": [
+             "explicit.stat_1776411443"
+            ],
+            "fractured": [
+             "fractured.stat_1776411443"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Break #% increased Armour"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 29,
+        "min": 23,
+        "unscalable": false,
+        "value": 23
+       },
+       "stat": {
+        "better": 1,
+        "id": "armour_break_amount_+%",
+        "matchers": [
+         {
+          "string": "Break #% increased Armour"
+         },
+         {
+          "negate": true,
+          "string": "Break #% reduced Armour"
+         }
+        ],
+        "ref": "Break #% increased Armour",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1776411443"
+          ],
+          "enchant": [
+           "enchant.stat_1776411443"
+          ],
+          "explicit": [
+           "explicit.stat_1776411443"
+          ],
+          "fractured": [
+           "fractured.stat_1776411443"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Break #% increased Armour"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "armour_break_amount_+%",
+     "matchers": [
+      {
+       "string": "Break #% increased Armour"
+      },
+      {
+       "negate": true,
+       "string": "Break #% reduced Armour"
+      }
+     ],
+     "ref": "Break #% increased Armour",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1776411443"
+       ],
+       "enchant": [
+        "enchant.stat_1776411443"
+       ],
+       "explicit": [
+        "explicit.stat_1776411443"
+       ],
+       "fractured": [
+        "fractured.stat_1776411443"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 13,
+       "min": 7,
+       "value": 12
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name62",
+        "tags": [
+         "Speed",
+         "Caster"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 13,
+          "min": 7,
+          "unscalable": false,
+          "value": 12
+         },
+         "stat": {
+          "better": 1,
+          "id": "quarterstaff_attack_speed_+%",
+          "matchers": [
+           {
+            "string": "#% increased Attack Speed with Quarterstaves"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Attack Speed with Quarterstaves"
+           }
+          ],
+          "ref": "#% increased Attack Speed with Quarterstaves",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3283482523"
+            ],
+            "explicit": [
+             "explicit.stat_3283482523"
+            ],
+            "fractured": [
+             "fractured.stat_3283482523"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Attack Speed with Quarterstaves"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 13,
+        "min": 7,
+        "unscalable": false,
+        "value": 12
+       },
+       "stat": {
+        "better": 1,
+        "id": "quarterstaff_attack_speed_+%",
+        "matchers": [
+         {
+          "string": "#% increased Attack Speed with Quarterstaves"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Attack Speed with Quarterstaves"
+         }
+        ],
+        "ref": "#% increased Attack Speed with Quarterstaves",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3283482523"
+          ],
+          "explicit": [
+           "explicit.stat_3283482523"
+          ],
+          "fractured": [
+           "fractured.stat_3283482523"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Attack Speed with Quarterstaves"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "quarterstaff_attack_speed_+%",
+     "matchers": [
+      {
+       "string": "#% increased Attack Speed with Quarterstaves"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Attack Speed with Quarterstaves"
+      }
+     ],
+     "ref": "#% increased Attack Speed with Quarterstaves",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3283482523"
+       ],
+       "explicit": [
+        "explicit.stat_3283482523"
+       ],
+       "fractured": [
+        "fractured.stat_3283482523"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 25,
+       "min": 20,
+       "value": 25
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name88",
+        "tags": [
+         "Speed",
+         "Life"
+        ],
+        "tier": 8,
+        "type": "fractured"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 25,
+          "min": 20,
+          "unscalable": false,
+          "value": 25
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "# Physical Damage taken from Attack Hits"
+           }
+          ],
+          "ref": "# Physical Damage taken from Attack Hits",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3441651621"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# Physical Damage taken from Attack Hits"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 25,
+        "min": 20,
+        "unscalable": false,
+        "value": 25
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "# Physical Damage taken from Attack Hits"
+         }
+        ],
+        "ref": "# Physical Damage taken from Attack Hits",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3441651621"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# Physical Damage taken from Attack Hits"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "# Physical Damage taken from Attack Hits"
+      }
+     ],
+     "ref": "# Physical Damage taken from Attack Hits",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3441651621"
+       ]
+      }
+     }
+    },
+    "type": "fractured"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

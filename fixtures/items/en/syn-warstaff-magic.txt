@@ -1,0 +1,18 @@
+Item Class: Warstaff
+Rarity: Magic
+Reaver's Arcing Quarterstaff of Stunning
+--------
+Physical Damage: 13-79
+Critical Hit Chance: 6.51%
+Attacks per Second: 1.49
+--------
+Requires: Level 31, 90 Dexterity
+--------
+Item Level: 45
+--------
+{ Prefix Modifier "Name33" (Tier: 3) — Speed, Mana }
+Notable Passive Skills in Radius also grant Gain 23(23-34) Rage on Melee Hit
+{ Suffix Modifier "Name30" (Tier: 9) — Elemental, Caster }
+20(9-29)% of Spell Mana Cost Converted to Life Cost
+--------
+Corrupted

@@ -1,0 +1,49 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Currency"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSW5jdXJzaW9uQ3JhZnRpbmdPcmJzL0luY3Vyc2lvbkNvcmVEZXN0YWJsaXNlciIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e613c14ed7/IncursionCoreDestabliser.png",
+   "name": "Core Destabiliser",
+   "namespace": "ITEM",
+   "refName": "Core Destabiliser",
+   "tags": [
+    "incursion_currency"
+   ],
+   "tradeTag": "core-destabiliser",
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Currency"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSW5jdXJzaW9uQ3JhZnRpbmdPcmJzL0luY3Vyc2lvbkNvcmVEZXN0YWJsaXNlciIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e613c14ed7/IncursionCoreDestabliser.png",
+    "name": "Core Destabiliser",
+    "namespace": "ITEM",
+    "refName": "Core Destabiliser",
+    "tags": [
+     "incursion_currency"
+    ],
+    "tradeTag": "core-destabiliser",
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Core Destabiliser",
+  "newMods": [],
+  "rawText": "Item Class: Stackable Currency\nRarity: Currency\nCore Destabiliser\n--------\nStack Size: 4,6/40\n--------\nSomething happens when used.",
+  "stackSize": {
+   "max": 40,
+   "value": 46
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

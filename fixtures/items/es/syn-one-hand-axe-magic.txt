@@ -1,0 +1,19 @@
+Clase de objeto: One Hand Axe
+Rareza: Mágico
+Reaver's Hachuela opaca of Stunning
+--------
+Daño físico: 39-111 (augmented)
+Daño elemental: 24-54 (fire), 6-19 (cold)
+Probabilidad de impacto crítico: 5.34%
+Ataques por segundo: 1.69
+--------
+Requiere: Nivel 66, 69 Destreza
+--------
+Engarces: S S
+--------
+Nivel de objeto: 8
+--------
+{ Mod. de prefijo "Name14" (Grado: 1) — Attack }
+Magnitudes de los modificadores de resistencia explícitos aumentadas un 7(3-12)%
+{ Mod. de sufijo "Name47" (Grado: 5) — Damage }
+20(5-29)% de probabilidad de que las habilidades de hechizos disparen 8 proyectiles adicionales en forma de círculo

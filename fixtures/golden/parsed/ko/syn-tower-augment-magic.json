@@ -1,0 +1,579 @@
+{
+ "ok": {
+  "category": "TowerAugment",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "TowerAugment"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXREZWxpcml1bSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/8c2fac816e/PrecursorTabletDelirium.png",
+   "name": "환영 서판",
+   "namespace": "ITEM",
+   "refName": "Delirium Tablet",
+   "tags": [
+    "tower_augment_delirium",
+    "tower_augment"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "TowerAugment"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXREZWxpcml1bSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/8c2fac816e/PrecursorTabletDelirium.png",
+    "name": "환영 서판",
+    "namespace": "ITEM",
+    "refName": "Delirium Tablet",
+    "tags": [
+     "tower_augment_delirium",
+     "tower_augment"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 31,
+  "name": "환영 서판",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Caster",
+      "Speed"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 33.5,
+       "min": 13.4,
+       "unscalable": false,
+       "value": 14.1
+      },
+      "stat": {
+       "better": 1,
+       "id": "cold_skill_gem_level_+",
+       "matchers": [
+        {
+         "string": "모든 냉기 스킬 레벨 #"
+        }
+       ],
+       "ref": "# to Level of all Cold Skills",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1078455967"
+         ],
+         "implicit": [
+          "implicit.stat_1078455967"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "모든 냉기 스킬 레벨 #"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name46",
+     "tags": [
+      "Speed",
+      "Attribute"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 39,
+       "min": 27,
+       "unscalable": false,
+       "value": 36
+      },
+      "stat": {
+       "better": 1,
+       "id": "strength_+%",
+       "matchers": [
+        {
+         "string": "힘 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "힘 #% 감소"
+        }
+       ],
+       "ref": "#% increased Strength",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_734614379"
+         ],
+         "desecrated": [
+          "desecrated.stat_734614379"
+         ],
+         "explicit": [
+          "explicit.stat_734614379"
+         ],
+         "fractured": [
+          "fractured.stat_734614379"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "힘 #% 증가"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name35",
+     "tags": [
+      "Attribute",
+      "Resistance"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 15,
+       "min": 10,
+       "unscalable": false,
+       "value": 11
+      },
+      "stat": {
+       "better": 1,
+       "id": "hazard_damage_+%",
+       "matchers": [
+        {
+         "string": "위해 요소 피해 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "위해 요소 피해 #% 감소"
+        }
+       ],
+       "ref": "#% increased Hazard Damage",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1697951953"
+         ],
+         "explicit": [
+          "explicit.stat_1697951953"
+         ],
+         "fractured": [
+          "fractured.stat_1697951953"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "위해 요소 피해 #% 증가"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "아이템 종류: TowerAugment\n아이템 희귀도: 마법\nPulsing 환영 서판 of Warmth\n--------\n아이템 레벨: 31\n--------\n{ 고정 속성 부여 — Caster, Speed }\n모든 냉기 스킬 레벨 14.1(13.4-33.5)\n--------\n{ 접두어 속성 부여 \"Name46\" (등급: 4) — Speed, Attribute }\n힘 36(27-39)% 증가\n{ 접미어 속성 부여 \"Name35\" (등급: 6) — Attribute, Resistance }\n위해 요소 피해 11(10-15)% 증가\n--------\n타락",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 33.5,
+       "min": 13.4,
+       "value": 14.1
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Caster",
+         "Speed"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 33.5,
+          "min": 13.4,
+          "unscalable": false,
+          "value": 14.1
+         },
+         "stat": {
+          "better": 1,
+          "id": "cold_skill_gem_level_+",
+          "matchers": [
+           {
+            "string": "모든 냉기 스킬 레벨 #"
+           }
+          ],
+          "ref": "# to Level of all Cold Skills",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1078455967"
+            ],
+            "implicit": [
+             "implicit.stat_1078455967"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "모든 냉기 스킬 레벨 #"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 33.5,
+        "min": 13.4,
+        "unscalable": false,
+        "value": 14.1
+       },
+       "stat": {
+        "better": 1,
+        "id": "cold_skill_gem_level_+",
+        "matchers": [
+         {
+          "string": "모든 냉기 스킬 레벨 #"
+         }
+        ],
+        "ref": "# to Level of all Cold Skills",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1078455967"
+          ],
+          "implicit": [
+           "implicit.stat_1078455967"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "모든 냉기 스킬 레벨 #"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "cold_skill_gem_level_+",
+     "matchers": [
+      {
+       "string": "모든 냉기 스킬 레벨 #"
+      }
+     ],
+     "ref": "# to Level of all Cold Skills",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1078455967"
+       ],
+       "implicit": [
+        "implicit.stat_1078455967"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 39,
+       "min": 27,
+       "value": 36
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name46",
+        "tags": [
+         "Speed",
+         "Attribute"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 39,
+          "min": 27,
+          "unscalable": false,
+          "value": 36
+         },
+         "stat": {
+          "better": 1,
+          "id": "strength_+%",
+          "matchers": [
+           {
+            "string": "힘 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "힘 #% 감소"
+           }
+          ],
+          "ref": "#% increased Strength",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_734614379"
+            ],
+            "desecrated": [
+             "desecrated.stat_734614379"
+            ],
+            "explicit": [
+             "explicit.stat_734614379"
+            ],
+            "fractured": [
+             "fractured.stat_734614379"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "힘 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 39,
+        "min": 27,
+        "unscalable": false,
+        "value": 36
+       },
+       "stat": {
+        "better": 1,
+        "id": "strength_+%",
+        "matchers": [
+         {
+          "string": "힘 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "힘 #% 감소"
+         }
+        ],
+        "ref": "#% increased Strength",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_734614379"
+          ],
+          "desecrated": [
+           "desecrated.stat_734614379"
+          ],
+          "explicit": [
+           "explicit.stat_734614379"
+          ],
+          "fractured": [
+           "fractured.stat_734614379"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "힘 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "strength_+%",
+     "matchers": [
+      {
+       "string": "힘 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "힘 #% 감소"
+      }
+     ],
+     "ref": "#% increased Strength",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_734614379"
+       ],
+       "desecrated": [
+        "desecrated.stat_734614379"
+       ],
+       "explicit": [
+        "explicit.stat_734614379"
+       ],
+       "fractured": [
+        "fractured.stat_734614379"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 15,
+       "min": 10,
+       "value": 11
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name35",
+        "tags": [
+         "Attribute",
+         "Resistance"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 15,
+          "min": 10,
+          "unscalable": false,
+          "value": 11
+         },
+         "stat": {
+          "better": 1,
+          "id": "hazard_damage_+%",
+          "matchers": [
+           {
+            "string": "위해 요소 피해 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "위해 요소 피해 #% 감소"
+           }
+          ],
+          "ref": "#% increased Hazard Damage",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1697951953"
+            ],
+            "explicit": [
+             "explicit.stat_1697951953"
+            ],
+            "fractured": [
+             "fractured.stat_1697951953"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "위해 요소 피해 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 15,
+        "min": 10,
+        "unscalable": false,
+        "value": 11
+       },
+       "stat": {
+        "better": 1,
+        "id": "hazard_damage_+%",
+        "matchers": [
+         {
+          "string": "위해 요소 피해 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "위해 요소 피해 #% 감소"
+         }
+        ],
+        "ref": "#% increased Hazard Damage",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1697951953"
+          ],
+          "explicit": [
+           "explicit.stat_1697951953"
+          ],
+          "fractured": [
+           "fractured.stat_1697951953"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "위해 요소 피해 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "hazard_damage_+%",
+     "matchers": [
+      {
+       "string": "위해 요소 피해 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "위해 요소 피해 #% 감소"
+      }
+     ],
+     "ref": "#% increased Hazard Damage",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1697951953"
+       ],
+       "explicit": [
+        "explicit.stat_1697951953"
+       ],
+       "fractured": [
+        "fractured.stat_1697951953"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

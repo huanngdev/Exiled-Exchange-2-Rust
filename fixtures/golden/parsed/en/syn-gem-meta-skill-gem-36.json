@@ -1,0 +1,53 @@
+{
+ "ok": {
+  "category": "Gem",
+  "gemLevel": 6,
+  "gemSockets": {
+   "number": 3,
+   "white": 0
+  },
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "MetaSkillGem"
+   },
+   "gem": {
+    "awakened": false,
+    "transfigured": false
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvQ2FzdE9uQ3JpdE1ldGFTa2lsbEdlbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d572559d02/CastOnCritMetaSkillGem.png",
+   "name": "Cast on Critical",
+   "namespace": "GEM",
+   "refName": "Cast on Critical",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "MetaSkillGem"
+    },
+    "gem": {
+     "awakened": false,
+     "transfigured": false
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvQ2FzdE9uQ3JpdE1ldGFTa2lsbEdlbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d572559d02/CastOnCritMetaSkillGem.png",
+    "name": "Cast on Critical",
+    "namespace": "GEM",
+    "refName": "Cast on Critical",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Cast on Critical",
+  "newMods": [],
+  "quality": 2,
+  "rawText": "Item Class: Skill Gems\nRarity: Gem\nCast on Critical\n--------\nSpell, AoE, Fire\nLevel: 6\nQuality: +2% (augmented)\n--------\nRequires: Level 26, 40 Intelligence\n--------\nDeals fire damage.\n--------\nSockets: G G G",
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

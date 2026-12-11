@@ -1,0 +1,13 @@
+Item Class: Skill Gems
+Rarity: Gem
+Armour Break III
+--------
+Spell, AoE, Fire
+Level: 11
+Quality: +10% (augmented)
+--------
+Requires: Level 71, 19 Intelligence
+--------
+Deals fire damage.
+--------
+Sockets: G G G

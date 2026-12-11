@@ -1,0 +1,53 @@
+{
+ "ok": {
+  "category": "Gem",
+  "gemLevel": 3,
+  "gemSockets": {
+   "number": 3,
+   "white": 0
+  },
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "MetaSkillGem"
+   },
+   "gem": {
+    "awakened": false,
+    "transfigured": false
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvQ2FzdE9uU2hvY2tNZXRhU2tpbGxHZW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/ee33578e92/CastOnShockMetaSkillGem.png",
+   "name": "Conjurar ao Eletrificar",
+   "namespace": "GEM",
+   "refName": "Cast on Shock",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "MetaSkillGem"
+    },
+    "gem": {
+     "awakened": false,
+     "transfigured": false
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvQ2FzdE9uU2hvY2tNZXRhU2tpbGxHZW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/ee33578e92/CastOnShockMetaSkillGem.png",
+    "name": "Conjurar ao Eletrificar",
+    "namespace": "GEM",
+    "refName": "Cast on Shock",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Conjurar ao Eletrificar",
+  "newMods": [],
+  "quality": 4,
+  "rawText": "Classe do Item: Skill Gems\nRaridade: Gema\nConjurar ao Eletrificar\n--------\nSpell, AoE, Fire\nNível: 3 (Max)\nQualidade: +4% (augmented)\n--------\nRequer: Nível 58, 106 Inteligência\n--------\nDeals fire damage.\n--------\nEncaixes: G G G",
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

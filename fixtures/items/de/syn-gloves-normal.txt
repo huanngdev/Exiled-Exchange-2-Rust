@@ -1,0 +1,10 @@
+Gegenstandsklasse: Gloves
+Seltenheit: Normal
+Superior Runengeschmiedete Düstere Handschuhe
+--------
+Qualität: +2% (augmented)
+Energieschild: 15
+--------
+Erfordert: Stufe 61, 77 Geschick 
+--------
+Gegenstandsstufe: 8

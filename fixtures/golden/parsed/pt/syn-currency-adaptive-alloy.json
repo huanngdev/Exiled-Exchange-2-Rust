@@ -1,0 +1,49 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Currency"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvQ2hpcHBlZFZlcmlzaXVtIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/5795b74448/ChippedVerisium.png",
+   "name": "Liga Adaptativa",
+   "namespace": "ITEM",
+   "refName": "Adaptive Alloy",
+   "tags": [
+    "verisium_common"
+   ],
+   "tradeTag": "adaptive-alloy",
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Currency"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvQ2hpcHBlZFZlcmlzaXVtIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/5795b74448/ChippedVerisium.png",
+    "name": "Liga Adaptativa",
+    "namespace": "ITEM",
+    "refName": "Adaptive Alloy",
+    "tags": [
+     "verisium_common"
+    ],
+    "tradeTag": "adaptive-alloy",
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Liga Adaptativa",
+  "newMods": [],
+  "rawText": "Classe do Item: Stackable Currency\nRaridade: Moeda\nLiga Adaptativa\n--------\nTamanho da Pilha: 8,6/40\n--------\nSomething happens when used.",
+  "stackSize": {
+   "max": 40,
+   "value": 86
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

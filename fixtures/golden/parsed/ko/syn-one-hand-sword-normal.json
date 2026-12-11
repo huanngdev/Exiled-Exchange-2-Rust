@@ -1,0 +1,65 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null,
+    null
+   ],
+   "current": 3,
+   "empty": 3,
+   "normal": 1
+  },
+  "category": "One Hand Sword",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "One Hand Sword"
+   },
+   "h": 3,
+   "icon": "%NOT_FOUND%",
+   "name": "절단도",
+   "namespace": "ITEM",
+   "refName": "Shortsword",
+   "tags": [
+    "ezomyte_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "One Hand Sword"
+    },
+    "h": 3,
+    "icon": "%NOT_FOUND%",
+    "name": "절단도",
+    "namespace": "ITEM",
+    "refName": "Shortsword",
+    "tags": [
+     "ezomyte_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 46,
+  "name": "절단도",
+  "newMods": [],
+  "quality": 12,
+  "rarity": "Normal",
+  "rawText": "아이템 종류: One Hand Sword\n아이템 희귀도: 일반\n절단도\n--------\n퀄리티: +12% (augmented)\n물리 피해: 19-104\n치명타 명중 확률: 7.30%\n초당 공격 횟수: 1.87\n--------\n요구 사항: 레벨 16, 17 지능\n--------\n홈: S S S\n--------\n아이템 레벨: 46",
+  "requires": {
+   "dex": 0,
+   "int": 17,
+   "level": 16,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": [],
+  "weaponAS": 1.87,
+  "weaponCRIT": 7.3,
+  "weaponPHYSICAL": 61.5
+ }
+}

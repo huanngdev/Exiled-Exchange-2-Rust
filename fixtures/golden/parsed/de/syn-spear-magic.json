@@ -1,0 +1,359 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "category": "Spear",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Spear"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzLzFIU3BlYXIwNSIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b176f54004/1HSpear05.png",
+   "name": "Flinker Speer",
+   "namespace": "ITEM",
+   "refName": "Swift Spear",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Spear"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzLzFIU3BlYXIwNSIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b176f54004/1HSpear05.png",
+    "name": "Flinker Speer",
+    "namespace": "ITEM",
+    "refName": "Swift Spear",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 47,
+  "name": "Flinker Speer",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name33",
+     "tags": [
+      "Caster",
+      "Attack"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 4.5,
+       "min": 2.8,
+       "unscalable": false,
+       "value": 4.2
+      },
+      "stat": {
+       "better": 1,
+       "id": "life_regeneration_rate_per_minute_%_while_surrounded",
+       "matchers": [
+        {
+         "string": "Regeneriert #% des Lebens pro Sekunde, während Ihr umzingelt seid"
+        }
+       ],
+       "ref": "Regenerate #% of maximum Life per second while Surrounded",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2002533190"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Regeneriert #% des Lebens pro Sekunde, während Ihr umzingelt seid"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name47",
+     "tags": [
+      "Elemental"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 34,
+       "min": 24,
+       "unscalable": false,
+       "value": 26
+      },
+      "stat": {
+       "better": 1,
+       "id": "non_skill_base_lightning_damage_%_to_convert_to_cold",
+       "matchers": [
+        {
+         "string": "#% des Blitzschadens werden in Kälteschaden umgewandelt"
+        }
+       ],
+       "ref": "#% of Lightning Damage Converted to Cold Damage",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3627052716"
+         ],
+         "implicit": [
+          "implicit.stat_3627052716"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% des Blitzschadens werden in Kälteschaden umgewandelt"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 16,
+  "rarity": "Magic",
+  "rawText": "Gegenstandsklasse: Spear\nSeltenheit: Magisch\nReaver's Flinker Speer of Stunning\n--------\nQualität: +16% (augmented)\nPhysischer Schaden: 36-72 (augmented)\nKritische Trefferchance: 6.85%\nAngriffe pro Sekunde: 1.73\n--------\nErfordert: Stufe 29, 136 Intelligenz\n--------\nGegenstandsstufe: 47\n--------\n{ Präfix-Modifikator \"Name33\" (Level: 9) — Caster, Attack }\nRegeneriert 4.2(2.8-4.5)% des Lebens pro Sekunde, während Ihr umzingelt seid\n{ Suffix-Modifikator \"Name47\" (Level: 7) — Elemental }\n26(24-34)% des Blitzschadens werden in Kälteschaden umgewandelt",
+  "requires": {
+   "dex": 0,
+   "int": 136,
+   "level": 29,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 4.5,
+       "min": 2.8,
+       "value": 4.2
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name33",
+        "tags": [
+         "Caster",
+         "Attack"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 4.5,
+          "min": 2.8,
+          "unscalable": false,
+          "value": 4.2
+         },
+         "stat": {
+          "better": 1,
+          "id": "life_regeneration_rate_per_minute_%_while_surrounded",
+          "matchers": [
+           {
+            "string": "Regeneriert #% des Lebens pro Sekunde, während Ihr umzingelt seid"
+           }
+          ],
+          "ref": "Regenerate #% of maximum Life per second while Surrounded",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2002533190"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Regeneriert #% des Lebens pro Sekunde, während Ihr umzingelt seid"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 4.5,
+        "min": 2.8,
+        "unscalable": false,
+        "value": 4.2
+       },
+       "stat": {
+        "better": 1,
+        "id": "life_regeneration_rate_per_minute_%_while_surrounded",
+        "matchers": [
+         {
+          "string": "Regeneriert #% des Lebens pro Sekunde, während Ihr umzingelt seid"
+         }
+        ],
+        "ref": "Regenerate #% of maximum Life per second while Surrounded",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2002533190"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Regeneriert #% des Lebens pro Sekunde, während Ihr umzingelt seid"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "life_regeneration_rate_per_minute_%_while_surrounded",
+     "matchers": [
+      {
+       "string": "Regeneriert #% des Lebens pro Sekunde, während Ihr umzingelt seid"
+      }
+     ],
+     "ref": "Regenerate #% of maximum Life per second while Surrounded",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2002533190"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 34,
+       "min": 24,
+       "value": 26
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name47",
+        "tags": [
+         "Elemental"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 34,
+          "min": 24,
+          "unscalable": false,
+          "value": 26
+         },
+         "stat": {
+          "better": 1,
+          "id": "non_skill_base_lightning_damage_%_to_convert_to_cold",
+          "matchers": [
+           {
+            "string": "#% des Blitzschadens werden in Kälteschaden umgewandelt"
+           }
+          ],
+          "ref": "#% of Lightning Damage Converted to Cold Damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3627052716"
+            ],
+            "implicit": [
+             "implicit.stat_3627052716"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% des Blitzschadens werden in Kälteschaden umgewandelt"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 34,
+        "min": 24,
+        "unscalable": false,
+        "value": 26
+       },
+       "stat": {
+        "better": 1,
+        "id": "non_skill_base_lightning_damage_%_to_convert_to_cold",
+        "matchers": [
+         {
+          "string": "#% des Blitzschadens werden in Kälteschaden umgewandelt"
+         }
+        ],
+        "ref": "#% of Lightning Damage Converted to Cold Damage",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3627052716"
+          ],
+          "implicit": [
+           "implicit.stat_3627052716"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% des Blitzschadens werden in Kälteschaden umgewandelt"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "non_skill_base_lightning_damage_%_to_convert_to_cold",
+     "matchers": [
+      {
+       "string": "#% des Blitzschadens werden in Kälteschaden umgewandelt"
+      }
+     ],
+     "ref": "#% of Lightning Damage Converted to Cold Damage",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3627052716"
+       ],
+       "implicit": [
+        "implicit.stat_3627052716"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.73,
+  "weaponCRIT": 6.85,
+  "weaponPHYSICAL": 54
+ }
+}

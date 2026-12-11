@@ -1,0 +1,51 @@
+{
+ "ok": {
+  "category": "Dagger",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Dagger"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9EYWdnZXJzL0Jhc2V0eXBlcy9EYWdnZXIxMCIsInciOjEsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/16b8e91797/Dagger10.png",
+   "name": "크리스 단도",
+   "namespace": "ITEM",
+   "refName": "Kris Knife",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Dagger"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9EYWdnZXJzL0Jhc2V0eXBlcy9EYWdnZXIxMCIsInciOjEsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/16b8e91797/Dagger10.png",
+    "name": "크리스 단도",
+    "namespace": "ITEM",
+    "refName": "Kris Knife",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 7,
+  "name": "크리스 단도",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "아이템 종류: Dagger\n아이템 희귀도: 일반\n크리스 단도\n--------\n물리 피해: 21-139\n원소 피해: 18-54 (fire), 5-10 (cold)\n치명타 명중 확률: 5.41%\n초당 공격 횟수: 1.05\n--------\n요구 사항: 레벨 59, 64 힘\n--------\n아이템 레벨: 7",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 59,
+   "str": 64
+  },
+  "statsByType": [],
+  "unknownModifiers": [],
+  "weaponAS": 1.05,
+  "weaponCRIT": 5.41,
+  "weaponELEMENTAL": 43.5,
+  "weaponPHYSICAL": 80
+ }
+}

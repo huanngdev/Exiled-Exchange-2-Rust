@@ -1,0 +1,17 @@
+Item Class: Flail
+Rarity: Magic
+Reaver's Guarded Flail of Stunning
+--------
+Quality: +16% (augmented)
+Physical Damage: 8-137
+Critical Hit Chance: 8.71%
+Attacks per Second: 1.24
+--------
+Requires: Level 58, 35 Dexterity
+--------
+Item Level: 15
+--------
+{ Prefix Modifier "Name99" (Tier: 9) — Caster, Elemental }
+16(11-18)% to Cold Resistance
+{ Suffix Modifier "Name9" (Tier: 8) — Speed, Mana }
+15(10-26) to Level of all Mark Skills

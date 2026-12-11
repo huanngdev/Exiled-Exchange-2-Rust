@@ -1,0 +1,390 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 2,
+   "empty": 2,
+   "normal": 1
+  },
+  "category": "One Hand Axe",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "One Hand Axe"
+   },
+   "h": 3,
+   "icon": "%NOT_FOUND%",
+   "name": "Hachuela opaca",
+   "namespace": "ITEM",
+   "refName": "Dull Hatchet",
+   "tags": [
+    "ezomyte_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "One Hand Axe"
+    },
+    "h": 3,
+    "icon": "%NOT_FOUND%",
+    "name": "Hachuela opaca",
+    "namespace": "ITEM",
+    "refName": "Dull Hatchet",
+    "tags": [
+     "ezomyte_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 8,
+  "name": "Hachuela opaca",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name14",
+     "tags": [
+      "Attack"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 12,
+       "min": 3,
+       "unscalable": false,
+       "value": 7
+      },
+      "stat": {
+       "better": 1,
+       "id": "heist_enchantment_resistance_mod_effect_+%",
+       "matchers": [
+        {
+         "string": "Magnitudes de los modificadores de resistencia explícitos aumentadas un #%"
+        },
+        {
+         "negate": true,
+         "string": "Magnitudes de los modificadores de resistencia explícitos reducidas un #%"
+        }
+       ],
+       "ref": "#% increased Explicit Resistance Modifier magnitudes",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_1972391381"
+         ],
+         "explicit": [
+          "explicit.stat_1972391381"
+         ],
+         "fractured": [
+          "fractured.stat_1972391381"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Magnitudes de los modificadores de resistencia explícitos aumentadas un #%"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name47",
+     "tags": [
+      "Damage"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 29,
+       "min": 5,
+       "unscalable": false,
+       "value": 20
+      },
+      "stat": {
+       "better": 1,
+       "id": "spell_skill_%_chance_to_fire_8_additional_projectiles_in_nova",
+       "matchers": [
+        {
+         "string": "#% de probabilidad de que las habilidades de hechizos disparen 8 proyectiles adicionales en forma de círculo"
+        }
+       ],
+       "ref": "#% chance for Spell Skills to fire 8 additional Projectiles in a circle",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_4224832423"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% de probabilidad de que las habilidades de hechizos disparen 8 proyectiles adicionales en forma de círculo"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Clase de objeto: One Hand Axe\nRareza: Mágico\nReaver's Hachuela opaca of Stunning\n--------\nDaño físico: 39-111 (augmented)\nDaño elemental: 24-54 (fire), 6-19 (cold)\nProbabilidad de impacto crítico: 5.34%\nAtaques por segundo: 1.69\n--------\nRequiere: Nivel 66, 69 Destreza\n--------\nEngarces: S S\n--------\nNivel de objeto: 8\n--------\n{ Mod. de prefijo \"Name14\" (Grado: 1) — Attack }\nMagnitudes de los modificadores de resistencia explícitos aumentadas un 7(3-12)%\n{ Mod. de sufijo \"Name47\" (Grado: 5) — Damage }\n20(5-29)% de probabilidad de que las habilidades de hechizos disparen 8 proyectiles adicionales en forma de círculo",
+  "requires": {
+   "dex": 69,
+   "int": 0,
+   "level": 66,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 12,
+       "min": 3,
+       "value": 7
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name14",
+        "tags": [
+         "Attack"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 12,
+          "min": 3,
+          "unscalable": false,
+          "value": 7
+         },
+         "stat": {
+          "better": 1,
+          "id": "heist_enchantment_resistance_mod_effect_+%",
+          "matchers": [
+           {
+            "string": "Magnitudes de los modificadores de resistencia explícitos aumentadas un #%"
+           },
+           {
+            "negate": true,
+            "string": "Magnitudes de los modificadores de resistencia explícitos reducidas un #%"
+           }
+          ],
+          "ref": "#% increased Explicit Resistance Modifier magnitudes",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_1972391381"
+            ],
+            "explicit": [
+             "explicit.stat_1972391381"
+            ],
+            "fractured": [
+             "fractured.stat_1972391381"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Magnitudes de los modificadores de resistencia explícitos aumentadas un #%"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 12,
+        "min": 3,
+        "unscalable": false,
+        "value": 7
+       },
+       "stat": {
+        "better": 1,
+        "id": "heist_enchantment_resistance_mod_effect_+%",
+        "matchers": [
+         {
+          "string": "Magnitudes de los modificadores de resistencia explícitos aumentadas un #%"
+         },
+         {
+          "negate": true,
+          "string": "Magnitudes de los modificadores de resistencia explícitos reducidas un #%"
+         }
+        ],
+        "ref": "#% increased Explicit Resistance Modifier magnitudes",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_1972391381"
+          ],
+          "explicit": [
+           "explicit.stat_1972391381"
+          ],
+          "fractured": [
+           "fractured.stat_1972391381"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Magnitudes de los modificadores de resistencia explícitos aumentadas un #%"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "heist_enchantment_resistance_mod_effect_+%",
+     "matchers": [
+      {
+       "string": "Magnitudes de los modificadores de resistencia explícitos aumentadas un #%"
+      },
+      {
+       "negate": true,
+       "string": "Magnitudes de los modificadores de resistencia explícitos reducidas un #%"
+      }
+     ],
+     "ref": "#% increased Explicit Resistance Modifier magnitudes",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_1972391381"
+       ],
+       "explicit": [
+        "explicit.stat_1972391381"
+       ],
+       "fractured": [
+        "fractured.stat_1972391381"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 29,
+       "min": 5,
+       "value": 20
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name47",
+        "tags": [
+         "Damage"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 29,
+          "min": 5,
+          "unscalable": false,
+          "value": 20
+         },
+         "stat": {
+          "better": 1,
+          "id": "spell_skill_%_chance_to_fire_8_additional_projectiles_in_nova",
+          "matchers": [
+           {
+            "string": "#% de probabilidad de que las habilidades de hechizos disparen 8 proyectiles adicionales en forma de círculo"
+           }
+          ],
+          "ref": "#% chance for Spell Skills to fire 8 additional Projectiles in a circle",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_4224832423"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% de probabilidad de que las habilidades de hechizos disparen 8 proyectiles adicionales en forma de círculo"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 29,
+        "min": 5,
+        "unscalable": false,
+        "value": 20
+       },
+       "stat": {
+        "better": 1,
+        "id": "spell_skill_%_chance_to_fire_8_additional_projectiles_in_nova",
+        "matchers": [
+         {
+          "string": "#% de probabilidad de que las habilidades de hechizos disparen 8 proyectiles adicionales en forma de círculo"
+         }
+        ],
+        "ref": "#% chance for Spell Skills to fire 8 additional Projectiles in a circle",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_4224832423"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% de probabilidad de que las habilidades de hechizos disparen 8 proyectiles adicionales en forma de círculo"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "spell_skill_%_chance_to_fire_8_additional_projectiles_in_nova",
+     "matchers": [
+      {
+       "string": "#% de probabilidad de que las habilidades de hechizos disparen 8 proyectiles adicionales en forma de círculo"
+      }
+     ],
+     "ref": "#% chance for Spell Skills to fire 8 additional Projectiles in a circle",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_4224832423"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.69,
+  "weaponCRIT": 5.34,
+  "weaponELEMENTAL": 51.5,
+  "weaponPHYSICAL": 75
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "ok": {
+  "armourES": 23,
+  "basePercentile": null,
+  "category": "Focus",
+  "influences": [],
+  "info": {
+   "armour": {
+    "es": [
+     23,
+     23
+    ]
+   },
+   "craftable": {
+    "category": "Focus"
+   },
+   "h": 3,
+   "icon": "%NOT_FOUND%",
+   "name": "Runenveredelter Federfokus",
+   "namespace": "ITEM",
+   "refName": "Runemastered Plumed Focus",
+   "tags": [
+    "int_armour",
+    "vaal_basetype",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "es": [
+      23,
+      23
+     ]
+    },
+    "craftable": {
+     "category": "Focus"
+    },
+    "h": 3,
+    "icon": "%NOT_FOUND%",
+    "name": "Runenveredelter Federfokus",
+    "namespace": "ITEM",
+    "refName": "Runemastered Plumed Focus",
+    "tags": [
+     "int_armour",
+     "vaal_basetype",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 50,
+  "name": "Runenveredelter Federfokus",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "Gegenstandsklasse: Focus\nSeltenheit: Normal\nSuperior Runenveredelter Federfokus\n--------\nEnergieschild: 23\n--------\nErfordert: Stufe 5, 144 Stärke\n--------\nGegenstandsstufe: 50",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 5,
+   "str": 144
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

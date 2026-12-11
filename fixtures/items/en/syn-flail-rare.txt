@@ -1,0 +1,26 @@
+Item Class: Flail
+Rarity: Rare
+Doom Storm
+Slender Flail
+--------
+Quality: +6% (augmented)
+Physical Damage: 29-130 (augmented)
+Elemental Damage: 21-35 (fire), 5-13 (cold)
+Critical Hit Chance: 6.98%
+Attacks per Second: 1.06
+--------
+Requires: Level 8, 109 Strength
+--------
+Item Level: 68
+--------
+{ Implicit Modifier — Damage, Mana }
+43(22-47)% Surpassing chance to fire an additional Arrow
+--------
+{ Prefix Modifier "Name90" (Tier: 5) — Caster, Damage }
+Every 3 seconds, Consume a nearby Corpse to Recover 13(5-21)% of maximum Life
+{ Suffix Modifier "Name2" (Tier: 4) — Attribute, Attack }
+Small Passive Skills in Radius also grant 42(22-46)% increased Fire Damage
+{ Suffix Modifier "Name65" (Tier: 2) — Attack, Resistance }
++35(24-40)% increased Attack and Cast Speed if you've summoned a Totem Recently
+{ Suffix Modifier "Name57" (Tier: 6) — Resistance, Attack }
+22(9-23) to Evasion Rating

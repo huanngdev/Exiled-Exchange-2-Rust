@@ -1,0 +1,9 @@
+Gegenstandsklasse: Focus
+Seltenheit: Normal
+Superior Runenveredelter Federfokus
+--------
+Energieschild: 23
+--------
+Erfordert: Stufe 5, 144 Stärke
+--------
+Gegenstandsstufe: 50

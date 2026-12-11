@@ -1,0 +1,23 @@
+Item Class: Boots
+Rarity: Rare
+Doom Crest
+Hunting Shoes
+--------
+Evasion Rating: 65
+Energy Shield: 22
+--------
+Requires: Level 24, 137 Dexterity
+--------
+Item Level: 71
+--------
+{ Implicit Modifier — Speed, Damage }
++33(30-38)% increased Life Recovery from Flasks
+--------
+{ Prefix Modifier "Name74" (Tier: 7) — Mana }
+Allies in your Presence have 12(12-18)% to all Elemental Resistances
+{ Prefix Modifier "Name55" (Tier: 3) — Defences }
+15(3-20)% increased Reservation Efficiency of Remnant Skills
+{ Suffix Modifier "Name3" (Tier: 8) — Life }
+24(24-27)% chance for an extra packs of Monsters around Vaal Beacons in Map
+{ Suffix Modifier "Name97" (Tier: 9) — Attack, Damage }
+36(26-43)% increased chance Vaal Beacons summon additional Monsters in Map

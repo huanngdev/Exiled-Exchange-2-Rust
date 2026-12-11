@@ -1,0 +1,601 @@
+{
+ "ok": {
+  "armourEV": 158,
+  "basePercentile": null,
+  "category": "Helmet",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ev": [
+     158,
+     158
+    ]
+   },
+   "craftable": {
+    "category": "Helmet"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0Jhc2V0eXBlcy9IZWxtZXREZXgwNSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/367615d8a8/HelmetDex05.png",
+   "name": "Hunter Hood",
+   "namespace": "ITEM",
+   "refName": "Hunter Hood",
+   "tags": [
+    "dex_armour",
+    "vaal_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ev": [
+      158,
+      158
+     ]
+    },
+    "craftable": {
+     "category": "Helmet"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0Jhc2V0eXBlcy9IZWxtZXREZXgwNSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/367615d8a8/HelmetDex05.png",
+    "name": "Hunter Hood",
+    "namespace": "ITEM",
+    "refName": "Hunter Hood",
+    "tags": [
+     "dex_armour",
+     "vaal_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 1,
+  "name": "Hunter Hood",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Life",
+      "Mana"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 27,
+       "min": 22,
+       "unscalable": false,
+       "value": 25
+      },
+      "stat": {
+       "better": 1,
+       "id": "armour_%_applies_to_fire_cold_lightning_damage",
+       "matchers": [
+        {
+         "string": "#% of Armour also applies to Elemental Damage"
+        }
+       ],
+       "ref": "#% of Armour also applies to Elemental Damage",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3362812763"
+         ],
+         "explicit": [
+          "explicit.stat_3362812763"
+         ],
+         "fractured": [
+          "fractured.stat_3362812763"
+         ],
+         "implicit": [
+          "implicit.stat_3362812763"
+         ],
+         "rune": [
+          "rune.stat_3362812763"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% of Armour also applies to Elemental Damage"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name60",
+     "tags": [
+      "Damage"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 38,
+       "min": 15,
+       "unscalable": false,
+       "value": 32
+      },
+      "stat": {
+       "better": 1,
+       "id": "mana_regeneration_rate_+%_while_stationary",
+       "matchers": [
+        {
+         "string": "#% increased Mana Regeneration Rate while stationary"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Mana Regeneration Rate while stationary"
+        }
+       ],
+       "ref": "#% increased Mana Regeneration Rate while stationary",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3308030688"
+         ],
+         "explicit": [
+          "explicit.stat_3308030688"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Mana Regeneration Rate while stationary"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name2",
+     "tags": [
+      "Damage",
+      "Attribute"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 32.8,
+       "min": 24.9,
+       "unscalable": false,
+       "value": 32.8
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant #% increased Spell Damage"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Spell Damage",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_1137305356"
+         ],
+         "desecrated": [
+          "desecrated.stat_1137305356"
+         ],
+         "explicit": [
+          "explicit.stat_1137305356"
+         ],
+         "fractured": [
+          "fractured.stat_1137305356"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant #% increased Spell Damage"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Item Class: Helmet\nRarity: Magic\nPulsing Hunter Hood of Nourishment\n--------\nEvasion Rating: 158\n--------\nRequires: Level 38, 147 Dexterity\n--------\nItem Level: 1\n--------\n{ Implicit Modifier — Life, Mana }\n+25(22-27)% of Armour also applies to Elemental Damage\n--------\n{ Prefix Modifier \"Name60\" (Tier: 4) — Damage }\n32(15-38)% increased Mana Regeneration Rate while stationary\n{ Suffix Modifier \"Name2\" (Tier: 9) — Damage, Attribute }\nSmall Passive Skills in Radius also grant 32.8(24.9-32.8)% increased Spell Damage\n--------\nCorrupted",
+  "requires": {
+   "dex": 147,
+   "int": 0,
+   "level": 38,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 27,
+       "min": 22,
+       "value": 25
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Life",
+         "Mana"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 27,
+          "min": 22,
+          "unscalable": false,
+          "value": 25
+         },
+         "stat": {
+          "better": 1,
+          "id": "armour_%_applies_to_fire_cold_lightning_damage",
+          "matchers": [
+           {
+            "string": "#% of Armour also applies to Elemental Damage"
+           }
+          ],
+          "ref": "#% of Armour also applies to Elemental Damage",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3362812763"
+            ],
+            "explicit": [
+             "explicit.stat_3362812763"
+            ],
+            "fractured": [
+             "fractured.stat_3362812763"
+            ],
+            "implicit": [
+             "implicit.stat_3362812763"
+            ],
+            "rune": [
+             "rune.stat_3362812763"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% of Armour also applies to Elemental Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 27,
+        "min": 22,
+        "unscalable": false,
+        "value": 25
+       },
+       "stat": {
+        "better": 1,
+        "id": "armour_%_applies_to_fire_cold_lightning_damage",
+        "matchers": [
+         {
+          "string": "#% of Armour also applies to Elemental Damage"
+         }
+        ],
+        "ref": "#% of Armour also applies to Elemental Damage",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3362812763"
+          ],
+          "explicit": [
+           "explicit.stat_3362812763"
+          ],
+          "fractured": [
+           "fractured.stat_3362812763"
+          ],
+          "implicit": [
+           "implicit.stat_3362812763"
+          ],
+          "rune": [
+           "rune.stat_3362812763"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% of Armour also applies to Elemental Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "armour_%_applies_to_fire_cold_lightning_damage",
+     "matchers": [
+      {
+       "string": "#% of Armour also applies to Elemental Damage"
+      }
+     ],
+     "ref": "#% of Armour also applies to Elemental Damage",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3362812763"
+       ],
+       "explicit": [
+        "explicit.stat_3362812763"
+       ],
+       "fractured": [
+        "fractured.stat_3362812763"
+       ],
+       "implicit": [
+        "implicit.stat_3362812763"
+       ],
+       "rune": [
+        "rune.stat_3362812763"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 38,
+       "min": 15,
+       "value": 32
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name60",
+        "tags": [
+         "Damage"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 38,
+          "min": 15,
+          "unscalable": false,
+          "value": 32
+         },
+         "stat": {
+          "better": 1,
+          "id": "mana_regeneration_rate_+%_while_stationary",
+          "matchers": [
+           {
+            "string": "#% increased Mana Regeneration Rate while stationary"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Mana Regeneration Rate while stationary"
+           }
+          ],
+          "ref": "#% increased Mana Regeneration Rate while stationary",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3308030688"
+            ],
+            "explicit": [
+             "explicit.stat_3308030688"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Mana Regeneration Rate while stationary"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 38,
+        "min": 15,
+        "unscalable": false,
+        "value": 32
+       },
+       "stat": {
+        "better": 1,
+        "id": "mana_regeneration_rate_+%_while_stationary",
+        "matchers": [
+         {
+          "string": "#% increased Mana Regeneration Rate while stationary"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Mana Regeneration Rate while stationary"
+         }
+        ],
+        "ref": "#% increased Mana Regeneration Rate while stationary",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3308030688"
+          ],
+          "explicit": [
+           "explicit.stat_3308030688"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Mana Regeneration Rate while stationary"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "mana_regeneration_rate_+%_while_stationary",
+     "matchers": [
+      {
+       "string": "#% increased Mana Regeneration Rate while stationary"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Mana Regeneration Rate while stationary"
+      }
+     ],
+     "ref": "#% increased Mana Regeneration Rate while stationary",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3308030688"
+       ],
+       "explicit": [
+        "explicit.stat_3308030688"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 32.8,
+       "min": 24.9,
+       "value": 32.8
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name2",
+        "tags": [
+         "Damage",
+         "Attribute"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 32.8,
+          "min": 24.9,
+          "unscalable": false,
+          "value": 32.8
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant #% increased Spell Damage"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Spell Damage",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_1137305356"
+            ],
+            "desecrated": [
+             "desecrated.stat_1137305356"
+            ],
+            "explicit": [
+             "explicit.stat_1137305356"
+            ],
+            "fractured": [
+             "fractured.stat_1137305356"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant #% increased Spell Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 32.8,
+        "min": 24.9,
+        "unscalable": false,
+        "value": 32.8
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant #% increased Spell Damage"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Spell Damage",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_1137305356"
+          ],
+          "desecrated": [
+           "desecrated.stat_1137305356"
+          ],
+          "explicit": [
+           "explicit.stat_1137305356"
+          ],
+          "fractured": [
+           "fractured.stat_1137305356"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant #% increased Spell Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant #% increased Spell Damage"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Spell Damage",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_1137305356"
+       ],
+       "desecrated": [
+        "desecrated.stat_1137305356"
+       ],
+       "explicit": [
+        "explicit.stat_1137305356"
+       ],
+       "fractured": [
+        "fractured.stat_1137305356"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

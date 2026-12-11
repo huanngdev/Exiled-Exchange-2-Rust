@@ -1,0 +1,18 @@
+Item Class: Two Hand Mace
+Rarity: Magic
+Reaver's Ironwood Greathammer of Stunning
+--------
+Physical Damage: 37-84
+Critical Hit Chance: 8.89%
+Attacks per Second: 1.05
+--------
+Requires: Level 54, 54 Strength
+--------
+Sockets: S
+--------
+Item Level: 28
+--------
+{ Prefix Modifier "Name67" (Tier: 3) — Elemental, Life }
+19(10-19)% of Damage is taken from Mana before Life
+{ Suffix Modifier "Name63" (Tier: 6) — Attribute, Attack }
+15(10-33)% increased Magnitude of Impales inflicted with Spells

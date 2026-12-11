@@ -1,0 +1,22 @@
+Item Class: Waystones
+Rarity: Rare
+Desolate Route
+Waystone (Tier 4)
+--------
+Revives Available: 4 (augmented)
+Pack Size: +20% (augmented)
+Magic Monsters: +49% (augmented)
+Rare Monsters: +41% (augmented)
+Waystone Drop Chance: +106% (augmented)
+Item Rarity: +23% (augmented)
+--------
+Item Level: 71
+--------
+{ Prefix Modifier "Name94" (Tier: 4) }
+8(6-17)% of Recovery applied Instantly
+{ Prefix Modifier "Name33" (Tier: 1) }
+Small Passive Skills in Radius also grant 8(8-9)% increased Damage against Enemies with Fully Broken Armour
+{ Suffix Modifier "Name52" (Tier: 6) }
+10(6-16)% increased Charges gained
+{ Suffix Modifier "Name38" (Tier: 2) }
+Small Passive Skills in Radius also grant 7(5-9)% increased Damage with Hits against Rare and Unique Enemies

@@ -1,0 +1,389 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "category": "Spear",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Spear"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzLzFIU3BlYXIxMSIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/63c4e7e781/1HSpear11.png",
+   "name": "Sword Spear",
+   "namespace": "ITEM",
+   "refName": "Sword Spear",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Spear"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzLzFIU3BlYXIxMSIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/63c4e7e781/1HSpear11.png",
+    "name": "Sword Spear",
+    "namespace": "ITEM",
+    "refName": "Sword Spear",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 43,
+  "name": "Sword Spear",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name38",
+     "tags": [
+      "Mana",
+      "Elemental"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 14,
+       "min": 2,
+       "unscalable": false,
+       "value": 12
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_minion_duration_+%",
+       "matchers": [
+        {
+         "string": "#% increased Minion Duration"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Minion Duration"
+        }
+       ],
+       "ref": "#% increased Minion Duration",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_999511066"
+         ],
+         "desecrated": [
+          "desecrated.stat_999511066"
+         ],
+         "explicit": [
+          "explicit.stat_999511066"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Minion Duration"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name51",
+     "tags": [
+      "Attack",
+      "Defences"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 33,
+       "min": 9,
+       "unscalable": false,
+       "value": 31
+      },
+      "stat": {
+       "better": 1,
+       "id": "ailment_threshold_+",
+       "matchers": [
+        {
+         "string": "# to Ailment Threshold"
+        }
+       ],
+       "ref": "# to Ailment Threshold",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1488650448"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to Ailment Threshold"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 13,
+  "rarity": "Magic",
+  "rawText": "Item Class: Spear\nRarity: Magic\nReaver's Sword Spear of Stunning\n--------\nQuality: +13% (augmented)\nPhysical Damage: 38-48 (augmented)\nCritical Hit Chance: 6.66%\nAttacks per Second: 1.30\n--------\nRequires: Level 27, 40 Intelligence\n--------\nItem Level: 43\n--------\n{ Prefix Modifier \"Name38\" (Tier: 8) — Mana, Elemental }\n12(2-14)% increased Minion Duration\n{ Suffix Modifier \"Name51\" (Tier: 5) — Attack, Defences }\n31(9-33) to Ailment Threshold",
+  "requires": {
+   "dex": 0,
+   "int": 40,
+   "level": 27,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 14,
+       "min": 2,
+       "value": 12
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name38",
+        "tags": [
+         "Mana",
+         "Elemental"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 14,
+          "min": 2,
+          "unscalable": false,
+          "value": 12
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_minion_duration_+%",
+          "matchers": [
+           {
+            "string": "#% increased Minion Duration"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Minion Duration"
+           }
+          ],
+          "ref": "#% increased Minion Duration",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_999511066"
+            ],
+            "desecrated": [
+             "desecrated.stat_999511066"
+            ],
+            "explicit": [
+             "explicit.stat_999511066"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Minion Duration"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 14,
+        "min": 2,
+        "unscalable": false,
+        "value": 12
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_minion_duration_+%",
+        "matchers": [
+         {
+          "string": "#% increased Minion Duration"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Minion Duration"
+         }
+        ],
+        "ref": "#% increased Minion Duration",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_999511066"
+          ],
+          "desecrated": [
+           "desecrated.stat_999511066"
+          ],
+          "explicit": [
+           "explicit.stat_999511066"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Minion Duration"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_minion_duration_+%",
+     "matchers": [
+      {
+       "string": "#% increased Minion Duration"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Minion Duration"
+      }
+     ],
+     "ref": "#% increased Minion Duration",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_999511066"
+       ],
+       "desecrated": [
+        "desecrated.stat_999511066"
+       ],
+       "explicit": [
+        "explicit.stat_999511066"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 33,
+       "min": 9,
+       "value": 31
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name51",
+        "tags": [
+         "Attack",
+         "Defences"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 33,
+          "min": 9,
+          "unscalable": false,
+          "value": 31
+         },
+         "stat": {
+          "better": 1,
+          "id": "ailment_threshold_+",
+          "matchers": [
+           {
+            "string": "# to Ailment Threshold"
+           }
+          ],
+          "ref": "# to Ailment Threshold",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1488650448"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Ailment Threshold"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 33,
+        "min": 9,
+        "unscalable": false,
+        "value": 31
+       },
+       "stat": {
+        "better": 1,
+        "id": "ailment_threshold_+",
+        "matchers": [
+         {
+          "string": "# to Ailment Threshold"
+         }
+        ],
+        "ref": "# to Ailment Threshold",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1488650448"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to Ailment Threshold"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "ailment_threshold_+",
+     "matchers": [
+      {
+       "string": "# to Ailment Threshold"
+      }
+     ],
+     "ref": "# to Ailment Threshold",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1488650448"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.3,
+  "weaponCRIT": 6.66,
+  "weaponPHYSICAL": 43
+ }
+}

@@ -1,0 +1,494 @@
+{
+ "ok": {
+  "baseType": "ルーンマスターのヘビーベルト",
+  "category": "Belt",
+  "influences": [],
+  "info": {
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9XYWlzdGdhdGUiLCJ3IjoyLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/02bb2a2fb4/Waistgate.png",
+   "name": "ウェイストゲート",
+   "namespace": "UNIQUE",
+   "refName": "Waistgate",
+   "tags": [
+    "runeforged"
+   ],
+   "unique": {
+    "base": "Runemastered Heavy Belt"
+   },
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9XYWlzdGdhdGUiLCJ3IjoyLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/02bb2a2fb4/Waistgate.png",
+    "name": "ウェイストゲート",
+    "namespace": "UNIQUE",
+    "refName": "Waistgate",
+    "tags": [
+     "runeforged"
+    ],
+    "unique": {
+     "base": "Runemastered Heavy Belt"
+    },
+    "w": 2
+   },
+   {
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9XYWlzdGdhdGUiLCJ3IjoyLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/02bb2a2fb4/Waistgate.png",
+    "name": "ウェイストゲート",
+    "namespace": "UNIQUE",
+    "refName": "Waistgate",
+    "tags": [
+     "runeforged"
+    ],
+    "unique": {
+     "base": "Runemastered Heavy Belt"
+    },
+    "w": 2
+   },
+   {
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9XYWlzdGdhdGUiLCJ3IjoyLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/02bb2a2fb4/Waistgate.png",
+    "name": "ウェイストゲート",
+    "namespace": "UNIQUE",
+    "refName": "Waistgate",
+    "tags": [
+     "runeforged"
+    ],
+    "unique": {
+     "base": "Runemastered Heavy Belt"
+    },
+    "w": 2
+   },
+   {
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvVW5pcXVlcy9XYWlzdGdhdGUiLCJ3IjoyLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/02bb2a2fb4/Waistgate.png",
+    "name": "ウェイストゲート",
+    "namespace": "UNIQUE",
+    "refName": "Waistgate",
+    "tags": [
+     "runeforged"
+    ],
+    "unique": {
+     "base": "Runemastered Heavy Belt"
+    },
+    "w": 2
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 23,
+  "name": "ウェイストゲート",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attack",
+      "Speed"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 44,
+       "min": 29,
+       "unscalable": false,
+       "value": 44
+      },
+      "stat": {
+       "better": 1,
+       "id": "energy_shield_recharge_rate_+%",
+       "matchers": [
+        {
+         "string": "エナジーシールドリチャージレートが#%増加する"
+        },
+        {
+         "negate": true,
+         "string": "エナジーシールドリチャージレートが#%減少する"
+        }
+       ],
+       "ref": "#% increased Energy Shield Recharge Rate",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_2339757871"
+         ],
+         "desecrated": [
+          "desecrated.stat_2339757871"
+         ],
+         "explicit": [
+          "explicit.stat_2339757871",
+          "explicit.stat_988575597"
+         ],
+         "fractured": [
+          "fractured.stat_2339757871"
+         ],
+         "implicit": [
+          "implicit.stat_2339757871"
+         ],
+         "rune": [
+          "rune.stat_2339757871"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "エナジーシールドリチャージレートが#%増加する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Resistance",
+      "Defences"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 21,
+       "min": 8,
+       "unscalable": false,
+       "value": 18
+      },
+      "stat": {
+       "better": 1,
+       "id": "stun_threshold_+",
+       "matchers": [
+        {
+         "string": "スタン閾値 #"
+        }
+       ],
+       "ref": "# to Stun Threshold",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_915769802"
+         ],
+         "desecrated": [
+          "desecrated.stat_915769802"
+         ],
+         "explicit": [
+          "explicit.stat_915769802"
+         ],
+         "fractured": [
+          "fractured.stat_915769802"
+         ],
+         "rune": [
+          "rune.stat_915769802"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "スタン閾値 #"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "アイテムクラス: Belt\nレアリティ: ユニーク\nウェイストゲート\nルーンマスターのヘビーベルト\n--------\nアイテムレベル: 23\n--------\n{ ユニークモッド — Attack, Speed }\nエナジーシールドリチャージレートが44(29-44)%増加する\n{ ユニークモッド — Resistance, Defences }\nスタン閾値 18(8-21)\n--------\nコラプト状態",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 44,
+       "min": 29,
+       "value": 44
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attack",
+         "Speed"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 44,
+          "min": 29,
+          "unscalable": false,
+          "value": 44
+         },
+         "stat": {
+          "better": 1,
+          "id": "energy_shield_recharge_rate_+%",
+          "matchers": [
+           {
+            "string": "エナジーシールドリチャージレートが#%増加する"
+           },
+           {
+            "negate": true,
+            "string": "エナジーシールドリチャージレートが#%減少する"
+           }
+          ],
+          "ref": "#% increased Energy Shield Recharge Rate",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_2339757871"
+            ],
+            "desecrated": [
+             "desecrated.stat_2339757871"
+            ],
+            "explicit": [
+             "explicit.stat_2339757871",
+             "explicit.stat_988575597"
+            ],
+            "fractured": [
+             "fractured.stat_2339757871"
+            ],
+            "implicit": [
+             "implicit.stat_2339757871"
+            ],
+            "rune": [
+             "rune.stat_2339757871"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "エナジーシールドリチャージレートが#%増加する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 44,
+        "min": 29,
+        "unscalable": false,
+        "value": 44
+       },
+       "stat": {
+        "better": 1,
+        "id": "energy_shield_recharge_rate_+%",
+        "matchers": [
+         {
+          "string": "エナジーシールドリチャージレートが#%増加する"
+         },
+         {
+          "negate": true,
+          "string": "エナジーシールドリチャージレートが#%減少する"
+         }
+        ],
+        "ref": "#% increased Energy Shield Recharge Rate",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_2339757871"
+          ],
+          "desecrated": [
+           "desecrated.stat_2339757871"
+          ],
+          "explicit": [
+           "explicit.stat_2339757871",
+           "explicit.stat_988575597"
+          ],
+          "fractured": [
+           "fractured.stat_2339757871"
+          ],
+          "implicit": [
+           "implicit.stat_2339757871"
+          ],
+          "rune": [
+           "rune.stat_2339757871"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "エナジーシールドリチャージレートが#%増加する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "energy_shield_recharge_rate_+%",
+     "matchers": [
+      {
+       "string": "エナジーシールドリチャージレートが#%増加する"
+      },
+      {
+       "negate": true,
+       "string": "エナジーシールドリチャージレートが#%減少する"
+      }
+     ],
+     "ref": "#% increased Energy Shield Recharge Rate",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_2339757871"
+       ],
+       "desecrated": [
+        "desecrated.stat_2339757871"
+       ],
+       "explicit": [
+        "explicit.stat_2339757871",
+        "explicit.stat_988575597"
+       ],
+       "fractured": [
+        "fractured.stat_2339757871"
+       ],
+       "implicit": [
+        "implicit.stat_2339757871"
+       ],
+       "rune": [
+        "rune.stat_2339757871"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 21,
+       "min": 8,
+       "value": 18
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Resistance",
+         "Defences"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 21,
+          "min": 8,
+          "unscalable": false,
+          "value": 18
+         },
+         "stat": {
+          "better": 1,
+          "id": "stun_threshold_+",
+          "matchers": [
+           {
+            "string": "スタン閾値 #"
+           }
+          ],
+          "ref": "# to Stun Threshold",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_915769802"
+            ],
+            "desecrated": [
+             "desecrated.stat_915769802"
+            ],
+            "explicit": [
+             "explicit.stat_915769802"
+            ],
+            "fractured": [
+             "fractured.stat_915769802"
+            ],
+            "rune": [
+             "rune.stat_915769802"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "スタン閾値 #"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 21,
+        "min": 8,
+        "unscalable": false,
+        "value": 18
+       },
+       "stat": {
+        "better": 1,
+        "id": "stun_threshold_+",
+        "matchers": [
+         {
+          "string": "スタン閾値 #"
+         }
+        ],
+        "ref": "# to Stun Threshold",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_915769802"
+          ],
+          "desecrated": [
+           "desecrated.stat_915769802"
+          ],
+          "explicit": [
+           "explicit.stat_915769802"
+          ],
+          "fractured": [
+           "fractured.stat_915769802"
+          ],
+          "rune": [
+           "rune.stat_915769802"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "スタン閾値 #"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "stun_threshold_+",
+     "matchers": [
+      {
+       "string": "スタン閾値 #"
+      }
+     ],
+     "ref": "# to Stun Threshold",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_915769802"
+       ],
+       "desecrated": [
+        "desecrated.stat_915769802"
+       ],
+       "explicit": [
+        "explicit.stat_915769802"
+       ],
+       "fractured": [
+        "fractured.stat_915769802"
+       ],
+       "rune": [
+        "rune.stat_915769802"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

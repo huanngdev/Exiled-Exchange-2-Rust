@@ -1,0 +1,69 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null,
+    null
+   ],
+   "current": 3,
+   "empty": 3,
+   "normal": 2
+  },
+  "category": "Staff",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Staff"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvQmFzZXR5cGVzL1N0YWZmMDEiLCJ3IjoxLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9d50d5c541/Staff01.png",
+   "name": "Cajado Paralisante",
+   "namespace": "ITEM",
+   "refName": "Paralysing Staff",
+   "tags": [
+    "no_fire_spell_mods",
+    "no_cold_spell_mods",
+    "no_chaos_spell_mods",
+    "no_physical_spell_mods",
+    "lightning_implicit_skill"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Staff"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvQmFzZXR5cGVzL1N0YWZmMDEiLCJ3IjoxLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9d50d5c541/Staff01.png",
+    "name": "Cajado Paralisante",
+    "namespace": "ITEM",
+    "refName": "Paralysing Staff",
+    "tags": [
+     "no_fire_spell_mods",
+     "no_cold_spell_mods",
+     "no_chaos_spell_mods",
+     "no_physical_spell_mods",
+     "lightning_implicit_skill"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 73,
+  "name": "Cajado Paralisante",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "Classe do Item: Staff\nRaridade: Normal\nCajado Paralisante\n--------\nRequer: Nível 62, 32 Destreza\n--------\nEncaixes: S S S\n--------\nNível do Item: 73",
+  "requires": {
+   "dex": 32,
+   "int": 0,
+   "level": 62,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

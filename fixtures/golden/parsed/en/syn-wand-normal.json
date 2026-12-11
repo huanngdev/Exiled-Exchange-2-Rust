@@ -1,0 +1,47 @@
+{
+ "ok": {
+  "category": "Wand",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Wand"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9CYXNldHlwZXMvV2FuZDA0IiwidyI6MSwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/215ca539ef/Wand04.png",
+   "name": "Siphoning Wand",
+   "namespace": "ITEM",
+   "refName": "Siphoning Wand",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Wand"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9CYXNldHlwZXMvV2FuZDA0IiwidyI6MSwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/215ca539ef/Wand04.png",
+    "name": "Siphoning Wand",
+    "namespace": "ITEM",
+    "refName": "Siphoning Wand",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 5,
+  "name": "Siphoning Wand",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "Item Class: Wand\nRarity: Normal\nSiphoning Wand\n--------\nRequires: Level 62, 141 Intelligence\n--------\nItem Level: 5",
+  "requires": {
+   "dex": 0,
+   "int": 141,
+   "level": 62,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

@@ -1,0 +1,9 @@
+Classe do Item: Wand
+Raridade: Normal
+Varinha Galvânica
+--------
+Qualidade: +11% (augmented)
+--------
+Requer: Nível 16, 150 Inteligência
+--------
+Nível do Item: 30

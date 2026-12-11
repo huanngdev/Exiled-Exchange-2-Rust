@@ -1,0 +1,343 @@
+{
+ "ok": {
+  "category": "Sceptre",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Sceptre"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9CYXNldHlwZXMvU2NlcHRyZTEwIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/3b3845420a/Sceptre10.png",
+   "name": "Wrath Sceptre",
+   "namespace": "ITEM",
+   "refName": "Wrath Sceptre",
+   "tags": [
+    "lightning_implicit_skill"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Sceptre"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9CYXNldHlwZXMvU2NlcHRyZTEwIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/3b3845420a/Sceptre10.png",
+    "name": "Wrath Sceptre",
+    "namespace": "ITEM",
+    "refName": "Wrath Sceptre",
+    "tags": [
+     "lightning_implicit_skill"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 50,
+  "name": "Wrath Sceptre",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name89",
+     "tags": [
+      "Caster",
+      "Attribute"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 12,
+       "min": 7,
+       "unscalable": false,
+       "value": 8
+      },
+      "stat": {
+       "better": 1,
+       "id": "fire_damage_taken_when_enemy_ignited",
+       "matchers": [
+        {
+         "string": "Take # Fire Damage when you Ignite an Enemy"
+        }
+       ],
+       "ref": "Take # Fire Damage when you Ignite an Enemy",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2518598473"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Take # Fire Damage when you Ignite an Enemy"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name41",
+     "tags": [
+      "Attribute",
+      "Defences"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 12,
+       "min": 7,
+       "unscalable": false,
+       "value": 7
+      },
+      "stat": {
+       "better": 1,
+       "id": "physical_damage_taken_on_minion_death",
+       "matchers": [
+        {
+         "string": "# Physical Damage taken on Minion Death"
+        }
+       ],
+       "ref": "# Physical Damage taken on Minion Death",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_4176970656"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# Physical Damage taken on Minion Death"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 19,
+  "rarity": "Magic",
+  "rawText": "Item Class: Sceptre\nRarity: Magic\nReaver's Wrath Sceptre of Stunning\n--------\nQuality: +19% (augmented)\nSpirit: 53\n--------\nRequires: Level 5, 136 Dexterity\n--------\nItem Level: 50\n--------\n{ Prefix Modifier \"Name89\" (Tier: 7) — Caster, Attribute }\nTake +8(7-12) Fire Damage when you Ignite an Enemy\n{ Suffix Modifier \"Name41\" (Tier: 5) — Attribute, Defences }\n7(7-12) Physical Damage taken on Minion Death\n--------\nCorrupted",
+  "requires": {
+   "dex": 136,
+   "int": 0,
+   "level": 5,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 12,
+       "min": 7,
+       "value": 8
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name89",
+        "tags": [
+         "Caster",
+         "Attribute"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 12,
+          "min": 7,
+          "unscalable": false,
+          "value": 8
+         },
+         "stat": {
+          "better": 1,
+          "id": "fire_damage_taken_when_enemy_ignited",
+          "matchers": [
+           {
+            "string": "Take # Fire Damage when you Ignite an Enemy"
+           }
+          ],
+          "ref": "Take # Fire Damage when you Ignite an Enemy",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2518598473"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Take # Fire Damage when you Ignite an Enemy"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 12,
+        "min": 7,
+        "unscalable": false,
+        "value": 8
+       },
+       "stat": {
+        "better": 1,
+        "id": "fire_damage_taken_when_enemy_ignited",
+        "matchers": [
+         {
+          "string": "Take # Fire Damage when you Ignite an Enemy"
+         }
+        ],
+        "ref": "Take # Fire Damage when you Ignite an Enemy",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2518598473"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Take # Fire Damage when you Ignite an Enemy"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "fire_damage_taken_when_enemy_ignited",
+     "matchers": [
+      {
+       "string": "Take # Fire Damage when you Ignite an Enemy"
+      }
+     ],
+     "ref": "Take # Fire Damage when you Ignite an Enemy",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2518598473"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 12,
+       "min": 7,
+       "value": 7
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name41",
+        "tags": [
+         "Attribute",
+         "Defences"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 12,
+          "min": 7,
+          "unscalable": false,
+          "value": 7
+         },
+         "stat": {
+          "better": 1,
+          "id": "physical_damage_taken_on_minion_death",
+          "matchers": [
+           {
+            "string": "# Physical Damage taken on Minion Death"
+           }
+          ],
+          "ref": "# Physical Damage taken on Minion Death",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_4176970656"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# Physical Damage taken on Minion Death"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 12,
+        "min": 7,
+        "unscalable": false,
+        "value": 7
+       },
+       "stat": {
+        "better": 1,
+        "id": "physical_damage_taken_on_minion_death",
+        "matchers": [
+         {
+          "string": "# Physical Damage taken on Minion Death"
+         }
+        ],
+        "ref": "# Physical Damage taken on Minion Death",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_4176970656"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# Physical Damage taken on Minion Death"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "physical_damage_taken_on_minion_death",
+     "matchers": [
+      {
+       "string": "# Physical Damage taken on Minion Death"
+      }
+     ],
+     "ref": "# Physical Damage taken on Minion Death",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_4176970656"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponSPIRIT": 53
+ }
+}

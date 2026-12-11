@@ -1,0 +1,25 @@
+Item Class: Focus
+Rarity: Rare
+Doom Grip
+Runemastered Tonal Focus
+--------
+Quality: +16% (augmented)
+Energy Shield: 19
+--------
+Requires: Level 26, 30 Intelligence
+--------
+Item Level: 11
+--------
+{ Implicit Modifier — Caster, Damage }
+24(6-31) to maximum Runic Ward
+--------
+{ Prefix Modifier "Name96" (Tier: 1) — Attack, Speed }
++36(25-43) to Level of all Skills
+{ Prefix Modifier "Name60" (Tier: 3) — Defences, Life }
+17(9-24)% increased Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently
+{ Suffix Modifier "Name85" (Tier: 2) — Caster, Speed }
+Notable Passive Skills in Radius also grant +32.3(24.9-43.3)% increased Attack Speed with Bows
+{ Suffix Modifier "Name70" (Tier: 2) — Defences, Elemental }
++22.1(11.7-23.8) to maximum number of Summoned Totems
+--------
+Corrupted

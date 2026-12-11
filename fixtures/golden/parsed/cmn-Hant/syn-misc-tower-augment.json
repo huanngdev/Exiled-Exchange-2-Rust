@@ -1,0 +1,49 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "TowerAugment"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRCcmVhY2giLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/b45b6e660e/PrecursorTabletBreach.png",
+   "name": "裂痕碑牌",
+   "namespace": "ITEM",
+   "refName": "Breach Tablet",
+   "tags": [
+    "tower_augment_breach",
+    "tower_augment"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "TowerAugment"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRCcmVhY2giLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/b45b6e660e/PrecursorTabletBreach.png",
+    "name": "裂痕碑牌",
+    "namespace": "ITEM",
+    "refName": "Breach Tablet",
+    "tags": [
+     "tower_augment_breach",
+     "tower_augment"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "裂痕碑牌",
+  "newMods": [],
+  "rawText": "物品種類: TowerAugment\n稀有度: 通貨\n裂痕碑牌\n--------\n堆疊數量: 5/10\n--------\n區域等級: 66\n試煉數量: 2\n--------\nUse it somewhere.",
+  "stackSize": {
+   "max": 10,
+   "value": 5
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

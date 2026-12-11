@@ -1,0 +1,822 @@
+{
+ "ok": {
+  "baseType": "Руннокованый доспех чемпиона",
+  "category": "Body Armour",
+  "influences": [],
+  "info": {
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0JyYXNzRG9tZSIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e2c74f60ea/BrassDome.png",
+   "name": "Латунный свод",
+   "namespace": "UNIQUE",
+   "refName": "The Brass Dome",
+   "tags": [
+    "str_armour",
+    "runeforged"
+   ],
+   "unique": {
+    "base": "Runeforged Champion Cuirass"
+   },
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0JyYXNzRG9tZSIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e2c74f60ea/BrassDome.png",
+    "name": "Латунный свод",
+    "namespace": "UNIQUE",
+    "refName": "The Brass Dome",
+    "tags": [
+     "str_armour",
+     "runeforged"
+    ],
+    "unique": {
+     "base": "Runeforged Champion Cuirass"
+    },
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 14,
+  "name": "Латунный свод",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attack",
+      "Defences"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 28.7,
+       "min": 4.1,
+       "unscalable": false,
+       "value": 25.3
+      },
+      "stat": {
+       "better": 1,
+       "id": "unique_boots_secondary_ground_ignite_while_moving_base_fire_damage_%_of_life",
+       "matchers": [
+        {
+         "string": "Оставляет поджигающую землю при движении, которая длится 8 секунд и поджигает врагов как при нанесении урона от огня в размере #% от вашего здоровья"
+        }
+       ],
+       "ref": "Drop Ignited Ground while moving, which lasts 8 seconds and Ignites as though dealing Fire Damage equal to #% of your maximum Life",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2356156926"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Оставляет поджигающую землю при движении, которая длится 8 секунд и поджигает врагов как при нанесении урона от огня в размере #% от вашего здоровья"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Attack",
+      "Attribute"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 10,
+       "min": 9,
+       "unscalable": false,
+       "value": 9
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Значимые пассивные умения в радиусе также дают: #% к сопротивлению холоду"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% to Cold Resistance",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3946450303"
+         ],
+         "explicit": [
+          "explicit.stat_3946450303"
+         ],
+         "fractured": [
+          "fractured.stat_3946450303"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Значимые пассивные умения в радиусе также дают: #% к сопротивлению холоду"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Defences",
+      "Damage"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 29,
+       "min": 16,
+       "unscalable": false,
+       "value": 22
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_ritual_offered_and_defer_rewards_tribute_cost_+%",
+       "matchers": [
+        {
+         "string": "#% увеличение цены наград на алтарях Ритуала в дани в области"
+        },
+        {
+         "negate": true,
+         "string": "#% уменьшение цены наград на алтарях Ритуала в дани в области"
+        }
+       ],
+       "ref": "Favours at Ritual Altars in Area costs #% increased Tribute",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1228222525"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% увеличение цены наград на алтарях Ритуала в дани в области"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Mana"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 21,
+       "min": 18,
+       "unscalable": false,
+       "value": 21
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_unique_monster_num_additional_modifiers",
+       "matchers": [
+        {
+         "string": "Уникальные монстры имеют дополнительных свойств: #"
+        },
+        {
+         "string": "Уникальные монстры на ваших картах имеют дополнительных свойств: #"
+        }
+       ],
+       "ref": "Unique Monsters have # additional Rare Modifier",
+       "trade": {
+        "ids": {
+         "enchant": [
+          "enchant.stat_3371085671"
+         ],
+         "explicit": [
+          "explicit.stat_3371085671"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Уникальные монстры на ваших картах имеют дополнительных свойств: #"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Life",
+      "Mana"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 30,
+       "min": 11,
+       "unscalable": false,
+       "value": 22
+      },
+      "stat": {
+       "better": 1,
+       "id": "reduce_enemy_elemental_resistance_%",
+       "matchers": [
+        {
+         "string": "Урон пробивает #% сопротивления стихиям"
+        }
+       ],
+       "ref": "Damage Penetrates #% Elemental Resistances",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_2101383955"
+         ],
+         "explicit": [
+          "explicit.stat_2101383955"
+         ],
+         "fractured": [
+          "fractured.stat_2101383955"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Урон пробивает #% сопротивления стихиям"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Класс предмета: Body Armour\nРедкость: Уникальный\nЛатунный свод\nРуннокованый доспех чемпиона\n--------\nУровень предмета: 14\n--------\n{ Уникальное свойство — Attack, Defences }\nОставляет поджигающую землю при движении, которая длится 8 секунд и поджигает врагов как при нанесении урона от огня в размере +25.3(4.1-28.7)% от вашего здоровья\n{ Уникальное свойство — Attack, Attribute }\nЗначимые пассивные умения в радиусе также дают: 9(9-10)% к сопротивлению холоду\n{ Уникальное свойство — Defences, Damage }\n22(16-29)% увеличение цены наград на алтарях Ритуала в дани в области\n{ Уникальное свойство — Mana }\nУникальные монстры на ваших картах имеют дополнительных свойств: 21(18-21)\n{ Уникальное свойство — Life, Mana }\nУрон пробивает 22(11-30)% сопротивления стихиям",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 28.7,
+       "min": 4.1,
+       "value": 25.3
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attack",
+         "Defences"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 28.7,
+          "min": 4.1,
+          "unscalable": false,
+          "value": 25.3
+         },
+         "stat": {
+          "better": 1,
+          "id": "unique_boots_secondary_ground_ignite_while_moving_base_fire_damage_%_of_life",
+          "matchers": [
+           {
+            "string": "Оставляет поджигающую землю при движении, которая длится 8 секунд и поджигает врагов как при нанесении урона от огня в размере #% от вашего здоровья"
+           }
+          ],
+          "ref": "Drop Ignited Ground while moving, which lasts 8 seconds and Ignites as though dealing Fire Damage equal to #% of your maximum Life",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2356156926"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Оставляет поджигающую землю при движении, которая длится 8 секунд и поджигает врагов как при нанесении урона от огня в размере #% от вашего здоровья"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 28.7,
+        "min": 4.1,
+        "unscalable": false,
+        "value": 25.3
+       },
+       "stat": {
+        "better": 1,
+        "id": "unique_boots_secondary_ground_ignite_while_moving_base_fire_damage_%_of_life",
+        "matchers": [
+         {
+          "string": "Оставляет поджигающую землю при движении, которая длится 8 секунд и поджигает врагов как при нанесении урона от огня в размере #% от вашего здоровья"
+         }
+        ],
+        "ref": "Drop Ignited Ground while moving, which lasts 8 seconds and Ignites as though dealing Fire Damage equal to #% of your maximum Life",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2356156926"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Оставляет поджигающую землю при движении, которая длится 8 секунд и поджигает врагов как при нанесении урона от огня в размере #% от вашего здоровья"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "unique_boots_secondary_ground_ignite_while_moving_base_fire_damage_%_of_life",
+     "matchers": [
+      {
+       "string": "Оставляет поджигающую землю при движении, которая длится 8 секунд и поджигает врагов как при нанесении урона от огня в размере #% от вашего здоровья"
+      }
+     ],
+     "ref": "Drop Ignited Ground while moving, which lasts 8 seconds and Ignites as though dealing Fire Damage equal to #% of your maximum Life",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2356156926"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 10,
+       "min": 9,
+       "value": 9
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attack",
+         "Attribute"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 10,
+          "min": 9,
+          "unscalable": false,
+          "value": 9
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Значимые пассивные умения в радиусе также дают: #% к сопротивлению холоду"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% to Cold Resistance",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3946450303"
+            ],
+            "explicit": [
+             "explicit.stat_3946450303"
+            ],
+            "fractured": [
+             "fractured.stat_3946450303"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Значимые пассивные умения в радиусе также дают: #% к сопротивлению холоду"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 10,
+        "min": 9,
+        "unscalable": false,
+        "value": 9
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Значимые пассивные умения в радиусе также дают: #% к сопротивлению холоду"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% to Cold Resistance",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3946450303"
+          ],
+          "explicit": [
+           "explicit.stat_3946450303"
+          ],
+          "fractured": [
+           "fractured.stat_3946450303"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Значимые пассивные умения в радиусе также дают: #% к сопротивлению холоду"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Значимые пассивные умения в радиусе также дают: #% к сопротивлению холоду"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% to Cold Resistance",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3946450303"
+       ],
+       "explicit": [
+        "explicit.stat_3946450303"
+       ],
+       "fractured": [
+        "fractured.stat_3946450303"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 29,
+       "min": 16,
+       "value": 22
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Defences",
+         "Damage"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 29,
+          "min": 16,
+          "unscalable": false,
+          "value": 22
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_ritual_offered_and_defer_rewards_tribute_cost_+%",
+          "matchers": [
+           {
+            "string": "#% увеличение цены наград на алтарях Ритуала в дани в области"
+           },
+           {
+            "negate": true,
+            "string": "#% уменьшение цены наград на алтарях Ритуала в дани в области"
+           }
+          ],
+          "ref": "Favours at Ritual Altars in Area costs #% increased Tribute",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1228222525"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% увеличение цены наград на алтарях Ритуала в дани в области"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 29,
+        "min": 16,
+        "unscalable": false,
+        "value": 22
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_ritual_offered_and_defer_rewards_tribute_cost_+%",
+        "matchers": [
+         {
+          "string": "#% увеличение цены наград на алтарях Ритуала в дани в области"
+         },
+         {
+          "negate": true,
+          "string": "#% уменьшение цены наград на алтарях Ритуала в дани в области"
+         }
+        ],
+        "ref": "Favours at Ritual Altars in Area costs #% increased Tribute",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1228222525"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% увеличение цены наград на алтарях Ритуала в дани в области"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_ritual_offered_and_defer_rewards_tribute_cost_+%",
+     "matchers": [
+      {
+       "string": "#% увеличение цены наград на алтарях Ритуала в дани в области"
+      },
+      {
+       "negate": true,
+       "string": "#% уменьшение цены наград на алтарях Ритуала в дани в области"
+      }
+     ],
+     "ref": "Favours at Ritual Altars in Area costs #% increased Tribute",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1228222525"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 21,
+       "min": 18,
+       "value": 21
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Mana"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 21,
+          "min": 18,
+          "unscalable": false,
+          "value": 21
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_unique_monster_num_additional_modifiers",
+          "matchers": [
+           {
+            "string": "Уникальные монстры имеют дополнительных свойств: #"
+           },
+           {
+            "string": "Уникальные монстры на ваших картах имеют дополнительных свойств: #"
+           }
+          ],
+          "ref": "Unique Monsters have # additional Rare Modifier",
+          "trade": {
+           "ids": {
+            "enchant": [
+             "enchant.stat_3371085671"
+            ],
+            "explicit": [
+             "explicit.stat_3371085671"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Уникальные монстры на ваших картах имеют дополнительных свойств: #"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 21,
+        "min": 18,
+        "unscalable": false,
+        "value": 21
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_unique_monster_num_additional_modifiers",
+        "matchers": [
+         {
+          "string": "Уникальные монстры имеют дополнительных свойств: #"
+         },
+         {
+          "string": "Уникальные монстры на ваших картах имеют дополнительных свойств: #"
+         }
+        ],
+        "ref": "Unique Monsters have # additional Rare Modifier",
+        "trade": {
+         "ids": {
+          "enchant": [
+           "enchant.stat_3371085671"
+          ],
+          "explicit": [
+           "explicit.stat_3371085671"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Уникальные монстры на ваших картах имеют дополнительных свойств: #"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_unique_monster_num_additional_modifiers",
+     "matchers": [
+      {
+       "string": "Уникальные монстры имеют дополнительных свойств: #"
+      },
+      {
+       "string": "Уникальные монстры на ваших картах имеют дополнительных свойств: #"
+      }
+     ],
+     "ref": "Unique Monsters have # additional Rare Modifier",
+     "trade": {
+      "ids": {
+       "enchant": [
+        "enchant.stat_3371085671"
+       ],
+       "explicit": [
+        "explicit.stat_3371085671"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 30,
+       "min": 11,
+       "value": 22
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Life",
+         "Mana"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 30,
+          "min": 11,
+          "unscalable": false,
+          "value": 22
+         },
+         "stat": {
+          "better": 1,
+          "id": "reduce_enemy_elemental_resistance_%",
+          "matchers": [
+           {
+            "string": "Урон пробивает #% сопротивления стихиям"
+           }
+          ],
+          "ref": "Damage Penetrates #% Elemental Resistances",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_2101383955"
+            ],
+            "explicit": [
+             "explicit.stat_2101383955"
+            ],
+            "fractured": [
+             "fractured.stat_2101383955"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Урон пробивает #% сопротивления стихиям"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 30,
+        "min": 11,
+        "unscalable": false,
+        "value": 22
+       },
+       "stat": {
+        "better": 1,
+        "id": "reduce_enemy_elemental_resistance_%",
+        "matchers": [
+         {
+          "string": "Урон пробивает #% сопротивления стихиям"
+         }
+        ],
+        "ref": "Damage Penetrates #% Elemental Resistances",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_2101383955"
+          ],
+          "explicit": [
+           "explicit.stat_2101383955"
+          ],
+          "fractured": [
+           "fractured.stat_2101383955"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Урон пробивает #% сопротивления стихиям"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "reduce_enemy_elemental_resistance_%",
+     "matchers": [
+      {
+       "string": "Урон пробивает #% сопротивления стихиям"
+      }
+     ],
+     "ref": "Damage Penetrates #% Elemental Resistances",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_2101383955"
+       ],
+       "explicit": [
+        "explicit.stat_2101383955"
+       ],
+       "fractured": [
+        "fractured.stat_2101383955"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "ok": {
+  "baseType": "Prismatic Ring",
+  "category": "Ring",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Ring"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1ByaXNtYXRpY1JpbmciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a9bd534c46/PrismaticRing.png",
+   "name": "Prismatic Ring",
+   "namespace": "ITEM",
+   "refName": "Prismatic Ring",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Ring"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1ByaXNtYXRpY1JpbmciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a9bd534c46/PrismaticRing.png",
+    "name": "Prismatic Ring",
+    "namespace": "ITEM",
+    "refName": "Prismatic Ring",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 79,
+  "name": "Rune Loop",
+  "newMods": [],
+  "rarity": "Rare",
+  "rawText": "Item Class: Rings\nRarity: Rare\nYou cannot use this item. Its stats will be ignored\n--------\nRune Loop\nPrismatic Ring\n--------\nItem Level: 79",
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

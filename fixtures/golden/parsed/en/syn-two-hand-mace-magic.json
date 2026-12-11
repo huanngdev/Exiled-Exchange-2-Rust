@@ -1,0 +1,449 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 1,
+   "empty": 2,
+   "normal": 2
+  },
+  "category": "Two Hand Mace",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Two Hand Mace"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvQmFzZXR5cGVzLzJITWFjZTAyIiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/3ed2c526c1/2HMace02.png",
+   "name": "Ironwood Greathammer",
+   "namespace": "ITEM",
+   "refName": "Ironwood Greathammer",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Two Hand Mace"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvQmFzZXR5cGVzLzJITWFjZTAyIiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/3ed2c526c1/2HMace02.png",
+    "name": "Ironwood Greathammer",
+    "namespace": "ITEM",
+    "refName": "Ironwood Greathammer",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 28,
+  "name": "Ironwood Greathammer",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name67",
+     "tags": [
+      "Elemental",
+      "Life"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 19,
+       "min": 10,
+       "unscalable": false,
+       "value": 19
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_damage_removed_from_mana_before_life_%",
+       "matchers": [
+        {
+         "string": "#% of Damage is taken from Mana before Life"
+        }
+       ],
+       "ref": "#% of Damage is taken from Mana before Life",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_458438597"
+         ],
+         "desecrated": [
+          "desecrated.stat_458438597"
+         ],
+         "explicit": [
+          "explicit.stat_458438597"
+         ],
+         "fractured": [
+          "fractured.stat_458438597"
+         ],
+         "implicit": [
+          "implicit.stat_458438597"
+         ],
+         "rune": [
+          "rune.stat_458438597"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% of Damage is taken from Mana before Life"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name63",
+     "tags": [
+      "Attribute",
+      "Attack"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 33,
+       "min": 10,
+       "unscalable": false,
+       "value": 15
+      },
+      "stat": {
+       "better": 1,
+       "id": "spell_impale_magnitude_+%",
+       "matchers": [
+        {
+         "string": "#% increased Magnitude of Impales inflicted with Spells"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Magnitude of Impales inflicted with Spells"
+        }
+       ],
+       "ref": "#% increased Magnitude of Impales inflicted with Spells",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_4259875040"
+         ],
+         "desecrated": [
+          "desecrated.stat_4259875040"
+         ],
+         "explicit": [
+          "explicit.stat_4259875040"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Magnitude of Impales inflicted with Spells"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Item Class: Two Hand Mace\nRarity: Magic\nReaver's Ironwood Greathammer of Stunning\n--------\nPhysical Damage: 37-84\nCritical Hit Chance: 8.89%\nAttacks per Second: 1.05\n--------\nRequires: Level 54, 54 Strength\n--------\nSockets: S\n--------\nItem Level: 28\n--------\n{ Prefix Modifier \"Name67\" (Tier: 3) — Elemental, Life }\n19(10-19)% of Damage is taken from Mana before Life\n{ Suffix Modifier \"Name63\" (Tier: 6) — Attribute, Attack }\n15(10-33)% increased Magnitude of Impales inflicted with Spells",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 54,
+   "str": 54
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 19,
+       "min": 10,
+       "value": 19
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name67",
+        "tags": [
+         "Elemental",
+         "Life"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 19,
+          "min": 10,
+          "unscalable": false,
+          "value": 19
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_damage_removed_from_mana_before_life_%",
+          "matchers": [
+           {
+            "string": "#% of Damage is taken from Mana before Life"
+           }
+          ],
+          "ref": "#% of Damage is taken from Mana before Life",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_458438597"
+            ],
+            "desecrated": [
+             "desecrated.stat_458438597"
+            ],
+            "explicit": [
+             "explicit.stat_458438597"
+            ],
+            "fractured": [
+             "fractured.stat_458438597"
+            ],
+            "implicit": [
+             "implicit.stat_458438597"
+            ],
+            "rune": [
+             "rune.stat_458438597"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% of Damage is taken from Mana before Life"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 19,
+        "min": 10,
+        "unscalable": false,
+        "value": 19
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_damage_removed_from_mana_before_life_%",
+        "matchers": [
+         {
+          "string": "#% of Damage is taken from Mana before Life"
+         }
+        ],
+        "ref": "#% of Damage is taken from Mana before Life",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_458438597"
+          ],
+          "desecrated": [
+           "desecrated.stat_458438597"
+          ],
+          "explicit": [
+           "explicit.stat_458438597"
+          ],
+          "fractured": [
+           "fractured.stat_458438597"
+          ],
+          "implicit": [
+           "implicit.stat_458438597"
+          ],
+          "rune": [
+           "rune.stat_458438597"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% of Damage is taken from Mana before Life"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_damage_removed_from_mana_before_life_%",
+     "matchers": [
+      {
+       "string": "#% of Damage is taken from Mana before Life"
+      }
+     ],
+     "ref": "#% of Damage is taken from Mana before Life",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_458438597"
+       ],
+       "desecrated": [
+        "desecrated.stat_458438597"
+       ],
+       "explicit": [
+        "explicit.stat_458438597"
+       ],
+       "fractured": [
+        "fractured.stat_458438597"
+       ],
+       "implicit": [
+        "implicit.stat_458438597"
+       ],
+       "rune": [
+        "rune.stat_458438597"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 33,
+       "min": 10,
+       "value": 15
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name63",
+        "tags": [
+         "Attribute",
+         "Attack"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 33,
+          "min": 10,
+          "unscalable": false,
+          "value": 15
+         },
+         "stat": {
+          "better": 1,
+          "id": "spell_impale_magnitude_+%",
+          "matchers": [
+           {
+            "string": "#% increased Magnitude of Impales inflicted with Spells"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Magnitude of Impales inflicted with Spells"
+           }
+          ],
+          "ref": "#% increased Magnitude of Impales inflicted with Spells",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_4259875040"
+            ],
+            "desecrated": [
+             "desecrated.stat_4259875040"
+            ],
+            "explicit": [
+             "explicit.stat_4259875040"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Magnitude of Impales inflicted with Spells"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 33,
+        "min": 10,
+        "unscalable": false,
+        "value": 15
+       },
+       "stat": {
+        "better": 1,
+        "id": "spell_impale_magnitude_+%",
+        "matchers": [
+         {
+          "string": "#% increased Magnitude of Impales inflicted with Spells"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Magnitude of Impales inflicted with Spells"
+         }
+        ],
+        "ref": "#% increased Magnitude of Impales inflicted with Spells",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_4259875040"
+          ],
+          "desecrated": [
+           "desecrated.stat_4259875040"
+          ],
+          "explicit": [
+           "explicit.stat_4259875040"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Magnitude of Impales inflicted with Spells"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "spell_impale_magnitude_+%",
+     "matchers": [
+      {
+       "string": "#% increased Magnitude of Impales inflicted with Spells"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Magnitude of Impales inflicted with Spells"
+      }
+     ],
+     "ref": "#% increased Magnitude of Impales inflicted with Spells",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_4259875040"
+       ],
+       "desecrated": [
+        "desecrated.stat_4259875040"
+       ],
+       "explicit": [
+        "explicit.stat_4259875040"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.05,
+  "weaponCRIT": 8.89,
+  "weaponPHYSICAL": 60.5
+ }
+}

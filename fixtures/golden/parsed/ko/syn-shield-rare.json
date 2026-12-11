@@ -1,0 +1,978 @@
+{
+ "ok": {
+  "armourAR": 85,
+  "armourBLOCK": 32,
+  "armourEV": 76,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": null,
+  "baseType": "모피 안감 타지",
+  "category": "Shield",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ar": [
+     85,
+     85
+    ],
+    "ev": [
+     76,
+     76
+    ]
+   },
+   "craftable": {
+    "category": "Shield"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1NoaWVsZDAyIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2a8af321d6/Shield02.png",
+   "name": "모피 안감 타지",
+   "namespace": "ITEM",
+   "refName": "Fur-lined Targe",
+   "tags": [
+    "str_dex_armour",
+    "str_dex_shield"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ar": [
+      85,
+      85
+     ],
+     "ev": [
+      76,
+      76
+     ]
+    },
+    "craftable": {
+     "category": "Shield"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1NoaWVsZDAyIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2a8af321d6/Shield02.png",
+    "name": "모피 안감 타지",
+    "namespace": "ITEM",
+    "refName": "Fur-lined Targe",
+    "tags": [
+     "str_dex_armour",
+     "str_dex_shield"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 56,
+  "name": "Doom Grip",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Life",
+      "Speed"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 25,
+       "min": 24,
+       "unscalable": false,
+       "value": 25
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_chance_to_inflict_bleeding_%",
+       "matchers": [
+        {
+         "string": "명중 시 #%의 확률로 출혈 유발"
+        },
+        {
+         "string": "명중 시 항상 출혈 유발",
+         "value": 100
+        }
+       ],
+       "ref": "#% chance to inflict Bleeding on Hit",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2174054121"
+         ],
+         "enchant": [
+          "enchant.stat_1519615863"
+         ],
+         "explicit": [
+          "explicit.stat_2174054121",
+          "explicit.stat_1519615863"
+         ],
+         "fractured": [
+          "fractured.stat_2174054121"
+         ],
+         "implicit": [
+          "implicit.stat_1519615863"
+         ],
+         "rune": [
+          "rune.stat_2174054121",
+          "rune.stat_1519615863"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "명중 시 #%의 확률로 출혈 유발"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name2",
+     "tags": [
+      "Attribute",
+      "Defences"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 14,
+       "min": 14,
+       "unscalable": false,
+       "value": 14
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_delirium_special_event_all_chance_+%",
+       "matchers": [
+        {
+         "string": "지도 내 환영 안개에서 생성되는 거울 파편 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "지도 내 환영 안개에서 생성되는 거울 파편 #% 감소"
+        }
+       ],
+       "ref": "Delirium Fog in Map spawns #% increased MirrorShards",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_900933517"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "지도 내 환영 안개에서 생성되는 거울 파편 #% 증가"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name38",
+     "tags": [
+      "Speed",
+      "Life"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 22,
+       "min": 14,
+       "unscalable": false,
+       "value": 21
+      },
+      "stat": {
+       "better": 1,
+       "id": "vivisection_damage_+%_final",
+       "matchers": [
+        {
+         "string": "피해 #% 증폭"
+        },
+        {
+         "negate": true,
+         "string": "피해 #% 감폭"
+        }
+       ],
+       "ref": "#% less Damage",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1274947822"
+         ]
+        },
+        "inverted": true
+       }
+      },
+      "translation": {
+       "string": "피해 #% 증폭"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name61",
+     "tags": [
+      "Speed",
+      "Damage"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 49,
+       "min": 24,
+       "unscalable": false,
+       "value": 48
+      },
+      "stat": {
+       "better": 1,
+       "id": "marked_enemy_damage_taken_+%",
+       "matchers": [
+        {
+         "string": "플레이어가 징표를 찍는 적이 받는 피해 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "플레이어가 징표를 찍는 적이 받는 피해 #% 감소"
+        }
+       ],
+       "ref": "Enemies you Mark take #% increased Damage",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2083058281"
+         ],
+         "explicit": [
+          "explicit.stat_2083058281"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "플레이어가 징표를 찍는 적이 받는 피해 #% 증가"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name63",
+     "tags": [
+      "Resistance",
+      "Attack"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 12,
+       "min": 7,
+       "unscalable": false,
+       "value": 12
+      },
+      "stat": {
+       "better": 1,
+       "id": "hit_damage_freeze_multiplier_+%_if_consumed_power_charge_recently",
+       "matchers": [
+        {
+         "string": "최근 4초 이내 권능 충전을 소모한 경우 동결 축적 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "최근 4초 이내 권능 충전을 소모한 경우 동결 축적 #% 감소"
+        }
+       ],
+       "ref": "#% increased Freeze Buildup if you've consumed an Power Charge Recently",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_232701452"
+         ],
+         "explicit": [
+          "explicit.stat_232701452"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "최근 4초 이내 권능 충전을 소모한 경우 동결 축적 #% 증가"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "아이템 종류: Shield\n아이템 희귀도: 희귀\nDoom Grip\n모피 안감 타지\n--------\n방어도: 85 (augmented)\n회피: 76\n막기 확률: 32%\n--------\n요구 사항: 레벨 36, 20 힘\n--------\n아이템 레벨: 56\n--------\n{ 고정 속성 부여 — Life, Speed }\n명중 시 25(24-25)%의 확률로 출혈 유발\n--------\n{ 접두어 속성 부여 \"Name2\" (등급: 4) — Attribute, Defences }\n지도 내 환영 안개에서 생성되는 거울 파편 +14(14-14)% 증가\n{ 접두어 속성 부여 \"Name38\" (등급: 3) — Speed, Life }\n피해 21(14-22)% 증폭\n{ 접미어 속성 부여 \"Name61\" (등급: 5) — Speed, Damage }\n플레이어가 징표를 찍는 적이 받는 피해 48(24-49)% 증가\n{ 접미어 속성 부여 \"Name63\" (등급: 7) — Resistance, Attack }\n최근 4초 이내 권능 충전을 소모한 경우 동결 축적 12(7-12)% 증가",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 36,
+   "str": 20
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 25,
+       "min": 24,
+       "value": 25
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Life",
+         "Speed"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 25,
+          "min": 24,
+          "unscalable": false,
+          "value": 25
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_chance_to_inflict_bleeding_%",
+          "matchers": [
+           {
+            "string": "명중 시 #%의 확률로 출혈 유발"
+           },
+           {
+            "string": "명중 시 항상 출혈 유발",
+            "value": 100
+           }
+          ],
+          "ref": "#% chance to inflict Bleeding on Hit",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2174054121"
+            ],
+            "enchant": [
+             "enchant.stat_1519615863"
+            ],
+            "explicit": [
+             "explicit.stat_2174054121",
+             "explicit.stat_1519615863"
+            ],
+            "fractured": [
+             "fractured.stat_2174054121"
+            ],
+            "implicit": [
+             "implicit.stat_1519615863"
+            ],
+            "rune": [
+             "rune.stat_2174054121",
+             "rune.stat_1519615863"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "명중 시 #%의 확률로 출혈 유발"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 25,
+        "min": 24,
+        "unscalable": false,
+        "value": 25
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_chance_to_inflict_bleeding_%",
+        "matchers": [
+         {
+          "string": "명중 시 #%의 확률로 출혈 유발"
+         },
+         {
+          "string": "명중 시 항상 출혈 유발",
+          "value": 100
+         }
+        ],
+        "ref": "#% chance to inflict Bleeding on Hit",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2174054121"
+          ],
+          "enchant": [
+           "enchant.stat_1519615863"
+          ],
+          "explicit": [
+           "explicit.stat_2174054121",
+           "explicit.stat_1519615863"
+          ],
+          "fractured": [
+           "fractured.stat_2174054121"
+          ],
+          "implicit": [
+           "implicit.stat_1519615863"
+          ],
+          "rune": [
+           "rune.stat_2174054121",
+           "rune.stat_1519615863"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "명중 시 #%의 확률로 출혈 유발"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_chance_to_inflict_bleeding_%",
+     "matchers": [
+      {
+       "string": "명중 시 #%의 확률로 출혈 유발"
+      },
+      {
+       "string": "명중 시 항상 출혈 유발",
+       "value": 100
+      }
+     ],
+     "ref": "#% chance to inflict Bleeding on Hit",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2174054121"
+       ],
+       "enchant": [
+        "enchant.stat_1519615863"
+       ],
+       "explicit": [
+        "explicit.stat_2174054121",
+        "explicit.stat_1519615863"
+       ],
+       "fractured": [
+        "fractured.stat_2174054121"
+       ],
+       "implicit": [
+        "implicit.stat_1519615863"
+       ],
+       "rune": [
+        "rune.stat_2174054121",
+        "rune.stat_1519615863"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 14,
+       "min": 14,
+       "value": 14
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name2",
+        "tags": [
+         "Attribute",
+         "Defences"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 14,
+          "min": 14,
+          "unscalable": false,
+          "value": 14
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_delirium_special_event_all_chance_+%",
+          "matchers": [
+           {
+            "string": "지도 내 환영 안개에서 생성되는 거울 파편 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "지도 내 환영 안개에서 생성되는 거울 파편 #% 감소"
+           }
+          ],
+          "ref": "Delirium Fog in Map spawns #% increased MirrorShards",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_900933517"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "지도 내 환영 안개에서 생성되는 거울 파편 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 14,
+        "min": 14,
+        "unscalable": false,
+        "value": 14
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_delirium_special_event_all_chance_+%",
+        "matchers": [
+         {
+          "string": "지도 내 환영 안개에서 생성되는 거울 파편 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "지도 내 환영 안개에서 생성되는 거울 파편 #% 감소"
+         }
+        ],
+        "ref": "Delirium Fog in Map spawns #% increased MirrorShards",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_900933517"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "지도 내 환영 안개에서 생성되는 거울 파편 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_delirium_special_event_all_chance_+%",
+     "matchers": [
+      {
+       "string": "지도 내 환영 안개에서 생성되는 거울 파편 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "지도 내 환영 안개에서 생성되는 거울 파편 #% 감소"
+      }
+     ],
+     "ref": "Delirium Fog in Map spawns #% increased MirrorShards",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_900933517"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 22,
+       "min": 14,
+       "value": 21
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name38",
+        "tags": [
+         "Speed",
+         "Life"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 22,
+          "min": 14,
+          "unscalable": false,
+          "value": 21
+         },
+         "stat": {
+          "better": 1,
+          "id": "vivisection_damage_+%_final",
+          "matchers": [
+           {
+            "string": "피해 #% 증폭"
+           },
+           {
+            "negate": true,
+            "string": "피해 #% 감폭"
+           }
+          ],
+          "ref": "#% less Damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1274947822"
+            ]
+           },
+           "inverted": true
+          }
+         },
+         "translation": {
+          "string": "피해 #% 증폭"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 22,
+        "min": 14,
+        "unscalable": false,
+        "value": 21
+       },
+       "stat": {
+        "better": 1,
+        "id": "vivisection_damage_+%_final",
+        "matchers": [
+         {
+          "string": "피해 #% 증폭"
+         },
+         {
+          "negate": true,
+          "string": "피해 #% 감폭"
+         }
+        ],
+        "ref": "#% less Damage",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1274947822"
+          ]
+         },
+         "inverted": true
+        }
+       },
+       "translation": {
+        "string": "피해 #% 증폭"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "vivisection_damage_+%_final",
+     "matchers": [
+      {
+       "string": "피해 #% 증폭"
+      },
+      {
+       "negate": true,
+       "string": "피해 #% 감폭"
+      }
+     ],
+     "ref": "#% less Damage",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1274947822"
+       ]
+      },
+      "inverted": true
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 49,
+       "min": 24,
+       "value": 48
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name61",
+        "tags": [
+         "Speed",
+         "Damage"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 49,
+          "min": 24,
+          "unscalable": false,
+          "value": 48
+         },
+         "stat": {
+          "better": 1,
+          "id": "marked_enemy_damage_taken_+%",
+          "matchers": [
+           {
+            "string": "플레이어가 징표를 찍는 적이 받는 피해 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "플레이어가 징표를 찍는 적이 받는 피해 #% 감소"
+           }
+          ],
+          "ref": "Enemies you Mark take #% increased Damage",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2083058281"
+            ],
+            "explicit": [
+             "explicit.stat_2083058281"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "플레이어가 징표를 찍는 적이 받는 피해 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 49,
+        "min": 24,
+        "unscalable": false,
+        "value": 48
+       },
+       "stat": {
+        "better": 1,
+        "id": "marked_enemy_damage_taken_+%",
+        "matchers": [
+         {
+          "string": "플레이어가 징표를 찍는 적이 받는 피해 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "플레이어가 징표를 찍는 적이 받는 피해 #% 감소"
+         }
+        ],
+        "ref": "Enemies you Mark take #% increased Damage",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2083058281"
+          ],
+          "explicit": [
+           "explicit.stat_2083058281"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "플레이어가 징표를 찍는 적이 받는 피해 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "marked_enemy_damage_taken_+%",
+     "matchers": [
+      {
+       "string": "플레이어가 징표를 찍는 적이 받는 피해 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "플레이어가 징표를 찍는 적이 받는 피해 #% 감소"
+      }
+     ],
+     "ref": "Enemies you Mark take #% increased Damage",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2083058281"
+       ],
+       "explicit": [
+        "explicit.stat_2083058281"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 12,
+       "min": 7,
+       "value": 12
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name63",
+        "tags": [
+         "Resistance",
+         "Attack"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 12,
+          "min": 7,
+          "unscalable": false,
+          "value": 12
+         },
+         "stat": {
+          "better": 1,
+          "id": "hit_damage_freeze_multiplier_+%_if_consumed_power_charge_recently",
+          "matchers": [
+           {
+            "string": "최근 4초 이내 권능 충전을 소모한 경우 동결 축적 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "최근 4초 이내 권능 충전을 소모한 경우 동결 축적 #% 감소"
+           }
+          ],
+          "ref": "#% increased Freeze Buildup if you've consumed an Power Charge Recently",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_232701452"
+            ],
+            "explicit": [
+             "explicit.stat_232701452"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "최근 4초 이내 권능 충전을 소모한 경우 동결 축적 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 12,
+        "min": 7,
+        "unscalable": false,
+        "value": 12
+       },
+       "stat": {
+        "better": 1,
+        "id": "hit_damage_freeze_multiplier_+%_if_consumed_power_charge_recently",
+        "matchers": [
+         {
+          "string": "최근 4초 이내 권능 충전을 소모한 경우 동결 축적 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "최근 4초 이내 권능 충전을 소모한 경우 동결 축적 #% 감소"
+         }
+        ],
+        "ref": "#% increased Freeze Buildup if you've consumed an Power Charge Recently",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_232701452"
+          ],
+          "explicit": [
+           "explicit.stat_232701452"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "최근 4초 이내 권능 충전을 소모한 경우 동결 축적 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "hit_damage_freeze_multiplier_+%_if_consumed_power_charge_recently",
+     "matchers": [
+      {
+       "string": "최근 4초 이내 권능 충전을 소모한 경우 동결 축적 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "최근 4초 이내 권능 충전을 소모한 경우 동결 축적 #% 감소"
+      }
+     ],
+     "ref": "#% increased Freeze Buildup if you've consumed an Power Charge Recently",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_232701452"
+       ],
+       "explicit": [
+        "explicit.stat_232701452"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

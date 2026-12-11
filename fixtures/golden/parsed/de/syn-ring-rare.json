@@ -1,0 +1,1053 @@
+{
+ "ok": {
+  "baseType": "Mnemonischer Ring",
+  "category": "Ring",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Ring"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQnJlYWNobG9yZFJpbmdfRXNoIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/201c189905/BreachlordRing_Esh.png",
+   "name": "Mnemonischer Ring",
+   "namespace": "ITEM",
+   "refName": "Mnemonic Ring",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Ring"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQnJlYWNobG9yZFJpbmdfRXNoIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/201c189905/BreachlordRing_Esh.png",
+    "name": "Mnemonischer Ring",
+    "namespace": "ITEM",
+    "refName": "Mnemonic Ring",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isFractured": true,
+  "isUnidentified": false,
+  "itemLevel": 22,
+  "name": "Doom Loop",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attribute",
+      "Life"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 34,
+       "min": 9,
+       "unscalable": false,
+       "value": 31
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_weapon_damage_%_to_gain_as_daze_build_up",
+       "matchers": [
+        {
+         "string": "Bewirkt Benommenheitsaufbau in Höhe von #% des verursachten Schadens"
+        }
+       ],
+       "ref": "Causes Daze buildup equal to #% of Damage dealt",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1559935218"
+         ],
+         "implicit": [
+          "implicit.stat_1559935218"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Bewirkt Benommenheitsaufbau in Höhe von #% des verursachten Schadens"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name26",
+     "tags": [
+      "Resistance",
+      "Elemental"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 45,
+       "min": 22,
+       "unscalable": false,
+       "value": 25
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Kleine Passive Fertigkeiten im Radius gewähren auch Herold-Fertigkeiten verursachen #% erhöhten Schaden"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant Herald Skills deal #% increased Damage",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3065378291"
+         ],
+         "explicit": [
+          "explicit.stat_3065378291"
+         ],
+         "fractured": [
+          "fractured.stat_3065378291"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Kleine Passive Fertigkeiten im Radius gewähren auch Herold-Fertigkeiten verursachen #% erhöhten Schaden"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name36",
+     "tags": [
+      "Defences",
+      "Life"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 44.3,
+       "min": 22.4,
+       "unscalable": false,
+       "value": 25.4
+      },
+      "stat": {
+       "better": 1,
+       "dp": true,
+       "id": "local_base_life_regeneration_rate_per_minute_+_per_rune_or_soul_core",
+       "matchers": [
+        {
+         "string": "# Lebensregeneration pro Sekunde pro belegter Fassung"
+        }
+       ],
+       "ref": "# Life Regeneration per second per Socket filled",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_332337290"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# Lebensregeneration pro Sekunde pro belegter Fassung"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name12",
+     "tags": [
+      "Speed",
+      "Caster"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 32,
+       "min": 8,
+       "unscalable": false,
+       "value": 26
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_tormented_spirit_chance_+%",
+       "matchers": [
+        {
+         "string": "#% erhöhte Chance auf Azmeri-Geister"
+        },
+        {
+         "string": "Karte hat #% erhöhte Chance, Azmeri-Geister zu enthalten"
+        },
+        {
+         "string": "Gebiet hat #% erhöhte Chance, Azmeri-Geister zu enthalten"
+        },
+        {
+         "negate": true,
+         "string": "#% verringerte Chance auf Azmeri-Geister"
+        },
+        {
+         "negate": true,
+         "string": "Karte hat #% verringerte Chance, Azmeri-Geister zu enthalten"
+        },
+        {
+         "negate": true,
+         "string": "Gebiet hat #% verringerte Chance, Azmeri-Geister zu enthalten"
+        }
+       ],
+       "ref": "Map has #% increased chance to contain Azmeri Spirits",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3815617979"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% erhöhte Chance auf Azmeri-Geister"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name69",
+     "tags": [
+      "Elemental",
+      "Damage"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 21,
+       "min": 16,
+       "unscalable": false,
+       "value": 18
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_monsters_reduce_enemy_lightning_resistance_%",
+       "matchers": [
+        {
+         "string": "Monsterschaden durchdringt #% des Blitzwiderstands"
+        }
+       ],
+       "ref": "Monster Damage penetrates #% of Lightning Resistance",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3093465148"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Monsterschaden durchdringt #% des Blitzwiderstands"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name87",
+     "tags": [
+      "Elemental",
+      "Speed"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 14,
+       "min": 14,
+       "unscalable": false,
+       "value": 14
+      },
+      "stat": {
+       "better": 1,
+       "id": "damage_+%_vs_immobilised_enemies",
+       "matchers": [
+        {
+         "string": "#% erhöhter Schaden gegen immobilisierte Gegner"
+        },
+        {
+         "negate": true,
+         "string": "#% verringerter Schaden gegen immobilisierte Gegner"
+        }
+       ],
+       "ref": "#% increased Damage against Immobilised Enemies",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3120508478"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% erhöhter Schaden gegen immobilisierte Gegner"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name28",
+     "tags": [
+      "Speed",
+      "Defences"
+     ],
+     "tier": 5,
+     "type": "fractured"
+    },
+    "stats": []
+   }
+  ],
+  "note": "~b/o 21 exalted",
+  "quality": 11,
+  "rarity": "Rare",
+  "rawText": "Gegenstandsklasse: Ring\nSeltenheit: Selten\nDoom Loop\nMnemonischer Ring\n--------\nQualität: +11% (augmented)\n--------\nErfordert: Stufe 25\n--------\nGegenstandsstufe: 22\n--------\n{ Impliziter Modifikator — Attribute, Life }\nBewirkt Benommenheitsaufbau in Höhe von 31(9-34)% des verursachten Schadens\n--------\n{ Präfix-Modifikator \"Name26\" (Level: 8) — Resistance, Elemental }\nKleine Passive Fertigkeiten im Radius gewähren auch Herold-Fertigkeiten verursachen 25(22-45)% erhöhten Schaden\n{ Präfix-Modifikator \"Name36\" (Level: 1) — Defences, Life }\n25.4(22.4-44.3) Lebensregeneration pro Sekunde pro belegter Fassung\n{ Präfix-Modifikator \"Name12\" (Level: 2) — Speed, Caster }\n26(8-32)% erhöhte Chance auf Azmeri-Geister\n{ Suffix-Modifikator \"Name69\" (Level: 1) — Elemental, Damage }\nMonsterschaden durchdringt 18(16-21)% des Blitzwiderstands\n{ Suffix-Modifikator \"Name87\" (Level: 1) — Elemental, Speed }\n14(14-14)% erhöhter Schaden gegen immobilisierte Gegner\n{ Brüchig Suffix-Modifikator \"Name28\" (Level: 5) — Speed, Defences }\n31(25-37)% erhöhte Wirkung von Flüchen auf Euch\n--------\nHinweis: ~b/o 21 exalted",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 25,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 34,
+       "min": 9,
+       "value": 31
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute",
+         "Life"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 34,
+          "min": 9,
+          "unscalable": false,
+          "value": 31
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_weapon_damage_%_to_gain_as_daze_build_up",
+          "matchers": [
+           {
+            "string": "Bewirkt Benommenheitsaufbau in Höhe von #% des verursachten Schadens"
+           }
+          ],
+          "ref": "Causes Daze buildup equal to #% of Damage dealt",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1559935218"
+            ],
+            "implicit": [
+             "implicit.stat_1559935218"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Bewirkt Benommenheitsaufbau in Höhe von #% des verursachten Schadens"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 34,
+        "min": 9,
+        "unscalable": false,
+        "value": 31
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_weapon_damage_%_to_gain_as_daze_build_up",
+        "matchers": [
+         {
+          "string": "Bewirkt Benommenheitsaufbau in Höhe von #% des verursachten Schadens"
+         }
+        ],
+        "ref": "Causes Daze buildup equal to #% of Damage dealt",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1559935218"
+          ],
+          "implicit": [
+           "implicit.stat_1559935218"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Bewirkt Benommenheitsaufbau in Höhe von #% des verursachten Schadens"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_weapon_damage_%_to_gain_as_daze_build_up",
+     "matchers": [
+      {
+       "string": "Bewirkt Benommenheitsaufbau in Höhe von #% des verursachten Schadens"
+      }
+     ],
+     "ref": "Causes Daze buildup equal to #% of Damage dealt",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1559935218"
+       ],
+       "implicit": [
+        "implicit.stat_1559935218"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 45,
+       "min": 22,
+       "value": 25
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name26",
+        "tags": [
+         "Resistance",
+         "Elemental"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 45,
+          "min": 22,
+          "unscalable": false,
+          "value": 25
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Kleine Passive Fertigkeiten im Radius gewähren auch Herold-Fertigkeiten verursachen #% erhöhten Schaden"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant Herald Skills deal #% increased Damage",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3065378291"
+            ],
+            "explicit": [
+             "explicit.stat_3065378291"
+            ],
+            "fractured": [
+             "fractured.stat_3065378291"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Kleine Passive Fertigkeiten im Radius gewähren auch Herold-Fertigkeiten verursachen #% erhöhten Schaden"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 45,
+        "min": 22,
+        "unscalable": false,
+        "value": 25
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Kleine Passive Fertigkeiten im Radius gewähren auch Herold-Fertigkeiten verursachen #% erhöhten Schaden"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant Herald Skills deal #% increased Damage",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3065378291"
+          ],
+          "explicit": [
+           "explicit.stat_3065378291"
+          ],
+          "fractured": [
+           "fractured.stat_3065378291"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Kleine Passive Fertigkeiten im Radius gewähren auch Herold-Fertigkeiten verursachen #% erhöhten Schaden"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Kleine Passive Fertigkeiten im Radius gewähren auch Herold-Fertigkeiten verursachen #% erhöhten Schaden"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant Herald Skills deal #% increased Damage",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3065378291"
+       ],
+       "explicit": [
+        "explicit.stat_3065378291"
+       ],
+       "fractured": [
+        "fractured.stat_3065378291"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 44.3,
+       "min": 22.4,
+       "value": 25.4
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name36",
+        "tags": [
+         "Defences",
+         "Life"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 44.3,
+          "min": 22.4,
+          "unscalable": false,
+          "value": 25.4
+         },
+         "stat": {
+          "better": 1,
+          "dp": true,
+          "id": "local_base_life_regeneration_rate_per_minute_+_per_rune_or_soul_core",
+          "matchers": [
+           {
+            "string": "# Lebensregeneration pro Sekunde pro belegter Fassung"
+           }
+          ],
+          "ref": "# Life Regeneration per second per Socket filled",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_332337290"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# Lebensregeneration pro Sekunde pro belegter Fassung"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 44.3,
+        "min": 22.4,
+        "unscalable": false,
+        "value": 25.4
+       },
+       "stat": {
+        "better": 1,
+        "dp": true,
+        "id": "local_base_life_regeneration_rate_per_minute_+_per_rune_or_soul_core",
+        "matchers": [
+         {
+          "string": "# Lebensregeneration pro Sekunde pro belegter Fassung"
+         }
+        ],
+        "ref": "# Life Regeneration per second per Socket filled",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_332337290"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# Lebensregeneration pro Sekunde pro belegter Fassung"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "dp": true,
+     "id": "local_base_life_regeneration_rate_per_minute_+_per_rune_or_soul_core",
+     "matchers": [
+      {
+       "string": "# Lebensregeneration pro Sekunde pro belegter Fassung"
+      }
+     ],
+     "ref": "# Life Regeneration per second per Socket filled",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_332337290"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 32,
+       "min": 8,
+       "value": 26
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name12",
+        "tags": [
+         "Speed",
+         "Caster"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 32,
+          "min": 8,
+          "unscalable": false,
+          "value": 26
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_tormented_spirit_chance_+%",
+          "matchers": [
+           {
+            "string": "#% erhöhte Chance auf Azmeri-Geister"
+           },
+           {
+            "string": "Karte hat #% erhöhte Chance, Azmeri-Geister zu enthalten"
+           },
+           {
+            "string": "Gebiet hat #% erhöhte Chance, Azmeri-Geister zu enthalten"
+           },
+           {
+            "negate": true,
+            "string": "#% verringerte Chance auf Azmeri-Geister"
+           },
+           {
+            "negate": true,
+            "string": "Karte hat #% verringerte Chance, Azmeri-Geister zu enthalten"
+           },
+           {
+            "negate": true,
+            "string": "Gebiet hat #% verringerte Chance, Azmeri-Geister zu enthalten"
+           }
+          ],
+          "ref": "Map has #% increased chance to contain Azmeri Spirits",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3815617979"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% erhöhte Chance auf Azmeri-Geister"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 32,
+        "min": 8,
+        "unscalable": false,
+        "value": 26
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_tormented_spirit_chance_+%",
+        "matchers": [
+         {
+          "string": "#% erhöhte Chance auf Azmeri-Geister"
+         },
+         {
+          "string": "Karte hat #% erhöhte Chance, Azmeri-Geister zu enthalten"
+         },
+         {
+          "string": "Gebiet hat #% erhöhte Chance, Azmeri-Geister zu enthalten"
+         },
+         {
+          "negate": true,
+          "string": "#% verringerte Chance auf Azmeri-Geister"
+         },
+         {
+          "negate": true,
+          "string": "Karte hat #% verringerte Chance, Azmeri-Geister zu enthalten"
+         },
+         {
+          "negate": true,
+          "string": "Gebiet hat #% verringerte Chance, Azmeri-Geister zu enthalten"
+         }
+        ],
+        "ref": "Map has #% increased chance to contain Azmeri Spirits",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3815617979"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% erhöhte Chance auf Azmeri-Geister"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_tormented_spirit_chance_+%",
+     "matchers": [
+      {
+       "string": "#% erhöhte Chance auf Azmeri-Geister"
+      },
+      {
+       "string": "Karte hat #% erhöhte Chance, Azmeri-Geister zu enthalten"
+      },
+      {
+       "string": "Gebiet hat #% erhöhte Chance, Azmeri-Geister zu enthalten"
+      },
+      {
+       "negate": true,
+       "string": "#% verringerte Chance auf Azmeri-Geister"
+      },
+      {
+       "negate": true,
+       "string": "Karte hat #% verringerte Chance, Azmeri-Geister zu enthalten"
+      },
+      {
+       "negate": true,
+       "string": "Gebiet hat #% verringerte Chance, Azmeri-Geister zu enthalten"
+      }
+     ],
+     "ref": "Map has #% increased chance to contain Azmeri Spirits",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3815617979"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 21,
+       "min": 16,
+       "value": 18
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name69",
+        "tags": [
+         "Elemental",
+         "Damage"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 21,
+          "min": 16,
+          "unscalable": false,
+          "value": 18
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_monsters_reduce_enemy_lightning_resistance_%",
+          "matchers": [
+           {
+            "string": "Monsterschaden durchdringt #% des Blitzwiderstands"
+           }
+          ],
+          "ref": "Monster Damage penetrates #% of Lightning Resistance",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3093465148"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Monsterschaden durchdringt #% des Blitzwiderstands"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 21,
+        "min": 16,
+        "unscalable": false,
+        "value": 18
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_monsters_reduce_enemy_lightning_resistance_%",
+        "matchers": [
+         {
+          "string": "Monsterschaden durchdringt #% des Blitzwiderstands"
+         }
+        ],
+        "ref": "Monster Damage penetrates #% of Lightning Resistance",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3093465148"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Monsterschaden durchdringt #% des Blitzwiderstands"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_monsters_reduce_enemy_lightning_resistance_%",
+     "matchers": [
+      {
+       "string": "Monsterschaden durchdringt #% des Blitzwiderstands"
+      }
+     ],
+     "ref": "Monster Damage penetrates #% of Lightning Resistance",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3093465148"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 14,
+       "min": 14,
+       "value": 14
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name87",
+        "tags": [
+         "Elemental",
+         "Speed"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 14,
+          "min": 14,
+          "unscalable": false,
+          "value": 14
+         },
+         "stat": {
+          "better": 1,
+          "id": "damage_+%_vs_immobilised_enemies",
+          "matchers": [
+           {
+            "string": "#% erhöhter Schaden gegen immobilisierte Gegner"
+           },
+           {
+            "negate": true,
+            "string": "#% verringerter Schaden gegen immobilisierte Gegner"
+           }
+          ],
+          "ref": "#% increased Damage against Immobilised Enemies",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3120508478"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% erhöhter Schaden gegen immobilisierte Gegner"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 14,
+        "min": 14,
+        "unscalable": false,
+        "value": 14
+       },
+       "stat": {
+        "better": 1,
+        "id": "damage_+%_vs_immobilised_enemies",
+        "matchers": [
+         {
+          "string": "#% erhöhter Schaden gegen immobilisierte Gegner"
+         },
+         {
+          "negate": true,
+          "string": "#% verringerter Schaden gegen immobilisierte Gegner"
+         }
+        ],
+        "ref": "#% increased Damage against Immobilised Enemies",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3120508478"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% erhöhter Schaden gegen immobilisierte Gegner"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "damage_+%_vs_immobilised_enemies",
+     "matchers": [
+      {
+       "string": "#% erhöhter Schaden gegen immobilisierte Gegner"
+      },
+      {
+       "negate": true,
+       "string": "#% verringerter Schaden gegen immobilisierte Gegner"
+      }
+     ],
+     "ref": "#% increased Damage against Immobilised Enemies",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3120508478"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [
+   {
+    "text": "31(25-37)% erhöhte Wirkung von Flüchen auf Euch",
+    "type": "fractured"
+   }
+  ]
+ }
+}

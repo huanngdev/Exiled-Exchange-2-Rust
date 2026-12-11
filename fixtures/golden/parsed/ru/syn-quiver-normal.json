@@ -1,0 +1,47 @@
+{
+ "ok": {
+  "category": "Quiver",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Quiver"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9CYXNldHlwZXMvUXVpdmVyVm9sYW50IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2577f2fea8/QuiverVolant.png",
+   "name": "Колчан крылатых стрел",
+   "namespace": "ITEM",
+   "refName": "Volant Quiver",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Quiver"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9CYXNldHlwZXMvUXVpdmVyVm9sYW50IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2577f2fea8/QuiverVolant.png",
+    "name": "Колчан крылатых стрел",
+    "namespace": "ITEM",
+    "refName": "Volant Quiver",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 69,
+  "name": "Колчан крылатых стрел",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "Класс предмета: Quiver\nРедкость: Обычный\nКолчан крылатых стрел\n--------\nТребуется: Уровень 72, 34 Ловкость\n--------\nГнезда: S\n--------\nУровень предмета: 69",
+  "requires": {
+   "dex": 34,
+   "int": 0,
+   "level": 72,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

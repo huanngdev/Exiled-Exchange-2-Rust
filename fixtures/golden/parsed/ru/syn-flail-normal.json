@@ -1,0 +1,56 @@
+{
+ "ok": {
+  "category": "Flail",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Flail"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9GbGFpbHMvRmxhaWwwNiIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d85e80af50/Flail06.png",
+   "name": "Тонкий кистень",
+   "namespace": "ITEM",
+   "refName": "Slender Flail",
+   "tags": [
+    "maraketh_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Flail"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9GbGFpbHMvRmxhaWwwNiIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d85e80af50/Flail06.png",
+    "name": "Тонкий кистень",
+    "namespace": "ITEM",
+    "refName": "Slender Flail",
+    "tags": [
+     "maraketh_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 84,
+  "name": "Тонкий кистень",
+  "newMods": [],
+  "quality": 14,
+  "rarity": "Normal",
+  "rawText": "Класс предмета: Flail\nРедкость: Обычный\nТонкий кистень\n--------\nКачество: +14% (augmented)\nФизический урон: 5-50 (augmented)\nУрон от стихий: 8-44 (fire), 9-20 (cold)\nШанс крит. попадания: 9.98%\nАтак в секунду: 1.55\n--------\nТребуется: Уровень 11, 40 Сила\n--------\nУровень предмета: 84",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 11,
+   "str": 40
+  },
+  "statsByType": [],
+  "unknownModifiers": [],
+  "weaponAS": 1.55,
+  "weaponCRIT": 9.98,
+  "weaponELEMENTAL": 40.5,
+  "weaponPHYSICAL": 27.5
+ }
+}

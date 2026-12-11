@@ -1,0 +1,53 @@
+{
+ "ok": {
+  "category": "Gem",
+  "gemLevel": 1,
+  "gemSockets": {
+   "number": 3,
+   "white": 0
+  },
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Active Skill Gem"
+   },
+   "gem": {
+    "awakened": false,
+    "transfigured": false
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvQmxpbmtSZXNlcnZhdGlvblNraWxsR2VtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/56e87c0cd5/BlinkReservationSkillGem.png",
+   "name": "Blink",
+   "namespace": "GEM",
+   "refName": "Blink",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Active Skill Gem"
+    },
+    "gem": {
+     "awakened": false,
+     "transfigured": false
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvQmxpbmtSZXNlcnZhdGlvblNraWxsR2VtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/56e87c0cd5/BlinkReservationSkillGem.png",
+    "name": "Blink",
+    "namespace": "GEM",
+    "refName": "Blink",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Blink",
+  "newMods": [],
+  "quality": 19,
+  "rawText": "Item Class: Skill Gems\nRarity: Gem\nBlink\n--------\nSpell, AoE, Fire\nLevel: 1\nQuality: +19% (augmented)\n--------\nRequires: Level 32, 109 Intelligence\n--------\nDeals fire damage.\n--------\nSockets: G G G",
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

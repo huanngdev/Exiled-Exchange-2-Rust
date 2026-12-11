@@ -1,0 +1,1106 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 1,
+   "empty": 2,
+   "normal": 2
+  },
+  "baseType": "굼뜬 부적",
+  "category": "Talisman",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Talisman"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9UYWxpc21hbnMvTHVtYmVyaW5nVGFsaXNtYW4iLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/75c7ed525d/LumberingTalisman.png",
+   "name": "굼뜬 부적",
+   "namespace": "ITEM",
+   "refName": "Lumbering Talisman",
+   "tags": [
+    "karui_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Talisman"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9UYWxpc21hbnMvTHVtYmVyaW5nVGFsaXNtYW4iLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/75c7ed525d/LumberingTalisman.png",
+    "name": "굼뜬 부적",
+    "namespace": "ITEM",
+    "refName": "Lumbering Talisman",
+    "tags": [
+     "karui_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 1,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Life"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 18.2,
+       "min": 4.6,
+       "unscalable": false,
+       "value": 9.1
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_movement_velocity_+%",
+       "matchers": [
+        {
+         "string": "이동 속도 #% 증가"
+        },
+        {
+         "string": "플레이어의 이동 속도 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "이동 속도 #% 감소"
+        },
+        {
+         "negate": true,
+         "string": "플레이어의 이동 속도 #% 감소"
+        }
+       ],
+       "ref": "#% increased Movement Speed",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_2250533757"
+         ],
+         "desecrated": [
+          "desecrated.stat_2250533757"
+         ],
+         "enchant": [
+          "enchant.stat_2250533757"
+         ],
+         "explicit": [
+          "explicit.stat_2250533757"
+         ],
+         "fractured": [
+          "fractured.stat_2250533757"
+         ],
+         "implicit": [
+          "implicit.stat_2250533757"
+         ],
+         "pseudo": [
+          "pseudo.pseudo_increased_movement_speed"
+         ],
+         "rune": [
+          "rune.stat_2250533757"
+         ],
+         "sanctum": [
+          "sanctum.stat_1416455556"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "플레이어의 이동 속도 #% 증가"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name84",
+     "tags": [
+      "Life"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 22,
+       "min": 4,
+       "unscalable": false,
+       "value": 9
+      },
+      "stat": {
+       "better": 1,
+       "id": "skill_effect_duration_+%",
+       "matchers": [
+        {
+         "string": "스킬 효과 지속시간 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "스킬 효과 지속시간 #% 감소"
+        }
+       ],
+       "ref": "#% increased Skill Effect Duration",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3377888098"
+         ],
+         "desecrated": [
+          "desecrated.stat_3377888098"
+         ],
+         "enchant": [
+          "enchant.stat_3377888098"
+         ],
+         "explicit": [
+          "explicit.stat_3377888098"
+         ],
+         "fractured": [
+          "fractured.stat_3377888098"
+         ],
+         "rune": [
+          "rune.stat_3377888098"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "스킬 효과 지속시간 #% 증가"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name83",
+     "tags": [
+      "Attack",
+      "Resistance"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 28,
+       "min": 26,
+       "unscalable": false,
+       "value": 28
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_poison_effect_+%",
+       "matchers": [
+        {
+         "string": "플레이어가 유발하는 중독의 강도 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "플레이어가 유발하는 중독의 강도 #% 감소"
+        }
+       ],
+       "ref": "#% increased Magnitude of Poison you inflict",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2487305362"
+         ],
+         "explicit": [
+          "explicit.stat_2487305362"
+         ],
+         "fractured": [
+          "fractured.stat_2487305362"
+         ],
+         "rune": [
+          "rune.stat_2487305362"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "플레이어가 유발하는 중독의 강도 #% 증가"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name54",
+     "tags": [
+      "Attack",
+      "Resistance"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 24,
+       "min": 16,
+       "unscalable": false,
+       "value": 16
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_ward",
+       "matchers": [
+        {
+         "string": "최대 룬 수호 #"
+        }
+       ],
+       "ref": "# to maximum Runic Ward",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3336230913"
+         ],
+         "explicit": [
+          "explicit.stat_3336230913",
+          "explicit.stat_774059442"
+         ],
+         "fractured": [
+          "fractured.stat_3336230913"
+         ],
+         "implicit": [
+          "implicit.stat_3336230913",
+          "implicit.stat_774059442"
+         ],
+         "rune": [
+          "rune.stat_774059442"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "최대 룬 수호 #"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name11",
+     "tags": [
+      "Attack"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 22,
+       "unscalable": false,
+       "value": 26
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "반경 내 주요 패시브 스킬이 호신부가 1초마다 충전 # 획득도 부여"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant Charms gain # charge per Second",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1034611536"
+         ],
+         "explicit": [
+          "explicit.stat_1034611536"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "반경 내 주요 패시브 스킬이 호신부가 1초마다 충전 # 획득도 부여"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "아이템 종류: Talisman\n아이템 희귀도: 희귀\nDoom Storm\n굼뜬 부적\n--------\n물리 피해: 11-69 (augmented)\n치명타 명중 확률: 9.52%\n초당 공격 횟수: 1.13\n--------\n요구 사항: 레벨 35, 86 민첩\n--------\n홈: S\n--------\n아이템 레벨: 1\n--------\n{ 고정 속성 부여 — Life }\n플레이어의 이동 속도 9.1(4.6-18.2)% 증가\n--------\n{ 접두어 속성 부여 \"Name84\" (등급: 6) — Life }\n스킬 효과 지속시간 9(4-22)% 증가\n{ 접두어 속성 부여 \"Name83\" (등급: 1) — Attack, Resistance }\n플레이어가 유발하는 중독의 강도 28(26-28)% 증가\n{ 접미어 속성 부여 \"Name54\" (등급: 7) — Attack, Resistance }\n최대 룬 수호 16(16-24)\n{ 접미어 속성 부여 \"Name11\" (등급: 3) — Attack }\n반경 내 주요 패시브 스킬이 호신부가 1초마다 충전 26(22-26) 획득도 부여",
+  "requires": {
+   "dex": 86,
+   "int": 0,
+   "level": 35,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 18.2,
+       "min": 4.6,
+       "value": 9.1
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Life"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 18.2,
+          "min": 4.6,
+          "unscalable": false,
+          "value": 9.1
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_movement_velocity_+%",
+          "matchers": [
+           {
+            "string": "이동 속도 #% 증가"
+           },
+           {
+            "string": "플레이어의 이동 속도 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "이동 속도 #% 감소"
+           },
+           {
+            "negate": true,
+            "string": "플레이어의 이동 속도 #% 감소"
+           }
+          ],
+          "ref": "#% increased Movement Speed",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_2250533757"
+            ],
+            "desecrated": [
+             "desecrated.stat_2250533757"
+            ],
+            "enchant": [
+             "enchant.stat_2250533757"
+            ],
+            "explicit": [
+             "explicit.stat_2250533757"
+            ],
+            "fractured": [
+             "fractured.stat_2250533757"
+            ],
+            "implicit": [
+             "implicit.stat_2250533757"
+            ],
+            "pseudo": [
+             "pseudo.pseudo_increased_movement_speed"
+            ],
+            "rune": [
+             "rune.stat_2250533757"
+            ],
+            "sanctum": [
+             "sanctum.stat_1416455556"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "플레이어의 이동 속도 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 18.2,
+        "min": 4.6,
+        "unscalable": false,
+        "value": 9.1
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_movement_velocity_+%",
+        "matchers": [
+         {
+          "string": "이동 속도 #% 증가"
+         },
+         {
+          "string": "플레이어의 이동 속도 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "이동 속도 #% 감소"
+         },
+         {
+          "negate": true,
+          "string": "플레이어의 이동 속도 #% 감소"
+         }
+        ],
+        "ref": "#% increased Movement Speed",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_2250533757"
+          ],
+          "desecrated": [
+           "desecrated.stat_2250533757"
+          ],
+          "enchant": [
+           "enchant.stat_2250533757"
+          ],
+          "explicit": [
+           "explicit.stat_2250533757"
+          ],
+          "fractured": [
+           "fractured.stat_2250533757"
+          ],
+          "implicit": [
+           "implicit.stat_2250533757"
+          ],
+          "pseudo": [
+           "pseudo.pseudo_increased_movement_speed"
+          ],
+          "rune": [
+           "rune.stat_2250533757"
+          ],
+          "sanctum": [
+           "sanctum.stat_1416455556"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "플레이어의 이동 속도 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_movement_velocity_+%",
+     "matchers": [
+      {
+       "string": "이동 속도 #% 증가"
+      },
+      {
+       "string": "플레이어의 이동 속도 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "이동 속도 #% 감소"
+      },
+      {
+       "negate": true,
+       "string": "플레이어의 이동 속도 #% 감소"
+      }
+     ],
+     "ref": "#% increased Movement Speed",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_2250533757"
+       ],
+       "desecrated": [
+        "desecrated.stat_2250533757"
+       ],
+       "enchant": [
+        "enchant.stat_2250533757"
+       ],
+       "explicit": [
+        "explicit.stat_2250533757"
+       ],
+       "fractured": [
+        "fractured.stat_2250533757"
+       ],
+       "implicit": [
+        "implicit.stat_2250533757"
+       ],
+       "pseudo": [
+        "pseudo.pseudo_increased_movement_speed"
+       ],
+       "rune": [
+        "rune.stat_2250533757"
+       ],
+       "sanctum": [
+        "sanctum.stat_1416455556"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 22,
+       "min": 4,
+       "value": 9
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name84",
+        "tags": [
+         "Life"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 22,
+          "min": 4,
+          "unscalable": false,
+          "value": 9
+         },
+         "stat": {
+          "better": 1,
+          "id": "skill_effect_duration_+%",
+          "matchers": [
+           {
+            "string": "스킬 효과 지속시간 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "스킬 효과 지속시간 #% 감소"
+           }
+          ],
+          "ref": "#% increased Skill Effect Duration",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3377888098"
+            ],
+            "desecrated": [
+             "desecrated.stat_3377888098"
+            ],
+            "enchant": [
+             "enchant.stat_3377888098"
+            ],
+            "explicit": [
+             "explicit.stat_3377888098"
+            ],
+            "fractured": [
+             "fractured.stat_3377888098"
+            ],
+            "rune": [
+             "rune.stat_3377888098"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "스킬 효과 지속시간 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 22,
+        "min": 4,
+        "unscalable": false,
+        "value": 9
+       },
+       "stat": {
+        "better": 1,
+        "id": "skill_effect_duration_+%",
+        "matchers": [
+         {
+          "string": "스킬 효과 지속시간 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "스킬 효과 지속시간 #% 감소"
+         }
+        ],
+        "ref": "#% increased Skill Effect Duration",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3377888098"
+          ],
+          "desecrated": [
+           "desecrated.stat_3377888098"
+          ],
+          "enchant": [
+           "enchant.stat_3377888098"
+          ],
+          "explicit": [
+           "explicit.stat_3377888098"
+          ],
+          "fractured": [
+           "fractured.stat_3377888098"
+          ],
+          "rune": [
+           "rune.stat_3377888098"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "스킬 효과 지속시간 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "skill_effect_duration_+%",
+     "matchers": [
+      {
+       "string": "스킬 효과 지속시간 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "스킬 효과 지속시간 #% 감소"
+      }
+     ],
+     "ref": "#% increased Skill Effect Duration",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3377888098"
+       ],
+       "desecrated": [
+        "desecrated.stat_3377888098"
+       ],
+       "enchant": [
+        "enchant.stat_3377888098"
+       ],
+       "explicit": [
+        "explicit.stat_3377888098"
+       ],
+       "fractured": [
+        "fractured.stat_3377888098"
+       ],
+       "rune": [
+        "rune.stat_3377888098"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 28,
+       "min": 26,
+       "value": 28
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name83",
+        "tags": [
+         "Attack",
+         "Resistance"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 28,
+          "min": 26,
+          "unscalable": false,
+          "value": 28
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_poison_effect_+%",
+          "matchers": [
+           {
+            "string": "플레이어가 유발하는 중독의 강도 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "플레이어가 유발하는 중독의 강도 #% 감소"
+           }
+          ],
+          "ref": "#% increased Magnitude of Poison you inflict",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2487305362"
+            ],
+            "explicit": [
+             "explicit.stat_2487305362"
+            ],
+            "fractured": [
+             "fractured.stat_2487305362"
+            ],
+            "rune": [
+             "rune.stat_2487305362"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "플레이어가 유발하는 중독의 강도 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 28,
+        "min": 26,
+        "unscalable": false,
+        "value": 28
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_poison_effect_+%",
+        "matchers": [
+         {
+          "string": "플레이어가 유발하는 중독의 강도 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "플레이어가 유발하는 중독의 강도 #% 감소"
+         }
+        ],
+        "ref": "#% increased Magnitude of Poison you inflict",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2487305362"
+          ],
+          "explicit": [
+           "explicit.stat_2487305362"
+          ],
+          "fractured": [
+           "fractured.stat_2487305362"
+          ],
+          "rune": [
+           "rune.stat_2487305362"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "플레이어가 유발하는 중독의 강도 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_poison_effect_+%",
+     "matchers": [
+      {
+       "string": "플레이어가 유발하는 중독의 강도 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "플레이어가 유발하는 중독의 강도 #% 감소"
+      }
+     ],
+     "ref": "#% increased Magnitude of Poison you inflict",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2487305362"
+       ],
+       "explicit": [
+        "explicit.stat_2487305362"
+       ],
+       "fractured": [
+        "fractured.stat_2487305362"
+       ],
+       "rune": [
+        "rune.stat_2487305362"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 24,
+       "min": 16,
+       "value": 16
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name54",
+        "tags": [
+         "Attack",
+         "Resistance"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 24,
+          "min": 16,
+          "unscalable": false,
+          "value": 16
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_ward",
+          "matchers": [
+           {
+            "string": "최대 룬 수호 #"
+           }
+          ],
+          "ref": "# to maximum Runic Ward",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3336230913"
+            ],
+            "explicit": [
+             "explicit.stat_3336230913",
+             "explicit.stat_774059442"
+            ],
+            "fractured": [
+             "fractured.stat_3336230913"
+            ],
+            "implicit": [
+             "implicit.stat_3336230913",
+             "implicit.stat_774059442"
+            ],
+            "rune": [
+             "rune.stat_774059442"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "최대 룬 수호 #"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 24,
+        "min": 16,
+        "unscalable": false,
+        "value": 16
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_ward",
+        "matchers": [
+         {
+          "string": "최대 룬 수호 #"
+         }
+        ],
+        "ref": "# to maximum Runic Ward",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3336230913"
+          ],
+          "explicit": [
+           "explicit.stat_3336230913",
+           "explicit.stat_774059442"
+          ],
+          "fractured": [
+           "fractured.stat_3336230913"
+          ],
+          "implicit": [
+           "implicit.stat_3336230913",
+           "implicit.stat_774059442"
+          ],
+          "rune": [
+           "rune.stat_774059442"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "최대 룬 수호 #"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_ward",
+     "matchers": [
+      {
+       "string": "최대 룬 수호 #"
+      }
+     ],
+     "ref": "# to maximum Runic Ward",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3336230913"
+       ],
+       "explicit": [
+        "explicit.stat_3336230913",
+        "explicit.stat_774059442"
+       ],
+       "fractured": [
+        "fractured.stat_3336230913"
+       ],
+       "implicit": [
+        "implicit.stat_3336230913",
+        "implicit.stat_774059442"
+       ],
+       "rune": [
+        "rune.stat_774059442"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 22,
+       "value": 26
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name11",
+        "tags": [
+         "Attack"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 22,
+          "unscalable": false,
+          "value": 26
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "반경 내 주요 패시브 스킬이 호신부가 1초마다 충전 # 획득도 부여"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant Charms gain # charge per Second",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1034611536"
+            ],
+            "explicit": [
+             "explicit.stat_1034611536"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "반경 내 주요 패시브 스킬이 호신부가 1초마다 충전 # 획득도 부여"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 22,
+        "unscalable": false,
+        "value": 26
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "반경 내 주요 패시브 스킬이 호신부가 1초마다 충전 # 획득도 부여"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant Charms gain # charge per Second",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1034611536"
+          ],
+          "explicit": [
+           "explicit.stat_1034611536"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "반경 내 주요 패시브 스킬이 호신부가 1초마다 충전 # 획득도 부여"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "반경 내 주요 패시브 스킬이 호신부가 1초마다 충전 # 획득도 부여"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant Charms gain # charge per Second",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1034611536"
+       ],
+       "explicit": [
+        "explicit.stat_1034611536"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.13,
+  "weaponCRIT": 9.52,
+  "weaponPHYSICAL": 40
+ }
+}

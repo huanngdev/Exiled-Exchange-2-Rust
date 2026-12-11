@@ -1,0 +1,12 @@
+Item Class: Amulets
+Rarity: Rare
+Doom Charm
+Azure Amulet
+--------
+Item Level: 46
+--------
+{ Prefix Modifier "Odd" (Tier: 3) — Misc }
+Bifurcates Critical Hits
+Inflict Fire Exposure on Shocking an Enemy
+Only affects Passives in Small Ring
+Allocates Void

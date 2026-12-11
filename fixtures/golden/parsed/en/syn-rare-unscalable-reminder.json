@@ -1,0 +1,396 @@
+{
+ "ok": {
+  "baseType": "Runemastered Veridical Chain",
+  "category": "Amulet",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Amulet"
+   },
+   "h": 1,
+   "icon": "%NOT_FOUND%",
+   "name": "Runemastered Veridical Chain",
+   "namespace": "ITEM",
+   "refName": "Runemastered Veridical Chain",
+   "tags": [
+    "runeforged"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Amulet"
+    },
+    "h": 1,
+    "icon": "%NOT_FOUND%",
+    "name": "Runemastered Veridical Chain",
+    "namespace": "ITEM",
+    "refName": "Runemastered Veridical Chain",
+    "tags": [
+     "runeforged"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 50,
+  "name": "Doom Charm",
+  "newMods": [
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Odd",
+     "tags": [],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 9,
+       "min": 2,
+       "unscalable": true,
+       "value": 3
+      },
+      "stat": {
+       "better": 1,
+       "id": "evasion_rating_+_when_on_low_life",
+       "matchers": [
+        {
+         "string": "# to Evasion Rating while on Low Life"
+        }
+       ],
+       "ref": "# to Evasion Rating while on Low Life",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3470876581"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to Evasion Rating while on Low Life"
+      }
+     },
+     {
+      "roll": {
+       "dp": false,
+       "max": 30,
+       "min": 26,
+       "unscalable": false,
+       "value": 26
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_4142814612"
+         ],
+         "explicit": [
+          "explicit.stat_4142814612"
+         ],
+         "fractured": [
+          "fractured.stat_4142814612"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: Amulets\nRarity: Rare\nDoom Charm\nRunemastered Veridical Chain\n--------\nItem Level: 50\n--------\n{ Suffix Modifier \"Odd\" (Tier: 3) }\n+3(2-9) to Evasion Rating while on Low Life — Unscalable Value\n(Reminder text in parentheses)\nSmall Passive Skills in Radius also grant Banner Skills have 26(26-30)% increased Area of Effect",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 9,
+       "min": 2,
+       "value": 3
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Odd",
+        "tags": [],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 9,
+          "min": 2,
+          "unscalable": true,
+          "value": 3
+         },
+         "stat": {
+          "better": 1,
+          "id": "evasion_rating_+_when_on_low_life",
+          "matchers": [
+           {
+            "string": "# to Evasion Rating while on Low Life"
+           }
+          ],
+          "ref": "# to Evasion Rating while on Low Life",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3470876581"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Evasion Rating while on Low Life"
+         }
+        },
+        {
+         "roll": {
+          "dp": false,
+          "max": 30,
+          "min": 26,
+          "unscalable": false,
+          "value": 26
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_4142814612"
+            ],
+            "explicit": [
+             "explicit.stat_4142814612"
+            ],
+            "fractured": [
+             "fractured.stat_4142814612"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 9,
+        "min": 2,
+        "unscalable": true,
+        "value": 3
+       },
+       "stat": {
+        "better": 1,
+        "id": "evasion_rating_+_when_on_low_life",
+        "matchers": [
+         {
+          "string": "# to Evasion Rating while on Low Life"
+         }
+        ],
+        "ref": "# to Evasion Rating while on Low Life",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3470876581"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to Evasion Rating while on Low Life"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "evasion_rating_+_when_on_low_life",
+     "matchers": [
+      {
+       "string": "# to Evasion Rating while on Low Life"
+      }
+     ],
+     "ref": "# to Evasion Rating while on Low Life",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3470876581"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 30,
+       "min": 26,
+       "value": 26
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Odd",
+        "tags": [],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 9,
+          "min": 2,
+          "unscalable": true,
+          "value": 3
+         },
+         "stat": {
+          "better": 1,
+          "id": "evasion_rating_+_when_on_low_life",
+          "matchers": [
+           {
+            "string": "# to Evasion Rating while on Low Life"
+           }
+          ],
+          "ref": "# to Evasion Rating while on Low Life",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3470876581"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Evasion Rating while on Low Life"
+         }
+        },
+        {
+         "roll": {
+          "dp": false,
+          "max": 30,
+          "min": 26,
+          "unscalable": false,
+          "value": 26
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_4142814612"
+            ],
+            "explicit": [
+             "explicit.stat_4142814612"
+            ],
+            "fractured": [
+             "fractured.stat_4142814612"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 30,
+        "min": 26,
+        "unscalable": false,
+        "value": 26
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_4142814612"
+          ],
+          "explicit": [
+           "explicit.stat_4142814612"
+          ],
+          "fractured": [
+           "fractured.stat_4142814612"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_4142814612"
+       ],
+       "explicit": [
+        "explicit.stat_4142814612"
+       ],
+       "fractured": [
+        "fractured.stat_4142814612"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

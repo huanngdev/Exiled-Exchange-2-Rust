@@ -1,0 +1,13 @@
+Item Class: One Hand Axe
+Rarity: Unique
+INCOMPLETE
+Bearded Axe
+--------
+Item Level: 68
+--------
+{ Unique Modifier — Speed, Defences }
+Your maximum Energy Shield is equal to 28(21-31)% of your Strength
+{ Unique Modifier — Attribute, Damage }
+Notable Passive Skills in Radius also grant +25(22-47)% increased Knockback Distance
+{ Unique Modifier — Elemental, Damage }
+Gain 13(13-37) Fragile Regrowth each second

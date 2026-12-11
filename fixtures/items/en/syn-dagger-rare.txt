@@ -1,0 +1,33 @@
+Item Class: Dagger
+Rarity: Rare
+Doom Storm
+Obsidian Dagger
+--------
+Quality: +2% (augmented)
+Physical Damage: 34-43
+Critical Hit Chance: 5.07%
+Attacks per Second: 1.01
+--------
+Requires: Level 19, 52 Strength
+--------
+Sockets: S S
+--------
+Item Level: 57
+--------
+{ Implicit Modifier — Elemental, Life }
+29(19-40)% increased Damage taken
+--------
+{ Prefix Modifier "Name71" (Tier: 5) — Mana, Speed }
+Area contains 6(5-17) additional packs of Ezomyte Monsters
+{ Prefix Modifier "Name42" (Tier: 5) — Attribute, Caster }
+Notable Passive Skills in Radius also grant Charms gain +25(20-35) charge per Second
+{ Prefix Modifier "Name72" (Tier: 8) — Attack }
+11.4(8.5-14.6)% increased Stun Threshold
+{ Suffix Modifier "Name51" (Tier: 7) — Elemental, Caster }
+25(24-26) to Level of all Chaos Skills
+{ Suffix Modifier "Name60" (Tier: 9) — Attribute }
+22(11-30)% more Spirit
+{ Suffix Modifier "Name51" (Tier: 7) — Attack, Life }
+Notable Passive Skills in Radius also grant 21(18-24)% increased Armour Break Duration
+{ Desecrated Prefix Modifier "Name66" (Tier: 4) — Attack, Elemental }
+Attacks with this Weapon Penetrate +6(5-11)% Lightning Resistance

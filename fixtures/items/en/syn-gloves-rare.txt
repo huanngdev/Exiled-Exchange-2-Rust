@@ -1,0 +1,22 @@
+Item Class: Gloves
+Rarity: Rare
+Doom Wrap
+Stalking Bracers
+--------
+Evasion Rating: 148
+--------
+Requires: Level 55, 63 Intelligence
+--------
+Item Level: 84
+--------
+{ Implicit Modifier — Attack, Elemental }
+5(2-14)% increased quantity of Artifacts dropped by Monsters
+--------
+{ Prefix Modifier "Name33" (Tier: 5) — Caster, Damage }
+Your Heavy Stun buildup empties 10(4-14)% faster
+{ Suffix Modifier "Name21" (Tier: 4) — Elemental, Attack }
++37(28-48)% increased Maximum Life per Socket filled
+{ Suffix Modifier "Name40" (Tier: 5) — Defences, Speed }
+Small Passive Skills in Radius also grant 33(29-49)% increased Damage with Crossbows
+{ Suffix Modifier "Name74" (Tier: 9) — Attack, Defences }
+23(23-25) extra packs of Monsters around Vaal Beacons in Map

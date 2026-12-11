@@ -1,0 +1,1139 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 2,
+   "empty": 2,
+   "normal": 1
+  },
+  "baseType": "ショートソード",
+  "category": "One Hand Sword",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "One Hand Sword"
+   },
+   "h": 3,
+   "icon": "%NOT_FOUND%",
+   "name": "ショートソード",
+   "namespace": "ITEM",
+   "refName": "Shortsword",
+   "tags": [
+    "ezomyte_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "One Hand Sword"
+    },
+    "h": 3,
+    "icon": "%NOT_FOUND%",
+    "name": "ショートソード",
+    "namespace": "ITEM",
+    "refName": "Shortsword",
+    "tags": [
+     "ezomyte_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 77,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Defences",
+      "Resistance"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 17,
+       "min": 8,
+       "unscalable": false,
+       "value": 14
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_additional_attack_chain_chance_%",
+       "matchers": [
+        {
+         "string": "#%の確率で追加で1回連鎖する"
+        },
+        {
+         "string": "追加で1回連鎖する",
+         "value": 100
+        }
+       ],
+       "ref": "#% chance to Chain an additional time",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_1028592286"
+         ],
+         "explicit": [
+          "explicit.stat_1028592286"
+         ],
+         "fractured": [
+          "fractured.stat_1028592286"
+         ],
+         "implicit": [
+          "implicit.stat_1028592286"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#%の確率で追加で1回連鎖する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name73",
+     "tags": [
+      "Caster",
+      "Damage"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": []
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name51",
+     "tags": [
+      "Defences"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 53,
+       "min": 30,
+       "unscalable": false,
+       "value": 35
+      },
+      "stat": {
+       "better": 1,
+       "id": "chaos_spell_skill_gem_level_+",
+       "matchers": [
+        {
+         "string": "全ての混沌スペルスキルのレベル #"
+        }
+       ],
+       "ref": "# to Level of all Chaos Spell Skills",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_4226189338"
+         ],
+         "enchant": [
+          "enchant.stat_4226189338"
+         ],
+         "explicit": [
+          "explicit.stat_4226189338"
+         ],
+         "fractured": [
+          "fractured.stat_4226189338"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "全ての混沌スペルスキルのレベル #"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name71",
+     "tags": [
+      "Attribute"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 27,
+       "min": 27,
+       "unscalable": false,
+       "value": 27
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "範囲内のノータブルパッシブスキルは装備中のフォーカスから得られるエナジーシールドが#%増加するも付与する"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Energy Shield from Equipped Focus",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3419203492"
+         ],
+         "explicit": [
+          "explicit.stat_3419203492"
+         ],
+         "fractured": [
+          "fractured.stat_3419203492"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "範囲内のノータブルパッシブスキルは装備中のフォーカスから得られるエナジーシールドが#%増加するも付与する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name61",
+     "tags": [
+      "Life",
+      "Resistance"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 38,
+       "min": 25,
+       "unscalable": false,
+       "value": 37
+      },
+      "stat": {
+       "better": 1,
+       "id": "thorns_damage_+%",
+       "matchers": [
+        {
+         "string": "棘ダメージが#%増加する"
+        },
+        {
+         "negate": true,
+         "string": "棘ダメージが#%減少する"
+        }
+       ],
+       "ref": "#% increased Thorns damage",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1315743832"
+         ],
+         "enchant": [
+          "enchant.stat_1315743832"
+         ],
+         "explicit": [
+          "explicit.stat_1315743832"
+         ],
+         "fractured": [
+          "fractured.stat_1315743832"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "棘ダメージが#%増加する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name67",
+     "tags": [
+      "Life",
+      "Damage"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 43,
+       "min": 26,
+       "unscalable": false,
+       "value": 43
+      },
+      "stat": {
+       "better": 1,
+       "id": "bow_damage_+%",
+       "matchers": [
+        {
+         "string": "弓によるダメージが#%増加する"
+        },
+        {
+         "negate": true,
+         "string": "弓によるダメージが#%減少する"
+        }
+       ],
+       "ref": "#% increased Damage with Bows",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_4188894176"
+         ],
+         "explicit": [
+          "explicit.stat_4188894176"
+         ],
+         "fractured": [
+          "fractured.stat_4188894176"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "弓によるダメージが#%増加する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name57",
+     "tags": [
+      "Caster",
+      "Speed"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 23,
+       "min": 15,
+       "unscalable": false,
+       "value": 23
+      },
+      "stat": {
+       "better": 1,
+       "id": "+_deflection_rating_per_50_missing_maximum_energy_shield",
+       "matchers": [
+        {
+         "string": "喪失エナジーシールド50ごとに受け流し力 #"
+        }
+       ],
+       "ref": "# to Deflection Rating per 50 missing Energy Shield",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1207006772"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "喪失エナジーシールド50ごとに受け流し力 #"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "アイテムクラス: One Hand Sword\nレアリティ: レア\nDoom Storm\nショートソード\n--------\n物理ダメージ: 34-52 (augmented)\n元素ダメージ: 14-55 (fire), 6-15 (cold)\nクリティカルヒット率: 8.56%\n秒間アタック回数: 1.76\n--------\n装備条件：レベル 35, 19 器用さ\n--------\nソケット: S S\n--------\nアイテムレベル: 77\n--------\n{ 暗黙モッド — Defences, Resistance }\n14(8-17)%の確率で追加で1回連鎖する\n--------\n{ プレフィックスモッド \"Name73\" (ティア: 2) — Caster, Damage }\nスペルによる投射物は+14(2-21)回連鎖する\n{ プレフィックスモッド \"Name51\" (ティア: 9) — Defences }\n全ての混沌スペルスキルのレベル 35(30-53)\n{ プレフィックスモッド \"Name71\" (ティア: 7) — Attribute }\n範囲内のノータブルパッシブスキルは装備中のフォーカスから得られるエナジーシールドが+27(27-27)%増加するも付与する\n{ サフィックスモッド \"Name61\" (ティア: 1) — Life, Resistance }\n棘ダメージが37(25-38)%増加する\n{ サフィックスモッド \"Name67\" (ティア: 8) — Life, Damage }\n弓によるダメージが43(26-43)%増加する\n{ サフィックスモッド \"Name57\" (ティア: 8) — Caster, Speed }\n喪失エナジーシールド50ごとに受け流し力 23(15-23)",
+  "requires": {
+   "dex": 19,
+   "int": 0,
+   "level": 35,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 17,
+       "min": 8,
+       "value": 14
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Defences",
+         "Resistance"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 17,
+          "min": 8,
+          "unscalable": false,
+          "value": 14
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_additional_attack_chain_chance_%",
+          "matchers": [
+           {
+            "string": "#%の確率で追加で1回連鎖する"
+           },
+           {
+            "string": "追加で1回連鎖する",
+            "value": 100
+           }
+          ],
+          "ref": "#% chance to Chain an additional time",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_1028592286"
+            ],
+            "explicit": [
+             "explicit.stat_1028592286"
+            ],
+            "fractured": [
+             "fractured.stat_1028592286"
+            ],
+            "implicit": [
+             "implicit.stat_1028592286"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#%の確率で追加で1回連鎖する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 17,
+        "min": 8,
+        "unscalable": false,
+        "value": 14
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_additional_attack_chain_chance_%",
+        "matchers": [
+         {
+          "string": "#%の確率で追加で1回連鎖する"
+         },
+         {
+          "string": "追加で1回連鎖する",
+          "value": 100
+         }
+        ],
+        "ref": "#% chance to Chain an additional time",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_1028592286"
+          ],
+          "explicit": [
+           "explicit.stat_1028592286"
+          ],
+          "fractured": [
+           "fractured.stat_1028592286"
+          ],
+          "implicit": [
+           "implicit.stat_1028592286"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#%の確率で追加で1回連鎖する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_additional_attack_chain_chance_%",
+     "matchers": [
+      {
+       "string": "#%の確率で追加で1回連鎖する"
+      },
+      {
+       "string": "追加で1回連鎖する",
+       "value": 100
+      }
+     ],
+     "ref": "#% chance to Chain an additional time",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_1028592286"
+       ],
+       "explicit": [
+        "explicit.stat_1028592286"
+       ],
+       "fractured": [
+        "fractured.stat_1028592286"
+       ],
+       "implicit": [
+        "implicit.stat_1028592286"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 53,
+       "min": 30,
+       "value": 35
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name51",
+        "tags": [
+         "Defences"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 53,
+          "min": 30,
+          "unscalable": false,
+          "value": 35
+         },
+         "stat": {
+          "better": 1,
+          "id": "chaos_spell_skill_gem_level_+",
+          "matchers": [
+           {
+            "string": "全ての混沌スペルスキルのレベル #"
+           }
+          ],
+          "ref": "# to Level of all Chaos Spell Skills",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_4226189338"
+            ],
+            "enchant": [
+             "enchant.stat_4226189338"
+            ],
+            "explicit": [
+             "explicit.stat_4226189338"
+            ],
+            "fractured": [
+             "fractured.stat_4226189338"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "全ての混沌スペルスキルのレベル #"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 53,
+        "min": 30,
+        "unscalable": false,
+        "value": 35
+       },
+       "stat": {
+        "better": 1,
+        "id": "chaos_spell_skill_gem_level_+",
+        "matchers": [
+         {
+          "string": "全ての混沌スペルスキルのレベル #"
+         }
+        ],
+        "ref": "# to Level of all Chaos Spell Skills",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_4226189338"
+          ],
+          "enchant": [
+           "enchant.stat_4226189338"
+          ],
+          "explicit": [
+           "explicit.stat_4226189338"
+          ],
+          "fractured": [
+           "fractured.stat_4226189338"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "全ての混沌スペルスキルのレベル #"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "chaos_spell_skill_gem_level_+",
+     "matchers": [
+      {
+       "string": "全ての混沌スペルスキルのレベル #"
+      }
+     ],
+     "ref": "# to Level of all Chaos Spell Skills",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_4226189338"
+       ],
+       "enchant": [
+        "enchant.stat_4226189338"
+       ],
+       "explicit": [
+        "explicit.stat_4226189338"
+       ],
+       "fractured": [
+        "fractured.stat_4226189338"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 27,
+       "min": 27,
+       "value": 27
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name71",
+        "tags": [
+         "Attribute"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 27,
+          "min": 27,
+          "unscalable": false,
+          "value": 27
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "範囲内のノータブルパッシブスキルは装備中のフォーカスから得られるエナジーシールドが#%増加するも付与する"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Energy Shield from Equipped Focus",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3419203492"
+            ],
+            "explicit": [
+             "explicit.stat_3419203492"
+            ],
+            "fractured": [
+             "fractured.stat_3419203492"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "範囲内のノータブルパッシブスキルは装備中のフォーカスから得られるエナジーシールドが#%増加するも付与する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 27,
+        "min": 27,
+        "unscalable": false,
+        "value": 27
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "範囲内のノータブルパッシブスキルは装備中のフォーカスから得られるエナジーシールドが#%増加するも付与する"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Energy Shield from Equipped Focus",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3419203492"
+          ],
+          "explicit": [
+           "explicit.stat_3419203492"
+          ],
+          "fractured": [
+           "fractured.stat_3419203492"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "範囲内のノータブルパッシブスキルは装備中のフォーカスから得られるエナジーシールドが#%増加するも付与する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "範囲内のノータブルパッシブスキルは装備中のフォーカスから得られるエナジーシールドが#%増加するも付与する"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Energy Shield from Equipped Focus",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3419203492"
+       ],
+       "explicit": [
+        "explicit.stat_3419203492"
+       ],
+       "fractured": [
+        "fractured.stat_3419203492"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 38,
+       "min": 25,
+       "value": 37
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name61",
+        "tags": [
+         "Life",
+         "Resistance"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 38,
+          "min": 25,
+          "unscalable": false,
+          "value": 37
+         },
+         "stat": {
+          "better": 1,
+          "id": "thorns_damage_+%",
+          "matchers": [
+           {
+            "string": "棘ダメージが#%増加する"
+           },
+           {
+            "negate": true,
+            "string": "棘ダメージが#%減少する"
+           }
+          ],
+          "ref": "#% increased Thorns damage",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1315743832"
+            ],
+            "enchant": [
+             "enchant.stat_1315743832"
+            ],
+            "explicit": [
+             "explicit.stat_1315743832"
+            ],
+            "fractured": [
+             "fractured.stat_1315743832"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "棘ダメージが#%増加する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 38,
+        "min": 25,
+        "unscalable": false,
+        "value": 37
+       },
+       "stat": {
+        "better": 1,
+        "id": "thorns_damage_+%",
+        "matchers": [
+         {
+          "string": "棘ダメージが#%増加する"
+         },
+         {
+          "negate": true,
+          "string": "棘ダメージが#%減少する"
+         }
+        ],
+        "ref": "#% increased Thorns damage",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1315743832"
+          ],
+          "enchant": [
+           "enchant.stat_1315743832"
+          ],
+          "explicit": [
+           "explicit.stat_1315743832"
+          ],
+          "fractured": [
+           "fractured.stat_1315743832"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "棘ダメージが#%増加する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "thorns_damage_+%",
+     "matchers": [
+      {
+       "string": "棘ダメージが#%増加する"
+      },
+      {
+       "negate": true,
+       "string": "棘ダメージが#%減少する"
+      }
+     ],
+     "ref": "#% increased Thorns damage",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1315743832"
+       ],
+       "enchant": [
+        "enchant.stat_1315743832"
+       ],
+       "explicit": [
+        "explicit.stat_1315743832"
+       ],
+       "fractured": [
+        "fractured.stat_1315743832"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 43,
+       "min": 26,
+       "value": 43
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name67",
+        "tags": [
+         "Life",
+         "Damage"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 43,
+          "min": 26,
+          "unscalable": false,
+          "value": 43
+         },
+         "stat": {
+          "better": 1,
+          "id": "bow_damage_+%",
+          "matchers": [
+           {
+            "string": "弓によるダメージが#%増加する"
+           },
+           {
+            "negate": true,
+            "string": "弓によるダメージが#%減少する"
+           }
+          ],
+          "ref": "#% increased Damage with Bows",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_4188894176"
+            ],
+            "explicit": [
+             "explicit.stat_4188894176"
+            ],
+            "fractured": [
+             "fractured.stat_4188894176"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "弓によるダメージが#%増加する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 43,
+        "min": 26,
+        "unscalable": false,
+        "value": 43
+       },
+       "stat": {
+        "better": 1,
+        "id": "bow_damage_+%",
+        "matchers": [
+         {
+          "string": "弓によるダメージが#%増加する"
+         },
+         {
+          "negate": true,
+          "string": "弓によるダメージが#%減少する"
+         }
+        ],
+        "ref": "#% increased Damage with Bows",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_4188894176"
+          ],
+          "explicit": [
+           "explicit.stat_4188894176"
+          ],
+          "fractured": [
+           "fractured.stat_4188894176"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "弓によるダメージが#%増加する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "bow_damage_+%",
+     "matchers": [
+      {
+       "string": "弓によるダメージが#%増加する"
+      },
+      {
+       "negate": true,
+       "string": "弓によるダメージが#%減少する"
+      }
+     ],
+     "ref": "#% increased Damage with Bows",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_4188894176"
+       ],
+       "explicit": [
+        "explicit.stat_4188894176"
+       ],
+       "fractured": [
+        "fractured.stat_4188894176"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 23,
+       "min": 15,
+       "value": 23
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name57",
+        "tags": [
+         "Caster",
+         "Speed"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 23,
+          "min": 15,
+          "unscalable": false,
+          "value": 23
+         },
+         "stat": {
+          "better": 1,
+          "id": "+_deflection_rating_per_50_missing_maximum_energy_shield",
+          "matchers": [
+           {
+            "string": "喪失エナジーシールド50ごとに受け流し力 #"
+           }
+          ],
+          "ref": "# to Deflection Rating per 50 missing Energy Shield",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1207006772"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "喪失エナジーシールド50ごとに受け流し力 #"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 23,
+        "min": 15,
+        "unscalable": false,
+        "value": 23
+       },
+       "stat": {
+        "better": 1,
+        "id": "+_deflection_rating_per_50_missing_maximum_energy_shield",
+        "matchers": [
+         {
+          "string": "喪失エナジーシールド50ごとに受け流し力 #"
+         }
+        ],
+        "ref": "# to Deflection Rating per 50 missing Energy Shield",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1207006772"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "喪失エナジーシールド50ごとに受け流し力 #"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "+_deflection_rating_per_50_missing_maximum_energy_shield",
+     "matchers": [
+      {
+       "string": "喪失エナジーシールド50ごとに受け流し力 #"
+      }
+     ],
+     "ref": "# to Deflection Rating per 50 missing Energy Shield",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1207006772"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [
+   {
+    "text": "スペルによる投射物は+14(2-21)回連鎖する",
+    "type": "explicit"
+   }
+  ],
+  "weaponAS": 1.76,
+  "weaponCRIT": 8.56,
+  "weaponELEMENTAL": 45,
+  "weaponPHYSICAL": 43
+ }
+}

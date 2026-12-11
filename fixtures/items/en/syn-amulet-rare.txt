@@ -1,0 +1,22 @@
+Item Class: Amulet
+Rarity: Rare
+Doom Loop
+Solar Amulet
+--------
+Quality: +12% (augmented)
+--------
+Requires: Level 11
+--------
+Item Level: 40
+--------
+{ Implicit Modifier — Damage, Mana }
+Gain 18(8-25) Life per Enemy Hit with Attacks
+--------
+{ Prefix Modifier "Name60" (Tier: 9) — Attack, Attribute }
+Small Passive Skills in Radius also grant 11.5(10.7-18.6)% increased Totem Damage
+{ Suffix Modifier "Name69" (Tier: 6) — Attribute, Damage }
+Conquered Small Passive Skills also grant 27(25-38)% increased Mana Regeneration rate
+{ Suffix Modifier "Name4" (Tier: 3) — Defences, Mana }
+Small Passive Skills in Radius also grant +27(20-41)% increased Thorns damage
+{ Suffix Modifier "Name71" (Tier: 7) — Mana, Damage }
++40(25-49) to maximum Life

@@ -1,0 +1,69 @@
+{
+ "ok": {
+  "armourES": 46,
+  "basePercentile": null,
+  "category": "Body Armour",
+  "influences": [],
+  "info": {
+   "armour": {
+    "es": [
+     46,
+     46
+    ]
+   },
+   "craftable": {
+    "category": "Body Armour"
+   },
+   "h": 3,
+   "icon": "%NOT_FOUND%",
+   "name": "Runemastered Bone Raiment",
+   "namespace": "ITEM",
+   "refName": "Runemastered Bone Raiment",
+   "tags": [
+    "int_armour",
+    "maraketh_basetype",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "es": [
+      46,
+      46
+     ]
+    },
+    "craftable": {
+     "category": "Body Armour"
+    },
+    "h": 3,
+    "icon": "%NOT_FOUND%",
+    "name": "Runemastered Bone Raiment",
+    "namespace": "ITEM",
+    "refName": "Runemastered Bone Raiment",
+    "tags": [
+     "int_armour",
+     "maraketh_basetype",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 63,
+  "name": "Runemastered Bone Raiment",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "Item Class: Body Armour\nRarity: Normal\nSuperior Runemastered Bone Raiment\n--------\nEnergy Shield: 46\n--------\nRequires: Level 2, 142 Intelligence\n--------\nItem Level: 63",
+  "requires": {
+   "dex": 0,
+   "int": 142,
+   "level": 2,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

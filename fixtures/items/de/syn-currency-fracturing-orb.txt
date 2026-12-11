@@ -1,0 +1,7 @@
+Gegenstandsklasse: Stackable Currency
+Seltenheit: Währung
+Brüchige Sphäre
+--------
+Stapelgröße: 2,6/20
+--------
+Something happens when used.

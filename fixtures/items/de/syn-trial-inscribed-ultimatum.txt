@@ -1,0 +1,9 @@
+Gegenstandsklasse: Miscellaneous Map Items
+Seltenheit: Normal
+Inschrift des Ultimatums
+--------
+Gebietsstufe: 70
+Anzahl der Prüfungen: 4
+Siegreich
+--------
+Text.

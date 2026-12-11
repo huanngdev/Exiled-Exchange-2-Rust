@@ -1,0 +1,9 @@
+Item Class: Body Armour
+Rarity: Normal
+Superior Runemastered Bone Raiment
+--------
+Energy Shield: 46
+--------
+Requires: Level 2, 142 Intelligence
+--------
+Item Level: 63

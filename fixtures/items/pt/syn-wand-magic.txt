@@ -1,0 +1,14 @@
+Classe do Item: Wand
+Raridade: Mágico
+Reaver's Varinha Definhada of Stunning
+--------
+Requer: Nível 17, 50 Inteligência
+--------
+Nível do Item: 62
+--------
+{ Modificador de Prefixo "Name1" (Nível: 3) — Resistance, Life }
+Habilidades têm 8.1(5.8-29.3)% de chance de não remover Infusões Elementais, mas ainda contam como se as consumissem
+{ Modificador de Sufixo "Name71" (Nível: 2) — Defences, Mana }
+Projéteis causam dano com ataques aumentado em +26(11-28)% contra inimigos a até 2 m
+--------
+Corrompido

@@ -1,0 +1,12 @@
+Classe d'objet: Spear
+Rareté: Normal
+Lance de frappe
+--------
+Dégâts Physiques: 24-45
+Dégâts Élémentaires: 27-51 (fire), 9-10 (cold)
+Chances de Touche critique: 7.73%
+Attaques par seconde: 1.04
+--------
+Prérequis : Niveau 15, 99 Force
+--------
+Niveau de l'objet: 21

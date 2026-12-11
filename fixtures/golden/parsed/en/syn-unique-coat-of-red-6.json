@@ -1,0 +1,746 @@
+{
+ "ok": {
+  "baseType": "Chain Mail",
+  "category": "Body Armour",
+  "influences": [],
+  "info": {
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0NvYXRPZlJlZCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/0abde65fb9/CoatOfRed.png",
+   "name": "Coat of Red",
+   "namespace": "UNIQUE",
+   "refName": "Coat of Red",
+   "tags": [
+    "str_dex_armour",
+    "ezomyte_basetype"
+   ],
+   "unique": {
+    "base": "Chain Mail"
+   },
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0NvYXRPZlJlZCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/0abde65fb9/CoatOfRed.png",
+    "name": "Coat of Red",
+    "namespace": "UNIQUE",
+    "refName": "Coat of Red",
+    "tags": [
+     "str_dex_armour",
+     "ezomyte_basetype"
+    ],
+    "unique": {
+     "base": "Chain Mail"
+    },
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 31,
+  "name": "Coat of Red",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attribute",
+      "Speed"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 31,
+       "min": 9,
+       "unscalable": false,
+       "value": 20
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_affliction_secondary_wave_acceleration_+%",
+       "matchers": [
+        {
+         "string": "Delirium Fog dissipates #% faster"
+        },
+        {
+         "string": "Delirium Fog in Map dissipates #% faster"
+        },
+        {
+         "string": "Delirium Fog in Area dissipates #% faster"
+        },
+        {
+         "negate": true,
+         "string": "Delirium Fog dissipates #% slower"
+        },
+        {
+         "negate": true,
+         "string": "Delirium Fog in Map dissipates #% slower"
+        },
+        {
+         "negate": true,
+         "string": "Delirium Fog in Area dissipates #% slower"
+        }
+       ],
+       "ref": "Delirium Fog in Map dissipates #% faster",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3350944114"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Delirium Fog in Area dissipates #% faster"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Elemental",
+      "Damage"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 23,
+       "min": 10,
+       "unscalable": false,
+       "value": 15
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_arrow_speed_+%",
+       "matchers": [
+        {
+         "string": "#% increased Arrow Speed"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Arrow Speed"
+        }
+       ],
+       "ref": "#% increased Arrow Speed",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1207554355"
+         ],
+         "implicit": [
+          "implicit.stat_1207554355"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Arrow Speed"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Attribute",
+      "Defences"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 36.9,
+       "min": 20.7,
+       "unscalable": false,
+       "value": 36.8
+      },
+      "stat": {
+       "better": 1,
+       "fromAreaMods": true,
+       "id": "map_monsters_stun_threshold_+%",
+       "matchers": [
+        {
+         "string": "Monsters have #% increased Stun Threshold"
+        }
+       ],
+       "ref": "Monsters have #% increased Stun Threshold",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_4101943684"
+         ],
+         "explicit": [
+          "explicit.stat_4101943684"
+         ],
+         "fractured": [
+          "fractured.stat_4101943684"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Monsters have #% increased Stun Threshold"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Mana",
+      "Attribute"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 25,
+       "min": 25,
+       "unscalable": false,
+       "value": 25
+      },
+      "stat": {
+       "better": 1,
+       "id": "gain_X_instilling_chaos_when_any_charge_is_consumed",
+       "matchers": [
+        {
+         "string": "When you Consume a Charge Trigger Chaotic Surge to gain # Chaos Surges"
+        },
+        {
+         "string": "When you Consume a Charge Trigger Chaotic Surge to gain # Chaos Surge",
+         "value": 1
+        }
+       ],
+       "ref": "When you Consume a Charge Trigger Chaotic Surge to gain # Chaos Surge",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_447757144"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "When you Consume a Charge Trigger Chaotic Surge to gain # Chaos Surges"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Item Class: Body Armour\nRarity: Unique\nCoat of Red\nChain Mail\n--------\nArmour: 25 (augmented)\n--------\nItem Level: 31\n--------\n{ Unique Modifier — Attribute, Speed }\nDelirium Fog in Area dissipates 20(9-31)% faster\n{ Unique Modifier — Elemental, Damage }\n15(10-23)% increased Arrow Speed\n{ Unique Modifier — Attribute, Defences }\nMonsters have 36.8(20.7-36.9)% increased Stun Threshold\n{ Unique Modifier — Mana, Attribute }\nWhen you Consume a Charge Trigger Chaotic Surge to gain 25(25-25) Chaos Surges",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 31,
+       "min": 9,
+       "value": 20
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute",
+         "Speed"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 31,
+          "min": 9,
+          "unscalable": false,
+          "value": 20
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_affliction_secondary_wave_acceleration_+%",
+          "matchers": [
+           {
+            "string": "Delirium Fog dissipates #% faster"
+           },
+           {
+            "string": "Delirium Fog in Map dissipates #% faster"
+           },
+           {
+            "string": "Delirium Fog in Area dissipates #% faster"
+           },
+           {
+            "negate": true,
+            "string": "Delirium Fog dissipates #% slower"
+           },
+           {
+            "negate": true,
+            "string": "Delirium Fog in Map dissipates #% slower"
+           },
+           {
+            "negate": true,
+            "string": "Delirium Fog in Area dissipates #% slower"
+           }
+          ],
+          "ref": "Delirium Fog in Map dissipates #% faster",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3350944114"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Delirium Fog in Area dissipates #% faster"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 31,
+        "min": 9,
+        "unscalable": false,
+        "value": 20
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_affliction_secondary_wave_acceleration_+%",
+        "matchers": [
+         {
+          "string": "Delirium Fog dissipates #% faster"
+         },
+         {
+          "string": "Delirium Fog in Map dissipates #% faster"
+         },
+         {
+          "string": "Delirium Fog in Area dissipates #% faster"
+         },
+         {
+          "negate": true,
+          "string": "Delirium Fog dissipates #% slower"
+         },
+         {
+          "negate": true,
+          "string": "Delirium Fog in Map dissipates #% slower"
+         },
+         {
+          "negate": true,
+          "string": "Delirium Fog in Area dissipates #% slower"
+         }
+        ],
+        "ref": "Delirium Fog in Map dissipates #% faster",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3350944114"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Delirium Fog in Area dissipates #% faster"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_affliction_secondary_wave_acceleration_+%",
+     "matchers": [
+      {
+       "string": "Delirium Fog dissipates #% faster"
+      },
+      {
+       "string": "Delirium Fog in Map dissipates #% faster"
+      },
+      {
+       "string": "Delirium Fog in Area dissipates #% faster"
+      },
+      {
+       "negate": true,
+       "string": "Delirium Fog dissipates #% slower"
+      },
+      {
+       "negate": true,
+       "string": "Delirium Fog in Map dissipates #% slower"
+      },
+      {
+       "negate": true,
+       "string": "Delirium Fog in Area dissipates #% slower"
+      }
+     ],
+     "ref": "Delirium Fog in Map dissipates #% faster",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3350944114"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 23,
+       "min": 10,
+       "value": 15
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Elemental",
+         "Damage"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 23,
+          "min": 10,
+          "unscalable": false,
+          "value": 15
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_arrow_speed_+%",
+          "matchers": [
+           {
+            "string": "#% increased Arrow Speed"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Arrow Speed"
+           }
+          ],
+          "ref": "#% increased Arrow Speed",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1207554355"
+            ],
+            "implicit": [
+             "implicit.stat_1207554355"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Arrow Speed"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 23,
+        "min": 10,
+        "unscalable": false,
+        "value": 15
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_arrow_speed_+%",
+        "matchers": [
+         {
+          "string": "#% increased Arrow Speed"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Arrow Speed"
+         }
+        ],
+        "ref": "#% increased Arrow Speed",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1207554355"
+          ],
+          "implicit": [
+           "implicit.stat_1207554355"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Arrow Speed"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_arrow_speed_+%",
+     "matchers": [
+      {
+       "string": "#% increased Arrow Speed"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Arrow Speed"
+      }
+     ],
+     "ref": "#% increased Arrow Speed",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1207554355"
+       ],
+       "implicit": [
+        "implicit.stat_1207554355"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 36.9,
+       "min": 20.7,
+       "value": 36.8
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute",
+         "Defences"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 36.9,
+          "min": 20.7,
+          "unscalable": false,
+          "value": 36.8
+         },
+         "stat": {
+          "better": 1,
+          "fromAreaMods": true,
+          "id": "map_monsters_stun_threshold_+%",
+          "matchers": [
+           {
+            "string": "Monsters have #% increased Stun Threshold"
+           }
+          ],
+          "ref": "Monsters have #% increased Stun Threshold",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_4101943684"
+            ],
+            "explicit": [
+             "explicit.stat_4101943684"
+            ],
+            "fractured": [
+             "fractured.stat_4101943684"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Monsters have #% increased Stun Threshold"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 36.9,
+        "min": 20.7,
+        "unscalable": false,
+        "value": 36.8
+       },
+       "stat": {
+        "better": 1,
+        "fromAreaMods": true,
+        "id": "map_monsters_stun_threshold_+%",
+        "matchers": [
+         {
+          "string": "Monsters have #% increased Stun Threshold"
+         }
+        ],
+        "ref": "Monsters have #% increased Stun Threshold",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_4101943684"
+          ],
+          "explicit": [
+           "explicit.stat_4101943684"
+          ],
+          "fractured": [
+           "fractured.stat_4101943684"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Monsters have #% increased Stun Threshold"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "fromAreaMods": true,
+     "id": "map_monsters_stun_threshold_+%",
+     "matchers": [
+      {
+       "string": "Monsters have #% increased Stun Threshold"
+      }
+     ],
+     "ref": "Monsters have #% increased Stun Threshold",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_4101943684"
+       ],
+       "explicit": [
+        "explicit.stat_4101943684"
+       ],
+       "fractured": [
+        "fractured.stat_4101943684"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 25,
+       "min": 25,
+       "value": 25
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Mana",
+         "Attribute"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 25,
+          "min": 25,
+          "unscalable": false,
+          "value": 25
+         },
+         "stat": {
+          "better": 1,
+          "id": "gain_X_instilling_chaos_when_any_charge_is_consumed",
+          "matchers": [
+           {
+            "string": "When you Consume a Charge Trigger Chaotic Surge to gain # Chaos Surges"
+           },
+           {
+            "string": "When you Consume a Charge Trigger Chaotic Surge to gain # Chaos Surge",
+            "value": 1
+           }
+          ],
+          "ref": "When you Consume a Charge Trigger Chaotic Surge to gain # Chaos Surge",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_447757144"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "When you Consume a Charge Trigger Chaotic Surge to gain # Chaos Surges"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 25,
+        "min": 25,
+        "unscalable": false,
+        "value": 25
+       },
+       "stat": {
+        "better": 1,
+        "id": "gain_X_instilling_chaos_when_any_charge_is_consumed",
+        "matchers": [
+         {
+          "string": "When you Consume a Charge Trigger Chaotic Surge to gain # Chaos Surges"
+         },
+         {
+          "string": "When you Consume a Charge Trigger Chaotic Surge to gain # Chaos Surge",
+          "value": 1
+         }
+        ],
+        "ref": "When you Consume a Charge Trigger Chaotic Surge to gain # Chaos Surge",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_447757144"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "When you Consume a Charge Trigger Chaotic Surge to gain # Chaos Surges"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "gain_X_instilling_chaos_when_any_charge_is_consumed",
+     "matchers": [
+      {
+       "string": "When you Consume a Charge Trigger Chaotic Surge to gain # Chaos Surges"
+      },
+      {
+       "string": "When you Consume a Charge Trigger Chaotic Surge to gain # Chaos Surge",
+       "value": 1
+      }
+     ],
+     "ref": "When you Consume a Charge Trigger Chaotic Surge to gain # Chaos Surge",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_447757144"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

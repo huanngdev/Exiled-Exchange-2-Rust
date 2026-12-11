@@ -1,0 +1,1320 @@
+{
+ "ok": {
+  "armourEV": 96,
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 0,
+   "empty": 2,
+   "normal": 2
+  },
+  "basePercentile": 0,
+  "baseType": "Куртка следопыта",
+  "category": "Body Armour",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ev": [
+     96,
+     96
+    ]
+   },
+   "craftable": {
+    "category": "Body Armour"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9CYXNldHlwZXMvQm9keURleDAzIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/cc5ba22973/BodyDex03.png",
+   "name": "Куртка следопыта",
+   "namespace": "ITEM",
+   "refName": "Pathfinder Coat",
+   "tags": [
+    "dex_armour",
+    "ezomyte_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ev": [
+      96,
+      96
+     ]
+    },
+    "craftable": {
+     "category": "Body Armour"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9CYXNldHlwZXMvQm9keURleDAzIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/cc5ba22973/BodyDex03.png",
+    "name": "Куртка следопыта",
+    "namespace": "ITEM",
+    "refName": "Pathfinder Coat",
+    "tags": [
+     "dex_armour",
+     "ezomyte_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 32,
+  "name": "Doom Crest",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Defences",
+      "Mana"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 10,
+       "unscalable": false,
+       "value": 17
+      },
+      "stat": {
+       "better": 1,
+       "id": "ailment_threshold_+%",
+       "matchers": [
+        {
+         "string": "#% увеличение порога стихийных состояний"
+        },
+        {
+         "negate": true,
+         "string": "#% уменьшение порога стихийных состояний"
+        }
+       ],
+       "ref": "#% increased Elemental Ailment Threshold",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3544800472"
+         ],
+         "explicit": [
+          "explicit.stat_3544800472"
+         ],
+         "fractured": [
+          "fractured.stat_3544800472"
+         ],
+         "implicit": [
+          "implicit.stat_3544800472"
+         ],
+         "rune": [
+          "rune.stat_3544800472"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% увеличение порога стихийных состояний"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name72",
+     "tags": [
+      "Caster",
+      "Elemental"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 35,
+       "min": 13,
+       "unscalable": false,
+       "value": 21
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Малые пассивные умения в радиусе также дают: #% увеличение порога оглушения если недавно вы не были оглушены"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Stun Threshold if you haven't been Stunned Recently",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_654207792"
+         ],
+         "explicit": [
+          "explicit.stat_654207792"
+         ],
+         "fractured": [
+          "fractured.stat_654207792"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Малые пассивные умения в радиусе также дают: #% увеличение порога оглушения если недавно вы не были оглушены"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name49",
+     "tags": [
+      "Caster"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 23,
+       "min": 15,
+       "unscalable": false,
+       "value": 21
+      },
+      "stat": {
+       "better": 1,
+       "id": "allies_in_presence_cast_speed_+%",
+       "matchers": [
+        {
+         "string": "Союзники в вашем присутствии имеют #% повышение скорости сотворения чар"
+        },
+        {
+         "negate": true,
+         "string": "Союзники в вашем присутствии имеют #% снижение скорости сотворения чар"
+        }
+       ],
+       "ref": "Allies in your Presence have #% increased Cast Speed",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_289128254"
+         ],
+         "enchant": [
+          "enchant.stat_289128254"
+         ],
+         "explicit": [
+          "explicit.stat_289128254"
+         ],
+         "fractured": [
+          "fractured.stat_289128254"
+         ],
+         "rune": [
+          "rune.stat_289128254"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Союзники в вашем присутствии имеют #% повышение скорости сотворения чар"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name25",
+     "tags": [
+      "Caster",
+      "Elemental"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 19,
+       "min": 16,
+       "unscalable": false,
+       "value": 18
+      },
+      "stat": {
+       "better": 1,
+       "id": "restore_life_on_warcry_%",
+       "matchers": [
+        {
+         "string": "Восстанавливает #% здоровья, когда вы используете боевой клич"
+        }
+       ],
+       "ref": "Recover #% of maximum Life when you use a Warcry",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1040141381"
+         ],
+         "explicit": [
+          "explicit.stat_1040141381"
+         ],
+         "fractured": [
+          "fractured.stat_1040141381"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Восстанавливает #% здоровья, когда вы используете боевой клич"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name36",
+     "tags": [
+      "Attack",
+      "Life"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 19.9,
+       "min": 15.9,
+       "unscalable": false,
+       "value": 18.8
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Значимые пассивные умения в радиусе также дают: #% увеличение области действия присутствия"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Presence Area of Effect",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_4032352472"
+         ],
+         "explicit": [
+          "explicit.stat_4032352472"
+         ],
+         "fractured": [
+          "fractured.stat_4032352472"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Значимые пассивные умения в радиусе также дают: #% увеличение области действия присутствия"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name29",
+     "tags": [
+      "Caster",
+      "Damage"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 53,
+       "min": 28,
+       "unscalable": false,
+       "value": 32
+      },
+      "stat": {
+       "better": 1,
+       "id": "reservation_efficiency_+%_of_companion_skills",
+       "matchers": [
+        {
+         "string": "#% увеличение эффективности удержания ресурсов умениями компаньонов"
+        },
+        {
+         "negate": true,
+         "string": "#% уменьшение эффективности удержания ресурсов умениями компаньонов"
+        }
+       ],
+       "ref": "#% increased Reservation Efficiency of Companion Skills",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3413635271"
+         ],
+         "explicit": [
+          "explicit.stat_3413635271"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% увеличение эффективности удержания ресурсов умениями компаньонов"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name91",
+     "tags": [
+      "Attack",
+      "Caster"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 25,
+       "min": 23,
+       "unscalable": false,
+       "value": 25
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Значимые пассивные умения в радиусе также дают: #% ускорение начала перезарядки энергетического щита"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3394832998"
+         ],
+         "explicit": [
+          "explicit.stat_3394832998"
+         ],
+         "fractured": [
+          "fractured.stat_3394832998"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Значимые пассивные умения в радиусе также дают: #% ускорение начала перезарядки энергетического щита"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 1,
+  "rarity": "Rare",
+  "rawText": "Класс предмета: Body Armour\nРедкость: Редкий\nDoom Crest\nКуртка следопыта\n--------\nКачество: +1% (augmented)\nУклонение: 96\n--------\nТребуется: Уровень 56, 139 Ловкость\n--------\nУровень предмета: 32\n--------\n{ Собственное свойство — Defences, Mana }\n17(10-26)% увеличение порога стихийных состояний\n--------\n{ Префикс \"Name72\" (Уровень: 8) — Caster, Elemental }\nМалые пассивные умения в радиусе также дают: 21(13-35)% увеличение порога оглушения если недавно вы не были оглушены\n{ Префикс \"Name49\" (Уровень: 7) — Caster }\nСоюзники в вашем присутствии имеют +21(15-23)% повышение скорости сотворения чар\n{ Префикс \"Name25\" (Уровень: 9) — Caster, Elemental }\nВосстанавливает 18(16-19)% здоровья, когда вы используете боевой клич\n{ Суффикс \"Name36\" (Уровень: 1) — Attack, Life }\nЗначимые пассивные умения в радиусе также дают: 18.8(15.9-19.9)% увеличение области действия присутствия\n{ Суффикс \"Name29\" (Уровень: 9) — Caster, Damage }\n32(28-53)% увеличение эффективности удержания ресурсов умениями компаньонов\n{ Суффикс \"Name91\" (Уровень: 1) — Attack, Caster }\nЗначимые пассивные умения в радиусе также дают: 25(23-25)% ускорение начала перезарядки энергетического щита\n--------\nОсквернено ",
+  "requires": {
+   "dex": 139,
+   "int": 0,
+   "level": 56,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 10,
+       "value": 17
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Defences",
+         "Mana"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 10,
+          "unscalable": false,
+          "value": 17
+         },
+         "stat": {
+          "better": 1,
+          "id": "ailment_threshold_+%",
+          "matchers": [
+           {
+            "string": "#% увеличение порога стихийных состояний"
+           },
+           {
+            "negate": true,
+            "string": "#% уменьшение порога стихийных состояний"
+           }
+          ],
+          "ref": "#% increased Elemental Ailment Threshold",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3544800472"
+            ],
+            "explicit": [
+             "explicit.stat_3544800472"
+            ],
+            "fractured": [
+             "fractured.stat_3544800472"
+            ],
+            "implicit": [
+             "implicit.stat_3544800472"
+            ],
+            "rune": [
+             "rune.stat_3544800472"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% увеличение порога стихийных состояний"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 10,
+        "unscalable": false,
+        "value": 17
+       },
+       "stat": {
+        "better": 1,
+        "id": "ailment_threshold_+%",
+        "matchers": [
+         {
+          "string": "#% увеличение порога стихийных состояний"
+         },
+         {
+          "negate": true,
+          "string": "#% уменьшение порога стихийных состояний"
+         }
+        ],
+        "ref": "#% increased Elemental Ailment Threshold",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3544800472"
+          ],
+          "explicit": [
+           "explicit.stat_3544800472"
+          ],
+          "fractured": [
+           "fractured.stat_3544800472"
+          ],
+          "implicit": [
+           "implicit.stat_3544800472"
+          ],
+          "rune": [
+           "rune.stat_3544800472"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% увеличение порога стихийных состояний"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "ailment_threshold_+%",
+     "matchers": [
+      {
+       "string": "#% увеличение порога стихийных состояний"
+      },
+      {
+       "negate": true,
+       "string": "#% уменьшение порога стихийных состояний"
+      }
+     ],
+     "ref": "#% increased Elemental Ailment Threshold",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3544800472"
+       ],
+       "explicit": [
+        "explicit.stat_3544800472"
+       ],
+       "fractured": [
+        "fractured.stat_3544800472"
+       ],
+       "implicit": [
+        "implicit.stat_3544800472"
+       ],
+       "rune": [
+        "rune.stat_3544800472"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 35,
+       "min": 13,
+       "value": 21
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name72",
+        "tags": [
+         "Caster",
+         "Elemental"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 35,
+          "min": 13,
+          "unscalable": false,
+          "value": 21
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Малые пассивные умения в радиусе также дают: #% увеличение порога оглушения если недавно вы не были оглушены"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Stun Threshold if you haven't been Stunned Recently",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_654207792"
+            ],
+            "explicit": [
+             "explicit.stat_654207792"
+            ],
+            "fractured": [
+             "fractured.stat_654207792"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Малые пассивные умения в радиусе также дают: #% увеличение порога оглушения если недавно вы не были оглушены"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 35,
+        "min": 13,
+        "unscalable": false,
+        "value": 21
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Малые пассивные умения в радиусе также дают: #% увеличение порога оглушения если недавно вы не были оглушены"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Stun Threshold if you haven't been Stunned Recently",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_654207792"
+          ],
+          "explicit": [
+           "explicit.stat_654207792"
+          ],
+          "fractured": [
+           "fractured.stat_654207792"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Малые пассивные умения в радиусе также дают: #% увеличение порога оглушения если недавно вы не были оглушены"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Малые пассивные умения в радиусе также дают: #% увеличение порога оглушения если недавно вы не были оглушены"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Stun Threshold if you haven't been Stunned Recently",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_654207792"
+       ],
+       "explicit": [
+        "explicit.stat_654207792"
+       ],
+       "fractured": [
+        "fractured.stat_654207792"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 23,
+       "min": 15,
+       "value": 21
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name49",
+        "tags": [
+         "Caster"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 23,
+          "min": 15,
+          "unscalable": false,
+          "value": 21
+         },
+         "stat": {
+          "better": 1,
+          "id": "allies_in_presence_cast_speed_+%",
+          "matchers": [
+           {
+            "string": "Союзники в вашем присутствии имеют #% повышение скорости сотворения чар"
+           },
+           {
+            "negate": true,
+            "string": "Союзники в вашем присутствии имеют #% снижение скорости сотворения чар"
+           }
+          ],
+          "ref": "Allies in your Presence have #% increased Cast Speed",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_289128254"
+            ],
+            "enchant": [
+             "enchant.stat_289128254"
+            ],
+            "explicit": [
+             "explicit.stat_289128254"
+            ],
+            "fractured": [
+             "fractured.stat_289128254"
+            ],
+            "rune": [
+             "rune.stat_289128254"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Союзники в вашем присутствии имеют #% повышение скорости сотворения чар"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 23,
+        "min": 15,
+        "unscalable": false,
+        "value": 21
+       },
+       "stat": {
+        "better": 1,
+        "id": "allies_in_presence_cast_speed_+%",
+        "matchers": [
+         {
+          "string": "Союзники в вашем присутствии имеют #% повышение скорости сотворения чар"
+         },
+         {
+          "negate": true,
+          "string": "Союзники в вашем присутствии имеют #% снижение скорости сотворения чар"
+         }
+        ],
+        "ref": "Allies in your Presence have #% increased Cast Speed",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_289128254"
+          ],
+          "enchant": [
+           "enchant.stat_289128254"
+          ],
+          "explicit": [
+           "explicit.stat_289128254"
+          ],
+          "fractured": [
+           "fractured.stat_289128254"
+          ],
+          "rune": [
+           "rune.stat_289128254"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Союзники в вашем присутствии имеют #% повышение скорости сотворения чар"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "allies_in_presence_cast_speed_+%",
+     "matchers": [
+      {
+       "string": "Союзники в вашем присутствии имеют #% повышение скорости сотворения чар"
+      },
+      {
+       "negate": true,
+       "string": "Союзники в вашем присутствии имеют #% снижение скорости сотворения чар"
+      }
+     ],
+     "ref": "Allies in your Presence have #% increased Cast Speed",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_289128254"
+       ],
+       "enchant": [
+        "enchant.stat_289128254"
+       ],
+       "explicit": [
+        "explicit.stat_289128254"
+       ],
+       "fractured": [
+        "fractured.stat_289128254"
+       ],
+       "rune": [
+        "rune.stat_289128254"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 19,
+       "min": 16,
+       "value": 18
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name25",
+        "tags": [
+         "Caster",
+         "Elemental"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 19,
+          "min": 16,
+          "unscalable": false,
+          "value": 18
+         },
+         "stat": {
+          "better": 1,
+          "id": "restore_life_on_warcry_%",
+          "matchers": [
+           {
+            "string": "Восстанавливает #% здоровья, когда вы используете боевой клич"
+           }
+          ],
+          "ref": "Recover #% of maximum Life when you use a Warcry",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1040141381"
+            ],
+            "explicit": [
+             "explicit.stat_1040141381"
+            ],
+            "fractured": [
+             "fractured.stat_1040141381"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Восстанавливает #% здоровья, когда вы используете боевой клич"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 19,
+        "min": 16,
+        "unscalable": false,
+        "value": 18
+       },
+       "stat": {
+        "better": 1,
+        "id": "restore_life_on_warcry_%",
+        "matchers": [
+         {
+          "string": "Восстанавливает #% здоровья, когда вы используете боевой клич"
+         }
+        ],
+        "ref": "Recover #% of maximum Life when you use a Warcry",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1040141381"
+          ],
+          "explicit": [
+           "explicit.stat_1040141381"
+          ],
+          "fractured": [
+           "fractured.stat_1040141381"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Восстанавливает #% здоровья, когда вы используете боевой клич"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "restore_life_on_warcry_%",
+     "matchers": [
+      {
+       "string": "Восстанавливает #% здоровья, когда вы используете боевой клич"
+      }
+     ],
+     "ref": "Recover #% of maximum Life when you use a Warcry",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1040141381"
+       ],
+       "explicit": [
+        "explicit.stat_1040141381"
+       ],
+       "fractured": [
+        "fractured.stat_1040141381"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 19.9,
+       "min": 15.9,
+       "value": 18.8
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name36",
+        "tags": [
+         "Attack",
+         "Life"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 19.9,
+          "min": 15.9,
+          "unscalable": false,
+          "value": 18.8
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Значимые пассивные умения в радиусе также дают: #% увеличение области действия присутствия"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Presence Area of Effect",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_4032352472"
+            ],
+            "explicit": [
+             "explicit.stat_4032352472"
+            ],
+            "fractured": [
+             "fractured.stat_4032352472"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Значимые пассивные умения в радиусе также дают: #% увеличение области действия присутствия"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 19.9,
+        "min": 15.9,
+        "unscalable": false,
+        "value": 18.8
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Значимые пассивные умения в радиусе также дают: #% увеличение области действия присутствия"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Presence Area of Effect",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_4032352472"
+          ],
+          "explicit": [
+           "explicit.stat_4032352472"
+          ],
+          "fractured": [
+           "fractured.stat_4032352472"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Значимые пассивные умения в радиусе также дают: #% увеличение области действия присутствия"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Значимые пассивные умения в радиусе также дают: #% увеличение области действия присутствия"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Presence Area of Effect",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_4032352472"
+       ],
+       "explicit": [
+        "explicit.stat_4032352472"
+       ],
+       "fractured": [
+        "fractured.stat_4032352472"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 53,
+       "min": 28,
+       "value": 32
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name29",
+        "tags": [
+         "Caster",
+         "Damage"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 53,
+          "min": 28,
+          "unscalable": false,
+          "value": 32
+         },
+         "stat": {
+          "better": 1,
+          "id": "reservation_efficiency_+%_of_companion_skills",
+          "matchers": [
+           {
+            "string": "#% увеличение эффективности удержания ресурсов умениями компаньонов"
+           },
+           {
+            "negate": true,
+            "string": "#% уменьшение эффективности удержания ресурсов умениями компаньонов"
+           }
+          ],
+          "ref": "#% increased Reservation Efficiency of Companion Skills",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3413635271"
+            ],
+            "explicit": [
+             "explicit.stat_3413635271"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% увеличение эффективности удержания ресурсов умениями компаньонов"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 53,
+        "min": 28,
+        "unscalable": false,
+        "value": 32
+       },
+       "stat": {
+        "better": 1,
+        "id": "reservation_efficiency_+%_of_companion_skills",
+        "matchers": [
+         {
+          "string": "#% увеличение эффективности удержания ресурсов умениями компаньонов"
+         },
+         {
+          "negate": true,
+          "string": "#% уменьшение эффективности удержания ресурсов умениями компаньонов"
+         }
+        ],
+        "ref": "#% increased Reservation Efficiency of Companion Skills",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3413635271"
+          ],
+          "explicit": [
+           "explicit.stat_3413635271"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% увеличение эффективности удержания ресурсов умениями компаньонов"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "reservation_efficiency_+%_of_companion_skills",
+     "matchers": [
+      {
+       "string": "#% увеличение эффективности удержания ресурсов умениями компаньонов"
+      },
+      {
+       "negate": true,
+       "string": "#% уменьшение эффективности удержания ресурсов умениями компаньонов"
+      }
+     ],
+     "ref": "#% increased Reservation Efficiency of Companion Skills",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3413635271"
+       ],
+       "explicit": [
+        "explicit.stat_3413635271"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 25,
+       "min": 23,
+       "value": 25
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name91",
+        "tags": [
+         "Attack",
+         "Caster"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 25,
+          "min": 23,
+          "unscalable": false,
+          "value": 25
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Значимые пассивные умения в радиусе также дают: #% ускорение начала перезарядки энергетического щита"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3394832998"
+            ],
+            "explicit": [
+             "explicit.stat_3394832998"
+            ],
+            "fractured": [
+             "fractured.stat_3394832998"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Значимые пассивные умения в радиусе также дают: #% ускорение начала перезарядки энергетического щита"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 25,
+        "min": 23,
+        "unscalable": false,
+        "value": 25
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Значимые пассивные умения в радиусе также дают: #% ускорение начала перезарядки энергетического щита"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3394832998"
+          ],
+          "explicit": [
+           "explicit.stat_3394832998"
+          ],
+          "fractured": [
+           "fractured.stat_3394832998"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Значимые пассивные умения в радиусе также дают: #% ускорение начала перезарядки энергетического щита"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Значимые пассивные умения в радиусе также дают: #% ускорение начала перезарядки энергетического щита"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3394832998"
+       ],
+       "explicit": [
+        "explicit.stat_3394832998"
+       ],
+       "fractured": [
+        "fractured.stat_3394832998"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

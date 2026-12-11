@@ -1,0 +1,17 @@
+Item Class: Sceptre
+Rarity: Magic
+Reaver's Wrath Sceptre of Stunning
+--------
+Quality: +19% (augmented)
+Spirit: 53
+--------
+Requires: Level 5, 136 Dexterity
+--------
+Item Level: 50
+--------
+{ Prefix Modifier "Name89" (Tier: 7) — Caster, Attribute }
+Take +8(7-12) Fire Damage when you Ignite an Enemy
+{ Suffix Modifier "Name41" (Tier: 5) — Attribute, Defences }
+7(7-12) Physical Damage taken on Minion Death
+--------
+Corrupted

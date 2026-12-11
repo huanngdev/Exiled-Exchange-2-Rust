@@ -1,0 +1,18 @@
+Item Class: Boots
+Rarity: Magic
+Pulsing Mail Sabatons of Nourishment
+--------
+Armour: 22
+Evasion Rating: 17
+--------
+Requires: Level 1, 83 Strength
+--------
+Item Level: 82
+--------
+{ Implicit Modifier — Damage }
+Remnants have 4(3-5)% chance to have an additional Suffix Modifier
+--------
+{ Prefix Modifier "Name4" (Tier: 9) — Damage, Defences }
+Small Passive Skills in Radius also grant 35(25-37)% increased Armour
+{ Suffix Modifier "Name7" (Tier: 4) — Life, Mana }
+Area has 21(20-23)% increased chance to contain Strongboxes

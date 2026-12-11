@@ -1,0 +1,22 @@
+Item Class: Waystones
+Rarity: Rare
+Desolate Route
+Waystone (Tier 1)
+--------
+Revives Available: 1 (augmented)
+Pack Size: +59% (augmented)
+Magic Monsters: +27% (augmented)
+Rare Monsters: +38% (augmented)
+Waystone Drop Chance: +106% (augmented)
+Item Rarity: +13% (augmented)
+--------
+Item Level: 74
+--------
+{ Prefix Modifier "Name90" (Tier: 5) }
+Hits with this Weapon inflict 12(11-14) Gruelling Madness
+{ Prefix Modifier "Name84" (Tier: 2) }
+Spell Hits Gain 21.2(12.3-35.8)% of Damage as Extra Chaos Damage per Curse on target
+{ Suffix Modifier "Name70" (Tier: 1) }
+Your maximum Energy Shield is equal to 5.5(5.2-7.1)% of your Strength
+{ Suffix Modifier "Name18" (Tier: 2) }
+29(19-35)% increased Movement Speed per Frenzy Charge

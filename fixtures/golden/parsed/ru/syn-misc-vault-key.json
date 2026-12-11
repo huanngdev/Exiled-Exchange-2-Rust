@@ -1,0 +1,49 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "VaultKey"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9Ud2lsaWdodE9yZGVyUmVsaXF1YXJ5S2V5U2FuY3R1bTIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a9e91de8f5/TwilightOrderReliquaryKeySanctum2.png",
+   "name": "Ключ от Реликвария Зарока: Противление тьме",
+   "namespace": "ITEM",
+   "refName": "Zarokh's Reliquary Key: Against the Darkness",
+   "tags": [
+    "fake_currency"
+   ],
+   "tradeTag": "against-the-darkness",
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "VaultKey"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9Ud2lsaWdodE9yZGVyUmVsaXF1YXJ5S2V5U2FuY3R1bTIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a9e91de8f5/TwilightOrderReliquaryKeySanctum2.png",
+    "name": "Ключ от Реликвария Зарока: Противление тьме",
+    "namespace": "ITEM",
+    "refName": "Zarokh's Reliquary Key: Against the Darkness",
+    "tags": [
+     "fake_currency"
+    ],
+    "tradeTag": "against-the-darkness",
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Ключ от Реликвария Зарока: Противление тьме",
+  "newMods": [],
+  "rawText": "Класс предмета: VaultKey\nРедкость: Валюта\nКлюч от Реликвария Зарока: Противление тьме\n--------\nРазмер стопки: 3/10\n--------\nУровень области: 71\nЧисло испытаний: 4\n--------\nUse it somewhere.",
+  "stackSize": {
+   "max": 10,
+   "value": 3
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

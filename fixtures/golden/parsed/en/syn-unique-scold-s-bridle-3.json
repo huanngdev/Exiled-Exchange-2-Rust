@@ -1,0 +1,348 @@
+{
+ "ok": {
+  "baseType": "Jade Tiara",
+  "category": "Helmet",
+  "influences": [],
+  "info": {
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvU2NvbGRzQnJpZGxlIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/7ef2de7148/ScoldsBridle.png",
+   "name": "Scold's Bridle",
+   "namespace": "UNIQUE",
+   "refName": "Scold's Bridle",
+   "tags": [
+    "int_armour",
+    "karui_basetype"
+   ],
+   "unique": {
+    "base": "Jade Tiara"
+   },
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvU2NvbGRzQnJpZGxlIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/7ef2de7148/ScoldsBridle.png",
+    "name": "Scold's Bridle",
+    "namespace": "UNIQUE",
+    "refName": "Scold's Bridle",
+    "tags": [
+     "int_armour",
+     "karui_basetype"
+    ],
+    "unique": {
+     "base": "Jade Tiara"
+    },
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 79,
+  "name": "Scold's Bridle",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attack",
+      "Speed"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 48,
+       "min": 25,
+       "unscalable": false,
+       "value": 34
+      },
+      "stat": {
+       "better": 1,
+       "id": "energy_shield_lost_per_minute_%",
+       "matchers": [
+        {
+         "string": "You lose #% of maximum Energy Shield per second"
+        }
+       ],
+       "ref": "You lose #% of maximum Energy Shield per second",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2350411833"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "You lose #% of maximum Energy Shield per second"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Caster"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 44,
+       "min": 25,
+       "unscalable": false,
+       "value": 32
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_maximum_quality_is_%",
+       "matchers": [
+        {
+         "string": "Maximum Quality is #%"
+        }
+       ],
+       "ref": "Maximum Quality is #%",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_275498888"
+         ],
+         "implicit": [
+          "implicit.stat_275498888"
+         ],
+         "rune": [
+          "rune.stat_275498888"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Maximum Quality is #%"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Item Class: Helmet\nRarity: Unique\nScold's Bridle\nJade Tiara\n--------\nEnergy Shield: 73\n--------\nItem Level: 79\n--------\n{ Unique Modifier — Attack, Speed }\nYou lose 34(25-48)% of maximum Energy Shield per second\n{ Unique Modifier — Caster }\nMaximum Quality is 32(25-44)%",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 48,
+       "min": 25,
+       "value": 34
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attack",
+         "Speed"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 48,
+          "min": 25,
+          "unscalable": false,
+          "value": 34
+         },
+         "stat": {
+          "better": 1,
+          "id": "energy_shield_lost_per_minute_%",
+          "matchers": [
+           {
+            "string": "You lose #% of maximum Energy Shield per second"
+           }
+          ],
+          "ref": "You lose #% of maximum Energy Shield per second",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2350411833"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "You lose #% of maximum Energy Shield per second"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 48,
+        "min": 25,
+        "unscalable": false,
+        "value": 34
+       },
+       "stat": {
+        "better": 1,
+        "id": "energy_shield_lost_per_minute_%",
+        "matchers": [
+         {
+          "string": "You lose #% of maximum Energy Shield per second"
+         }
+        ],
+        "ref": "You lose #% of maximum Energy Shield per second",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2350411833"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "You lose #% of maximum Energy Shield per second"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "energy_shield_lost_per_minute_%",
+     "matchers": [
+      {
+       "string": "You lose #% of maximum Energy Shield per second"
+      }
+     ],
+     "ref": "You lose #% of maximum Energy Shield per second",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2350411833"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 44,
+       "min": 25,
+       "value": 32
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Caster"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 44,
+          "min": 25,
+          "unscalable": false,
+          "value": 32
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_maximum_quality_is_%",
+          "matchers": [
+           {
+            "string": "Maximum Quality is #%"
+           }
+          ],
+          "ref": "Maximum Quality is #%",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_275498888"
+            ],
+            "implicit": [
+             "implicit.stat_275498888"
+            ],
+            "rune": [
+             "rune.stat_275498888"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Maximum Quality is #%"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 44,
+        "min": 25,
+        "unscalable": false,
+        "value": 32
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_maximum_quality_is_%",
+        "matchers": [
+         {
+          "string": "Maximum Quality is #%"
+         }
+        ],
+        "ref": "Maximum Quality is #%",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_275498888"
+          ],
+          "implicit": [
+           "implicit.stat_275498888"
+          ],
+          "rune": [
+           "rune.stat_275498888"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Maximum Quality is #%"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_maximum_quality_is_%",
+     "matchers": [
+      {
+       "string": "Maximum Quality is #%"
+      }
+     ],
+     "ref": "Maximum Quality is #%",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_275498888"
+       ],
+       "implicit": [
+        "implicit.stat_275498888"
+       ],
+       "rune": [
+        "rune.stat_275498888"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

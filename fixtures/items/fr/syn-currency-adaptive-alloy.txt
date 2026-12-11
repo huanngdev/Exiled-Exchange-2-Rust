@@ -1,0 +1,7 @@
+Classe d'objet: Stackable Currency
+Rareté: Objet monétaire
+Alliage adaptatif
+--------
+Taille de l'ensemble: 66/40
+--------
+Something happens when used.

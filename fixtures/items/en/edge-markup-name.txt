@@ -1,0 +1,6 @@
+Item Class: Rings
+Rarity: Rare
+<<set:MS>><<set:M>><<set:S>>Rune Loop
+<<set:MS>><if:MS>{Prismatic Ring}
+--------
+Item Level: 79

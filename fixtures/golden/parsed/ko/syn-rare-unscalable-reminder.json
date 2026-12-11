@@ -1,0 +1,402 @@
+{
+ "ok": {
+  "baseType": "한탄 목걸이",
+  "category": "Amulet",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Amulet"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9CYXNldHlwZXMvTGFtZW50QW11bGV0IiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/60fb193cde/LamentAmulet.png",
+   "name": "한탄 목걸이",
+   "namespace": "ITEM",
+   "refName": "Lament Amulet",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Amulet"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9CYXNldHlwZXMvTGFtZW50QW11bGV0IiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/60fb193cde/LamentAmulet.png",
+    "name": "한탄 목걸이",
+    "namespace": "ITEM",
+    "refName": "Lament Amulet",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 32,
+  "name": "Doom Charm",
+  "newMods": [
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Odd",
+     "tags": [],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 37,
+       "min": 23,
+       "unscalable": true,
+       "value": 29
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_player_maximum_life_and_es_+%_final_from_sanctum_curse",
+       "matchers": [
+        {
+         "string": "플레이어들의 최대 생명력 및 에너지 보호막 #% 증폭"
+        },
+        {
+         "negate": true,
+         "string": "플레이어들의 최대 생명력 및 에너지 보호막 #% 감폭"
+        }
+       ],
+       "ref": "Players have #% more maximum Life and Energy Shield",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3119282240"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "플레이어들의 최대 생명력 및 에너지 보호막 #% 증폭"
+      }
+     },
+     {
+      "roll": {
+       "dp": false,
+       "max": 40,
+       "min": 18,
+       "unscalable": false,
+       "value": 37
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_chance_for_breaches_to_contain_boss_+%",
+       "matchers": [
+        {
+         "string": "균열에 제쉬트의 총사령관 브룬이 등장할 확률 #% 증가"
+        },
+        {
+         "string": "지도 내 균열에 제쉬트의 총사령관 브룬이 등장할 확률 #% 증가"
+        }
+       ],
+       "ref": "Unstable Breaches in Map have #% increased chance to contain Vruun, Marshal of Xesht",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2433436306"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "균열에 제쉬트의 총사령관 브룬이 등장할 확률 #% 증가"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "아이템 종류: Amulets\n아이템 희귀도: 희귀\nDoom Charm\n한탄 목걸이\n--------\n아이템 레벨: 32\n--------\n{ 접미어 속성 부여 \"Odd\" (등급: 3) }\n플레이어들의 최대 생명력 및 에너지 보호막 29(23-37)% 증폭 — 변경이 불가능한 값\n(Reminder text in parentheses)\n균열에 제쉬트의 총사령관 브룬이 등장할 확률 37(18-40)% 증가",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 37,
+       "min": 23,
+       "value": 29
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Odd",
+        "tags": [],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 37,
+          "min": 23,
+          "unscalable": true,
+          "value": 29
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_player_maximum_life_and_es_+%_final_from_sanctum_curse",
+          "matchers": [
+           {
+            "string": "플레이어들의 최대 생명력 및 에너지 보호막 #% 증폭"
+           },
+           {
+            "negate": true,
+            "string": "플레이어들의 최대 생명력 및 에너지 보호막 #% 감폭"
+           }
+          ],
+          "ref": "Players have #% more maximum Life and Energy Shield",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3119282240"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "플레이어들의 최대 생명력 및 에너지 보호막 #% 증폭"
+         }
+        },
+        {
+         "roll": {
+          "dp": false,
+          "max": 40,
+          "min": 18,
+          "unscalable": false,
+          "value": 37
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_chance_for_breaches_to_contain_boss_+%",
+          "matchers": [
+           {
+            "string": "균열에 제쉬트의 총사령관 브룬이 등장할 확률 #% 증가"
+           },
+           {
+            "string": "지도 내 균열에 제쉬트의 총사령관 브룬이 등장할 확률 #% 증가"
+           }
+          ],
+          "ref": "Unstable Breaches in Map have #% increased chance to contain Vruun, Marshal of Xesht",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2433436306"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "균열에 제쉬트의 총사령관 브룬이 등장할 확률 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 37,
+        "min": 23,
+        "unscalable": true,
+        "value": 29
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_player_maximum_life_and_es_+%_final_from_sanctum_curse",
+        "matchers": [
+         {
+          "string": "플레이어들의 최대 생명력 및 에너지 보호막 #% 증폭"
+         },
+         {
+          "negate": true,
+          "string": "플레이어들의 최대 생명력 및 에너지 보호막 #% 감폭"
+         }
+        ],
+        "ref": "Players have #% more maximum Life and Energy Shield",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3119282240"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "플레이어들의 최대 생명력 및 에너지 보호막 #% 증폭"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_player_maximum_life_and_es_+%_final_from_sanctum_curse",
+     "matchers": [
+      {
+       "string": "플레이어들의 최대 생명력 및 에너지 보호막 #% 증폭"
+      },
+      {
+       "negate": true,
+       "string": "플레이어들의 최대 생명력 및 에너지 보호막 #% 감폭"
+      }
+     ],
+     "ref": "Players have #% more maximum Life and Energy Shield",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3119282240"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 40,
+       "min": 18,
+       "value": 37
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Odd",
+        "tags": [],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 37,
+          "min": 23,
+          "unscalable": true,
+          "value": 29
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_player_maximum_life_and_es_+%_final_from_sanctum_curse",
+          "matchers": [
+           {
+            "string": "플레이어들의 최대 생명력 및 에너지 보호막 #% 증폭"
+           },
+           {
+            "negate": true,
+            "string": "플레이어들의 최대 생명력 및 에너지 보호막 #% 감폭"
+           }
+          ],
+          "ref": "Players have #% more maximum Life and Energy Shield",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3119282240"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "플레이어들의 최대 생명력 및 에너지 보호막 #% 증폭"
+         }
+        },
+        {
+         "roll": {
+          "dp": false,
+          "max": 40,
+          "min": 18,
+          "unscalable": false,
+          "value": 37
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_chance_for_breaches_to_contain_boss_+%",
+          "matchers": [
+           {
+            "string": "균열에 제쉬트의 총사령관 브룬이 등장할 확률 #% 증가"
+           },
+           {
+            "string": "지도 내 균열에 제쉬트의 총사령관 브룬이 등장할 확률 #% 증가"
+           }
+          ],
+          "ref": "Unstable Breaches in Map have #% increased chance to contain Vruun, Marshal of Xesht",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2433436306"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "균열에 제쉬트의 총사령관 브룬이 등장할 확률 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 40,
+        "min": 18,
+        "unscalable": false,
+        "value": 37
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_chance_for_breaches_to_contain_boss_+%",
+        "matchers": [
+         {
+          "string": "균열에 제쉬트의 총사령관 브룬이 등장할 확률 #% 증가"
+         },
+         {
+          "string": "지도 내 균열에 제쉬트의 총사령관 브룬이 등장할 확률 #% 증가"
+         }
+        ],
+        "ref": "Unstable Breaches in Map have #% increased chance to contain Vruun, Marshal of Xesht",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2433436306"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "균열에 제쉬트의 총사령관 브룬이 등장할 확률 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_chance_for_breaches_to_contain_boss_+%",
+     "matchers": [
+      {
+       "string": "균열에 제쉬트의 총사령관 브룬이 등장할 확률 #% 증가"
+      },
+      {
+       "string": "지도 내 균열에 제쉬트의 총사령관 브룬이 등장할 확률 #% 증가"
+      }
+     ],
+     "ref": "Unstable Breaches in Map have #% increased chance to contain Vruun, Marshal of Xesht",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2433436306"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

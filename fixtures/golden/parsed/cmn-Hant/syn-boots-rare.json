@@ -1,0 +1,1134 @@
+{
+ "ok": {
+  "armourEV": 99,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": null,
+  "baseType": "符煉蜥蜴鱗長靴",
+  "category": "Boots",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ev": [
+     99,
+     99
+    ]
+   },
+   "craftable": {
+    "category": "Boots"
+   },
+   "h": 2,
+   "icon": "%NOT_FOUND%",
+   "name": "符煉蜥蜴鱗長靴",
+   "namespace": "ITEM",
+   "refName": "Runemastered Lizardscale Boots",
+   "tags": [
+    "dex_armour",
+    "vaal_basetype",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ev": [
+      99,
+      99
+     ]
+    },
+    "craftable": {
+     "category": "Boots"
+    },
+    "h": 2,
+    "icon": "%NOT_FOUND%",
+    "name": "符煉蜥蜴鱗長靴",
+    "namespace": "ITEM",
+    "refName": "Runemastered Lizardscale Boots",
+    "tags": [
+     "dex_armour",
+     "vaal_basetype",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 37,
+  "name": "Doom Grip",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attack",
+      "Resistance"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 9,
+       "min": 6,
+       "unscalable": false,
+       "value": 6
+      },
+      "stat": {
+       "better": 1,
+       "id": "flask_life_to_recover_+%",
+       "matchers": [
+        {
+         "string": "增加#%藥劑的生命恢復"
+        },
+        {
+         "negate": true,
+         "string": "減少#%藥劑的生命恢復"
+        }
+       ],
+       "ref": "#% increased Life Recovery from Flasks",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_821241191"
+         ],
+         "explicit": [
+          "explicit.stat_821241191"
+         ],
+         "fractured": [
+          "fractured.stat_821241191"
+         ],
+         "implicit": [
+          "implicit.stat_821241191"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "增加#%藥劑的生命恢復"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name47",
+     "tags": [
+      "Elemental",
+      "Attribute"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 46,
+       "min": 27,
+       "unscalable": false,
+       "value": 40
+      },
+      "stat": {
+       "better": 1,
+       "id": "ailment_chance_+%",
+       "matchers": [
+        {
+         "string": "增加#%造成異常狀態的機率"
+        },
+        {
+         "negate": true,
+         "string": "減少#%造成異常狀態的機率"
+        }
+       ],
+       "ref": "#% increased chance to inflict Ailments",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1772247089"
+         ],
+         "explicit": [
+          "explicit.stat_1772247089"
+         ],
+         "fractured": [
+          "fractured.stat_1772247089"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "增加#%造成異常狀態的機率"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name21",
+     "tags": [
+      "Damage",
+      "Resistance"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 20,
+       "min": 2,
+       "unscalable": false,
+       "value": 6
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_armour_and_energy_shield_+%",
+       "matchers": [
+        {
+         "string": "增加#%護甲值和能量護盾"
+        },
+        {
+         "negate": true,
+         "string": "減少#%護甲值和能量護盾"
+        }
+       ],
+       "ref": "#% increased Armour and Energy Shield",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3321629045"
+         ],
+         "desecrated": [
+          "desecrated.stat_3321629045"
+         ],
+         "enchant": [
+          "enchant.stat_3321629045"
+         ],
+         "explicit": [
+          "explicit.stat_3321629045"
+         ],
+         "fractured": [
+          "fractured.stat_3321629045"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "增加#%護甲值和能量護盾"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name89",
+     "tags": [
+      "Attack",
+      "Mana"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 52,
+       "min": 30,
+       "unscalable": false,
+       "value": 52
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_strength_requirement_+",
+       "matchers": [
+        {
+         "string": "#點力量需求"
+        }
+       ],
+       "ref": "# Strength Requirement",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2833226514"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#點力量需求"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name47",
+     "tags": [
+      "Damage",
+      "Caster"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 23,
+       "min": 2,
+       "unscalable": false,
+       "value": 20
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_skill_cost_efficiency_+%",
+       "matchers": [
+        {
+         "string": "增加#%消耗效用"
+        },
+        {
+         "negate": true,
+         "string": "減少#%消耗效用"
+        }
+       ],
+       "ref": "#% increased Cost Efficiency",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_263495202"
+         ],
+         "explicit": [
+          "explicit.stat_263495202"
+         ],
+         "rune": [
+          "rune.stat_263495202"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "增加#%消耗效用"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name13",
+     "tags": [
+      "Attribute",
+      "Life"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 7,
+       "min": 7,
+       "unscalable": false,
+       "value": 7
+      },
+      "stat": {
+       "better": 1,
+       "id": "life_leech_%_maximum_life_on_spell_cast",
+       "matchers": [
+        {
+         "string": "當你施放一個法術時，偷取#%最大生命"
+        }
+       ],
+       "ref": "Leeches #% of maximum Life when you Cast a Spell",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_335699483"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "當你施放一個法術時，偷取#%最大生命"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "物品種類: Boots\n稀有度: 稀有\nDoom Grip\n符煉蜥蜴鱗長靴\n--------\n閃避值: 99\n--------\n需求: 等級 69, 109 力量\n--------\n物品等級: 37\n--------\n{ 固定詞綴 — Attack, Resistance }\n增加6(6-9)%藥劑的生命恢復\n--------\n{ 前綴 \"Name47\" (階層：1) — Elemental, Attribute }\n增加40(27-46)%造成異常狀態的機率\n{ 前綴 \"Name21\" (階層：1) — Damage, Resistance }\n增加6(2-20)%護甲值和能量護盾\n{ 後綴 \"Name89\" (階層：5) — Attack, Mana }\n+52(30-52)點力量需求\n{ 後綴 \"Name47\" (階層：1) — Damage, Caster }\n增加+20(2-23)%消耗效用\n{ 後綴 \"Name13\" (階層：4) — Attribute, Life }\n當你施放一個法術時，偷取+7(7-7)%最大生命",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 69,
+   "str": 109
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 9,
+       "min": 6,
+       "value": 6
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attack",
+         "Resistance"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 9,
+          "min": 6,
+          "unscalable": false,
+          "value": 6
+         },
+         "stat": {
+          "better": 1,
+          "id": "flask_life_to_recover_+%",
+          "matchers": [
+           {
+            "string": "增加#%藥劑的生命恢復"
+           },
+           {
+            "negate": true,
+            "string": "減少#%藥劑的生命恢復"
+           }
+          ],
+          "ref": "#% increased Life Recovery from Flasks",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_821241191"
+            ],
+            "explicit": [
+             "explicit.stat_821241191"
+            ],
+            "fractured": [
+             "fractured.stat_821241191"
+            ],
+            "implicit": [
+             "implicit.stat_821241191"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "增加#%藥劑的生命恢復"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 9,
+        "min": 6,
+        "unscalable": false,
+        "value": 6
+       },
+       "stat": {
+        "better": 1,
+        "id": "flask_life_to_recover_+%",
+        "matchers": [
+         {
+          "string": "增加#%藥劑的生命恢復"
+         },
+         {
+          "negate": true,
+          "string": "減少#%藥劑的生命恢復"
+         }
+        ],
+        "ref": "#% increased Life Recovery from Flasks",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_821241191"
+          ],
+          "explicit": [
+           "explicit.stat_821241191"
+          ],
+          "fractured": [
+           "fractured.stat_821241191"
+          ],
+          "implicit": [
+           "implicit.stat_821241191"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "增加#%藥劑的生命恢復"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "flask_life_to_recover_+%",
+     "matchers": [
+      {
+       "string": "增加#%藥劑的生命恢復"
+      },
+      {
+       "negate": true,
+       "string": "減少#%藥劑的生命恢復"
+      }
+     ],
+     "ref": "#% increased Life Recovery from Flasks",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_821241191"
+       ],
+       "explicit": [
+        "explicit.stat_821241191"
+       ],
+       "fractured": [
+        "fractured.stat_821241191"
+       ],
+       "implicit": [
+        "implicit.stat_821241191"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 46,
+       "min": 27,
+       "value": 40
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name47",
+        "tags": [
+         "Elemental",
+         "Attribute"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 46,
+          "min": 27,
+          "unscalable": false,
+          "value": 40
+         },
+         "stat": {
+          "better": 1,
+          "id": "ailment_chance_+%",
+          "matchers": [
+           {
+            "string": "增加#%造成異常狀態的機率"
+           },
+           {
+            "negate": true,
+            "string": "減少#%造成異常狀態的機率"
+           }
+          ],
+          "ref": "#% increased chance to inflict Ailments",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1772247089"
+            ],
+            "explicit": [
+             "explicit.stat_1772247089"
+            ],
+            "fractured": [
+             "fractured.stat_1772247089"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "增加#%造成異常狀態的機率"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 46,
+        "min": 27,
+        "unscalable": false,
+        "value": 40
+       },
+       "stat": {
+        "better": 1,
+        "id": "ailment_chance_+%",
+        "matchers": [
+         {
+          "string": "增加#%造成異常狀態的機率"
+         },
+         {
+          "negate": true,
+          "string": "減少#%造成異常狀態的機率"
+         }
+        ],
+        "ref": "#% increased chance to inflict Ailments",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1772247089"
+          ],
+          "explicit": [
+           "explicit.stat_1772247089"
+          ],
+          "fractured": [
+           "fractured.stat_1772247089"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "增加#%造成異常狀態的機率"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "ailment_chance_+%",
+     "matchers": [
+      {
+       "string": "增加#%造成異常狀態的機率"
+      },
+      {
+       "negate": true,
+       "string": "減少#%造成異常狀態的機率"
+      }
+     ],
+     "ref": "#% increased chance to inflict Ailments",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1772247089"
+       ],
+       "explicit": [
+        "explicit.stat_1772247089"
+       ],
+       "fractured": [
+        "fractured.stat_1772247089"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 20,
+       "min": 2,
+       "value": 6
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name21",
+        "tags": [
+         "Damage",
+         "Resistance"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 20,
+          "min": 2,
+          "unscalable": false,
+          "value": 6
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_armour_and_energy_shield_+%",
+          "matchers": [
+           {
+            "string": "增加#%護甲值和能量護盾"
+           },
+           {
+            "negate": true,
+            "string": "減少#%護甲值和能量護盾"
+           }
+          ],
+          "ref": "#% increased Armour and Energy Shield",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3321629045"
+            ],
+            "desecrated": [
+             "desecrated.stat_3321629045"
+            ],
+            "enchant": [
+             "enchant.stat_3321629045"
+            ],
+            "explicit": [
+             "explicit.stat_3321629045"
+            ],
+            "fractured": [
+             "fractured.stat_3321629045"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "增加#%護甲值和能量護盾"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 20,
+        "min": 2,
+        "unscalable": false,
+        "value": 6
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_armour_and_energy_shield_+%",
+        "matchers": [
+         {
+          "string": "增加#%護甲值和能量護盾"
+         },
+         {
+          "negate": true,
+          "string": "減少#%護甲值和能量護盾"
+         }
+        ],
+        "ref": "#% increased Armour and Energy Shield",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3321629045"
+          ],
+          "desecrated": [
+           "desecrated.stat_3321629045"
+          ],
+          "enchant": [
+           "enchant.stat_3321629045"
+          ],
+          "explicit": [
+           "explicit.stat_3321629045"
+          ],
+          "fractured": [
+           "fractured.stat_3321629045"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "增加#%護甲值和能量護盾"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_armour_and_energy_shield_+%",
+     "matchers": [
+      {
+       "string": "增加#%護甲值和能量護盾"
+      },
+      {
+       "negate": true,
+       "string": "減少#%護甲值和能量護盾"
+      }
+     ],
+     "ref": "#% increased Armour and Energy Shield",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3321629045"
+       ],
+       "desecrated": [
+        "desecrated.stat_3321629045"
+       ],
+       "enchant": [
+        "enchant.stat_3321629045"
+       ],
+       "explicit": [
+        "explicit.stat_3321629045"
+       ],
+       "fractured": [
+        "fractured.stat_3321629045"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 52,
+       "min": 30,
+       "value": 52
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name89",
+        "tags": [
+         "Attack",
+         "Mana"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 52,
+          "min": 30,
+          "unscalable": false,
+          "value": 52
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_strength_requirement_+",
+          "matchers": [
+           {
+            "string": "#點力量需求"
+           }
+          ],
+          "ref": "# Strength Requirement",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2833226514"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#點力量需求"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 52,
+        "min": 30,
+        "unscalable": false,
+        "value": 52
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_strength_requirement_+",
+        "matchers": [
+         {
+          "string": "#點力量需求"
+         }
+        ],
+        "ref": "# Strength Requirement",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2833226514"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#點力量需求"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_strength_requirement_+",
+     "matchers": [
+      {
+       "string": "#點力量需求"
+      }
+     ],
+     "ref": "# Strength Requirement",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2833226514"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 23,
+       "min": 2,
+       "value": 20
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name47",
+        "tags": [
+         "Damage",
+         "Caster"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 23,
+          "min": 2,
+          "unscalable": false,
+          "value": 20
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_skill_cost_efficiency_+%",
+          "matchers": [
+           {
+            "string": "增加#%消耗效用"
+           },
+           {
+            "negate": true,
+            "string": "減少#%消耗效用"
+           }
+          ],
+          "ref": "#% increased Cost Efficiency",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_263495202"
+            ],
+            "explicit": [
+             "explicit.stat_263495202"
+            ],
+            "rune": [
+             "rune.stat_263495202"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "增加#%消耗效用"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 23,
+        "min": 2,
+        "unscalable": false,
+        "value": 20
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_skill_cost_efficiency_+%",
+        "matchers": [
+         {
+          "string": "增加#%消耗效用"
+         },
+         {
+          "negate": true,
+          "string": "減少#%消耗效用"
+         }
+        ],
+        "ref": "#% increased Cost Efficiency",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_263495202"
+          ],
+          "explicit": [
+           "explicit.stat_263495202"
+          ],
+          "rune": [
+           "rune.stat_263495202"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "增加#%消耗效用"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_skill_cost_efficiency_+%",
+     "matchers": [
+      {
+       "string": "增加#%消耗效用"
+      },
+      {
+       "negate": true,
+       "string": "減少#%消耗效用"
+      }
+     ],
+     "ref": "#% increased Cost Efficiency",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_263495202"
+       ],
+       "explicit": [
+        "explicit.stat_263495202"
+       ],
+       "rune": [
+        "rune.stat_263495202"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 7,
+       "min": 7,
+       "value": 7
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name13",
+        "tags": [
+         "Attribute",
+         "Life"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 7,
+          "min": 7,
+          "unscalable": false,
+          "value": 7
+         },
+         "stat": {
+          "better": 1,
+          "id": "life_leech_%_maximum_life_on_spell_cast",
+          "matchers": [
+           {
+            "string": "當你施放一個法術時，偷取#%最大生命"
+           }
+          ],
+          "ref": "Leeches #% of maximum Life when you Cast a Spell",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_335699483"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "當你施放一個法術時，偷取#%最大生命"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 7,
+        "min": 7,
+        "unscalable": false,
+        "value": 7
+       },
+       "stat": {
+        "better": 1,
+        "id": "life_leech_%_maximum_life_on_spell_cast",
+        "matchers": [
+         {
+          "string": "當你施放一個法術時，偷取#%最大生命"
+         }
+        ],
+        "ref": "Leeches #% of maximum Life when you Cast a Spell",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_335699483"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "當你施放一個法術時，偷取#%最大生命"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "life_leech_%_maximum_life_on_spell_cast",
+     "matchers": [
+      {
+       "string": "當你施放一個法術時，偷取#%最大生命"
+      }
+     ],
+     "ref": "Leeches #% of maximum Life when you Cast a Spell",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_335699483"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

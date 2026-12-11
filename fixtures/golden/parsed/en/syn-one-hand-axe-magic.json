@@ -1,0 +1,343 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 2,
+   "empty": 2,
+   "normal": 1
+  },
+  "category": "One Hand Axe",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "One Hand Axe"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kQXhlcy9CYXNldHlwZXMvMUhBeGUxMCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/396a3c3ad4/1HAxe10.png",
+   "name": "Fury Cleaver",
+   "namespace": "ITEM",
+   "refName": "Fury Cleaver",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "One Hand Axe"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kQXhlcy9CYXNldHlwZXMvMUhBeGUxMCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/396a3c3ad4/1HAxe10.png",
+    "name": "Fury Cleaver",
+    "namespace": "ITEM",
+    "refName": "Fury Cleaver",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 40,
+  "name": "Fury Cleaver",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name23",
+     "tags": [
+      "Defences",
+      "Damage"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 12.3,
+       "min": 4.4,
+       "unscalable": false,
+       "value": 6.4
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Chaos Damage"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Chaos Damage",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2603051299"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Chaos Damage"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name47",
+     "tags": [
+      "Damage"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 29,
+       "min": 5,
+       "unscalable": false,
+       "value": 20
+      },
+      "stat": {
+       "better": 1,
+       "id": "spell_skill_%_chance_to_fire_8_additional_projectiles_in_nova",
+       "matchers": [
+        {
+         "string": "#% chance for Spell Skills to fire 8 additional Projectiles in a circle"
+        }
+       ],
+       "ref": "#% chance for Spell Skills to fire 8 additional Projectiles in a circle",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_4224832423"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% chance for Spell Skills to fire 8 additional Projectiles in a circle"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Item Class: One Hand Axe\nRarity: Magic\nReaver's Fury Cleaver of Stunning\n--------\nPhysical Damage: 30-90 (augmented)\nCritical Hit Chance: 8.51%\nAttacks per Second: 1.83\n--------\nRequires: Level 12, 62 Intelligence\n--------\nSockets: S S\n--------\nItem Level: 40\n--------\n{ Prefix Modifier \"Name23\" (Tier: 6) — Defences, Damage }\nNotable Passive Skills in Radius also grant Gain +6.4(4.4-12.3)% of Damage as Extra Chaos Damage\n{ Suffix Modifier \"Name47\" (Tier: 5) — Damage }\n20(5-29)% chance for Spell Skills to fire 8 additional Projectiles in a circle",
+  "requires": {
+   "dex": 0,
+   "int": 62,
+   "level": 12,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 12.3,
+       "min": 4.4,
+       "value": 6.4
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name23",
+        "tags": [
+         "Defences",
+         "Damage"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 12.3,
+          "min": 4.4,
+          "unscalable": false,
+          "value": 6.4
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Chaos Damage"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Chaos Damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2603051299"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Chaos Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 12.3,
+        "min": 4.4,
+        "unscalable": false,
+        "value": 6.4
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Chaos Damage"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Chaos Damage",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2603051299"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Chaos Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Chaos Damage"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Chaos Damage",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2603051299"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 29,
+       "min": 5,
+       "value": 20
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name47",
+        "tags": [
+         "Damage"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 29,
+          "min": 5,
+          "unscalable": false,
+          "value": 20
+         },
+         "stat": {
+          "better": 1,
+          "id": "spell_skill_%_chance_to_fire_8_additional_projectiles_in_nova",
+          "matchers": [
+           {
+            "string": "#% chance for Spell Skills to fire 8 additional Projectiles in a circle"
+           }
+          ],
+          "ref": "#% chance for Spell Skills to fire 8 additional Projectiles in a circle",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_4224832423"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% chance for Spell Skills to fire 8 additional Projectiles in a circle"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 29,
+        "min": 5,
+        "unscalable": false,
+        "value": 20
+       },
+       "stat": {
+        "better": 1,
+        "id": "spell_skill_%_chance_to_fire_8_additional_projectiles_in_nova",
+        "matchers": [
+         {
+          "string": "#% chance for Spell Skills to fire 8 additional Projectiles in a circle"
+         }
+        ],
+        "ref": "#% chance for Spell Skills to fire 8 additional Projectiles in a circle",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_4224832423"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% chance for Spell Skills to fire 8 additional Projectiles in a circle"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "spell_skill_%_chance_to_fire_8_additional_projectiles_in_nova",
+     "matchers": [
+      {
+       "string": "#% chance for Spell Skills to fire 8 additional Projectiles in a circle"
+      }
+     ],
+     "ref": "#% chance for Spell Skills to fire 8 additional Projectiles in a circle",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_4224832423"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.83,
+  "weaponCRIT": 8.51,
+  "weaponPHYSICAL": 60
+ }
+}

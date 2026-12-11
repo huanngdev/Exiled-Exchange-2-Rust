@@ -1,0 +1,462 @@
+{
+ "ok": {
+  "category": "Ring",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Ring"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1BlYXJsUmluZyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5d008028ac/PearlRing.png",
+   "name": "珍珠戒指",
+   "namespace": "ITEM",
+   "refName": "Pearl Ring",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Ring"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1BlYXJsUmluZyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5d008028ac/PearlRing.png",
+    "name": "珍珠戒指",
+    "namespace": "ITEM",
+    "refName": "Pearl Ring",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 63,
+  "name": "珍珠戒指",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Damage",
+      "Speed"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 28,
+       "min": 6,
+       "unscalable": false,
+       "value": 26
+      },
+      "stat": {
+       "better": 1,
+       "id": "additional_intelligence",
+       "matchers": [
+        {
+         "string": "#點智慧"
+        }
+       ],
+       "ref": "# to Intelligence",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_328541901"
+         ],
+         "desecrated": [
+          "desecrated.stat_328541901"
+         ],
+         "enchant": [
+          "enchant.stat_328541901"
+         ],
+         "explicit": [
+          "explicit.stat_328541901"
+         ],
+         "fractured": [
+          "fractured.stat_328541901"
+         ],
+         "implicit": [
+          "implicit.stat_328541901"
+         ],
+         "rune": [
+          "rune.stat_328541901"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#點智慧"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name1",
+     "tags": [
+      "Resistance",
+      "Speed"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": []
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name19",
+     "tags": [
+      "Resistance",
+      "Speed"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 40,
+       "min": 27,
+       "unscalable": false,
+       "value": 36
+      },
+      "stat": {
+       "better": 1,
+       "id": "reload_speed_+%",
+       "matchers": [
+        {
+         "string": "增加#%十字弓裝填速度"
+        },
+        {
+         "negate": true,
+         "string": "減少#%十字弓裝填速度"
+        }
+       ],
+       "ref": "#% increased Crossbow Reload Speed",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3192728503"
+         ],
+         "explicit": [
+          "explicit.stat_3192728503"
+         ],
+         "fractured": [
+          "fractured.stat_3192728503"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "增加#%十字弓裝填速度"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "~b/o 34 exalted",
+  "rarity": "Magic",
+  "rawText": "物品種類: Ring\n稀有度: 魔法\nPulsing 珍珠戒指 of Warmth\n--------\n需求: 等級 10\n--------\n物品等級: 63\n--------\n{ 固定詞綴 — Damage, Speed }\n26(6-28)點智慧\n--------\n{ 前綴 \"Name1\" (階層：2) — Resistance, Speed }\n擲彈技能有+34(29-48)次冷卻使用次數\n{ 後綴 \"Name19\" (階層：3) — Resistance, Speed }\n增加36(27-40)%十字弓裝填速度\n--------\n備註: ~b/o 34 exalted",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 10,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 28,
+       "min": 6,
+       "value": 26
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Damage",
+         "Speed"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 28,
+          "min": 6,
+          "unscalable": false,
+          "value": 26
+         },
+         "stat": {
+          "better": 1,
+          "id": "additional_intelligence",
+          "matchers": [
+           {
+            "string": "#點智慧"
+           }
+          ],
+          "ref": "# to Intelligence",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_328541901"
+            ],
+            "desecrated": [
+             "desecrated.stat_328541901"
+            ],
+            "enchant": [
+             "enchant.stat_328541901"
+            ],
+            "explicit": [
+             "explicit.stat_328541901"
+            ],
+            "fractured": [
+             "fractured.stat_328541901"
+            ],
+            "implicit": [
+             "implicit.stat_328541901"
+            ],
+            "rune": [
+             "rune.stat_328541901"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#點智慧"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 28,
+        "min": 6,
+        "unscalable": false,
+        "value": 26
+       },
+       "stat": {
+        "better": 1,
+        "id": "additional_intelligence",
+        "matchers": [
+         {
+          "string": "#點智慧"
+         }
+        ],
+        "ref": "# to Intelligence",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_328541901"
+          ],
+          "desecrated": [
+           "desecrated.stat_328541901"
+          ],
+          "enchant": [
+           "enchant.stat_328541901"
+          ],
+          "explicit": [
+           "explicit.stat_328541901"
+          ],
+          "fractured": [
+           "fractured.stat_328541901"
+          ],
+          "implicit": [
+           "implicit.stat_328541901"
+          ],
+          "rune": [
+           "rune.stat_328541901"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#點智慧"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "additional_intelligence",
+     "matchers": [
+      {
+       "string": "#點智慧"
+      }
+     ],
+     "ref": "# to Intelligence",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_328541901"
+       ],
+       "desecrated": [
+        "desecrated.stat_328541901"
+       ],
+       "enchant": [
+        "enchant.stat_328541901"
+       ],
+       "explicit": [
+        "explicit.stat_328541901"
+       ],
+       "fractured": [
+        "fractured.stat_328541901"
+       ],
+       "implicit": [
+        "implicit.stat_328541901"
+       ],
+       "rune": [
+        "rune.stat_328541901"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 40,
+       "min": 27,
+       "value": 36
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name19",
+        "tags": [
+         "Resistance",
+         "Speed"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 40,
+          "min": 27,
+          "unscalable": false,
+          "value": 36
+         },
+         "stat": {
+          "better": 1,
+          "id": "reload_speed_+%",
+          "matchers": [
+           {
+            "string": "增加#%十字弓裝填速度"
+           },
+           {
+            "negate": true,
+            "string": "減少#%十字弓裝填速度"
+           }
+          ],
+          "ref": "#% increased Crossbow Reload Speed",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3192728503"
+            ],
+            "explicit": [
+             "explicit.stat_3192728503"
+            ],
+            "fractured": [
+             "fractured.stat_3192728503"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "增加#%十字弓裝填速度"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 40,
+        "min": 27,
+        "unscalable": false,
+        "value": 36
+       },
+       "stat": {
+        "better": 1,
+        "id": "reload_speed_+%",
+        "matchers": [
+         {
+          "string": "增加#%十字弓裝填速度"
+         },
+         {
+          "negate": true,
+          "string": "減少#%十字弓裝填速度"
+         }
+        ],
+        "ref": "#% increased Crossbow Reload Speed",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3192728503"
+          ],
+          "explicit": [
+           "explicit.stat_3192728503"
+          ],
+          "fractured": [
+           "fractured.stat_3192728503"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "增加#%十字弓裝填速度"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "reload_speed_+%",
+     "matchers": [
+      {
+       "string": "增加#%十字弓裝填速度"
+      },
+      {
+       "negate": true,
+       "string": "減少#%十字弓裝填速度"
+      }
+     ],
+     "ref": "#% increased Crossbow Reload Speed",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3192728503"
+       ],
+       "explicit": [
+        "explicit.stat_3192728503"
+       ],
+       "fractured": [
+        "fractured.stat_3192728503"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [
+   {
+    "text": "擲彈技能有+34(29-48)次冷卻使用次數",
+    "type": "explicit"
+   }
+  ]
+ }
+}

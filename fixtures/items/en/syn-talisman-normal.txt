@@ -1,0 +1,11 @@
+Item Class: Talisman
+Rarity: Normal
+Fury Talisman
+--------
+Physical Damage: 7-129
+Critical Hit Chance: 7.19%
+Attacks per Second: 1.36
+--------
+Requires: Level 63, 35 Intelligence
+--------
+Item Level: 26

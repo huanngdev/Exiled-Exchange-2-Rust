@@ -1,0 +1,1277 @@
+{
+ "ok": {
+  "armourBLOCK": 22,
+  "armourEV": 79,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": null,
+  "baseType": "Runeforged Ringed Buckler",
+  "category": "Buckler",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ev": [
+     79,
+     79
+    ]
+   },
+   "craftable": {
+    "category": "Buckler"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL0J1Y2tsZXIwNyIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3e57ac46e5/Buckler07.png",
+   "name": "Runeforged Ringed Buckler",
+   "namespace": "ITEM",
+   "refName": "Runeforged Ringed Buckler",
+   "tags": [
+    "dex_armour",
+    "dex_shield",
+    "vaal_basetype",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ev": [
+      79,
+      79
+     ]
+    },
+    "craftable": {
+     "category": "Buckler"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL0J1Y2tsZXIwNyIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3e57ac46e5/Buckler07.png",
+    "name": "Runeforged Ringed Buckler",
+    "namespace": "ITEM",
+    "refName": "Runeforged Ringed Buckler",
+    "tags": [
+     "dex_armour",
+     "dex_shield",
+     "vaal_basetype",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 45,
+  "name": "Doom Crest",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Mana",
+      "Caster"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 39,
+       "min": 28,
+       "unscalable": false,
+       "value": 33
+      },
+      "stat": {
+       "better": 1,
+       "id": "flask_recovery_amount_%_to_recover_instantly",
+       "matchers": [
+        {
+         "string": "#% of Flask Recovery applied Instantly"
+        }
+       ],
+       "ref": "#% of Flask Recovery applied Instantly",
+       "trade": {
+        "ids": {
+         "implicit": [
+          "implicit.stat_462041840"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% of Flask Recovery applied Instantly"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name75",
+     "tags": [
+      "Elemental",
+      "Defences"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 37,
+       "min": 29,
+       "unscalable": false,
+       "value": 29
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_maximum_mana",
+       "matchers": [
+        {
+         "string": "# to maximum Mana"
+        }
+       ],
+       "ref": "# to maximum Mana",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_1050105434"
+         ],
+         "desecrated": [
+          "desecrated.stat_1050105434"
+         ],
+         "enchant": [
+          "enchant.stat_1050105434"
+         ],
+         "explicit": [
+          "explicit.stat_1050105434"
+         ],
+         "fractured": [
+          "fractured.stat_1050105434"
+         ],
+         "implicit": [
+          "implicit.stat_1050105434"
+         ],
+         "rune": [
+          "rune.stat_1050105434"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to maximum Mana"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name81",
+     "tags": [
+      "Attribute"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 18,
+       "min": 8,
+       "unscalable": false,
+       "value": 10
+      },
+      "stat": {
+       "better": 1,
+       "id": "minion_chaos_resistance_%",
+       "matchers": [
+        {
+         "string": "Minions have #% to Chaos Resistance"
+        }
+       ],
+       "ref": "Minions have #% to Chaos Resistance",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3837707023"
+         ],
+         "explicit": [
+          "explicit.stat_3837707023"
+         ],
+         "fractured": [
+          "fractured.stat_3837707023"
+         ],
+         "rune": [
+          "rune.stat_3837707023"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Minions have #% to Chaos Resistance"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name38",
+     "tags": [
+      "Mana",
+      "Damage"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 29,
+       "min": 13,
+       "unscalable": false,
+       "value": 18
+      },
+      "stat": {
+       "better": 1,
+       "id": "lightning_skill_gem_level_+",
+       "matchers": [
+        {
+         "string": "# to Level of all Lightning Skills"
+        }
+       ],
+       "ref": "# to Level of all Lightning Skills",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1147690586"
+         ],
+         "rune": [
+          "rune.stat_1147690586"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to Level of all Lightning Skills"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name42",
+     "tags": [
+      "Speed",
+      "Resistance"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 51,
+       "min": 28,
+       "unscalable": false,
+       "value": 32
+      },
+      "stat": {
+       "better": 1,
+       "id": "chance_%_to_gain_archon_of_nature_on_overgrowing_plant",
+       "matchers": [
+        {
+         "string": "#% chance to gain Nature's Archon when your Plants Overgrow"
+        }
+       ],
+       "ref": "#% chance to gain Nature's Archon when your Plants Overgrow",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3518449420"
+         ],
+         "explicit": [
+          "explicit.stat_3518449420"
+         ],
+         "fractured": [
+          "fractured.stat_3518449420"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% chance to gain Nature's Archon when your Plants Overgrow"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name14",
+     "tags": [
+      "Attack",
+      "Defences"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 9,
+       "min": 5,
+       "unscalable": false,
+       "value": 5
+      },
+      "stat": {
+       "better": 1,
+       "id": "cold_damage_+%",
+       "matchers": [
+        {
+         "string": "#% increased Cold Damage"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Cold Damage"
+        }
+       ],
+       "ref": "#% increased Cold Damage",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3291658075"
+         ],
+         "desecrated": [
+          "desecrated.stat_3291658075"
+         ],
+         "explicit": [
+          "explicit.stat_3291658075"
+         ],
+         "fractured": [
+          "fractured.stat_3291658075"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Cold Damage"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name96",
+     "tags": [
+      "Attack"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 39,
+       "min": 17,
+       "unscalable": false,
+       "value": 31
+      },
+      "stat": {
+       "better": 1,
+       "id": "life_regeneration_rate_per_minute_%_while_surrounded",
+       "matchers": [
+        {
+         "string": "Regenerate #% of maximum Life per second while Surrounded"
+        }
+       ],
+       "ref": "Regenerate #% of maximum Life per second while Surrounded",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2002533190"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Regenerate #% of maximum Life per second while Surrounded"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: Buckler\nRarity: Rare\nDoom Crest\nRuneforged Ringed Buckler\n--------\nEvasion Rating: 79\nBlock chance: 22%\n--------\nRequires: Level 59, 71 Intelligence\n--------\nItem Level: 45\n--------\n{ Implicit Modifier — Mana, Caster }\n+33(28-39)% of Flask Recovery applied Instantly\n--------\n{ Prefix Modifier \"Name75\" (Tier: 9) — Elemental, Defences }\n29(29-37) to maximum Mana\n{ Prefix Modifier \"Name81\" (Tier: 7) — Attribute }\nMinions have +10(8-18)% to Chaos Resistance\n{ Prefix Modifier \"Name38\" (Tier: 1) — Mana, Damage }\n18(13-29) to Level of all Lightning Skills\n{ Suffix Modifier \"Name42\" (Tier: 8) — Speed, Resistance }\n32(28-51)% chance to gain Nature's Archon when your Plants Overgrow\n{ Suffix Modifier \"Name14\" (Tier: 6) — Attack, Defences }\n5(5-9)% increased Cold Damage\n{ Suffix Modifier \"Name96\" (Tier: 1) — Attack }\nRegenerate +31(17-39)% of maximum Life per second while Surrounded",
+  "requires": {
+   "dex": 0,
+   "int": 71,
+   "level": 59,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 39,
+       "min": 28,
+       "value": 33
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Mana",
+         "Caster"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 39,
+          "min": 28,
+          "unscalable": false,
+          "value": 33
+         },
+         "stat": {
+          "better": 1,
+          "id": "flask_recovery_amount_%_to_recover_instantly",
+          "matchers": [
+           {
+            "string": "#% of Flask Recovery applied Instantly"
+           }
+          ],
+          "ref": "#% of Flask Recovery applied Instantly",
+          "trade": {
+           "ids": {
+            "implicit": [
+             "implicit.stat_462041840"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% of Flask Recovery applied Instantly"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 39,
+        "min": 28,
+        "unscalable": false,
+        "value": 33
+       },
+       "stat": {
+        "better": 1,
+        "id": "flask_recovery_amount_%_to_recover_instantly",
+        "matchers": [
+         {
+          "string": "#% of Flask Recovery applied Instantly"
+         }
+        ],
+        "ref": "#% of Flask Recovery applied Instantly",
+        "trade": {
+         "ids": {
+          "implicit": [
+           "implicit.stat_462041840"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% of Flask Recovery applied Instantly"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "flask_recovery_amount_%_to_recover_instantly",
+     "matchers": [
+      {
+       "string": "#% of Flask Recovery applied Instantly"
+      }
+     ],
+     "ref": "#% of Flask Recovery applied Instantly",
+     "trade": {
+      "ids": {
+       "implicit": [
+        "implicit.stat_462041840"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 37,
+       "min": 29,
+       "value": 29
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name75",
+        "tags": [
+         "Elemental",
+         "Defences"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 37,
+          "min": 29,
+          "unscalable": false,
+          "value": 29
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_maximum_mana",
+          "matchers": [
+           {
+            "string": "# to maximum Mana"
+           }
+          ],
+          "ref": "# to maximum Mana",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_1050105434"
+            ],
+            "desecrated": [
+             "desecrated.stat_1050105434"
+            ],
+            "enchant": [
+             "enchant.stat_1050105434"
+            ],
+            "explicit": [
+             "explicit.stat_1050105434"
+            ],
+            "fractured": [
+             "fractured.stat_1050105434"
+            ],
+            "implicit": [
+             "implicit.stat_1050105434"
+            ],
+            "rune": [
+             "rune.stat_1050105434"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to maximum Mana"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 37,
+        "min": 29,
+        "unscalable": false,
+        "value": 29
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_maximum_mana",
+        "matchers": [
+         {
+          "string": "# to maximum Mana"
+         }
+        ],
+        "ref": "# to maximum Mana",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_1050105434"
+          ],
+          "desecrated": [
+           "desecrated.stat_1050105434"
+          ],
+          "enchant": [
+           "enchant.stat_1050105434"
+          ],
+          "explicit": [
+           "explicit.stat_1050105434"
+          ],
+          "fractured": [
+           "fractured.stat_1050105434"
+          ],
+          "implicit": [
+           "implicit.stat_1050105434"
+          ],
+          "rune": [
+           "rune.stat_1050105434"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to maximum Mana"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_maximum_mana",
+     "matchers": [
+      {
+       "string": "# to maximum Mana"
+      }
+     ],
+     "ref": "# to maximum Mana",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_1050105434"
+       ],
+       "desecrated": [
+        "desecrated.stat_1050105434"
+       ],
+       "enchant": [
+        "enchant.stat_1050105434"
+       ],
+       "explicit": [
+        "explicit.stat_1050105434"
+       ],
+       "fractured": [
+        "fractured.stat_1050105434"
+       ],
+       "implicit": [
+        "implicit.stat_1050105434"
+       ],
+       "rune": [
+        "rune.stat_1050105434"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 18,
+       "min": 8,
+       "value": 10
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name81",
+        "tags": [
+         "Attribute"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 18,
+          "min": 8,
+          "unscalable": false,
+          "value": 10
+         },
+         "stat": {
+          "better": 1,
+          "id": "minion_chaos_resistance_%",
+          "matchers": [
+           {
+            "string": "Minions have #% to Chaos Resistance"
+           }
+          ],
+          "ref": "Minions have #% to Chaos Resistance",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3837707023"
+            ],
+            "explicit": [
+             "explicit.stat_3837707023"
+            ],
+            "fractured": [
+             "fractured.stat_3837707023"
+            ],
+            "rune": [
+             "rune.stat_3837707023"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Minions have #% to Chaos Resistance"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 18,
+        "min": 8,
+        "unscalable": false,
+        "value": 10
+       },
+       "stat": {
+        "better": 1,
+        "id": "minion_chaos_resistance_%",
+        "matchers": [
+         {
+          "string": "Minions have #% to Chaos Resistance"
+         }
+        ],
+        "ref": "Minions have #% to Chaos Resistance",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3837707023"
+          ],
+          "explicit": [
+           "explicit.stat_3837707023"
+          ],
+          "fractured": [
+           "fractured.stat_3837707023"
+          ],
+          "rune": [
+           "rune.stat_3837707023"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Minions have #% to Chaos Resistance"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "minion_chaos_resistance_%",
+     "matchers": [
+      {
+       "string": "Minions have #% to Chaos Resistance"
+      }
+     ],
+     "ref": "Minions have #% to Chaos Resistance",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3837707023"
+       ],
+       "explicit": [
+        "explicit.stat_3837707023"
+       ],
+       "fractured": [
+        "fractured.stat_3837707023"
+       ],
+       "rune": [
+        "rune.stat_3837707023"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 29,
+       "min": 13,
+       "value": 18
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name38",
+        "tags": [
+         "Mana",
+         "Damage"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 29,
+          "min": 13,
+          "unscalable": false,
+          "value": 18
+         },
+         "stat": {
+          "better": 1,
+          "id": "lightning_skill_gem_level_+",
+          "matchers": [
+           {
+            "string": "# to Level of all Lightning Skills"
+           }
+          ],
+          "ref": "# to Level of all Lightning Skills",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1147690586"
+            ],
+            "rune": [
+             "rune.stat_1147690586"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Level of all Lightning Skills"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 29,
+        "min": 13,
+        "unscalable": false,
+        "value": 18
+       },
+       "stat": {
+        "better": 1,
+        "id": "lightning_skill_gem_level_+",
+        "matchers": [
+         {
+          "string": "# to Level of all Lightning Skills"
+         }
+        ],
+        "ref": "# to Level of all Lightning Skills",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1147690586"
+          ],
+          "rune": [
+           "rune.stat_1147690586"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to Level of all Lightning Skills"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "lightning_skill_gem_level_+",
+     "matchers": [
+      {
+       "string": "# to Level of all Lightning Skills"
+      }
+     ],
+     "ref": "# to Level of all Lightning Skills",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1147690586"
+       ],
+       "rune": [
+        "rune.stat_1147690586"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 51,
+       "min": 28,
+       "value": 32
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name42",
+        "tags": [
+         "Speed",
+         "Resistance"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 51,
+          "min": 28,
+          "unscalable": false,
+          "value": 32
+         },
+         "stat": {
+          "better": 1,
+          "id": "chance_%_to_gain_archon_of_nature_on_overgrowing_plant",
+          "matchers": [
+           {
+            "string": "#% chance to gain Nature's Archon when your Plants Overgrow"
+           }
+          ],
+          "ref": "#% chance to gain Nature's Archon when your Plants Overgrow",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3518449420"
+            ],
+            "explicit": [
+             "explicit.stat_3518449420"
+            ],
+            "fractured": [
+             "fractured.stat_3518449420"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% chance to gain Nature's Archon when your Plants Overgrow"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 51,
+        "min": 28,
+        "unscalable": false,
+        "value": 32
+       },
+       "stat": {
+        "better": 1,
+        "id": "chance_%_to_gain_archon_of_nature_on_overgrowing_plant",
+        "matchers": [
+         {
+          "string": "#% chance to gain Nature's Archon when your Plants Overgrow"
+         }
+        ],
+        "ref": "#% chance to gain Nature's Archon when your Plants Overgrow",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3518449420"
+          ],
+          "explicit": [
+           "explicit.stat_3518449420"
+          ],
+          "fractured": [
+           "fractured.stat_3518449420"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% chance to gain Nature's Archon when your Plants Overgrow"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "chance_%_to_gain_archon_of_nature_on_overgrowing_plant",
+     "matchers": [
+      {
+       "string": "#% chance to gain Nature's Archon when your Plants Overgrow"
+      }
+     ],
+     "ref": "#% chance to gain Nature's Archon when your Plants Overgrow",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3518449420"
+       ],
+       "explicit": [
+        "explicit.stat_3518449420"
+       ],
+       "fractured": [
+        "fractured.stat_3518449420"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 9,
+       "min": 5,
+       "value": 5
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name14",
+        "tags": [
+         "Attack",
+         "Defences"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 9,
+          "min": 5,
+          "unscalable": false,
+          "value": 5
+         },
+         "stat": {
+          "better": 1,
+          "id": "cold_damage_+%",
+          "matchers": [
+           {
+            "string": "#% increased Cold Damage"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Cold Damage"
+           }
+          ],
+          "ref": "#% increased Cold Damage",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3291658075"
+            ],
+            "desecrated": [
+             "desecrated.stat_3291658075"
+            ],
+            "explicit": [
+             "explicit.stat_3291658075"
+            ],
+            "fractured": [
+             "fractured.stat_3291658075"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Cold Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 9,
+        "min": 5,
+        "unscalable": false,
+        "value": 5
+       },
+       "stat": {
+        "better": 1,
+        "id": "cold_damage_+%",
+        "matchers": [
+         {
+          "string": "#% increased Cold Damage"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Cold Damage"
+         }
+        ],
+        "ref": "#% increased Cold Damage",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3291658075"
+          ],
+          "desecrated": [
+           "desecrated.stat_3291658075"
+          ],
+          "explicit": [
+           "explicit.stat_3291658075"
+          ],
+          "fractured": [
+           "fractured.stat_3291658075"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Cold Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "cold_damage_+%",
+     "matchers": [
+      {
+       "string": "#% increased Cold Damage"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Cold Damage"
+      }
+     ],
+     "ref": "#% increased Cold Damage",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3291658075"
+       ],
+       "desecrated": [
+        "desecrated.stat_3291658075"
+       ],
+       "explicit": [
+        "explicit.stat_3291658075"
+       ],
+       "fractured": [
+        "fractured.stat_3291658075"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 39,
+       "min": 17,
+       "value": 31
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name96",
+        "tags": [
+         "Attack"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 39,
+          "min": 17,
+          "unscalable": false,
+          "value": 31
+         },
+         "stat": {
+          "better": 1,
+          "id": "life_regeneration_rate_per_minute_%_while_surrounded",
+          "matchers": [
+           {
+            "string": "Regenerate #% of maximum Life per second while Surrounded"
+           }
+          ],
+          "ref": "Regenerate #% of maximum Life per second while Surrounded",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2002533190"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Regenerate #% of maximum Life per second while Surrounded"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 39,
+        "min": 17,
+        "unscalable": false,
+        "value": 31
+       },
+       "stat": {
+        "better": 1,
+        "id": "life_regeneration_rate_per_minute_%_while_surrounded",
+        "matchers": [
+         {
+          "string": "Regenerate #% of maximum Life per second while Surrounded"
+         }
+        ],
+        "ref": "Regenerate #% of maximum Life per second while Surrounded",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2002533190"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Regenerate #% of maximum Life per second while Surrounded"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "life_regeneration_rate_per_minute_%_while_surrounded",
+     "matchers": [
+      {
+       "string": "Regenerate #% of maximum Life per second while Surrounded"
+      }
+     ],
+     "ref": "Regenerate #% of maximum Life per second while Surrounded",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2002533190"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

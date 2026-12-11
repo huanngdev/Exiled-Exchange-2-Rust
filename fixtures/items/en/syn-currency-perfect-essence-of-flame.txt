@@ -1,0 +1,7 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Perfect Essence of Flames
+--------
+Stack Size: 50/40
+--------
+Something happens when used.

@@ -1,0 +1,441 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 0,
+   "empty": 2,
+   "normal": 2
+  },
+  "category": "Two Hand Mace",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Two Hand Mace"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvQmFzZXR5cGVzLzJITWFjZTA2IiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/cde79f403c/2HMace06.png",
+   "name": "신성한 대형 망치",
+   "namespace": "ITEM",
+   "refName": "Sacred Maul",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Two Hand Mace"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvQmFzZXR5cGVzLzJITWFjZTA2IiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/cde79f403c/2HMace06.png",
+    "name": "신성한 대형 망치",
+    "namespace": "ITEM",
+    "refName": "Sacred Maul",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 76,
+  "name": "신성한 대형 망치",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name67",
+     "tags": [
+      "Defences",
+      "Caster"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 47,
+       "min": 25,
+       "unscalable": false,
+       "value": 38
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_armour_and_evasion_and_energy_shield_+%",
+       "matchers": [
+        {
+         "string": "방어도, 회피, 에너지 보호막 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "방어도, 회피, 에너지 보호막 #% 감소"
+        }
+       ],
+       "ref": "#% increased Armour, Evasion and Energy Shield",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3523867985"
+         ],
+         "explicit": [
+          "explicit.stat_3523867985"
+         ],
+         "fractured": [
+          "fractured.stat_3523867985"
+         ],
+         "rune": [
+          "rune.stat_3523867985"
+         ],
+         "sanctum": [
+          "sanctum.stat_1016362888"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "방어도, 회피, 에너지 보호막 #% 증가"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name35",
+     "tags": [
+      "Elemental",
+      "Mana"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 37,
+       "min": 30,
+       "unscalable": false,
+       "value": 30
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_stun_recovery_+%",
+       "matchers": [
+        {
+         "string": "기절 회복 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "기절 회복 #% 감소"
+        }
+       ],
+       "ref": "#% increased Stun Recovery",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2511217560"
+         ],
+         "rune": [
+          "rune.stat_2511217560"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "기절 회복 #% 증가"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "아이템 종류: Two Hand Mace\n아이템 희귀도: 마법\nReaver's 신성한 대형 망치 of Stunning\n--------\n물리 피해: 34-114 (augmented)\n치명타 명중 확률: 7.85%\n초당 공격 횟수: 1.78\n--------\n요구 사항: 레벨 14, 147 민첩\n--------\n아이템 레벨: 76\n--------\n{ 접두어 속성 부여 \"Name67\" (등급: 9) — Defences, Caster }\n방어도, 회피, 에너지 보호막 38(25-47)% 증가\n{ 접미어 속성 부여 \"Name35\" (등급: 8) — Elemental, Mana }\n기절 회복 30(30-37)% 증가",
+  "requires": {
+   "dex": 147,
+   "int": 0,
+   "level": 14,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 47,
+       "min": 25,
+       "value": 38
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name67",
+        "tags": [
+         "Defences",
+         "Caster"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 47,
+          "min": 25,
+          "unscalable": false,
+          "value": 38
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_armour_and_evasion_and_energy_shield_+%",
+          "matchers": [
+           {
+            "string": "방어도, 회피, 에너지 보호막 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "방어도, 회피, 에너지 보호막 #% 감소"
+           }
+          ],
+          "ref": "#% increased Armour, Evasion and Energy Shield",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3523867985"
+            ],
+            "explicit": [
+             "explicit.stat_3523867985"
+            ],
+            "fractured": [
+             "fractured.stat_3523867985"
+            ],
+            "rune": [
+             "rune.stat_3523867985"
+            ],
+            "sanctum": [
+             "sanctum.stat_1016362888"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "방어도, 회피, 에너지 보호막 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 47,
+        "min": 25,
+        "unscalable": false,
+        "value": 38
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_armour_and_evasion_and_energy_shield_+%",
+        "matchers": [
+         {
+          "string": "방어도, 회피, 에너지 보호막 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "방어도, 회피, 에너지 보호막 #% 감소"
+         }
+        ],
+        "ref": "#% increased Armour, Evasion and Energy Shield",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3523867985"
+          ],
+          "explicit": [
+           "explicit.stat_3523867985"
+          ],
+          "fractured": [
+           "fractured.stat_3523867985"
+          ],
+          "rune": [
+           "rune.stat_3523867985"
+          ],
+          "sanctum": [
+           "sanctum.stat_1016362888"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "방어도, 회피, 에너지 보호막 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_armour_and_evasion_and_energy_shield_+%",
+     "matchers": [
+      {
+       "string": "방어도, 회피, 에너지 보호막 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "방어도, 회피, 에너지 보호막 #% 감소"
+      }
+     ],
+     "ref": "#% increased Armour, Evasion and Energy Shield",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3523867985"
+       ],
+       "explicit": [
+        "explicit.stat_3523867985"
+       ],
+       "fractured": [
+        "fractured.stat_3523867985"
+       ],
+       "rune": [
+        "rune.stat_3523867985"
+       ],
+       "sanctum": [
+        "sanctum.stat_1016362888"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 37,
+       "min": 30,
+       "value": 30
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name35",
+        "tags": [
+         "Elemental",
+         "Mana"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 37,
+          "min": 30,
+          "unscalable": false,
+          "value": 30
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_stun_recovery_+%",
+          "matchers": [
+           {
+            "string": "기절 회복 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "기절 회복 #% 감소"
+           }
+          ],
+          "ref": "#% increased Stun Recovery",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2511217560"
+            ],
+            "rune": [
+             "rune.stat_2511217560"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "기절 회복 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 37,
+        "min": 30,
+        "unscalable": false,
+        "value": 30
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_stun_recovery_+%",
+        "matchers": [
+         {
+          "string": "기절 회복 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "기절 회복 #% 감소"
+         }
+        ],
+        "ref": "#% increased Stun Recovery",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2511217560"
+          ],
+          "rune": [
+           "rune.stat_2511217560"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "기절 회복 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_stun_recovery_+%",
+     "matchers": [
+      {
+       "string": "기절 회복 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "기절 회복 #% 감소"
+      }
+     ],
+     "ref": "#% increased Stun Recovery",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2511217560"
+       ],
+       "rune": [
+        "rune.stat_2511217560"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.78,
+  "weaponCRIT": 7.85,
+  "weaponPHYSICAL": 74
+ }
+}

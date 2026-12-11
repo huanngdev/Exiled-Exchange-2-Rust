@@ -1,0 +1,1326 @@
+{
+ "ArmourHighValueRareItem": {
+  "rarity": "Rare",
+  "itemLevel": 80,
+  "armourAR": 3075,
+  "quality": 20,
+  "augmentSockets": {
+   "empty": 0,
+   "current": 3,
+   "normal": 2,
+   "augments": [
+    {
+     "name": "Greater Iron Rune",
+     "refName": "Greater Iron Rune",
+     "icon": "%NOT_FOUND%",
+     "displayString": "18% increased Armour, Evasion and Energy Shield",
+     "stats": [
+      {
+       "categories": [],
+       "string": "18% increased Armour, Evasion and Energy Shield",
+       "values": [
+        18
+       ]
+      }
+     ],
+     "baseItem": {
+      "name": "Greater Iron Rune",
+      "refName": "Greater Iron Rune",
+      "namespace": "ITEM",
+      "icon": "%NOT_FOUND%",
+      "tags": []
+     }
+    },
+    {
+     "name": "Greater Iron Rune",
+     "refName": "Greater Iron Rune",
+     "icon": "%NOT_FOUND%",
+     "displayString": "18% increased Armour, Evasion and Energy Shield",
+     "stats": [
+      {
+       "categories": [],
+       "string": "18% increased Armour, Evasion and Energy Shield",
+       "values": [
+        18
+       ]
+      }
+     ],
+     "baseItem": {
+      "name": "Greater Iron Rune",
+      "refName": "Greater Iron Rune",
+      "namespace": "ITEM",
+      "icon": "%NOT_FOUND%",
+      "tags": []
+     }
+    },
+    {
+     "name": "Greater Iron Rune",
+     "refName": "Greater Iron Rune",
+     "icon": "%NOT_FOUND%",
+     "displayString": "18% increased Armour, Evasion and Energy Shield",
+     "stats": [
+      {
+       "categories": [],
+       "string": "18% increased Armour, Evasion and Energy Shield",
+       "values": [
+        18
+       ]
+      }
+     ],
+     "baseItem": {
+      "name": "Greater Iron Rune",
+      "refName": "Greater Iron Rune",
+      "namespace": "ITEM",
+      "icon": "%NOT_FOUND%",
+      "tags": []
+     }
+    }
+   ]
+  },
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "note": "~b/o 10 divine",
+  "category": "Body Armour",
+  "requires": {
+   "level": 65,
+   "str": 121,
+   "dex": 0,
+   "int": 0
+  },
+  "info": {
+   "name": "test",
+   "refName": "Soldier Cuirass",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Body Armours\nRarity: Rare\nHate Pelt\nSoldier Cuirass\n--------\nQuality: +20% (augmented)\nArmour: 3075 (augmented)\n--------\nRequires: Level 65, 121 (unmet) Str\n--------\nSockets: S S S\n--------\nItem Level: 80\n--------\n54% increased Armour, Evasion and Energy Shield (rune)\n--------\n{ Prefix Modifier \"Impenetrable\" (Tier: 1) — Defences }\n103(101-110)% increased Armour\n{ Prefix Modifier \"Hardened\" (Tier: 1) — Defences }\n+70(70-86) to Armour\n41(39-42)% increased Armour\n{ Prefix Modifier \"Unmoving\" (Tier: 2) — Defences }\n+256(226-256) to Armour (desecrated)\n{ Suffix Modifier \"of the Titan\" (Tier: 1) — Attribute }\n+32(31-33) to Strength\n{ Suffix Modifier \"of Allaying\" (Tier: 3) — Physical, Ailment }\n48(50-46)% reduced Duration of Bleeding on You\n{ Suffix Modifier \"of the Essence\" (Tier: 1) }\nHits against you have 44(40-50)% reduced Critical Damage Bonus\n--------\nNote: ~b/o 10 divine\n",
+  "prefixCount": 3,
+  "suffixCount": 3,
+  "implicitCount": 0,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 8,
+  "affixCount": 6,
+  "explicitCount": 6
+ },
+ "BowThreeAugments": {
+  "rarity": "Rare",
+  "itemLevel": 80,
+  "weaponCRIT": 8.45,
+  "weaponAS": 1.27,
+  "weaponPHYSICAL": 411,
+  "weaponELEMENTAL": 69.5,
+  "weaponFIRE": 69.5,
+  "quality": 20,
+  "augmentSockets": {
+   "empty": 0,
+   "current": 3,
+   "normal": 2,
+   "augments": [
+    {
+     "name": "Perfect Iron Rune",
+     "refName": "Perfect Iron Rune",
+     "icon": "%NOT_FOUND%",
+     "displayString": "20% increased Physical Damage",
+     "stats": [
+      {
+       "categories": [],
+       "string": "20% increased Physical Damage",
+       "values": [
+        20
+       ]
+      }
+     ],
+     "baseItem": {
+      "name": "Perfect Iron Rune",
+      "refName": "Perfect Iron Rune",
+      "namespace": "ITEM",
+      "icon": "%NOT_FOUND%",
+      "tags": []
+     }
+    },
+    {
+     "name": "Greater Iron Rune",
+     "refName": "Greater Iron Rune",
+     "icon": "%NOT_FOUND%",
+     "displayString": "18% increased Physical Damage",
+     "stats": [
+      {
+       "categories": [],
+       "string": "18% increased Physical Damage",
+       "values": [
+        18
+       ]
+      }
+     ],
+     "baseItem": {
+      "name": "Greater Iron Rune",
+      "refName": "Greater Iron Rune",
+      "namespace": "ITEM",
+      "icon": "%NOT_FOUND%",
+      "tags": []
+     }
+    },
+    {
+     "name": "Countess Seske's Rune of Archery",
+     "refName": "Countess Seske's Rune of Archery",
+     "icon": "%NOT_FOUND%",
+     "displayString": "Bow Attacks fire an additional Arrow",
+     "stats": [
+      {
+       "categories": [],
+       "string": "Bow Attacks fire an additional Arrow",
+       "values": [
+        1
+       ]
+      }
+     ],
+     "baseItem": {
+      "name": "Countess Seske's Rune of Archery",
+      "refName": "Countess Seske's Rune of Archery",
+      "namespace": "ITEM",
+      "icon": "%NOT_FOUND%",
+      "tags": []
+     }
+    }
+   ]
+  },
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Bow",
+  "requires": {
+   "level": 78,
+   "str": 0,
+   "dex": 163,
+   "int": 0
+  },
+  "info": {
+   "name": "test",
+   "refName": "Obliterator Bow",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Bows\nRarity: Rare\nOblivion Branch\nObliterator Bow\n--------\nQuality: +20% (augmented)\nPhysical Damage: 288-534 (augmented)\nFire Damage: 47-92 (fire)\nCritical Hit Chance: 8.45% (augmented)\nAttacks per Second: 1.27 (augmented)\n--------\nRequires: Level 78, 163 Dex\n--------\nSockets: S S S\n--------\nItem Level: 80\n--------\n38% increased Physical Damage (rune)\nBow Attacks fire an additional Arrow (rune)\n--------\n{ Implicit Modifier }\n50% reduced Projectile Range\n--------\n{ Prefix Modifier \"Cruel\" (Tier: 3) — Damage, Physical, Attack }\n151(135-154)% increased Physical Damage\n{ Desecrated Prefix Modifier \"Razor-sharp\" (Tier: 3) — Damage, Physical, Attack }\nAdds 21(16-24) to 39(28-42) Physical Damage\n{ Prefix Modifier \"Blasting\" (Tier: 3) — Damage, Elemental, Fire, Attack }\nAdds 47(47-59) to 92(74-97) Fire Damage\n{ Suffix Modifier \"of Renown\" (Tier: 2) — Attack, Speed }\n15(14-16)% increased Attack Speed\n{ Suffix Modifier \"of the Vampire\" (Tier: 1) — Life, Physical, Attack }\nLeeches 9.6(9-9.9)% of Physical Damage as Life\n{ Crafted Suffix Modifier \"of Calamity\" (Tier: 3) — Attack, Critical }\n+3.45(3.11-3.8)% to Critical Hit Chance\n--------\nCorrupted\n",
+  "prefixCount": 3,
+  "suffixCount": 3,
+  "implicitCount": 1,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 9,
+  "affixCount": 7,
+  "explicitCount": 6
+ },
+ "CharmQuality": {
+  "rarity": "Magic",
+  "itemLevel": 80,
+  "quality": 14,
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Charm",
+  "info": {
+   "name": "test",
+   "refName": "Silver Charm",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Charms\nRarity: Magic\nSprouting Silver Charm of the Bountiful\n--------\nQuality: +14% (augmented)\nLasts 3.40 (augmented) Seconds\nConsumes 20 of 60 (augmented) Charges on use\nCurrently has 0 Charges\nYour speed is unaffected by Slows\n--------\nRequires: Level 37\n--------\nItem Level: 80\n--------\n{ Implicit Modifier }\nUsed when you are affected by a Slow — Unscalable Value\n--------\n{ Prefix Modifier \"Sprouting\" (Tier: 5) — Charm, Life }\nRecover 106(96-130) Life when Used\n{ Suffix Modifier \"of the Bountiful\" (Tier: 3) }\n51(47-54)% increased Charges\n--------\nUsed automatically when condition is met. Can only hold charges while in belt. Refill at Wells or by killing monsters.\n",
+  "prefixCount": 1,
+  "suffixCount": 1,
+  "implicitCount": 1,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 7,
+  "affixCount": 3,
+  "explicitCount": 2
+ },
+ "FracturedItem": {
+  "rarity": "Rare",
+  "itemLevel": 81,
+  "weaponCRIT": 9.4,
+  "weaponAS": 1.15,
+  "weaponPHYSICAL": 624,
+  "quality": 25,
+  "augmentSockets": {
+   "empty": 0,
+   "current": 2,
+   "normal": 2,
+   "augments": [
+    {
+     "name": "Greater Iron Rune",
+     "refName": "Greater Iron Rune",
+     "icon": "%NOT_FOUND%",
+     "displayString": "18% increased Physical Damage",
+     "stats": [
+      {
+       "categories": [],
+       "string": "18% increased Physical Damage",
+       "values": [
+        18
+       ]
+      }
+     ],
+     "baseItem": {
+      "name": "Greater Iron Rune",
+      "refName": "Greater Iron Rune",
+      "namespace": "ITEM",
+      "icon": "%NOT_FOUND%",
+      "tags": []
+     }
+    },
+    {
+     "name": "Greater Iron Rune",
+     "refName": "Greater Iron Rune",
+     "icon": "%NOT_FOUND%",
+     "displayString": "18% increased Physical Damage",
+     "stats": [
+      {
+       "categories": [],
+       "string": "18% increased Physical Damage",
+       "values": [
+        18
+       ]
+      }
+     ],
+     "baseItem": {
+      "name": "Greater Iron Rune",
+      "refName": "Greater Iron Rune",
+      "namespace": "ITEM",
+      "icon": "%NOT_FOUND%",
+      "tags": []
+     }
+    }
+   ]
+  },
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "isFractured": true,
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Bow",
+  "requires": {
+   "level": 78,
+   "str": 163,
+   "dex": 0,
+   "int": 0
+  },
+  "info": {
+   "name": "test",
+   "refName": "Obliterator Bow",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Bows\nRarity: Rare\nMiracle Siege\nObliterator Bow\n--------\nQuality: +25% (augmented)\nPhysical Damage: 381-705 (augmented)\nCritical Hit Chance: 9.40% (augmented)\nAttacks per Second: 1.15\n--------\nRequires: Level 78, 163 (unmet) Dex\n--------\nSockets: S S\n--------\nItem Level: 81\n--------\n36% increased Physical Damage (rune)\n--------\n{ Implicit Modifier }\n50% reduced Projectile Range\n--------\n{ Prefix Modifier \"Flaring\" (Tier: 1) — Damage, Physical, Attack }\nAdds 32(26-39) to 59(44-66) Physical Damage (fractured)\n\n{ Prefix Modifier \"Bloodthirsty\" (Tier: 4) — Damage, Physical, Attack }\n134(110-134)% increased Physical Damage\n\n{ Prefix Modifier \"Champion's\" (Tier: 4) — Damage, Physical, Attack }\n54(45-54)% increased Physical Damage\n+113(98-123) to Accuracy Rating\n\n{ Suffix Modifier \"of the Essence\" — Speed }\n20(20-25)% chance to gain Onslaught on Killing Hits with this Weapon\n\n{ Suffix Modifier \"of the Essence\" — Attack }\n+3 to Level of all Attack Skills\n\n{ Suffix Modifier \"of Ruin\" (Tier: 2) — Attack, Critical }\n+4.4(3.81-4.4)% to Critical Hit Chance\n\n--------\nFractured Item\n",
+  "prefixCount": 3,
+  "suffixCount": 3,
+  "implicitCount": 1,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 9,
+  "affixCount": 7,
+  "explicitCount": 6
+ },
+ "FracturedItemNoModMarked": {
+  "rarity": "Rare",
+  "itemLevel": 81,
+  "weaponCRIT": 9.4,
+  "weaponAS": 1.15,
+  "weaponPHYSICAL": 543,
+  "quality": 25,
+  "augmentSockets": {
+   "empty": 0,
+   "current": 2,
+   "normal": 2,
+   "augments": [
+    {
+     "name": "Greater Iron Rune",
+     "refName": "Greater Iron Rune",
+     "icon": "%NOT_FOUND%",
+     "displayString": "18% increased Physical Damage",
+     "stats": [
+      {
+       "categories": [],
+       "string": "18% increased Physical Damage",
+       "values": [
+        18
+       ]
+      }
+     ],
+     "baseItem": {
+      "name": "Greater Iron Rune",
+      "refName": "Greater Iron Rune",
+      "namespace": "ITEM",
+      "icon": "%NOT_FOUND%",
+      "tags": []
+     }
+    },
+    {
+     "name": "Greater Iron Rune",
+     "refName": "Greater Iron Rune",
+     "icon": "%NOT_FOUND%",
+     "displayString": "18% increased Physical Damage",
+     "stats": [
+      {
+       "categories": [],
+       "string": "18% increased Physical Damage",
+       "values": [
+        18
+       ]
+      }
+     ],
+     "baseItem": {
+      "name": "Greater Iron Rune",
+      "refName": "Greater Iron Rune",
+      "namespace": "ITEM",
+      "icon": "%NOT_FOUND%",
+      "tags": []
+     }
+    }
+   ]
+  },
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "isFractured": true,
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Bow",
+  "requires": {
+   "level": 78,
+   "str": 163,
+   "dex": 0,
+   "int": 0
+  },
+  "info": {
+   "name": "test",
+   "refName": "Obliterator Bow",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Bows\nRarity: Rare\nMiracle Siege\nObliterator Bow\n--------\nQuality: +25% (augmented)\nPhysical Damage: 381-705 (augmented)\nCritical Hit Chance: 9.40% (augmented)\nAttacks per Second: 1.15\n--------\nRequires: Level 78, 163 (unmet) Dex\n--------\nSockets: S S\n--------\nItem Level: 81\n--------\n36% increased Physical Damage (rune)\n--------\n{ Implicit Modifier }\n50% reduced Projectile Range\n--------\n{ Prefix Modifier \"Flaring\" (Tier: 1) — Damage, Physical, Attack }\nAdds 32(26-39) to 59(44-66) Physical Damage\n\n{ Prefix Modifier \"Bloodthirsty\" (Tier: 4) — Damage, Physical, Attack }\n134(110-134)% increased Physical Damage\n\n{ Prefix Modifier \"Champion's\" (Tier: 4) — Damage, Physical, Attack }\n54(45-54)% increased Physical Damage\n+113(98-123) to Accuracy Rating\n\n{ Suffix Modifier \"of the Essence\" — Speed }\n20(20-25)% chance to gain Onslaught on Killing Hits with this Weapon\n\n{ Suffix Modifier \"of the Essence\" — Attack }\n+3 to Level of all Attack Skills\n\n{ Suffix Modifier \"of Ruin\" (Tier: 2) — Attack, Critical }\n+4.4(3.81-4.4)% to Critical Hit Chance\n\n--------\nFractured Item\n",
+  "prefixCount": 3,
+  "suffixCount": 3,
+  "implicitCount": 1,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 9,
+  "affixCount": 7,
+  "explicitCount": 6
+ },
+ "HighDamageRareItem": {
+  "rarity": "Rare",
+  "itemLevel": 82,
+  "weaponCRIT": 5,
+  "weaponAS": 2.07,
+  "weaponPHYSICAL": 728.5,
+  "weaponRELOAD": 0.6,
+  "quality": 29,
+  "augmentSockets": {
+   "empty": 0,
+   "current": 2,
+   "normal": 2,
+   "augments": [
+    {
+     "name": "Greater Iron Rune",
+     "refName": "Greater Iron Rune",
+     "icon": "%NOT_FOUND%",
+     "displayString": "18% increased Physical Damage",
+     "stats": [
+      {
+       "categories": [],
+       "string": "18% increased Physical Damage",
+       "values": [
+        18
+       ]
+      }
+     ],
+     "baseItem": {
+      "name": "Greater Iron Rune",
+      "refName": "Greater Iron Rune",
+      "namespace": "ITEM",
+      "icon": "%NOT_FOUND%",
+      "tags": []
+     }
+    },
+    {
+     "name": "Greater Iron Rune",
+     "refName": "Greater Iron Rune",
+     "icon": "%NOT_FOUND%",
+     "displayString": "18% increased Physical Damage",
+     "stats": [
+      {
+       "categories": [],
+       "string": "18% increased Physical Damage",
+       "values": [
+        18
+       ]
+      }
+     ],
+     "baseItem": {
+      "name": "Greater Iron Rune",
+      "refName": "Greater Iron Rune",
+      "namespace": "ITEM",
+      "icon": "%NOT_FOUND%",
+      "tags": []
+     }
+    }
+   ]
+  },
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Crossbow",
+  "requires": {
+   "level": 79,
+   "str": 89,
+   "dex": 89,
+   "int": 0
+  },
+  "info": {
+   "name": "test",
+   "refName": "Siege Crossbow",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Crossbows\nRarity: Rare\nDragon Core\nSiege Crossbow\n--------\nQuality: +29% (augmented)\nPhysical Damage: 414-1,043 (augmented)\nCritical Hit Chance: 5.00%\nAttacks per Second: 2.07 (augmented)\nReload Time: 0.60 (augmented)\n--------\nRequires: Level 79, 89 (unmet) Str, 89 Dex\n--------\nSockets: S S\n--------\nItem Level: 82\n--------\n36% increased Physical Damage (rune)\n--------\n{ Implicit Modifier }\nGrenade Skills Fire an additional Projectile\n--------\n{ Prefix Modifier \"Merciless\" (Tier: 1) — Damage, Physical, Attack }\n173(170-179)% increased Physical Damage\n{ Prefix Modifier \"Dictator's\" (Tier: 1) — Damage, Physical, Attack }\n78(75-79)% increased Physical Damage\n+175(175-200) to Accuracy Rating\n{ Prefix Modifier \"Flaring\" (Tier: 1) — Damage, Physical, Attack }\nAdds 54(37-55) to 94(63-94) Physical Damage (desecrated)\n{ Suffix Modifier \"of Infamy\" — Attack, Speed }\n25(23-25)% increased Attack Speed (fractured)\n{ Suffix Modifier \"of the Sniper\" (Tier: 1) }\n+7 to Level of all Projectile Skills\n{ Suffix Modifier \"of Bursting\" (Tier: 1) — Attack }\nLoads 2 additional bolts\n--------\nFractured Item\n",
+  "prefixCount": 3,
+  "suffixCount": 3,
+  "implicitCount": 1,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 9,
+  "affixCount": 7,
+  "explicitCount": 6
+ },
+ "ItemAllTheModifierTypes": {
+  "rarity": "Rare",
+  "itemLevel": 80,
+  "weaponCRIT": 5,
+  "weaponAS": 1.89,
+  "weaponPHYSICAL": 152.5,
+  "weaponELEMENTAL": 141.5,
+  "weaponLIGHTNING": 141.5,
+  "weaponRELOAD": 0.93,
+  "quality": 20,
+  "augmentSockets": {
+   "empty": 0,
+   "current": 2,
+   "normal": 2,
+   "augments": [
+    {
+     "name": "Greater Iron Rune",
+     "refName": "Greater Iron Rune",
+     "icon": "%NOT_FOUND%",
+     "displayString": "18% increased Physical Damage",
+     "stats": [
+      {
+       "categories": [],
+       "string": "18% increased Physical Damage",
+       "values": [
+        18
+       ]
+      }
+     ],
+     "baseItem": {
+      "name": "Greater Iron Rune",
+      "refName": "Greater Iron Rune",
+      "namespace": "ITEM",
+      "icon": "%NOT_FOUND%",
+      "tags": []
+     }
+    },
+    {
+     "name": "Greater Inspiration Rune",
+     "refName": "Greater Inspiration Rune",
+     "icon": "%NOT_FOUND%",
+     "displayString": "Gain 30 Mana per enemy killed",
+     "stats": [
+      {
+       "categories": [],
+       "string": "Gain 30 Mana per enemy killed",
+       "values": [
+        30
+       ]
+      }
+     ],
+     "baseItem": {
+      "name": "Greater Inspiration Rune",
+      "refName": "Greater Inspiration Rune",
+      "namespace": "ITEM",
+      "icon": "%NOT_FOUND%",
+      "tags": []
+     }
+    }
+   ]
+  },
+  "isUnidentified": false,
+  "isCorrupted": true,
+  "influences": [],
+  "isFractured": true,
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Crossbow",
+  "requires": {
+   "level": 78,
+   "str": 89,
+   "dex": 89,
+   "int": 0
+  },
+  "info": {
+   "name": "test",
+   "refName": "Gemini Crossbow",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Crossbows\nRarity: Rare\nStorm Core\nGemini Crossbow\n--------\nQuality: +20% (augmented)\nPhysical Damage: 74-231 (augmented)\nLightning Damage: 10-273 (lightning)\nCritical Hit Chance: 5.00%\nAttacks per Second: 1.89 (augmented)\nReload Time: 0.93 (augmented)\n--------\nRequires: Level 78, 89 Str, 89 Dex\n--------\nSockets: S S\n--------\nItem Level: 80\n--------\n45% increased Elemental Damage with Attacks (enchant)\n--------\n18% increased Physical Damage (rune)\nGain 30 Mana per enemy killed (rune)\n--------\n{ Implicit Modifier — Attack }\nLoads an additional bolt\n--------\nGrants Skill: Level 18 Cackling Companions\n--------\n{ Fractured Prefix Modifier \"Electrocuting\" (Tier: 2) — Damage, Elemental, Lightning, Attack }\nAdds 10(1-16) to 273(239-300) Lightning Damage\n{ Prefix Modifier \"Razor-sharp\" (Tier: 3) — Damage, Physical, Attack }\nAdds 24(23-35) to 51(39-59) Physical Damage\n{ Prefix Modifier \"Overpowering\" (Tier: 2) — Damage, Elemental, Attack }\n109(100-119)% increased Elemental Damage with Attacks\n{ Suffix Modifier \"of the Drought\" (Tier: 1) — Mana, Physical, Attack }\nLeeches 7.59(7-7.9)% of Physical Damage as Mana\n{ Desecrated Suffix Modifier \"of Siphoning\" (Tier: 3) — Mana }\nGain 21(21-27) Mana per enemy killed\n{ Suffix Modifier \"of Acclaim\" (Tier: 1) — Attack, Speed }\n18(17-19)% increased Attack Speed\n--------\nCorrupted\n--------\nFractured Item\n",
+  "prefixCount": 3,
+  "suffixCount": 3,
+  "implicitCount": 1,
+  "enchantCount": 1,
+  "skillCount": 1,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 11,
+  "affixCount": 8,
+  "explicitCount": 6
+ },
+ "MagicItem": {
+  "rarity": "Magic",
+  "itemLevel": 32,
+  "weaponCRIT": 5,
+  "weaponAS": 1.2,
+  "weaponPHYSICAL": 53.5,
+  "weaponELEMENTAL": 25.5,
+  "weaponLIGHTNING": 25.5,
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Two Hand Mace",
+  "requires": {
+   "level": 28,
+   "str": 57,
+   "dex": 0,
+   "int": 0
+  },
+  "info": {
+   "name": "test",
+   "refName": "Temple Maul",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Two Hand Maces\nRarity: Magic\nCrackling Temple Maul of the Brute\n--------\nPhysical Damage: 35-72\nLightning Damage: 1-50 (lightning)\nCritical Hit Chance: 5.00%\nAttacks per Second: 1.20\n--------\nRequires: Level 28, 57 (augmented) Str\n--------\nItem Level: 32\n--------\n{ Prefix Modifier \"Crackling\" (Tier: 7) — Damage, Elemental, Lightning, Attack }\nAdds 1(1-4) to 50(46-66) Lightning Damage\n{ Suffix Modifier \"of the Brute\" (Tier: 8) — Attribute }\n+8(5-8) to Strength\n",
+  "prefixCount": 1,
+  "suffixCount": 1,
+  "implicitCount": 0,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 5,
+  "affixCount": 2,
+  "explicitCount": 2
+ },
+ "MetaSkillGem": {
+  "gemLevel": 14,
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Gem",
+  "info": {
+   "name": "Mirage Archer",
+   "refName": "Mirage Archer",
+   "namespace": "GEM",
+   "icon": "test",
+   "tags": [],
+   "craftable": {
+    "category": "Gem"
+   }
+  },
+  "rawText": "Rarity: Gem\nMirage Archer\n--------\nBuff, Persistent, Trigger, Duration, Meta\nLevel: 14\nReservation: 60 Spirit\n--------\nRequires: Level 58, 103 Dex\nRequires: Spear, Bow, Crossbow\n--------\nSockets: G G G G\n--------\nWhile active, dodge rolling will create a Mirage that uses socketed ranged Attacks for a short duration, then vanish.\n--------\nSupport\n--------\nMirages deal 30% less Damage\nSocketed Skills cannot consume Charges\n--------\nMirage\n--------\nCooldown Time: 10.00s\n--------\nMirage duration is 5.7 seconds\n--------\nPlace one or more Skill Gems into this Meta Gem's sockets in the Skills Panel. The socketed Skills will be incorporated into the Meta Gem's effect.\n",
+  "prefixCount": 0,
+  "suffixCount": 0,
+  "implicitCount": 0,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 11,
+  "affixCount": 0,
+  "explicitCount": 0
+ },
+ "NewExplicitTypeDefinitions": {
+  "rarity": "Rare",
+  "itemLevel": 81,
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "isFractured": true,
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Amulet",
+  "requires": {
+   "level": 60,
+   "str": 0,
+   "dex": 0,
+   "int": 0
+  },
+  "info": {
+   "name": "test",
+   "refName": "Gold Amulet",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Amulets\nRarity: Rare\nBrood Locket\nGold Amulet\n--------\nRequires: Level 60\n--------\nItem Level: 81\n--------\nAllocates Cooked (enchant)\n--------\n{ Implicit Modifier }\n18(12-20)% increased Rarity of Items found\n--------\n{ Prefix Modifier \"Lady's\" (Tier: 5) }\n+30(30-33) to Spirit\n{ Prefix Modifier \"Gentian\" (Tier: 6) — Mana }\n+90(90-104) to maximum Mana\n{ Prefix Modifier \"Incanter's\" (Tier: 1) — Damage, Caster }\n29(27-30)% increased Spell Damage\n{ Fractured Suffix Modifier \"of the Ice\" (Tier: 2) — Elemental, Cold, Resistance }\n+37(36-40)% to Cold Resistance\n{ Suffix Modifier \"of the Sorcerer\" (Tier: 1) — Caster, Gem }\n+3 to Level of all Spell Skills\n{ Desecrated Suffix Modifier \"of Amanamu\" (Tier: 1) — Elemental, Fire, Chaos, Resistance }\n+17(13-17)% to Fire and Chaos Resistances\n--------\nFractured Item\n",
+  "prefixCount": 3,
+  "suffixCount": 3,
+  "implicitCount": 1,
+  "enchantCount": 1,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 7,
+  "affixCount": 8,
+  "explicitCount": 6
+ },
+ "NormalItem": {
+  "rarity": "Normal",
+  "itemLevel": 81,
+  "armourAR": 174,
+  "armourES": 60,
+  "quality": 9,
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Helmet",
+  "requires": {
+   "level": 75,
+   "str": 67,
+   "dex": 0,
+   "int": 67
+  },
+  "info": {
+   "name": "test",
+   "refName": "Divine Crown",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Helmets\nRarity: Normal\nSuperior Divine Crown\n--------\nQuality: +9% (augmented)\nArmour: 174 (augmented)\nEnergy Shield: 60 (augmented)\n--------\nRequires: Level 75, 67 (augmented) Str, 67 (augmented) Int\n--------\nItem Level: 81\n",
+  "prefixCount": 0,
+  "suffixCount": 0,
+  "implicitCount": 0,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 4,
+  "affixCount": 0,
+  "explicitCount": 0
+ },
+ "NormalShield": {
+  "rarity": "Normal",
+  "itemLevel": 82,
+  "armourAR": 71,
+  "armourEV": 64,
+  "armourBLOCK": 25,
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "note": "~b/o 1 aug",
+  "category": "Shield",
+  "requires": {
+   "level": 54,
+   "str": 42,
+   "dex": 42,
+   "int": 0
+  },
+  "info": {
+   "name": "test",
+   "refName": "Polished Targe",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Shields\nRarity: Normal\nPolished Targe\n--------\nBlock chance: 25%\nArmour: 71\nEvasion Rating: 64\n--------\nRequires: Level 54, 42 Str, 42 Dex\n--------\nItem Level: 54\n--------\nGrants Skill: Raise Shield\n--------\nNote: ~b/o 1 aug\n",
+  "prefixCount": 0,
+  "suffixCount": 0,
+  "implicitCount": 1,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 6,
+  "affixCount": 1,
+  "explicitCount": 0
+ },
+ "RareItem": {
+  "rarity": "Rare",
+  "itemLevel": 80,
+  "weaponCRIT": 5,
+  "weaponAS": 1.2,
+  "weaponPHYSICAL": 48.5,
+  "weaponELEMENTAL": 86,
+  "weaponFIRE": 31.5,
+  "weaponCOLD": 11,
+  "weaponLIGHTNING": 43.5,
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Bow",
+  "requires": {
+   "level": 51,
+   "str": 0,
+   "dex": 103,
+   "int": 0
+  },
+  "info": {
+   "name": "test",
+   "refName": "Rider Bow",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Bows\nRarity: Rare\nOblivion Strike\nRider Bow\n--------\nPhysical Damage: 36-61\nElemental Damage: 27-36 (fire), 9-13 (cold), 5-82 (lightning)\nCritical Hit Chance: 5.00%\nAttacks per Second: 1.20\n--------\nRequires: Level 51, 103 (augmented) Dex\n--------\nItem Level: 80\n--------\n{ Prefix Modifier \"Shocking\" (Tier: 4) — Damage, Elemental, Lightning, Attack }\nAdds 5(1-5) to 82(62-89) Lightning Damage\n{ Prefix Modifier \"Scorching\" (Tier: 5) — Damage, Elemental, Fire, Attack }\nAdds 27(20-30) to 36(31-46) Fire Damage\n{ Prefix Modifier \"Icy\" (Tier: 8) — Damage, Elemental, Cold, Attack }\nAdds 9(6-9) to 13(10-15) Cold Damage\n{ Suffix Modifier \"of Radiance\" (Tier: 1) — Attack }\n+57(41-60) to Accuracy Rating\n15% increased Light Radius\n",
+  "prefixCount": 3,
+  "suffixCount": 1,
+  "implicitCount": 0,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 5,
+  "affixCount": 4,
+  "explicitCount": 4
+ },
+ "RareMap": {
+  "rarity": "Normal",
+  "mapTier": 14,
+  "mapPackSize": 34,
+  "mapRevives": 2,
+  "mapDropChance": 75,
+  "mapRareMonsters": 28,
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Map",
+  "info": {
+   "map": {
+    "tier": 14
+   }
+  },
+  "rawText": "Item Class: Waystones\nRarity: Rare\nDesolate Route\nWaystone (Tier 14)\n--------\nRevives Available: 2 (augmented)\nPack Size: +34% (augmented)\nRare Monsters: +28% (augmented)\nWaystone Drop Chance: +75% (augmented)\n--------\nItem Level: 80\n--------\n{ Prefix Modifier \"Shocking\" (Tier: 1) }\nArea has patches of Shocked Ground — Unscalable Value\n{ Prefix Modifier \"Painful\" (Tier: 1) }\n28(26-30)% increased Monster Damage\n{ Suffix Modifier \"of Splitting\" (Tier: 2) }\nMonsters fire 2 additional Projectiles\n{ Suffix Modifier \"of Destruction\" (Tier: 1) }\nMonsters have 293(260-300)% increased Critical Hit Chance\n+26(26-30)% to Monster Critical Damage Bonus\n--------\nCan be used in a Map Device, allowing you to enter a Map. Waystones can only be used once.\n",
+  "prefixCount": 0,
+  "suffixCount": 0,
+  "implicitCount": 0,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 5,
+  "affixCount": 0,
+  "explicitCount": 0
+ },
+ "RareMapFakeAllProps": {
+  "rarity": "Normal",
+  "mapTier": 16,
+  "mapPackSize": 20,
+  "mapItemRarity": 17,
+  "mapRevives": 0,
+  "mapDropChance": 90,
+  "mapMagicMonsters": 30,
+  "mapRareMonsters": 71,
+  "mapMonsterRarity": 32,
+  "mapEffectiveness": 45,
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Map",
+  "info": {
+   "map": {
+    "tier": 16
+   }
+  },
+  "rawText": "Item Class: Waystones\nRarity: Rare\nBlasted Control\nWaystone (Tier 16)\n--------\nRevives Available: 0 (augmented)\nPack Size: +20% (augmented)\nMagic Monsters: +30% (augmented)\nRare Monsters: +71% (augmented)\nWaystone Drop Chance: +90% (augmented)\nItem Rarity: +17% (augmented)\nMonster Rarity: +32% (augmented)\nItem Rarity: +17% (augmented)\nMonster Effectiveness: +45% (augmented)\n--------\nItem Level: 79\n--------\n{ Prefix Modifier \"Painful\" (Tier: 1) }\n30(26-30)% increased Monster Damage\n{ Prefix Modifier \"Enduring\" (Tier: 1) }\nMonsters are Armoured\n{ Prefix Modifier \"Slowing\" (Tier: 1) }\nPlayers are periodically Cursed with Temporal Chains — Unscalable Value\n{ Suffix Modifier \"of the Unwavering\" (Tier: 1) }\nMonsters have 71(70-79)% increased Ailment Threshold\nMonsters have 72(70-79)% increased Stun Threshold\n{ Suffix Modifier \"of Drought\" (Tier: 1) }\nPlayers gain 33(35-30)% reduced Flask Charges\n{ Suffix Modifier \"of Shattering\" (Tier: 1) }\nMonsters Break Armour equal to 36(30-45)% of Physical Damage dealt\n--------\nCan be used in a Map Device, allowing you to enter a Map. Waystones can only be used once.\n--------\nCorrupted\n",
+  "prefixCount": 0,
+  "suffixCount": 0,
+  "implicitCount": 0,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 6,
+  "affixCount": 0,
+  "explicitCount": 0
+ },
+ "RareWithImplicit": {
+  "rarity": "Rare",
+  "itemLevel": 79,
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Ring",
+  "requires": {
+   "level": 45,
+   "str": 0,
+   "dex": 0,
+   "int": 0
+  },
+  "info": {
+   "name": "test",
+   "refName": "Prismatic Ring",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Rings\nRarity: Rare\nRune Loop\nPrismatic Ring\n--------\nRequires: Level 45\n--------\nItem Level: 79\n--------\n{ Implicit Modifier — Elemental, Fire, Cold, Lightning, Resistance }\n+8(7-10)% to all Elemental Resistances\n--------\n{ Prefix Modifier \"Vaporous\" (Tier: 3) — Defences }\n+143(124-151) to Evasion Rating\n{ Suffix Modifier \"of the Wrestler\" (Tier: 7) — Attribute }\n+12(9-12) to Strength\n{ Suffix Modifier \"of Warmth\" (Tier: 3) — Mana }\n8(8-12)% increased Mana Regeneration Rate\n5% increased Light Radius\n{ Suffix Modifier \"of the Penguin\" (Tier: 7) — Elemental, Cold, Resistance }\n+15(11-15)% to Cold Resistance\n",
+  "prefixCount": 1,
+  "suffixCount": 3,
+  "implicitCount": 1,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 5,
+  "affixCount": 5,
+  "explicitCount": 4
+ },
+ "RequiresOneAttribute": {
+  "rarity": "Rare",
+  "itemLevel": 68,
+  "armourES": 58,
+  "isUnidentified": true,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Boots",
+  "requires": {
+   "level": 0,
+   "str": 0,
+   "dex": 0,
+   "int": 78
+  },
+  "info": {
+   "name": "test",
+   "refName": "Dunerunner Sandals",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Boots\nRarity: Rare\nDunerunner Sandals\n--------\nEnergy Shield: 58\n--------\nRequires: 78 (unmet) Intelligence\n--------\nItem Level: 68\n--------\nUnidentified\n",
+  "prefixCount": 0,
+  "suffixCount": 0,
+  "implicitCount": 0,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 5,
+  "affixCount": 0,
+  "explicitCount": 0
+ },
+ "SpectreIncSpirit": {
+  "rarity": "Rare",
+  "itemLevel": 79,
+  "weaponSPIRIT": 152,
+  "augmentSockets": {
+   "empty": 0,
+   "current": 1,
+   "normal": 1,
+   "augments": [
+    null
+   ]
+  },
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Sceptre",
+  "requires": {
+   "level": 72,
+   "str": 39,
+   "dex": 0,
+   "int": 98
+  },
+  "info": {
+   "name": "test",
+   "refName": "Shrine Sceptre",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Sceptres\nRarity: Rare\nSkull Song\nShrine Sceptre\n--------\nSpirit: 152 (augmented)\n--------\nRequires: Level 72, 39 Str, 98 Int\n--------\nSockets: S\n--------\nItem Level: 79\n--------\nGrants Skill: Level 17 Purity of Lightning\n--------\n{ Prefix Modifier \"Duke's\" (Tier: 3) }\n52(51-55)% increased Spirit\n{ Prefix Modifier \"Arcing\" (Tier: 4) — Damage, Elemental, Lightning, Attack }\nAllies in your Presence deal 2(1-2) to 34(33-40) added Attack Lightning Damage\n{ Prefix Modifier \"Opalescent\" (Tier: 5) — Mana }\n+83(80-89) to maximum Mana\n{ Suffix Modifier \"of Excitement\" (Tier: 6) — Mana }\n18(10-19)% increased Mana Regeneration Rate\n{ Suffix Modifier \"of the Tutor\" (Tier: 5) — Life, Minion }\nMinions have 28(26-30)% increased maximum Life\n{ Suffix Modifier \"of the Sage\" (Tier: 3) — Attribute }\n+27(25-27) to Intelligence\n",
+  "prefixCount": 3,
+  "suffixCount": 3,
+  "implicitCount": 0,
+  "enchantCount": 0,
+  "skillCount": 1,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 7,
+  "affixCount": 6,
+  "explicitCount": 6
+ },
+ "TwoImplicitItem": {
+  "rarity": "Rare",
+  "itemLevel": 80,
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Belt",
+  "requires": {
+   "level": 59,
+   "str": 0,
+   "dex": 0,
+   "int": 0
+  },
+  "info": {
+   "name": "test",
+   "refName": "Ornate Belt",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Belts\nRarity: Rare\nCorpse Snare\nOrnate Belt\n--------\nRequires: Level 59\n--------\nItem Level: 80\n--------\n{ Implicit Modifier }\n14(15-10)% reduced Charm Charges used\n{ Implicit Modifier — Charm }\nHas 2(1-3) Charm Slots\n--------\n{ Prefix Modifier \"Transformative\" (Tier: 4) }\n11(10-15)% increased Charm Effect Duration\n{ Prefix Modifier \"Fecund\" (Tier: 1) — Life }\n+161(150-174) to maximum Life\n{ Suffix Modifier \"of the Volcano\" (Tier: 3) — Elemental, Fire, Resistance }\n+32(31-35)% to Fire Resistance\n{ Suffix Modifier \"of the Titan\" (Tier: 2) — Attribute }\n+33(31-33) to Strength\n{ Suffix Modifier \"of Steel Skin\" (Tier: 6) }\n+94(73-97) to Stun Threshold\n",
+  "prefixCount": 2,
+  "suffixCount": 3,
+  "implicitCount": 2,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 5,
+  "affixCount": 7,
+  "explicitCount": 5
+ },
+ "TwoLineOneImplicitItem": {
+  "rarity": "Rare",
+  "itemLevel": 84,
+  "isUnidentified": false,
+  "isCorrupted": true,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "note": "~b/o 1 exalted",
+  "category": "TowerAugment",
+  "info": {
+   "name": "test",
+   "refName": "Delirium Precursor Tablet",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Tablet\nRarity: Rare\nPlanar Challenge\nDelirium Precursor Tablet\n--------\nItem Level: 84\n--------\n{ Implicit Modifier }\nAdds a Mirror of Delirium to a Map\n17 uses remaining\n--------\n{ Prefix Modifier \"Breeding\" }\n7(4-10)% increased Pack Size in Map\n{ Prefix Modifier \"Teeming\" }\nMap has 16(25-70)% increased Magic Monsters\n{ Suffix Modifier \"of the Simulacrum\" (Tier: 1) }\n6(10-30)% increased Stack size of Simulacrum Splinters found in Map\n{ Suffix Modifier \"of Phobia\" (Tier: 1) }\nDelirium Encounters in Map are 5(10-30)% more likely to spawn Unique Bosses\n--------\nCan be used in a personal Map Device to add modifiers to a Map.\n--------\nCorrupted\n--------\nNote: ~b/o 1 exalted\n",
+  "prefixCount": 2,
+  "suffixCount": 2,
+  "implicitCount": 1,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 7,
+  "affixCount": 5,
+  "explicitCount": 4
+ },
+ "UncutSkillGem": {
+  "gemLevel": 19,
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Currency",
+  "info": {
+   "name": "Uncut Skill Gem",
+   "refName": "Uncut Skill Gem",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": [],
+   "craftable": {
+    "category": "Currency"
+   }
+  },
+  "rawText": "Item Class: Uncut Skill Gems\nRarity: Currency\nUncut Skill Gem (Level 19)\n--------\nCreates a Skill Gem or Level an existing gem to level 19\n--------\nRight Click to engrave a Skill Gem.\n",
+  "prefixCount": 0,
+  "suffixCount": 0,
+  "implicitCount": 0,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 3,
+  "affixCount": 0,
+  "explicitCount": 0
+ },
+ "UncutSpiritGem": {
+  "gemLevel": 16,
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Currency",
+  "info": {
+   "name": "Uncut Spirit Gem",
+   "refName": "Uncut Spirit Gem",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": [],
+   "craftable": {
+    "category": "Currency"
+   }
+  },
+  "rawText": "Item Class: Uncut Spirit Gems\nRarity: Currency\nUncut Spirit Gem (Level 16)\n--------\nCreates a Persistent Buff Skill Gem or Level an existing gem to Level 16\n--------\nRight Click to engrave a Persistent Buff Skill Gem.\n",
+  "prefixCount": 0,
+  "suffixCount": 0,
+  "implicitCount": 0,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 3,
+  "affixCount": 0,
+  "explicitCount": 0
+ },
+ "UncutSupportGem": {
+  "gemLevel": 5,
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Currency",
+  "info": {
+   "name": "Uncut Spirit Gem",
+   "refName": "Uncut Spirit Gem",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": [],
+   "craftable": {
+    "category": "Currency"
+   }
+  },
+  "rawText": "Item Class: Uncut Support Gems\nRarity: Currency\nUncut Support Gem (Level 5)\n--------\nCreates a Support Gem\n--------\nRight Click to engrave a Support Gem.\n",
+  "prefixCount": 0,
+  "suffixCount": 0,
+  "implicitCount": 0,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 3,
+  "affixCount": 0,
+  "explicitCount": 0
+ },
+ "UnidentifiedBase": {
+  "rarity": "Rare",
+  "itemLevel": 69,
+  "isUnidentified": true,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Wand",
+  "requires": {
+   "level": 0,
+   "str": 0,
+   "dex": 0,
+   "int": 113
+  },
+  "info": {
+   "name": "test",
+   "refName": "Volatile Wand",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Wands\nRarity: Rare\nVolatile Wand\n--------\nRequires: 113 Intelligence\n--------\nItem Level: 69\n--------\nGrants Skill: Level 15 Volatile Dead\n--------\nUnidentified\n",
+  "prefixCount": 0,
+  "suffixCount": 0,
+  "implicitCount": 0,
+  "enchantCount": 0,
+  "skillCount": 1,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 5,
+  "affixCount": 0,
+  "explicitCount": 0
+ },
+ "UnidentifiedTier": {
+  "rarity": "Magic",
+  "itemLevel": 54,
+  "isUnidentified": true,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Ring",
+  "unidentifiedTier": 4,
+  "info": {
+   "name": "test",
+   "refName": "Volatile Wand",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Rings\nRarity: Magic\nSapphire Ring\n--------\nItem Level: 54\n--------\n{ Implicit Modifier — Elemental, Cold, Resistance }\n+23(20-30)% to Cold Resistance\n--------\nUnidentified (Tier 4)\n",
+  "prefixCount": 0,
+  "suffixCount": 0,
+  "implicitCount": 1,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 4,
+  "affixCount": 1,
+  "explicitCount": 0
+ },
+ "UniqueItem": {
+  "rarity": "Unique",
+  "itemLevel": 81,
+  "armourES": 44,
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "category": "Focus",
+  "requires": {
+   "level": 26,
+   "str": 0,
+   "dex": 0,
+   "int": 43
+  },
+  "info": {
+   "name": "test",
+   "refName": "The Eternal Spark",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Foci\nRarity: Unique\nThe Eternal Spark\nCrystal Focus\n--------\nEnergy Shield: 44 (augmented)\n--------\nRequires: Level 26, 43 (augmented) Int\n--------\nItem Level: 81\n--------\n{ Unique Modifier — Defences }\n56(50-70)% increased Energy Shield\n{ Unique Modifier — Mana }\n40% increased Mana Regeneration Rate while stationary\n{ Unique Modifier — Elemental, Lightning, Resistance }\n+26(20-30)% to Lightning Resistance\n{ Unique Modifier — Elemental, Lightning, Resistance }\n+5% to Maximum Lightning Resistance\n{ Unique Modifier — Mana }\n40% increased Mana Regeneration Rate\n--------\nA flash of blue, a stormcloud's kiss,\nher motionless dance the pulse of bliss\n",
+  "prefixCount": 0,
+  "suffixCount": 0,
+  "implicitCount": 0,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 5,
+  "rollingUniqueAffixCount": 2,
+  "sectionCount": 6,
+  "affixCount": 5,
+  "explicitCount": 5
+ },
+ "WandRareItem": {
+  "rarity": "Rare",
+  "itemLevel": 82,
+  "isUnidentified": false,
+  "isCorrupted": false,
+  "influences": [],
+  "statsByType": [],
+  "newMods": [],
+  "unknownModifiers": [],
+  "note": "~b/o 5 exalted",
+  "category": "Wand",
+  "requires": {
+   "level": 90,
+   "str": 0,
+   "dex": 0,
+   "int": 125
+  },
+  "info": {
+   "name": "test",
+   "refName": "Withered Wand",
+   "namespace": "ITEM",
+   "icon": "test",
+   "tags": []
+  },
+  "rawText": "Item Class: Wands\nRarity: Rare\nDoom Bite\nWithered Wand\n--------\nRequires: Level 90 (unmet), 125 (augmented) Int\n--------\nItem Level: 82\n--------\nGrants Skill: Level 20 Chaos Bolt\n--------\n{ Prefix Modifier \"Malignant\" (Tier: 4) — Damage, Chaos }\n71(65-74)% increased Chaos Damage\n{ Prefix Modifier \"Frostbound\" (Tier: 1) — Damage, Elemental, Cold }\nGain 28(28-30)% of Damage as Extra Cold Damage\n{ Suffix Modifier \"of the Hearth\" (Tier: 1) — Mana }\n22(18-22)% increased Mana Regeneration Rate\n15% increased Light Radius\n{ Suffix Modifier \"of the Apt\" (Tier: 4) }\n20% reduced Attribute Requirements\n--------\nNote: ~b/o 5 exalted\n",
+  "prefixCount": 2,
+  "suffixCount": 2,
+  "implicitCount": 1,
+  "enchantCount": 0,
+  "skillCount": 0,
+  "uniqueAffixCount": 0,
+  "rollingUniqueAffixCount": 0,
+  "sectionCount": 6,
+  "affixCount": 5,
+  "explicitCount": 4
+ }
+}

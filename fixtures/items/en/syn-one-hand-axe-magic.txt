@@ -1,0 +1,18 @@
+Item Class: One Hand Axe
+Rarity: Magic
+Reaver's Fury Cleaver of Stunning
+--------
+Physical Damage: 30-90 (augmented)
+Critical Hit Chance: 8.51%
+Attacks per Second: 1.83
+--------
+Requires: Level 12, 62 Intelligence
+--------
+Sockets: S S
+--------
+Item Level: 40
+--------
+{ Prefix Modifier "Name23" (Tier: 6) — Defences, Damage }
+Notable Passive Skills in Radius also grant Gain +6.4(4.4-12.3)% of Damage as Extra Chaos Damage
+{ Suffix Modifier "Name47" (Tier: 5) — Damage }
+20(5-29)% chance for Spell Skills to fire 8 additional Projectiles in a circle

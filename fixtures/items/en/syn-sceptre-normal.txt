@@ -1,0 +1,9 @@
+Item Class: Sceptre
+Rarity: Normal
+Rattling Sceptre
+--------
+Spirit: 77
+--------
+Requires: Level 13, 136 Dexterity
+--------
+Item Level: 32

@@ -1,0 +1,80 @@
+{
+ "ok": {
+  "armourAR": 86,
+  "armourBLOCK": 34,
+  "armourEV": 78,
+  "basePercentile": 0,
+  "category": "Shield",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ar": [
+     86,
+     86
+    ],
+    "ev": [
+     78,
+     78
+    ]
+   },
+   "craftable": {
+    "category": "Shield"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1NoaWVsZDA2IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/67bd0824e2/Shield06.png",
+   "name": "Runeforged Avian Targe",
+   "namespace": "ITEM",
+   "refName": "Runeforged Avian Targe",
+   "tags": [
+    "str_dex_armour",
+    "str_dex_shield",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ar": [
+      86,
+      86
+     ],
+     "ev": [
+      78,
+      78
+     ]
+    },
+    "craftable": {
+     "category": "Shield"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1NoaWVsZDA2IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/67bd0824e2/Shield06.png",
+    "name": "Runeforged Avian Targe",
+    "namespace": "ITEM",
+    "refName": "Runeforged Avian Targe",
+    "tags": [
+     "str_dex_armour",
+     "str_dex_shield",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 68,
+  "name": "Runeforged Avian Targe",
+  "newMods": [],
+  "quality": 10,
+  "rarity": "Normal",
+  "rawText": "Item Class: Shield\nRarity: Normal\nRuneforged Avian Targe\n--------\nQuality: +10% (augmented)\nArmour: 86 (augmented)\nEvasion Rating: 78\nBlock chance: 34%\n--------\nRequires: Level 28, 52 Intelligence\n--------\nItem Level: 68",
+  "requires": {
+   "dex": 0,
+   "int": 52,
+   "level": 28,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

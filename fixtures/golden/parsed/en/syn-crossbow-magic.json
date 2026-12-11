@@ -1,0 +1,384 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 2,
+   "empty": 2,
+   "normal": 2
+  },
+  "category": "Crossbow",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Crossbow"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Dcm9zc2Jvd3MvMkhDcm9zc2JvdzA5IiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/6f979cdfb6/2HCrossbow09.png",
+   "name": "Blackfire Crossbow",
+   "namespace": "ITEM",
+   "refName": "Blackfire Crossbow",
+   "tags": [
+    "karui_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Crossbow"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Dcm9zc2Jvd3MvMkhDcm9zc2JvdzA5IiwidyI6MiwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/6f979cdfb6/2HCrossbow09.png",
+    "name": "Blackfire Crossbow",
+    "namespace": "ITEM",
+    "refName": "Blackfire Crossbow",
+    "tags": [
+     "karui_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 2,
+  "name": "Blackfire Crossbow",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name70",
+     "tags": [
+      "Caster",
+      "Elemental"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 52,
+       "min": 27,
+       "unscalable": false,
+       "value": 41
+      },
+      "stat": {
+       "better": 1,
+       "id": "mana_regeneration_rate_+%_while_stationary",
+       "matchers": [
+        {
+         "string": "#% increased Mana Regeneration Rate while stationary"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Mana Regeneration Rate while stationary"
+        }
+       ],
+       "ref": "#% increased Mana Regeneration Rate while stationary",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3308030688"
+         ],
+         "explicit": [
+          "explicit.stat_3308030688"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Mana Regeneration Rate while stationary"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name25",
+     "tags": [
+      "Defences",
+      "Mana"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 14,
+       "min": 12,
+       "unscalable": false,
+       "value": 13
+      },
+      "stat": {
+       "better": 1,
+       "id": "armour_+%_final_vs_hits_per_1%_current_energy_shield",
+       "matchers": [
+        {
+         "string": "Defend against Hits as though you had #% more Armour per 1% current Energy Shield"
+        }
+       ],
+       "ref": "Defend against Hits as though you had #% more Armour per 1% current Energy Shield",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_679087890"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Defend against Hits as though you had #% more Armour per 1% current Energy Shield"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 14,
+  "rarity": "Magic",
+  "rawText": "Item Class: Crossbow\nRarity: Magic\nReaver's Blackfire Crossbow of Stunning\n--------\nQuality: +14% (augmented)\nPhysical Damage: 7-74 (augmented)\nElemental Damage: 29-55 (fire), 7-13 (cold)\nCritical Hit Chance: 7.52%\nAttacks per Second: 1.48\nReload Time: 0.78\n--------\nRequires: Level 29, 145 Intelligence\n--------\nSockets: S S\n--------\nItem Level: 2\n--------\n{ Prefix Modifier \"Name70\" (Tier: 4) — Caster, Elemental }\n41(27-52)% increased Mana Regeneration Rate while stationary\n{ Suffix Modifier \"Name25\" (Tier: 1) — Defences, Mana }\nDefend against Hits as though you had 13(12-14)% more Armour per 1% current Energy Shield",
+  "requires": {
+   "dex": 0,
+   "int": 145,
+   "level": 29,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 52,
+       "min": 27,
+       "value": 41
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name70",
+        "tags": [
+         "Caster",
+         "Elemental"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 52,
+          "min": 27,
+          "unscalable": false,
+          "value": 41
+         },
+         "stat": {
+          "better": 1,
+          "id": "mana_regeneration_rate_+%_while_stationary",
+          "matchers": [
+           {
+            "string": "#% increased Mana Regeneration Rate while stationary"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Mana Regeneration Rate while stationary"
+           }
+          ],
+          "ref": "#% increased Mana Regeneration Rate while stationary",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3308030688"
+            ],
+            "explicit": [
+             "explicit.stat_3308030688"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Mana Regeneration Rate while stationary"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 52,
+        "min": 27,
+        "unscalable": false,
+        "value": 41
+       },
+       "stat": {
+        "better": 1,
+        "id": "mana_regeneration_rate_+%_while_stationary",
+        "matchers": [
+         {
+          "string": "#% increased Mana Regeneration Rate while stationary"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Mana Regeneration Rate while stationary"
+         }
+        ],
+        "ref": "#% increased Mana Regeneration Rate while stationary",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3308030688"
+          ],
+          "explicit": [
+           "explicit.stat_3308030688"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Mana Regeneration Rate while stationary"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "mana_regeneration_rate_+%_while_stationary",
+     "matchers": [
+      {
+       "string": "#% increased Mana Regeneration Rate while stationary"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Mana Regeneration Rate while stationary"
+      }
+     ],
+     "ref": "#% increased Mana Regeneration Rate while stationary",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3308030688"
+       ],
+       "explicit": [
+        "explicit.stat_3308030688"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 14,
+       "min": 12,
+       "value": 13
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name25",
+        "tags": [
+         "Defences",
+         "Mana"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 14,
+          "min": 12,
+          "unscalable": false,
+          "value": 13
+         },
+         "stat": {
+          "better": 1,
+          "id": "armour_+%_final_vs_hits_per_1%_current_energy_shield",
+          "matchers": [
+           {
+            "string": "Defend against Hits as though you had #% more Armour per 1% current Energy Shield"
+           }
+          ],
+          "ref": "Defend against Hits as though you had #% more Armour per 1% current Energy Shield",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_679087890"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Defend against Hits as though you had #% more Armour per 1% current Energy Shield"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 14,
+        "min": 12,
+        "unscalable": false,
+        "value": 13
+       },
+       "stat": {
+        "better": 1,
+        "id": "armour_+%_final_vs_hits_per_1%_current_energy_shield",
+        "matchers": [
+         {
+          "string": "Defend against Hits as though you had #% more Armour per 1% current Energy Shield"
+         }
+        ],
+        "ref": "Defend against Hits as though you had #% more Armour per 1% current Energy Shield",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_679087890"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Defend against Hits as though you had #% more Armour per 1% current Energy Shield"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "armour_+%_final_vs_hits_per_1%_current_energy_shield",
+     "matchers": [
+      {
+       "string": "Defend against Hits as though you had #% more Armour per 1% current Energy Shield"
+      }
+     ],
+     "ref": "Defend against Hits as though you had #% more Armour per 1% current Energy Shield",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_679087890"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.48,
+  "weaponCRIT": 7.52,
+  "weaponELEMENTAL": 52,
+  "weaponPHYSICAL": 40.5,
+  "weaponRELOAD": 0.78
+ }
+}

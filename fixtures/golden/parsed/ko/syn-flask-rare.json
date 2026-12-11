@@ -1,0 +1,1012 @@
+{
+ "ok": {
+  "baseType": "하위 생명력 플라스크",
+  "category": "Flask",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Flask"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQmFzZXR5cGVzL0ZsYXNrTGlmZTAxIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiIsImxldmVsIjoxfV0/92a6a80574/FlaskLife01.png",
+   "name": "하위 생명력 플라스크",
+   "namespace": "ITEM",
+   "refName": "Lesser Life Flask",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Flask"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQmFzZXR5cGVzL0ZsYXNrTGlmZTAxIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiIsImxldmVsIjoxfV0/92a6a80574/FlaskLife01.png",
+    "name": "하위 생명력 플라스크",
+    "namespace": "ITEM",
+    "refName": "Lesser Life Flask",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isFractured": true,
+  "isUnidentified": false,
+  "itemLevel": 4,
+  "name": "Doom Loop",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Damage",
+      "Life"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 19,
+       "min": 11,
+       "unscalable": false,
+       "value": 13
+      },
+      "stat": {
+       "better": 1,
+       "id": "faster_burn_%",
+       "matchers": [
+        {
+         "string": "플레이어가 유발한 점화가 피해 #% 가속"
+        }
+       ],
+       "ref": "Ignites you inflict deal Damage #% faster",
+       "trade": {
+        "ids": {
+         "implicit": [
+          "implicit.stat_2443492284"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "플레이어가 유발한 점화가 피해 #% 가속"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name41",
+     "tags": [
+      "Life",
+      "Mana"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 20.9,
+       "min": 10.6,
+       "unscalable": false,
+       "value": 20.9
+      },
+      "stat": {
+       "better": 1,
+       "id": "mana_regeneration_rate_+%_while_stationary",
+       "matchers": [
+        {
+         "string": "정지 상태일 때 마나 재생 속도 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "정지 상태일 때 마나 재생 속도 #% 감소"
+        }
+       ],
+       "ref": "#% increased Mana Regeneration Rate while stationary",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3308030688"
+         ],
+         "explicit": [
+          "explicit.stat_3308030688"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "정지 상태일 때 마나 재생 속도 #% 증가"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name80",
+     "tags": [
+      "Mana",
+      "Damage"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 44.8,
+       "min": 26.3,
+       "unscalable": false,
+       "value": 44.7
+      },
+      "stat": {
+       "better": 1,
+       "id": "non_skill_base_elemental_damage_%_to_gain_as_lightning",
+       "matchers": [
+        {
+         "string": "원소 피해의 #%를 추가 번개 피해로 획득"
+        }
+       ],
+       "ref": "Gain #% of Elemental Damage as Extra Lightning Damage",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3550887155"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "원소 피해의 #%를 추가 번개 피해로 획득"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name5",
+     "tags": [
+      "Defences",
+      "Speed"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 38,
+       "min": 23,
+       "unscalable": false,
+       "value": 23
+      },
+      "stat": {
+       "better": 1,
+       "id": "unique_redblade_banner_enemies_in_presence_monster_power_+%_final",
+       "matchers": [
+        {
+         "string": "접근해 있는 적들의 위세가 #% 증폭된 것으로 간주"
+        },
+        {
+         "negate": true,
+         "string": "접근해 있는 적들의 위세가 #% 감폭된 것으로 간주"
+        },
+        {
+         "string": "접근해 있는 적들의 위세가 2배인 것으로 간주",
+         "value": 100
+        }
+       ],
+       "ref": "Enemies in your Presence count as having double Power",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2836928993"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "접근해 있는 적들의 위세가 #% 증폭된 것으로 간주"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name55",
+     "tags": [
+      "Attribute",
+      "Caster"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 18,
+       "min": 9,
+       "unscalable": false,
+       "value": 14
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_historic_abyss_jewel_conquered_small_passives_grant_mana_regen_rate_+%",
+       "matchers": [
+        {
+         "string": "점거된 소형 패시브 스킬이 마나 재생 속도 #% 증가 효과도 부여"
+        },
+        {
+         "negate": true,
+         "string": "점거된 소형 패시브 스킬이 마나 재생 속도 #% 감소 효과도 부여"
+        }
+       ],
+       "ref": "Conquered Small Passive Skills also grant #% increased Mana Regeneration rate",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1818915622"
+         ],
+         "explicit": [
+          "explicit.stat_1818915622"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "점거된 소형 패시브 스킬이 마나 재생 속도 #% 증가 효과도 부여"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name86",
+     "tags": [
+      "Caster",
+      "Damage"
+     ],
+     "tier": 9,
+     "type": "fractured"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 15,
+       "min": 10,
+       "unscalable": false,
+       "value": 11
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "반경 내 소형 패시브 스킬이 최근 4초 이내 기절하지 않은 경우 기절 한계치 #% 증가도 부여"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Stun Threshold if you haven't been Stunned Recently",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_654207792"
+         ],
+         "explicit": [
+          "explicit.stat_654207792"
+         ],
+         "fractured": [
+          "fractured.stat_654207792"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "반경 내 소형 패시브 스킬이 최근 4초 이내 기절하지 않은 경우 기절 한계치 #% 증가도 부여"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 15,
+  "rarity": "Rare",
+  "rawText": "아이템 종류: Flask\n아이템 희귀도: 희귀\nDoom Loop\n하위 생명력 플라스크\n--------\n퀄리티: +15% (augmented)\n--------\n아이템 레벨: 4\n--------\n{ 고정 속성 부여 — Damage, Life }\n플레이어가 유발한 점화가 피해 13(11-19)% 가속\n--------\n{ 접두어 속성 부여 \"Name41\" (등급: 7) — Life, Mana }\n정지 상태일 때 마나 재생 속도 20.9(10.6-20.9)% 증가\n{ 접미어 속성 부여 \"Name80\" (등급: 8) — Mana, Damage }\n원소 피해의 44.7(26.3-44.8)%를 추가 번개 피해로 획득\n{ 접미어 속성 부여 \"Name5\" (등급: 6) — Defences, Speed }\n접근해 있는 적들의 위세가 23(23-38)% 증폭된 것으로 간주\n{ 접미어 속성 부여 \"Name55\" (등급: 2) — Attribute, Caster }\n점거된 소형 패시브 스킬이 마나 재생 속도 14(9-18)% 증가 효과도 부여\n{ 분열된 접미어 속성 부여 \"Name86\" (등급: 9) — Caster, Damage }\n반경 내 소형 패시브 스킬이 최근 4초 이내 기절하지 않은 경우 기절 한계치 11(10-15)% 증가도 부여",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 19,
+       "min": 11,
+       "value": 13
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Damage",
+         "Life"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 19,
+          "min": 11,
+          "unscalable": false,
+          "value": 13
+         },
+         "stat": {
+          "better": 1,
+          "id": "faster_burn_%",
+          "matchers": [
+           {
+            "string": "플레이어가 유발한 점화가 피해 #% 가속"
+           }
+          ],
+          "ref": "Ignites you inflict deal Damage #% faster",
+          "trade": {
+           "ids": {
+            "implicit": [
+             "implicit.stat_2443492284"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "플레이어가 유발한 점화가 피해 #% 가속"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 19,
+        "min": 11,
+        "unscalable": false,
+        "value": 13
+       },
+       "stat": {
+        "better": 1,
+        "id": "faster_burn_%",
+        "matchers": [
+         {
+          "string": "플레이어가 유발한 점화가 피해 #% 가속"
+         }
+        ],
+        "ref": "Ignites you inflict deal Damage #% faster",
+        "trade": {
+         "ids": {
+          "implicit": [
+           "implicit.stat_2443492284"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "플레이어가 유발한 점화가 피해 #% 가속"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "faster_burn_%",
+     "matchers": [
+      {
+       "string": "플레이어가 유발한 점화가 피해 #% 가속"
+      }
+     ],
+     "ref": "Ignites you inflict deal Damage #% faster",
+     "trade": {
+      "ids": {
+       "implicit": [
+        "implicit.stat_2443492284"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 20.9,
+       "min": 10.6,
+       "value": 20.9
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name41",
+        "tags": [
+         "Life",
+         "Mana"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 20.9,
+          "min": 10.6,
+          "unscalable": false,
+          "value": 20.9
+         },
+         "stat": {
+          "better": 1,
+          "id": "mana_regeneration_rate_+%_while_stationary",
+          "matchers": [
+           {
+            "string": "정지 상태일 때 마나 재생 속도 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "정지 상태일 때 마나 재생 속도 #% 감소"
+           }
+          ],
+          "ref": "#% increased Mana Regeneration Rate while stationary",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3308030688"
+            ],
+            "explicit": [
+             "explicit.stat_3308030688"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "정지 상태일 때 마나 재생 속도 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 20.9,
+        "min": 10.6,
+        "unscalable": false,
+        "value": 20.9
+       },
+       "stat": {
+        "better": 1,
+        "id": "mana_regeneration_rate_+%_while_stationary",
+        "matchers": [
+         {
+          "string": "정지 상태일 때 마나 재생 속도 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "정지 상태일 때 마나 재생 속도 #% 감소"
+         }
+        ],
+        "ref": "#% increased Mana Regeneration Rate while stationary",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3308030688"
+          ],
+          "explicit": [
+           "explicit.stat_3308030688"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "정지 상태일 때 마나 재생 속도 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "mana_regeneration_rate_+%_while_stationary",
+     "matchers": [
+      {
+       "string": "정지 상태일 때 마나 재생 속도 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "정지 상태일 때 마나 재생 속도 #% 감소"
+      }
+     ],
+     "ref": "#% increased Mana Regeneration Rate while stationary",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3308030688"
+       ],
+       "explicit": [
+        "explicit.stat_3308030688"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 44.8,
+       "min": 26.3,
+       "value": 44.7
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name80",
+        "tags": [
+         "Mana",
+         "Damage"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 44.8,
+          "min": 26.3,
+          "unscalable": false,
+          "value": 44.7
+         },
+         "stat": {
+          "better": 1,
+          "id": "non_skill_base_elemental_damage_%_to_gain_as_lightning",
+          "matchers": [
+           {
+            "string": "원소 피해의 #%를 추가 번개 피해로 획득"
+           }
+          ],
+          "ref": "Gain #% of Elemental Damage as Extra Lightning Damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3550887155"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "원소 피해의 #%를 추가 번개 피해로 획득"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 44.8,
+        "min": 26.3,
+        "unscalable": false,
+        "value": 44.7
+       },
+       "stat": {
+        "better": 1,
+        "id": "non_skill_base_elemental_damage_%_to_gain_as_lightning",
+        "matchers": [
+         {
+          "string": "원소 피해의 #%를 추가 번개 피해로 획득"
+         }
+        ],
+        "ref": "Gain #% of Elemental Damage as Extra Lightning Damage",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3550887155"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "원소 피해의 #%를 추가 번개 피해로 획득"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "non_skill_base_elemental_damage_%_to_gain_as_lightning",
+     "matchers": [
+      {
+       "string": "원소 피해의 #%를 추가 번개 피해로 획득"
+      }
+     ],
+     "ref": "Gain #% of Elemental Damage as Extra Lightning Damage",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3550887155"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 38,
+       "min": 23,
+       "value": 23
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name5",
+        "tags": [
+         "Defences",
+         "Speed"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 38,
+          "min": 23,
+          "unscalable": false,
+          "value": 23
+         },
+         "stat": {
+          "better": 1,
+          "id": "unique_redblade_banner_enemies_in_presence_monster_power_+%_final",
+          "matchers": [
+           {
+            "string": "접근해 있는 적들의 위세가 #% 증폭된 것으로 간주"
+           },
+           {
+            "negate": true,
+            "string": "접근해 있는 적들의 위세가 #% 감폭된 것으로 간주"
+           },
+           {
+            "string": "접근해 있는 적들의 위세가 2배인 것으로 간주",
+            "value": 100
+           }
+          ],
+          "ref": "Enemies in your Presence count as having double Power",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2836928993"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "접근해 있는 적들의 위세가 #% 증폭된 것으로 간주"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 38,
+        "min": 23,
+        "unscalable": false,
+        "value": 23
+       },
+       "stat": {
+        "better": 1,
+        "id": "unique_redblade_banner_enemies_in_presence_monster_power_+%_final",
+        "matchers": [
+         {
+          "string": "접근해 있는 적들의 위세가 #% 증폭된 것으로 간주"
+         },
+         {
+          "negate": true,
+          "string": "접근해 있는 적들의 위세가 #% 감폭된 것으로 간주"
+         },
+         {
+          "string": "접근해 있는 적들의 위세가 2배인 것으로 간주",
+          "value": 100
+         }
+        ],
+        "ref": "Enemies in your Presence count as having double Power",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2836928993"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "접근해 있는 적들의 위세가 #% 증폭된 것으로 간주"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "unique_redblade_banner_enemies_in_presence_monster_power_+%_final",
+     "matchers": [
+      {
+       "string": "접근해 있는 적들의 위세가 #% 증폭된 것으로 간주"
+      },
+      {
+       "negate": true,
+       "string": "접근해 있는 적들의 위세가 #% 감폭된 것으로 간주"
+      },
+      {
+       "string": "접근해 있는 적들의 위세가 2배인 것으로 간주",
+       "value": 100
+      }
+     ],
+     "ref": "Enemies in your Presence count as having double Power",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2836928993"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 18,
+       "min": 9,
+       "value": 14
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name55",
+        "tags": [
+         "Attribute",
+         "Caster"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 18,
+          "min": 9,
+          "unscalable": false,
+          "value": 14
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_historic_abyss_jewel_conquered_small_passives_grant_mana_regen_rate_+%",
+          "matchers": [
+           {
+            "string": "점거된 소형 패시브 스킬이 마나 재생 속도 #% 증가 효과도 부여"
+           },
+           {
+            "negate": true,
+            "string": "점거된 소형 패시브 스킬이 마나 재생 속도 #% 감소 효과도 부여"
+           }
+          ],
+          "ref": "Conquered Small Passive Skills also grant #% increased Mana Regeneration rate",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1818915622"
+            ],
+            "explicit": [
+             "explicit.stat_1818915622"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "점거된 소형 패시브 스킬이 마나 재생 속도 #% 증가 효과도 부여"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 18,
+        "min": 9,
+        "unscalable": false,
+        "value": 14
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_historic_abyss_jewel_conquered_small_passives_grant_mana_regen_rate_+%",
+        "matchers": [
+         {
+          "string": "점거된 소형 패시브 스킬이 마나 재생 속도 #% 증가 효과도 부여"
+         },
+         {
+          "negate": true,
+          "string": "점거된 소형 패시브 스킬이 마나 재생 속도 #% 감소 효과도 부여"
+         }
+        ],
+        "ref": "Conquered Small Passive Skills also grant #% increased Mana Regeneration rate",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1818915622"
+          ],
+          "explicit": [
+           "explicit.stat_1818915622"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "점거된 소형 패시브 스킬이 마나 재생 속도 #% 증가 효과도 부여"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_historic_abyss_jewel_conquered_small_passives_grant_mana_regen_rate_+%",
+     "matchers": [
+      {
+       "string": "점거된 소형 패시브 스킬이 마나 재생 속도 #% 증가 효과도 부여"
+      },
+      {
+       "negate": true,
+       "string": "점거된 소형 패시브 스킬이 마나 재생 속도 #% 감소 효과도 부여"
+      }
+     ],
+     "ref": "Conquered Small Passive Skills also grant #% increased Mana Regeneration rate",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1818915622"
+       ],
+       "explicit": [
+        "explicit.stat_1818915622"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 15,
+       "min": 10,
+       "value": 11
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name86",
+        "tags": [
+         "Caster",
+         "Damage"
+        ],
+        "tier": 9,
+        "type": "fractured"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 15,
+          "min": 10,
+          "unscalable": false,
+          "value": 11
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "반경 내 소형 패시브 스킬이 최근 4초 이내 기절하지 않은 경우 기절 한계치 #% 증가도 부여"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Stun Threshold if you haven't been Stunned Recently",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_654207792"
+            ],
+            "explicit": [
+             "explicit.stat_654207792"
+            ],
+            "fractured": [
+             "fractured.stat_654207792"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "반경 내 소형 패시브 스킬이 최근 4초 이내 기절하지 않은 경우 기절 한계치 #% 증가도 부여"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 15,
+        "min": 10,
+        "unscalable": false,
+        "value": 11
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "반경 내 소형 패시브 스킬이 최근 4초 이내 기절하지 않은 경우 기절 한계치 #% 증가도 부여"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Stun Threshold if you haven't been Stunned Recently",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_654207792"
+          ],
+          "explicit": [
+           "explicit.stat_654207792"
+          ],
+          "fractured": [
+           "fractured.stat_654207792"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "반경 내 소형 패시브 스킬이 최근 4초 이내 기절하지 않은 경우 기절 한계치 #% 증가도 부여"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "반경 내 소형 패시브 스킬이 최근 4초 이내 기절하지 않은 경우 기절 한계치 #% 증가도 부여"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Stun Threshold if you haven't been Stunned Recently",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_654207792"
+       ],
+       "explicit": [
+        "explicit.stat_654207792"
+       ],
+       "fractured": [
+        "fractured.stat_654207792"
+       ]
+      }
+     }
+    },
+    "type": "fractured"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

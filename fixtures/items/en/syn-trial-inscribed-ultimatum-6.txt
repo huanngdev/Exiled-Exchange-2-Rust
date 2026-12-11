@@ -1,0 +1,9 @@
+Item Class: Miscellaneous Map Items
+Rarity: Normal
+Inscribed Ultimatum
+--------
+Area Level: 77
+Number of Trials: 1
+Victorious
+--------
+Text.

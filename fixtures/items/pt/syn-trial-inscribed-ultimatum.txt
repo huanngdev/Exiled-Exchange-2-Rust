@@ -1,0 +1,9 @@
+Classe do Item: Miscellaneous Map Items
+Raridade: Normal
+Ultimato Inscrito
+--------
+Nível da Área: 76
+Número de Provações: 3
+Triunfante
+--------
+Text.

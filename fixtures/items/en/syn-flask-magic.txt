@@ -1,0 +1,15 @@
+Item Class: Flask
+Rarity: Magic
+Pulsing Medium Mana Flask of Warmth
+--------
+Quality: +10% (augmented)
+--------
+Item Level: 55
+--------
+{ Implicit Modifier — Defences, Attack }
+7(4-7)% increased Accuracy Rating
+--------
+{ Prefix Modifier "Name88" (Tier: 3) — Attribute, Elemental }
+30(30-30)% increased Evasion Rating from Equipped Body Armour
+{ Suffix Modifier "Name34" (Tier: 6) — Life, Damage }
+Bear Skills Convert 30(12-34)% of Physical Damage to Fire Damage

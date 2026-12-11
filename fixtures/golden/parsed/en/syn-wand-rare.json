@@ -1,0 +1,1348 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 1,
+   "empty": 1,
+   "normal": 1
+  },
+  "baseType": "Twisted Wand",
+  "category": "Wand",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Wand"
+   },
+   "h": 3,
+   "icon": "%NOT_FOUND%",
+   "name": "Twisted Wand",
+   "namespace": "ITEM",
+   "refName": "Twisted Wand",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Wand"
+    },
+    "h": 3,
+    "icon": "%NOT_FOUND%",
+    "name": "Twisted Wand",
+    "namespace": "ITEM",
+    "refName": "Twisted Wand",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 19,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attribute"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 37,
+       "min": 12,
+       "unscalable": false,
+       "value": 19
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_gain_X_rage_on_hit",
+       "matchers": [
+        {
+         "string": "Grants # Rage on Hit"
+        }
+       ],
+       "ref": "Grants # Rage on Hit",
+       "trade": {
+        "ids": {
+         "enchant": [
+          "enchant.stat_1725749947"
+         ],
+         "implicit": [
+          "implicit.stat_1725749947"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Grants # Rage on Hit"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name31",
+     "tags": [
+      "Speed",
+      "Caster"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 26.7,
+       "min": 12.2,
+       "unscalable": false,
+       "value": 21.9
+      },
+      "stat": {
+       "better": 1,
+       "id": "apply_ancients_challenge_in_front_facing_radius_on_raise_shield",
+       "matchers": [
+        {
+         "string": "Inflicts Runefather's Challenge on enemies # metres in front of you when raised, no more than once every 2 seconds"
+        }
+       ],
+       "ref": "Inflicts Runefather's Challenge on enemies # metres in front of you when raised, no more than once every 2 seconds",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_774222208"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Inflicts Runefather's Challenge on enemies # metres in front of you when raised, no more than once every 2 seconds"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name3",
+     "tags": [
+      "Mana",
+      "Damage"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 36,
+       "min": 26,
+       "unscalable": false,
+       "value": 36
+      },
+      "stat": {
+       "better": 1,
+       "id": "life_regeneration_rate_+%_while_surrounded",
+       "matchers": [
+        {
+         "string": "#% increased Life Regeneration rate while Surrounded"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Life Regeneration rate while Surrounded"
+        }
+       ],
+       "ref": "#% increased Life Regeneration rate while Surrounded",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3084372306"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Life Regeneration rate while Surrounded"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name59",
+     "tags": [
+      "Defences",
+      "Elemental"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 24.7,
+       "min": 6.2,
+       "unscalable": false,
+       "value": 15.4
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% increased Projectile Speed"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Projectile Speed",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1777421941"
+         ],
+         "explicit": [
+          "explicit.stat_1777421941"
+         ],
+         "fractured": [
+          "fractured.stat_1777421941"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% increased Projectile Speed"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name6",
+     "tags": [
+      "Defences",
+      "Resistance"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 47,
+       "min": 22,
+       "unscalable": false,
+       "value": 24
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% increased Life Flask Charges gained"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Life Flask Charges gained",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_942519401"
+         ],
+         "explicit": [
+          "explicit.stat_942519401"
+         ],
+         "fractured": [
+          "fractured.stat_942519401"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% increased Life Flask Charges gained"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name88",
+     "tags": [
+      "Caster",
+      "Damage"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 24,
+       "min": 21,
+       "unscalable": false,
+       "value": 24
+      },
+      "stat": {
+       "better": 1,
+       "id": "global_chance_to_blind_on_hit_%",
+       "matchers": [
+        {
+         "string": "#% Global chance to Blind Enemies on Hit"
+        },
+        {
+         "string": "Blind Enemies on Hit",
+         "value": 100
+        }
+       ],
+       "ref": "#% Global chance to Blind Enemies on Hit",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2221570601"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% Global chance to Blind Enemies on Hit"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name77",
+     "tags": [
+      "Defences",
+      "Attribute"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 29,
+       "min": 29,
+       "unscalable": false,
+       "value": 29
+      },
+      "stat": {
+       "better": 1,
+       "id": "energy_shield_recharges_on_kill_%",
+       "matchers": [
+        {
+         "string": "#% chance for Energy Shield Recharge to start when you Kill an Enemy"
+        }
+       ],
+       "ref": "#% chance for Energy Shield Recharge to start when you Kill an Enemy",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1618482990"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% chance for Energy Shield Recharge to start when you Kill an Enemy"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name71",
+     "tags": [
+      "Elemental"
+     ],
+     "tier": 7,
+     "type": "desecrated"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 24,
+       "min": 5,
+       "unscalable": false,
+       "value": 17
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_critical_strike_multiplier_+",
+       "matchers": [
+        {
+         "string": "#% increased Critical Damage Bonus"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Critical Damage Bonus"
+        }
+       ],
+       "ref": "#% increased Critical Damage Bonus",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3556824919"
+         ],
+         "desecrated": [
+          "desecrated.stat_3556824919"
+         ],
+         "enchant": [
+          "enchant.stat_3556824919"
+         ],
+         "explicit": [
+          "explicit.stat_3556824919"
+         ],
+         "fractured": [
+          "fractured.stat_3556824919"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Critical Damage Bonus"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: Wand\nRarity: Rare\nDoom Storm\nTwisted Wand\n--------\nRequires: Level 74, 98 Dexterity\n--------\nSockets: S\n--------\nItem Level: 19\n--------\n{ Implicit Modifier — Attribute }\nGrants 19(12-37) Rage on Hit\n--------\n{ Prefix Modifier \"Name31\" (Tier: 9) — Speed, Caster }\nInflicts Runefather's Challenge on enemies 21.9(12.2-26.7) metres in front of you when raised, no more than once every 2 seconds\n{ Prefix Modifier \"Name3\" (Tier: 3) — Mana, Damage }\n36(26-36)% increased Life Regeneration rate while Surrounded\n{ Prefix Modifier \"Name59\" (Tier: 2) — Defences, Elemental }\nNotable Passive Skills in Radius also grant 15.4(6.2-24.7)% increased Projectile Speed\n{ Suffix Modifier \"Name6\" (Tier: 1) — Defences, Resistance }\nNotable Passive Skills in Radius also grant 24(22-47)% increased Life Flask Charges gained\n{ Suffix Modifier \"Name88\" (Tier: 9) — Caster, Damage }\n+24(21-24)% Global chance to Blind Enemies on Hit\n{ Suffix Modifier \"Name77\" (Tier: 9) — Defences, Attribute }\n29(29-29)% chance for Energy Shield Recharge to start when you Kill an Enemy\n{ Desecrated Prefix Modifier \"Name71\" (Tier: 7) — Elemental }\n17(5-24)% increased Critical Damage Bonus",
+  "requires": {
+   "dex": 98,
+   "int": 0,
+   "level": 74,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 37,
+       "min": 12,
+       "value": 19
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 37,
+          "min": 12,
+          "unscalable": false,
+          "value": 19
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_gain_X_rage_on_hit",
+          "matchers": [
+           {
+            "string": "Grants # Rage on Hit"
+           }
+          ],
+          "ref": "Grants # Rage on Hit",
+          "trade": {
+           "ids": {
+            "enchant": [
+             "enchant.stat_1725749947"
+            ],
+            "implicit": [
+             "implicit.stat_1725749947"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Grants # Rage on Hit"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 37,
+        "min": 12,
+        "unscalable": false,
+        "value": 19
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_gain_X_rage_on_hit",
+        "matchers": [
+         {
+          "string": "Grants # Rage on Hit"
+         }
+        ],
+        "ref": "Grants # Rage on Hit",
+        "trade": {
+         "ids": {
+          "enchant": [
+           "enchant.stat_1725749947"
+          ],
+          "implicit": [
+           "implicit.stat_1725749947"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Grants # Rage on Hit"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_gain_X_rage_on_hit",
+     "matchers": [
+      {
+       "string": "Grants # Rage on Hit"
+      }
+     ],
+     "ref": "Grants # Rage on Hit",
+     "trade": {
+      "ids": {
+       "enchant": [
+        "enchant.stat_1725749947"
+       ],
+       "implicit": [
+        "implicit.stat_1725749947"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26.7,
+       "min": 12.2,
+       "value": 21.9
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name31",
+        "tags": [
+         "Speed",
+         "Caster"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 26.7,
+          "min": 12.2,
+          "unscalable": false,
+          "value": 21.9
+         },
+         "stat": {
+          "better": 1,
+          "id": "apply_ancients_challenge_in_front_facing_radius_on_raise_shield",
+          "matchers": [
+           {
+            "string": "Inflicts Runefather's Challenge on enemies # metres in front of you when raised, no more than once every 2 seconds"
+           }
+          ],
+          "ref": "Inflicts Runefather's Challenge on enemies # metres in front of you when raised, no more than once every 2 seconds",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_774222208"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Inflicts Runefather's Challenge on enemies # metres in front of you when raised, no more than once every 2 seconds"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 26.7,
+        "min": 12.2,
+        "unscalable": false,
+        "value": 21.9
+       },
+       "stat": {
+        "better": 1,
+        "id": "apply_ancients_challenge_in_front_facing_radius_on_raise_shield",
+        "matchers": [
+         {
+          "string": "Inflicts Runefather's Challenge on enemies # metres in front of you when raised, no more than once every 2 seconds"
+         }
+        ],
+        "ref": "Inflicts Runefather's Challenge on enemies # metres in front of you when raised, no more than once every 2 seconds",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_774222208"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Inflicts Runefather's Challenge on enemies # metres in front of you when raised, no more than once every 2 seconds"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "apply_ancients_challenge_in_front_facing_radius_on_raise_shield",
+     "matchers": [
+      {
+       "string": "Inflicts Runefather's Challenge on enemies # metres in front of you when raised, no more than once every 2 seconds"
+      }
+     ],
+     "ref": "Inflicts Runefather's Challenge on enemies # metres in front of you when raised, no more than once every 2 seconds",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_774222208"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 36,
+       "min": 26,
+       "value": 36
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name3",
+        "tags": [
+         "Mana",
+         "Damage"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 36,
+          "min": 26,
+          "unscalable": false,
+          "value": 36
+         },
+         "stat": {
+          "better": 1,
+          "id": "life_regeneration_rate_+%_while_surrounded",
+          "matchers": [
+           {
+            "string": "#% increased Life Regeneration rate while Surrounded"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Life Regeneration rate while Surrounded"
+           }
+          ],
+          "ref": "#% increased Life Regeneration rate while Surrounded",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3084372306"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Life Regeneration rate while Surrounded"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 36,
+        "min": 26,
+        "unscalable": false,
+        "value": 36
+       },
+       "stat": {
+        "better": 1,
+        "id": "life_regeneration_rate_+%_while_surrounded",
+        "matchers": [
+         {
+          "string": "#% increased Life Regeneration rate while Surrounded"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Life Regeneration rate while Surrounded"
+         }
+        ],
+        "ref": "#% increased Life Regeneration rate while Surrounded",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3084372306"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Life Regeneration rate while Surrounded"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "life_regeneration_rate_+%_while_surrounded",
+     "matchers": [
+      {
+       "string": "#% increased Life Regeneration rate while Surrounded"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Life Regeneration rate while Surrounded"
+      }
+     ],
+     "ref": "#% increased Life Regeneration rate while Surrounded",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3084372306"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 24.7,
+       "min": 6.2,
+       "value": 15.4
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name59",
+        "tags": [
+         "Defences",
+         "Elemental"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 24.7,
+          "min": 6.2,
+          "unscalable": false,
+          "value": 15.4
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% increased Projectile Speed"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Projectile Speed",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1777421941"
+            ],
+            "explicit": [
+             "explicit.stat_1777421941"
+            ],
+            "fractured": [
+             "fractured.stat_1777421941"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% increased Projectile Speed"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 24.7,
+        "min": 6.2,
+        "unscalable": false,
+        "value": 15.4
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% increased Projectile Speed"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Projectile Speed",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1777421941"
+          ],
+          "explicit": [
+           "explicit.stat_1777421941"
+          ],
+          "fractured": [
+           "fractured.stat_1777421941"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% increased Projectile Speed"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% increased Projectile Speed"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Projectile Speed",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1777421941"
+       ],
+       "explicit": [
+        "explicit.stat_1777421941"
+       ],
+       "fractured": [
+        "fractured.stat_1777421941"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 47,
+       "min": 22,
+       "value": 24
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name6",
+        "tags": [
+         "Defences",
+         "Resistance"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 47,
+          "min": 22,
+          "unscalable": false,
+          "value": 24
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% increased Life Flask Charges gained"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Life Flask Charges gained",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_942519401"
+            ],
+            "explicit": [
+             "explicit.stat_942519401"
+            ],
+            "fractured": [
+             "fractured.stat_942519401"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% increased Life Flask Charges gained"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 47,
+        "min": 22,
+        "unscalable": false,
+        "value": 24
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% increased Life Flask Charges gained"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Life Flask Charges gained",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_942519401"
+          ],
+          "explicit": [
+           "explicit.stat_942519401"
+          ],
+          "fractured": [
+           "fractured.stat_942519401"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% increased Life Flask Charges gained"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% increased Life Flask Charges gained"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Life Flask Charges gained",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_942519401"
+       ],
+       "explicit": [
+        "explicit.stat_942519401"
+       ],
+       "fractured": [
+        "fractured.stat_942519401"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 24,
+       "min": 21,
+       "value": 24
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name88",
+        "tags": [
+         "Caster",
+         "Damage"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 24,
+          "min": 21,
+          "unscalable": false,
+          "value": 24
+         },
+         "stat": {
+          "better": 1,
+          "id": "global_chance_to_blind_on_hit_%",
+          "matchers": [
+           {
+            "string": "#% Global chance to Blind Enemies on Hit"
+           },
+           {
+            "string": "Blind Enemies on Hit",
+            "value": 100
+           }
+          ],
+          "ref": "#% Global chance to Blind Enemies on Hit",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2221570601"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% Global chance to Blind Enemies on Hit"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 24,
+        "min": 21,
+        "unscalable": false,
+        "value": 24
+       },
+       "stat": {
+        "better": 1,
+        "id": "global_chance_to_blind_on_hit_%",
+        "matchers": [
+         {
+          "string": "#% Global chance to Blind Enemies on Hit"
+         },
+         {
+          "string": "Blind Enemies on Hit",
+          "value": 100
+         }
+        ],
+        "ref": "#% Global chance to Blind Enemies on Hit",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2221570601"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% Global chance to Blind Enemies on Hit"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "global_chance_to_blind_on_hit_%",
+     "matchers": [
+      {
+       "string": "#% Global chance to Blind Enemies on Hit"
+      },
+      {
+       "string": "Blind Enemies on Hit",
+       "value": 100
+      }
+     ],
+     "ref": "#% Global chance to Blind Enemies on Hit",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2221570601"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 29,
+       "min": 29,
+       "value": 29
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name77",
+        "tags": [
+         "Defences",
+         "Attribute"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 29,
+          "min": 29,
+          "unscalable": false,
+          "value": 29
+         },
+         "stat": {
+          "better": 1,
+          "id": "energy_shield_recharges_on_kill_%",
+          "matchers": [
+           {
+            "string": "#% chance for Energy Shield Recharge to start when you Kill an Enemy"
+           }
+          ],
+          "ref": "#% chance for Energy Shield Recharge to start when you Kill an Enemy",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1618482990"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% chance for Energy Shield Recharge to start when you Kill an Enemy"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 29,
+        "min": 29,
+        "unscalable": false,
+        "value": 29
+       },
+       "stat": {
+        "better": 1,
+        "id": "energy_shield_recharges_on_kill_%",
+        "matchers": [
+         {
+          "string": "#% chance for Energy Shield Recharge to start when you Kill an Enemy"
+         }
+        ],
+        "ref": "#% chance for Energy Shield Recharge to start when you Kill an Enemy",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1618482990"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% chance for Energy Shield Recharge to start when you Kill an Enemy"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "energy_shield_recharges_on_kill_%",
+     "matchers": [
+      {
+       "string": "#% chance for Energy Shield Recharge to start when you Kill an Enemy"
+      }
+     ],
+     "ref": "#% chance for Energy Shield Recharge to start when you Kill an Enemy",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1618482990"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 24,
+       "min": 5,
+       "value": 17
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name71",
+        "tags": [
+         "Elemental"
+        ],
+        "tier": 7,
+        "type": "desecrated"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 24,
+          "min": 5,
+          "unscalable": false,
+          "value": 17
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_critical_strike_multiplier_+",
+          "matchers": [
+           {
+            "string": "#% increased Critical Damage Bonus"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Critical Damage Bonus"
+           }
+          ],
+          "ref": "#% increased Critical Damage Bonus",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3556824919"
+            ],
+            "desecrated": [
+             "desecrated.stat_3556824919"
+            ],
+            "enchant": [
+             "enchant.stat_3556824919"
+            ],
+            "explicit": [
+             "explicit.stat_3556824919"
+            ],
+            "fractured": [
+             "fractured.stat_3556824919"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Critical Damage Bonus"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 24,
+        "min": 5,
+        "unscalable": false,
+        "value": 17
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_critical_strike_multiplier_+",
+        "matchers": [
+         {
+          "string": "#% increased Critical Damage Bonus"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Critical Damage Bonus"
+         }
+        ],
+        "ref": "#% increased Critical Damage Bonus",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3556824919"
+          ],
+          "desecrated": [
+           "desecrated.stat_3556824919"
+          ],
+          "enchant": [
+           "enchant.stat_3556824919"
+          ],
+          "explicit": [
+           "explicit.stat_3556824919"
+          ],
+          "fractured": [
+           "fractured.stat_3556824919"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Critical Damage Bonus"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_critical_strike_multiplier_+",
+     "matchers": [
+      {
+       "string": "#% increased Critical Damage Bonus"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Critical Damage Bonus"
+      }
+     ],
+     "ref": "#% increased Critical Damage Bonus",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3556824919"
+       ],
+       "desecrated": [
+        "desecrated.stat_3556824919"
+       ],
+       "enchant": [
+        "enchant.stat_3556824919"
+       ],
+       "explicit": [
+        "explicit.stat_3556824919"
+       ],
+       "fractured": [
+        "fractured.stat_3556824919"
+       ]
+      }
+     }
+    },
+    "type": "desecrated"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

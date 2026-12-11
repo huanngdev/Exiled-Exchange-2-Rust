@@ -1,0 +1,969 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 0,
+   "empty": 2,
+   "normal": 2
+  },
+  "baseType": "Runemastered Aberrant Sledge",
+  "category": "Two Hand Mace",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Two Hand Mace"
+   },
+   "h": 4,
+   "icon": "%NOT_FOUND%",
+   "name": "Runemastered Aberrant Sledge",
+   "namespace": "ITEM",
+   "refName": "Runemastered Aberrant Sledge",
+   "tags": [
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Two Hand Mace"
+    },
+    "h": 4,
+    "icon": "%NOT_FOUND%",
+    "name": "Runemastered Aberrant Sledge",
+    "namespace": "ITEM",
+    "refName": "Runemastered Aberrant Sledge",
+    "tags": [
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 10,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Caster",
+      "Elemental"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 43,
+       "min": 20,
+       "unscalable": false,
+       "value": 34
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_bleeding_effect_+%",
+       "matchers": [
+        {
+         "string": "#% increased Magnitude of Bleeding you inflict"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Magnitude of Bleeding you inflict"
+        }
+       ],
+       "ref": "#% increased Magnitude of Bleeding you inflict",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3166958180"
+         ],
+         "explicit": [
+          "explicit.stat_3166958180"
+         ],
+         "fractured": [
+          "fractured.stat_3166958180"
+         ],
+         "implicit": [
+          "implicit.stat_3166958180"
+         ],
+         "rune": [
+          "rune.stat_3166958180"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Magnitude of Bleeding you inflict"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name94",
+     "tags": [
+      "Attack",
+      "Elemental"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 38,
+       "min": 30,
+       "unscalable": false,
+       "value": 32.5
+      },
+      "stat": {
+       "better": 1,
+       "id": "attack_minimum_added_lightning_damage",
+       "matchers": [
+        {
+         "string": "Adds # to # Lightning damage to Attacks"
+        }
+       ],
+       "ref": "Adds # to # Lightning damage to Attacks",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1754445556"
+         ],
+         "explicit": [
+          "explicit.stat_1754445556"
+         ],
+         "fractured": [
+          "fractured.stat_1754445556"
+         ],
+         "implicit": [
+          "implicit.stat_1754445556"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Adds # to # Lightning damage to Attacks"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name77",
+     "tags": [
+      "Mana",
+      "Attribute"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 25,
+       "min": 10,
+       "unscalable": false,
+       "value": 16
+      },
+      "stat": {
+       "better": 1,
+       "id": "unique_jewel_grants_x_voices_jewel_sockets",
+       "matchers": [
+        {
+         "string": "Allocates # Sinister Jewel sockets"
+        },
+        {
+         "string": "Allocates # Sinister Jewel socket",
+         "value": 1
+        }
+       ],
+       "ref": "Allocates # Sinister Jewel sockets",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3929993388"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Allocates # Sinister Jewel sockets"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name22",
+     "tags": [
+      "Life",
+      "Damage"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 14,
+       "min": 8,
+       "unscalable": false,
+       "value": 11
+      },
+      "stat": {
+       "better": 1,
+       "id": "fire_spell_skill_gem_level_+",
+       "matchers": [
+        {
+         "string": "# to Level of all Fire Spell Skills"
+        }
+       ],
+       "ref": "# to Level of all Fire Spell Skills",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_591105508"
+         ],
+         "enchant": [
+          "enchant.stat_591105508"
+         ],
+         "explicit": [
+          "explicit.stat_591105508"
+         ],
+         "fractured": [
+          "fractured.stat_591105508"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to Level of all Fire Spell Skills"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name40",
+     "tags": [
+      "Attack",
+      "Attribute"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 21.3,
+       "min": 3.6,
+       "unscalable": false,
+       "value": 3.9
+      },
+      "stat": {
+       "better": 1,
+       "id": "cold_spell_skill_gem_level_+",
+       "matchers": [
+        {
+         "string": "# to Level of all Cold Spell Skills"
+        }
+       ],
+       "ref": "# to Level of all Cold Spell Skills",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2254480358"
+         ],
+         "enchant": [
+          "enchant.stat_2254480358"
+         ],
+         "explicit": [
+          "explicit.stat_2254480358"
+         ],
+         "fractured": [
+          "fractured.stat_2254480358"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to Level of all Cold Spell Skills"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: Two Hand Mace\nRarity: Rare\nDoom Storm\nRunemastered Aberrant Sledge\n--------\nPhysical Damage: 6-46 (augmented)\nElemental Damage: 12-36 (fire), 5-19 (cold)\nCritical Hit Chance: 8.06%\nAttacks per Second: 1.36\n--------\nRequires: Level 72, 50 Dexterity\n--------\nItem Level: 10\n--------\n{ Implicit Modifier — Caster, Elemental }\n34(20-43)% increased Magnitude of Bleeding you inflict\n--------\n{ Prefix Modifier \"Name94\" (Tier: 3) — Attack, Elemental }\nAdds +32(30-32) to +33(30-44) Lightning damage to Attacks\n{ Prefix Modifier \"Name77\" (Tier: 9) — Mana, Attribute }\nAllocates 16(10-25) Sinister Jewel sockets\n{ Suffix Modifier \"Name22\" (Tier: 2) — Life, Damage }\n+11(8-14) to Level of all Fire Spell Skills\n{ Suffix Modifier \"Name40\" (Tier: 9) — Attack, Attribute }\n3.9(3.6-21.3) to Level of all Cold Spell Skills",
+  "requires": {
+   "dex": 50,
+   "int": 0,
+   "level": 72,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 43,
+       "min": 20,
+       "value": 34
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Caster",
+         "Elemental"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 43,
+          "min": 20,
+          "unscalable": false,
+          "value": 34
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_bleeding_effect_+%",
+          "matchers": [
+           {
+            "string": "#% increased Magnitude of Bleeding you inflict"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Magnitude of Bleeding you inflict"
+           }
+          ],
+          "ref": "#% increased Magnitude of Bleeding you inflict",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3166958180"
+            ],
+            "explicit": [
+             "explicit.stat_3166958180"
+            ],
+            "fractured": [
+             "fractured.stat_3166958180"
+            ],
+            "implicit": [
+             "implicit.stat_3166958180"
+            ],
+            "rune": [
+             "rune.stat_3166958180"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Magnitude of Bleeding you inflict"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 43,
+        "min": 20,
+        "unscalable": false,
+        "value": 34
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_bleeding_effect_+%",
+        "matchers": [
+         {
+          "string": "#% increased Magnitude of Bleeding you inflict"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Magnitude of Bleeding you inflict"
+         }
+        ],
+        "ref": "#% increased Magnitude of Bleeding you inflict",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3166958180"
+          ],
+          "explicit": [
+           "explicit.stat_3166958180"
+          ],
+          "fractured": [
+           "fractured.stat_3166958180"
+          ],
+          "implicit": [
+           "implicit.stat_3166958180"
+          ],
+          "rune": [
+           "rune.stat_3166958180"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Magnitude of Bleeding you inflict"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_bleeding_effect_+%",
+     "matchers": [
+      {
+       "string": "#% increased Magnitude of Bleeding you inflict"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Magnitude of Bleeding you inflict"
+      }
+     ],
+     "ref": "#% increased Magnitude of Bleeding you inflict",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3166958180"
+       ],
+       "explicit": [
+        "explicit.stat_3166958180"
+       ],
+       "fractured": [
+        "fractured.stat_3166958180"
+       ],
+       "implicit": [
+        "implicit.stat_3166958180"
+       ],
+       "rune": [
+        "rune.stat_3166958180"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 38,
+       "min": 30,
+       "value": 32.5
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name94",
+        "tags": [
+         "Attack",
+         "Elemental"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 38,
+          "min": 30,
+          "unscalable": false,
+          "value": 32.5
+         },
+         "stat": {
+          "better": 1,
+          "id": "attack_minimum_added_lightning_damage",
+          "matchers": [
+           {
+            "string": "Adds # to # Lightning damage to Attacks"
+           }
+          ],
+          "ref": "Adds # to # Lightning damage to Attacks",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1754445556"
+            ],
+            "explicit": [
+             "explicit.stat_1754445556"
+            ],
+            "fractured": [
+             "fractured.stat_1754445556"
+            ],
+            "implicit": [
+             "implicit.stat_1754445556"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Adds # to # Lightning damage to Attacks"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 38,
+        "min": 30,
+        "unscalable": false,
+        "value": 32.5
+       },
+       "stat": {
+        "better": 1,
+        "id": "attack_minimum_added_lightning_damage",
+        "matchers": [
+         {
+          "string": "Adds # to # Lightning damage to Attacks"
+         }
+        ],
+        "ref": "Adds # to # Lightning damage to Attacks",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1754445556"
+          ],
+          "explicit": [
+           "explicit.stat_1754445556"
+          ],
+          "fractured": [
+           "fractured.stat_1754445556"
+          ],
+          "implicit": [
+           "implicit.stat_1754445556"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Adds # to # Lightning damage to Attacks"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "attack_minimum_added_lightning_damage",
+     "matchers": [
+      {
+       "string": "Adds # to # Lightning damage to Attacks"
+      }
+     ],
+     "ref": "Adds # to # Lightning damage to Attacks",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1754445556"
+       ],
+       "explicit": [
+        "explicit.stat_1754445556"
+       ],
+       "fractured": [
+        "fractured.stat_1754445556"
+       ],
+       "implicit": [
+        "implicit.stat_1754445556"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 25,
+       "min": 10,
+       "value": 16
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name77",
+        "tags": [
+         "Mana",
+         "Attribute"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 25,
+          "min": 10,
+          "unscalable": false,
+          "value": 16
+         },
+         "stat": {
+          "better": 1,
+          "id": "unique_jewel_grants_x_voices_jewel_sockets",
+          "matchers": [
+           {
+            "string": "Allocates # Sinister Jewel sockets"
+           },
+           {
+            "string": "Allocates # Sinister Jewel socket",
+            "value": 1
+           }
+          ],
+          "ref": "Allocates # Sinister Jewel sockets",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3929993388"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Allocates # Sinister Jewel sockets"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 25,
+        "min": 10,
+        "unscalable": false,
+        "value": 16
+       },
+       "stat": {
+        "better": 1,
+        "id": "unique_jewel_grants_x_voices_jewel_sockets",
+        "matchers": [
+         {
+          "string": "Allocates # Sinister Jewel sockets"
+         },
+         {
+          "string": "Allocates # Sinister Jewel socket",
+          "value": 1
+         }
+        ],
+        "ref": "Allocates # Sinister Jewel sockets",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3929993388"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Allocates # Sinister Jewel sockets"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "unique_jewel_grants_x_voices_jewel_sockets",
+     "matchers": [
+      {
+       "string": "Allocates # Sinister Jewel sockets"
+      },
+      {
+       "string": "Allocates # Sinister Jewel socket",
+       "value": 1
+      }
+     ],
+     "ref": "Allocates # Sinister Jewel sockets",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3929993388"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 14,
+       "min": 8,
+       "value": 11
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name22",
+        "tags": [
+         "Life",
+         "Damage"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 14,
+          "min": 8,
+          "unscalable": false,
+          "value": 11
+         },
+         "stat": {
+          "better": 1,
+          "id": "fire_spell_skill_gem_level_+",
+          "matchers": [
+           {
+            "string": "# to Level of all Fire Spell Skills"
+           }
+          ],
+          "ref": "# to Level of all Fire Spell Skills",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_591105508"
+            ],
+            "enchant": [
+             "enchant.stat_591105508"
+            ],
+            "explicit": [
+             "explicit.stat_591105508"
+            ],
+            "fractured": [
+             "fractured.stat_591105508"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Level of all Fire Spell Skills"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 14,
+        "min": 8,
+        "unscalable": false,
+        "value": 11
+       },
+       "stat": {
+        "better": 1,
+        "id": "fire_spell_skill_gem_level_+",
+        "matchers": [
+         {
+          "string": "# to Level of all Fire Spell Skills"
+         }
+        ],
+        "ref": "# to Level of all Fire Spell Skills",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_591105508"
+          ],
+          "enchant": [
+           "enchant.stat_591105508"
+          ],
+          "explicit": [
+           "explicit.stat_591105508"
+          ],
+          "fractured": [
+           "fractured.stat_591105508"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to Level of all Fire Spell Skills"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "fire_spell_skill_gem_level_+",
+     "matchers": [
+      {
+       "string": "# to Level of all Fire Spell Skills"
+      }
+     ],
+     "ref": "# to Level of all Fire Spell Skills",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_591105508"
+       ],
+       "enchant": [
+        "enchant.stat_591105508"
+       ],
+       "explicit": [
+        "explicit.stat_591105508"
+       ],
+       "fractured": [
+        "fractured.stat_591105508"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 21.3,
+       "min": 3.6,
+       "value": 3.9
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name40",
+        "tags": [
+         "Attack",
+         "Attribute"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 21.3,
+          "min": 3.6,
+          "unscalable": false,
+          "value": 3.9
+         },
+         "stat": {
+          "better": 1,
+          "id": "cold_spell_skill_gem_level_+",
+          "matchers": [
+           {
+            "string": "# to Level of all Cold Spell Skills"
+           }
+          ],
+          "ref": "# to Level of all Cold Spell Skills",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2254480358"
+            ],
+            "enchant": [
+             "enchant.stat_2254480358"
+            ],
+            "explicit": [
+             "explicit.stat_2254480358"
+            ],
+            "fractured": [
+             "fractured.stat_2254480358"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Level of all Cold Spell Skills"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 21.3,
+        "min": 3.6,
+        "unscalable": false,
+        "value": 3.9
+       },
+       "stat": {
+        "better": 1,
+        "id": "cold_spell_skill_gem_level_+",
+        "matchers": [
+         {
+          "string": "# to Level of all Cold Spell Skills"
+         }
+        ],
+        "ref": "# to Level of all Cold Spell Skills",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2254480358"
+          ],
+          "enchant": [
+           "enchant.stat_2254480358"
+          ],
+          "explicit": [
+           "explicit.stat_2254480358"
+          ],
+          "fractured": [
+           "fractured.stat_2254480358"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to Level of all Cold Spell Skills"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "cold_spell_skill_gem_level_+",
+     "matchers": [
+      {
+       "string": "# to Level of all Cold Spell Skills"
+      }
+     ],
+     "ref": "# to Level of all Cold Spell Skills",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2254480358"
+       ],
+       "enchant": [
+        "enchant.stat_2254480358"
+       ],
+       "explicit": [
+        "explicit.stat_2254480358"
+       ],
+       "fractured": [
+        "fractured.stat_2254480358"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.36,
+  "weaponCRIT": 8.06,
+  "weaponELEMENTAL": 36,
+  "weaponPHYSICAL": 26
+ }
+}

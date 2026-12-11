@@ -1,0 +1,347 @@
+{
+ "ok": {
+  "category": "Flask",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Flask"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQmFzZXR5cGVzL0ZsYXNrTWFuYTA0IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiIsImxldmVsIjoxfV0/e945ac03b2/FlaskMana04.png",
+   "name": "優質魔力藥劑",
+   "namespace": "ITEM",
+   "refName": "Grand Mana Flask",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Flask"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQmFzZXR5cGVzL0ZsYXNrTWFuYTA0IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiIsImxldmVsIjoxfV0/e945ac03b2/FlaskMana04.png",
+    "name": "優質魔力藥劑",
+    "namespace": "ITEM",
+    "refName": "Grand Mana Flask",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 46,
+  "name": "優質魔力藥劑",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name40",
+     "tags": [
+      "Mana",
+      "Attribute"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "legacy": true,
+       "max": 37.9,
+       "min": 26.4,
+       "unscalable": false,
+       "value": 26.4
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_historic_abyss_jewel_conquered_attribute_passives_grant_intelligence",
+       "matchers": [
+        {
+         "string": "被征服的能力值天賦也會賦予#智慧"
+        }
+       ],
+       "ref": "Conquered Attribute Passive Skills also grant # to Intelligence",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3116427713"
+         ],
+         "explicit": [
+          "explicit.stat_3116427713"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "被征服的能力值天賦也會賦予#智慧"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name10",
+     "tags": [
+      "Life",
+      "Resistance"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 36,
+       "min": 29,
+       "unscalable": false,
+       "value": 36
+      },
+      "stat": {
+       "better": 1,
+       "id": "full_mana_threshold_%_override",
+       "matchers": [
+        {
+         "string": "當你處於最大魔力的#%或更高時，視為滿魔狀態"
+        }
+       ],
+       "ref": "You count as on Full Mana while at #% of maximum Mana or above",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_423304126"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "當你處於最大魔力的#%或更高時，視為滿魔狀態"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 6,
+  "rarity": "Magic",
+  "rawText": "物品種類: Flask\n稀有度: 魔法\nPulsing 優質魔力藥劑 of Warmth\n--------\n品質: +6% (augmented)\n--------\n物品等級: 46\n--------\n{ 前綴 \"Name40\" (階層：6) — Mana, Attribute }\n被征服的能力值天賦也會賦予26.4(26.9-37.9)智慧\n{ 後綴 \"Name10\" (階層：7) — Life, Resistance }\n當你處於最大魔力的+36(29-36)%或更高時，視為滿魔狀態\n--------\n已汙染",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 37.9,
+       "min": 26.4,
+       "value": 26.4
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name40",
+        "tags": [
+         "Mana",
+         "Attribute"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "legacy": true,
+          "max": 37.9,
+          "min": 26.4,
+          "unscalable": false,
+          "value": 26.4
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_historic_abyss_jewel_conquered_attribute_passives_grant_intelligence",
+          "matchers": [
+           {
+            "string": "被征服的能力值天賦也會賦予#智慧"
+           }
+          ],
+          "ref": "Conquered Attribute Passive Skills also grant # to Intelligence",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3116427713"
+            ],
+            "explicit": [
+             "explicit.stat_3116427713"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "被征服的能力值天賦也會賦予#智慧"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "legacy": true,
+        "max": 37.9,
+        "min": 26.4,
+        "unscalable": false,
+        "value": 26.4
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_historic_abyss_jewel_conquered_attribute_passives_grant_intelligence",
+        "matchers": [
+         {
+          "string": "被征服的能力值天賦也會賦予#智慧"
+         }
+        ],
+        "ref": "Conquered Attribute Passive Skills also grant # to Intelligence",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3116427713"
+          ],
+          "explicit": [
+           "explicit.stat_3116427713"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "被征服的能力值天賦也會賦予#智慧"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_historic_abyss_jewel_conquered_attribute_passives_grant_intelligence",
+     "matchers": [
+      {
+       "string": "被征服的能力值天賦也會賦予#智慧"
+      }
+     ],
+     "ref": "Conquered Attribute Passive Skills also grant # to Intelligence",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3116427713"
+       ],
+       "explicit": [
+        "explicit.stat_3116427713"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 36,
+       "min": 29,
+       "value": 36
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name10",
+        "tags": [
+         "Life",
+         "Resistance"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 36,
+          "min": 29,
+          "unscalable": false,
+          "value": 36
+         },
+         "stat": {
+          "better": 1,
+          "id": "full_mana_threshold_%_override",
+          "matchers": [
+           {
+            "string": "當你處於最大魔力的#%或更高時，視為滿魔狀態"
+           }
+          ],
+          "ref": "You count as on Full Mana while at #% of maximum Mana or above",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_423304126"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "當你處於最大魔力的#%或更高時，視為滿魔狀態"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 36,
+        "min": 29,
+        "unscalable": false,
+        "value": 36
+       },
+       "stat": {
+        "better": 1,
+        "id": "full_mana_threshold_%_override",
+        "matchers": [
+         {
+          "string": "當你處於最大魔力的#%或更高時，視為滿魔狀態"
+         }
+        ],
+        "ref": "You count as on Full Mana while at #% of maximum Mana or above",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_423304126"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "當你處於最大魔力的#%或更高時，視為滿魔狀態"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "full_mana_threshold_%_override",
+     "matchers": [
+      {
+       "string": "當你處於最大魔力的#%或更高時，視為滿魔狀態"
+      }
+     ],
+     "ref": "You count as on Full Mana while at #% of maximum Mana or above",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_423304126"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

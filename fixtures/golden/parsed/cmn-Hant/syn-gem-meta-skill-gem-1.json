@@ -1,0 +1,57 @@
+{
+ "ok": {
+  "category": "Gem",
+  "gemLevel": 11,
+  "gemSockets": {
+   "number": 2,
+   "white": 0
+  },
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "MetaSkillGem"
+   },
+   "gem": {
+    "awakened": false,
+    "transfigured": false
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvRXhwZWRpdGlvbkZhbHNlTGlmZUdlbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5d9326178a/ExpeditionFalseLifeGem.png",
+   "name": "意志斷片",
+   "namespace": "GEM",
+   "refName": "Animus Splinters",
+   "tags": [
+    "runeforged"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "MetaSkillGem"
+    },
+    "gem": {
+     "awakened": false,
+     "transfigured": false
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvRXhwZWRpdGlvbkZhbHNlTGlmZUdlbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5d9326178a/ExpeditionFalseLifeGem.png",
+    "name": "意志斷片",
+    "namespace": "GEM",
+    "refName": "Animus Splinters",
+    "tags": [
+     "runeforged"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "意志斷片",
+  "newMods": [],
+  "quality": 6,
+  "rawText": "物品種類: Skill Gems\n稀有度: 寶石\n意志斷片\n--------\nSpell, AoE, Fire\n等級: 11 (Max)\n品質: +6% (augmented)\n--------\n需求: 等級 14, 113 智慧\n--------\nDeals fire damage.\n--------\n插槽: G G",
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

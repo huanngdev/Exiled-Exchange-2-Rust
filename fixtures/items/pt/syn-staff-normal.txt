@@ -1,0 +1,9 @@
+Classe do Item: Staff
+Raridade: Normal
+Cajado Paralisante
+--------
+Requer: Nível 62, 32 Destreza
+--------
+Encaixes: S S S
+--------
+Nível do Item: 73

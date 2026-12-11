@@ -1,0 +1,20 @@
+Item Class: Jewel
+Rarity: Rare
+Doom Loop
+Diamond
+--------
+Quality: +4% (augmented)
+--------
+Item Level: 26
+--------
+{ Implicit Modifier — Defences, Attribute }
+Remnants in your Maps have +17.1(12.9-32.4)% chance to have an additional Suffix Modifier
+--------
+{ Prefix Modifier "Name30" (Tier: 4) — Elemental, Damage }
+Possessed by Spirit Of The Stag for +9(5-28) seconds on use
+{ Prefix Modifier "Name50" (Tier: 8) — Defences, Speed }
+Notable Passive Skills in Radius also grant Gain 37.9(29.8-49.3) Rage on Melee Hit
+{ Suffix Modifier "Name33" (Tier: 9) — Caster, Speed }
+Notable Passive Skills in Radius also grant 41(25-45)% to Maximum Lightning Resistance
+--------
+Mirrored

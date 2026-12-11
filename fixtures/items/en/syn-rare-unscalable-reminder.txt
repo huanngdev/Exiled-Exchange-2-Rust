@@ -1,0 +1,11 @@
+Item Class: Amulets
+Rarity: Rare
+Doom Charm
+Runemastered Veridical Chain
+--------
+Item Level: 50
+--------
+{ Suffix Modifier "Odd" (Tier: 3) }
++3(2-9) to Evasion Rating while on Low Life — Unscalable Value
+(Reminder text in parentheses)
+Small Passive Skills in Radius also grant Banner Skills have 26(26-30)% increased Area of Effect

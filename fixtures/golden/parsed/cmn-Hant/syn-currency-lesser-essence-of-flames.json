@@ -1,0 +1,49 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Currency"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9GaXJlRXNzZW5jZUxlc3NlciIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/2e190c2f7f/FireEssenceLesser.png",
+   "name": "低階烈焰精髓",
+   "namespace": "ITEM",
+   "refName": "Lesser Essence of Flames",
+   "tags": [
+    "essence"
+   ],
+   "tradeTag": "lesser-essence-of-flames",
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Currency"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9GaXJlRXNzZW5jZUxlc3NlciIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/2e190c2f7f/FireEssenceLesser.png",
+    "name": "低階烈焰精髓",
+    "namespace": "ITEM",
+    "refName": "Lesser Essence of Flames",
+    "tags": [
+     "essence"
+    ],
+    "tradeTag": "lesser-essence-of-flames",
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "低階烈焰精髓",
+  "newMods": [],
+  "rawText": "物品種類: Stackable Currency\n稀有度: 通貨\n低階烈焰精髓\n--------\n堆疊數量: 87/40\n--------\nSomething happens when used.",
+  "stackSize": {
+   "max": 40,
+   "value": 87
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

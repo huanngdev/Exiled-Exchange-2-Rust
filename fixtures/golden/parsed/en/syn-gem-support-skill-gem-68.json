@@ -1,0 +1,55 @@
+{
+ "ok": {
+  "category": "Gem",
+  "gemLevel": 5,
+  "gemSockets": {
+   "number": 2,
+   "white": 0
+  },
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Support Skill Gem"
+   },
+   "gem": {
+    "awakened": false,
+    "transfigured": false
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0d1YXRlbGl0emkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8ea2f0077d/Guatelitzi.png",
+   "name": "Guatelitzi's Ablation",
+   "namespace": "GEM",
+   "refName": "Guatelitzi's Ablation",
+   "tags": [],
+   "tradeTag": "guatelitzis-ablation",
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Support Skill Gem"
+    },
+    "gem": {
+     "awakened": false,
+     "transfigured": false
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0d1YXRlbGl0emkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8ea2f0077d/Guatelitzi.png",
+    "name": "Guatelitzi's Ablation",
+    "namespace": "GEM",
+    "refName": "Guatelitzi's Ablation",
+    "tags": [],
+    "tradeTag": "guatelitzis-ablation",
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Guatelitzi's Ablation",
+  "newMods": [],
+  "quality": 9,
+  "rawText": "Item Class: Skill Gems\nRarity: Gem\nGuatelitzi's Ablation\n--------\nSpell, AoE, Fire\nLevel: 5\nQuality: +9% (augmented)\n--------\nRequires: Level 66, 127 Intelligence\n--------\nDeals fire damage.\n--------\nSockets: G G",
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

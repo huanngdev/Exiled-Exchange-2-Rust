@@ -1,0 +1,17 @@
+Item Class: Focus
+Rarity: Magic
+Pulsing Runemastered Woven Focus of Nourishment
+--------
+Energy Shield: 23
+--------
+Requires: Level 47, 108 Dexterity
+--------
+Item Level: 48
+--------
+{ Implicit Modifier — Attack, Defences }
+16(14-25) to Spirit
+--------
+{ Prefix Modifier "Name49" (Tier: 6) — Elemental, Life }
+Small Passive Skills in Radius also grant Minions have +12.3(11.7-19.8)% increased maximum Life
+{ Suffix Modifier "Name2" (Tier: 3) — Attack, Mana }
+34(25-35) to maximum Mana

@@ -1,0 +1,375 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null,
+    null
+   ],
+   "current": 3,
+   "empty": 3,
+   "normal": 1
+  },
+  "category": "Spear",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Spear"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzLzFIU3BlYXIwNCIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5f32a7f996/1HSpear04.png",
+   "name": "翼刃のスピア",
+   "namespace": "ITEM",
+   "refName": "Winged Spear",
+   "tags": [
+    "maraketh_basetype"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Spear"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzLzFIU3BlYXIwNCIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5f32a7f996/1HSpear04.png",
+    "name": "翼刃のスピア",
+    "namespace": "ITEM",
+    "refName": "Winged Spear",
+    "tags": [
+     "maraketh_basetype"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 67,
+  "name": "翼刃のスピア",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name35",
+     "tags": [
+      "Speed",
+      "Defences"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 20,
+       "min": 3,
+       "unscalable": false,
+       "value": 13
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_unique_mages_legacy_effect_+%_per_duplicate_mages_legacy",
+       "matchers": [
+        {
+         "string": "全てのメイジの遺産は重複したメイジの遺産ごとに効果が#%増加する"
+        }
+       ],
+       "ref": "All Mage's Legacies have #% increased effect per duplicate Mage's Legacy you have",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3874491706"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "全てのメイジの遺産は重複したメイジの遺産ごとに効果が#%増加する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name71",
+     "tags": [
+      "Attribute",
+      "Defences"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 16,
+       "min": 5,
+       "unscalable": false,
+       "value": 16
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "範囲内のスモールパッシブスキルはダメージは#%の冷気耐性を貫通するも付与する"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant Damage Penetrates #% Cold Resistance",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1896066427"
+         ],
+         "explicit": [
+          "explicit.stat_1896066427"
+         ],
+         "fractured": [
+          "fractured.stat_1896066427"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "範囲内のスモールパッシブスキルはダメージは#%の冷気耐性を貫通するも付与する"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "アイテムクラス: Spear\nレアリティ: マジック\nReaver's 翼刃のスピア of Stunning\n--------\n物理ダメージ: 40-95\n元素ダメージ: 30-56 (fire), 7-11 (cold)\nクリティカルヒット率: 9.90%\n秒間アタック回数: 1.79\n--------\n装備条件：レベル 69, 23 筋力\n--------\nソケット: S S S\n--------\nアイテムレベル: 67\n--------\n{ プレフィックスモッド \"Name35\" (ティア: 8) — Speed, Defences }\n全てのメイジの遺産は重複したメイジの遺産ごとに効果が13(3-20)%増加する\n{ サフィックスモッド \"Name71\" (ティア: 4) — Attribute, Defences }\n範囲内のスモールパッシブスキルはダメージは16(5-16)%の冷気耐性を貫通するも付与する\n--------\nコラプト状態",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 69,
+   "str": 23
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 20,
+       "min": 3,
+       "value": 13
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name35",
+        "tags": [
+         "Speed",
+         "Defences"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 20,
+          "min": 3,
+          "unscalable": false,
+          "value": 13
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_unique_mages_legacy_effect_+%_per_duplicate_mages_legacy",
+          "matchers": [
+           {
+            "string": "全てのメイジの遺産は重複したメイジの遺産ごとに効果が#%増加する"
+           }
+          ],
+          "ref": "All Mage's Legacies have #% increased effect per duplicate Mage's Legacy you have",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3874491706"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "全てのメイジの遺産は重複したメイジの遺産ごとに効果が#%増加する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 20,
+        "min": 3,
+        "unscalable": false,
+        "value": 13
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_unique_mages_legacy_effect_+%_per_duplicate_mages_legacy",
+        "matchers": [
+         {
+          "string": "全てのメイジの遺産は重複したメイジの遺産ごとに効果が#%増加する"
+         }
+        ],
+        "ref": "All Mage's Legacies have #% increased effect per duplicate Mage's Legacy you have",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3874491706"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "全てのメイジの遺産は重複したメイジの遺産ごとに効果が#%増加する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_unique_mages_legacy_effect_+%_per_duplicate_mages_legacy",
+     "matchers": [
+      {
+       "string": "全てのメイジの遺産は重複したメイジの遺産ごとに効果が#%増加する"
+      }
+     ],
+     "ref": "All Mage's Legacies have #% increased effect per duplicate Mage's Legacy you have",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3874491706"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 16,
+       "min": 5,
+       "value": 16
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name71",
+        "tags": [
+         "Attribute",
+         "Defences"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 16,
+          "min": 5,
+          "unscalable": false,
+          "value": 16
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "範囲内のスモールパッシブスキルはダメージは#%の冷気耐性を貫通するも付与する"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant Damage Penetrates #% Cold Resistance",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1896066427"
+            ],
+            "explicit": [
+             "explicit.stat_1896066427"
+            ],
+            "fractured": [
+             "fractured.stat_1896066427"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "範囲内のスモールパッシブスキルはダメージは#%の冷気耐性を貫通するも付与する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 16,
+        "min": 5,
+        "unscalable": false,
+        "value": 16
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "範囲内のスモールパッシブスキルはダメージは#%の冷気耐性を貫通するも付与する"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant Damage Penetrates #% Cold Resistance",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1896066427"
+          ],
+          "explicit": [
+           "explicit.stat_1896066427"
+          ],
+          "fractured": [
+           "fractured.stat_1896066427"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "範囲内のスモールパッシブスキルはダメージは#%の冷気耐性を貫通するも付与する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "範囲内のスモールパッシブスキルはダメージは#%の冷気耐性を貫通するも付与する"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant Damage Penetrates #% Cold Resistance",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1896066427"
+       ],
+       "explicit": [
+        "explicit.stat_1896066427"
+       ],
+       "fractured": [
+        "fractured.stat_1896066427"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.79,
+  "weaponCRIT": 9.9,
+  "weaponELEMENTAL": 52,
+  "weaponPHYSICAL": 67.5
+ }
+}

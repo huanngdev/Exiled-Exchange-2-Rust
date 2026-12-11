@@ -1,0 +1,916 @@
+{
+ "ok": {
+  "armourES": 45,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": null,
+  "baseType": "수사슴 뿔 집중구",
+  "category": "Focus",
+  "influences": [],
+  "info": {
+   "armour": {
+    "es": [
+     45,
+     45
+    ]
+   },
+   "craftable": {
+    "category": "Focus"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9Gb2NpL0Jhc2V0eXBlcy9Gb2N1czAzIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/7832c8858c/Focus03.png",
+   "name": "수사슴 뿔 집중구",
+   "namespace": "ITEM",
+   "refName": "Staghorn Focus",
+   "tags": [
+    "int_armour"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "es": [
+      45,
+      45
+     ]
+    },
+    "craftable": {
+     "category": "Focus"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9Gb2NpL0Jhc2V0eXBlcy9Gb2N1czAzIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/7832c8858c/Focus03.png",
+    "name": "수사슴 뿔 집중구",
+    "namespace": "ITEM",
+    "refName": "Staghorn Focus",
+    "tags": [
+     "int_armour"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 11,
+  "name": "Doom Grip",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Mana",
+      "Attack"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 31,
+       "min": 12,
+       "unscalable": false,
+       "value": 15
+      },
+      "stat": {
+       "better": 1,
+       "id": "arcane_surge_effect_on_self_+%",
+       "matchers": [
+        {
+         "string": "플레이어에게 적용되는 비전 쇄도 효과 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "플레이어에플레이어에게 게 적용되는 비전 쇄도 효과 #% 감소"
+        }
+       ],
+       "ref": "#% increased effect of Arcane Surge on you",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2103650854"
+         ],
+         "explicit": [
+          "explicit.stat_2103650854"
+         ],
+         "fractured": [
+          "fractured.stat_2103650854"
+         ],
+         "implicit": [
+          "implicit.stat_2103650854"
+         ],
+         "rune": [
+          "rune.stat_2103650854"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "플레이어에게 적용되는 비전 쇄도 효과 #% 증가"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name64",
+     "tags": [
+      "Damage",
+      "Speed"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 43.7,
+       "min": 27.3,
+       "unscalable": false,
+       "value": 34.5
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "반경 내 주요 패시브 스킬이 장착 중인 화살통으로 받는 보너스 #% 증가도 부여"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased bonuses gained from Equipped Quiver",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_4180952808"
+         ],
+         "explicit": [
+          "explicit.stat_4180952808"
+         ],
+         "fractured": [
+          "fractured.stat_4180952808"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "반경 내 주요 패시브 스킬이 장착 중인 화살통으로 받는 보너스 #% 증가도 부여"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name77",
+     "tags": [
+      "Elemental",
+      "Caster"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 23,
+       "min": 17,
+       "unscalable": false,
+       "value": 19
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_abyss_ticket_chance_+%",
+       "matchers": [
+        {
+         "string": "훼손된 화폐를 발견할 확률 #% 증가"
+        },
+        {
+         "string": "지도 내 심연에서 훼손된 화폐가 등장할 확률 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "훼손된 화폐를 발견할 확률 #% 감소"
+        },
+        {
+         "negate": true,
+         "string": "지도 내 심연에서 훼손된 화폐가 등장할 확률 #% 감소"
+        }
+       ],
+       "ref": "#% increased chance for Desecrated Currency from Abysses in Map",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1710200734"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "훼손된 화폐를 발견할 확률 #% 증가"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name90",
+     "tags": [
+      "Speed"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 42,
+       "min": 19,
+       "unscalable": false,
+       "value": 32
+      },
+      "stat": {
+       "better": 1,
+       "id": "gain_guard_equal_to_%_of_your_missing_energy_shield_for_4_seconds_on_dodge_roll",
+       "matchers": [
+        {
+         "string": "회피 구르기를 사용하면 4초 동안 잃은 에너지 보호막의 #%와 동일한 가호 획득"
+        }
+       ],
+       "ref": "Gain Guard equal to #% of missing Energy Shield for 4 seconds when you Dodge Roll",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_469006068"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "회피 구르기를 사용하면 4초 동안 잃은 에너지 보호막의 #%와 동일한 가호 획득"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name19",
+     "tags": [
+      "Attack",
+      "Resistance"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 23,
+       "min": 5,
+       "unscalable": false,
+       "value": 9
+      },
+      "stat": {
+       "better": 1,
+       "id": "charm_possesed_by_owl_spirit_for_x_seconds_when_used",
+       "matchers": [
+        {
+         "string": "사용 시 #초 동안 올빼미의 혼백에 사로잡힘"
+        }
+       ],
+       "ref": "Possessed by Spirit Of The Owl for # seconds on use",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_300107724"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "사용 시 #초 동안 올빼미의 혼백에 사로잡힘"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "아이템 종류: Focus\n아이템 희귀도: 희귀\nDoom Grip\n수사슴 뿔 집중구\n--------\n에너지 보호막: 45\n--------\n요구 사항: 레벨 45, 59 민첩\n--------\n아이템 레벨: 11\n--------\n{ 고정 속성 부여 — Mana, Attack }\n플레이어에게 적용되는 비전 쇄도 효과 15(12-31)% 증가\n--------\n{ 접두어 속성 부여 \"Name64\" (등급: 2) — Damage, Speed }\n반경 내 주요 패시브 스킬이 장착 중인 화살통으로 받는 보너스 34.5(27.3-43.7)% 증가도 부여\n{ 접두어 속성 부여 \"Name77\" (등급: 9) — Elemental, Caster }\n훼손된 화폐를 발견할 확률 +19(17-23)% 증가\n{ 접미어 속성 부여 \"Name90\" (등급: 9) — Speed }\n회피 구르기를 사용하면 4초 동안 잃은 에너지 보호막의 32(19-42)%와 동일한 가호 획득\n{ 접미어 속성 부여 \"Name19\" (등급: 1) — Attack, Resistance }\n사용 시 9(5-23)초 동안 올빼미의 혼백에 사로잡힘",
+  "requires": {
+   "dex": 59,
+   "int": 0,
+   "level": 45,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 31,
+       "min": 12,
+       "value": 15
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Mana",
+         "Attack"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 31,
+          "min": 12,
+          "unscalable": false,
+          "value": 15
+         },
+         "stat": {
+          "better": 1,
+          "id": "arcane_surge_effect_on_self_+%",
+          "matchers": [
+           {
+            "string": "플레이어에게 적용되는 비전 쇄도 효과 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "플레이어에플레이어에게 게 적용되는 비전 쇄도 효과 #% 감소"
+           }
+          ],
+          "ref": "#% increased effect of Arcane Surge on you",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2103650854"
+            ],
+            "explicit": [
+             "explicit.stat_2103650854"
+            ],
+            "fractured": [
+             "fractured.stat_2103650854"
+            ],
+            "implicit": [
+             "implicit.stat_2103650854"
+            ],
+            "rune": [
+             "rune.stat_2103650854"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "플레이어에게 적용되는 비전 쇄도 효과 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 31,
+        "min": 12,
+        "unscalable": false,
+        "value": 15
+       },
+       "stat": {
+        "better": 1,
+        "id": "arcane_surge_effect_on_self_+%",
+        "matchers": [
+         {
+          "string": "플레이어에게 적용되는 비전 쇄도 효과 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "플레이어에플레이어에게 게 적용되는 비전 쇄도 효과 #% 감소"
+         }
+        ],
+        "ref": "#% increased effect of Arcane Surge on you",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2103650854"
+          ],
+          "explicit": [
+           "explicit.stat_2103650854"
+          ],
+          "fractured": [
+           "fractured.stat_2103650854"
+          ],
+          "implicit": [
+           "implicit.stat_2103650854"
+          ],
+          "rune": [
+           "rune.stat_2103650854"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "플레이어에게 적용되는 비전 쇄도 효과 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "arcane_surge_effect_on_self_+%",
+     "matchers": [
+      {
+       "string": "플레이어에게 적용되는 비전 쇄도 효과 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "플레이어에플레이어에게 게 적용되는 비전 쇄도 효과 #% 감소"
+      }
+     ],
+     "ref": "#% increased effect of Arcane Surge on you",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2103650854"
+       ],
+       "explicit": [
+        "explicit.stat_2103650854"
+       ],
+       "fractured": [
+        "fractured.stat_2103650854"
+       ],
+       "implicit": [
+        "implicit.stat_2103650854"
+       ],
+       "rune": [
+        "rune.stat_2103650854"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 43.7,
+       "min": 27.3,
+       "value": 34.5
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name64",
+        "tags": [
+         "Damage",
+         "Speed"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 43.7,
+          "min": 27.3,
+          "unscalable": false,
+          "value": 34.5
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "반경 내 주요 패시브 스킬이 장착 중인 화살통으로 받는 보너스 #% 증가도 부여"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased bonuses gained from Equipped Quiver",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_4180952808"
+            ],
+            "explicit": [
+             "explicit.stat_4180952808"
+            ],
+            "fractured": [
+             "fractured.stat_4180952808"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "반경 내 주요 패시브 스킬이 장착 중인 화살통으로 받는 보너스 #% 증가도 부여"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 43.7,
+        "min": 27.3,
+        "unscalable": false,
+        "value": 34.5
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "반경 내 주요 패시브 스킬이 장착 중인 화살통으로 받는 보너스 #% 증가도 부여"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased bonuses gained from Equipped Quiver",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_4180952808"
+          ],
+          "explicit": [
+           "explicit.stat_4180952808"
+          ],
+          "fractured": [
+           "fractured.stat_4180952808"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "반경 내 주요 패시브 스킬이 장착 중인 화살통으로 받는 보너스 #% 증가도 부여"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "반경 내 주요 패시브 스킬이 장착 중인 화살통으로 받는 보너스 #% 증가도 부여"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased bonuses gained from Equipped Quiver",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_4180952808"
+       ],
+       "explicit": [
+        "explicit.stat_4180952808"
+       ],
+       "fractured": [
+        "fractured.stat_4180952808"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 23,
+       "min": 17,
+       "value": 19
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name77",
+        "tags": [
+         "Elemental",
+         "Caster"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 23,
+          "min": 17,
+          "unscalable": false,
+          "value": 19
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_abyss_ticket_chance_+%",
+          "matchers": [
+           {
+            "string": "훼손된 화폐를 발견할 확률 #% 증가"
+           },
+           {
+            "string": "지도 내 심연에서 훼손된 화폐가 등장할 확률 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "훼손된 화폐를 발견할 확률 #% 감소"
+           },
+           {
+            "negate": true,
+            "string": "지도 내 심연에서 훼손된 화폐가 등장할 확률 #% 감소"
+           }
+          ],
+          "ref": "#% increased chance for Desecrated Currency from Abysses in Map",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1710200734"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "훼손된 화폐를 발견할 확률 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 23,
+        "min": 17,
+        "unscalable": false,
+        "value": 19
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_abyss_ticket_chance_+%",
+        "matchers": [
+         {
+          "string": "훼손된 화폐를 발견할 확률 #% 증가"
+         },
+         {
+          "string": "지도 내 심연에서 훼손된 화폐가 등장할 확률 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "훼손된 화폐를 발견할 확률 #% 감소"
+         },
+         {
+          "negate": true,
+          "string": "지도 내 심연에서 훼손된 화폐가 등장할 확률 #% 감소"
+         }
+        ],
+        "ref": "#% increased chance for Desecrated Currency from Abysses in Map",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1710200734"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "훼손된 화폐를 발견할 확률 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_abyss_ticket_chance_+%",
+     "matchers": [
+      {
+       "string": "훼손된 화폐를 발견할 확률 #% 증가"
+      },
+      {
+       "string": "지도 내 심연에서 훼손된 화폐가 등장할 확률 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "훼손된 화폐를 발견할 확률 #% 감소"
+      },
+      {
+       "negate": true,
+       "string": "지도 내 심연에서 훼손된 화폐가 등장할 확률 #% 감소"
+      }
+     ],
+     "ref": "#% increased chance for Desecrated Currency from Abysses in Map",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1710200734"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 42,
+       "min": 19,
+       "value": 32
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name90",
+        "tags": [
+         "Speed"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 42,
+          "min": 19,
+          "unscalable": false,
+          "value": 32
+         },
+         "stat": {
+          "better": 1,
+          "id": "gain_guard_equal_to_%_of_your_missing_energy_shield_for_4_seconds_on_dodge_roll",
+          "matchers": [
+           {
+            "string": "회피 구르기를 사용하면 4초 동안 잃은 에너지 보호막의 #%와 동일한 가호 획득"
+           }
+          ],
+          "ref": "Gain Guard equal to #% of missing Energy Shield for 4 seconds when you Dodge Roll",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_469006068"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "회피 구르기를 사용하면 4초 동안 잃은 에너지 보호막의 #%와 동일한 가호 획득"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 42,
+        "min": 19,
+        "unscalable": false,
+        "value": 32
+       },
+       "stat": {
+        "better": 1,
+        "id": "gain_guard_equal_to_%_of_your_missing_energy_shield_for_4_seconds_on_dodge_roll",
+        "matchers": [
+         {
+          "string": "회피 구르기를 사용하면 4초 동안 잃은 에너지 보호막의 #%와 동일한 가호 획득"
+         }
+        ],
+        "ref": "Gain Guard equal to #% of missing Energy Shield for 4 seconds when you Dodge Roll",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_469006068"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "회피 구르기를 사용하면 4초 동안 잃은 에너지 보호막의 #%와 동일한 가호 획득"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "gain_guard_equal_to_%_of_your_missing_energy_shield_for_4_seconds_on_dodge_roll",
+     "matchers": [
+      {
+       "string": "회피 구르기를 사용하면 4초 동안 잃은 에너지 보호막의 #%와 동일한 가호 획득"
+      }
+     ],
+     "ref": "Gain Guard equal to #% of missing Energy Shield for 4 seconds when you Dodge Roll",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_469006068"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 23,
+       "min": 5,
+       "value": 9
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name19",
+        "tags": [
+         "Attack",
+         "Resistance"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 23,
+          "min": 5,
+          "unscalable": false,
+          "value": 9
+         },
+         "stat": {
+          "better": 1,
+          "id": "charm_possesed_by_owl_spirit_for_x_seconds_when_used",
+          "matchers": [
+           {
+            "string": "사용 시 #초 동안 올빼미의 혼백에 사로잡힘"
+           }
+          ],
+          "ref": "Possessed by Spirit Of The Owl for # seconds on use",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_300107724"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "사용 시 #초 동안 올빼미의 혼백에 사로잡힘"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 23,
+        "min": 5,
+        "unscalable": false,
+        "value": 9
+       },
+       "stat": {
+        "better": 1,
+        "id": "charm_possesed_by_owl_spirit_for_x_seconds_when_used",
+        "matchers": [
+         {
+          "string": "사용 시 #초 동안 올빼미의 혼백에 사로잡힘"
+         }
+        ],
+        "ref": "Possessed by Spirit Of The Owl for # seconds on use",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_300107724"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "사용 시 #초 동안 올빼미의 혼백에 사로잡힘"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "charm_possesed_by_owl_spirit_for_x_seconds_when_used",
+     "matchers": [
+      {
+       "string": "사용 시 #초 동안 올빼미의 혼백에 사로잡힘"
+      }
+     ],
+     "ref": "Possessed by Spirit Of The Owl for # seconds on use",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_300107724"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

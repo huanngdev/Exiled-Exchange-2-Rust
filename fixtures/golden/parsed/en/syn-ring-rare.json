@@ -1,0 +1,923 @@
+{
+ "ok": {
+  "baseType": "Pearl Ring",
+  "category": "Ring",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Ring"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1BlYXJsUmluZyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5d008028ac/PearlRing.png",
+   "name": "Pearl Ring",
+   "namespace": "ITEM",
+   "refName": "Pearl Ring",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Ring"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1BlYXJsUmluZyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5d008028ac/PearlRing.png",
+    "name": "Pearl Ring",
+    "namespace": "ITEM",
+    "refName": "Pearl Ring",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 44,
+  "name": "Doom Loop",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Damage",
+      "Speed"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 15,
+       "min": 15,
+       "unscalable": false,
+       "value": 15
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_+%_weapon_range",
+       "matchers": [
+        {
+         "string": "#% increased Melee Strike Range with this weapon"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Melee Strike Range with this weapon"
+        }
+       ],
+       "ref": "#% increased Melee Strike Range with this weapon",
+       "trade": {
+        "ids": {
+         "enchant": [
+          "enchant.stat_548198834"
+         ],
+         "explicit": [
+          "explicit.stat_548198834"
+         ],
+         "implicit": [
+          "implicit.stat_548198834"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Melee Strike Range with this weapon"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name38",
+     "tags": [
+      "Elemental"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 43,
+       "min": 28,
+       "unscalable": false,
+       "value": 32
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_physical_damage_+%",
+       "matchers": [
+        {
+         "string": "#% increased Physical Damage"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Physical Damage"
+        },
+        {
+         "string": "No Physical Damage",
+         "value": -100
+        }
+       ],
+       "ref": "#% increased Physical Damage",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_1509134228"
+         ],
+         "desecrated": [
+          "desecrated.stat_1509134228"
+         ],
+         "enchant": [
+          "enchant.stat_1509134228"
+         ],
+         "explicit": [
+          "explicit.stat_1509134228"
+         ],
+         "fractured": [
+          "fractured.stat_1509134228"
+         ],
+         "rune": [
+          "rune.stat_1509134228"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Physical Damage"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name68",
+     "tags": [
+      "Damage",
+      "Caster"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 20,
+       "min": 8,
+       "unscalable": false,
+       "value": 12
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Spears"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Spears",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1266413530"
+         ],
+         "explicit": [
+          "explicit.stat_1266413530"
+         ],
+         "fractured": [
+          "fractured.stat_1266413530"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Spears"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name22",
+     "tags": [
+      "Resistance",
+      "Attack"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 34,
+       "min": 25,
+       "unscalable": false,
+       "value": 32
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% to Maximum Chaos Resistance"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% to Maximum Chaos Resistance",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1731760476"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% to Maximum Chaos Resistance"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name62",
+     "tags": [
+      "Resistance",
+      "Speed"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 17,
+       "min": 16,
+       "unscalable": false,
+       "value": 16
+      },
+      "stat": {
+       "better": 1,
+       "id": "created_remnants_have_%_chance_to_duplicate_pick_up_results",
+       "matchers": [
+        {
+         "string": "#% chance for Remnants you pick up to count as picking up an additional Remnant"
+        }
+       ],
+       "ref": "#% chance for Remnants you pick up to count as picking up an additional Remnant",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3422093970"
+         ],
+         "fractured": [
+          "fractured.stat_3422093970"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% chance for Remnants you pick up to count as picking up an additional Remnant"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 10,
+  "rarity": "Rare",
+  "rawText": "Item Class: Ring\nRarity: Rare\nDoom Loop\nPearl Ring\n--------\nQuality: +10% (augmented)\n--------\nRequires: Level 64\n--------\nItem Level: 44\n--------\n{ Implicit Modifier — Damage, Speed }\n+15(15-15)% increased Melee Strike Range with this weapon\n--------\n{ Prefix Modifier \"Name38\" (Tier: 8) — Elemental }\n32(28-43)% increased Physical Damage\n{ Prefix Modifier \"Name68\" (Tier: 4) — Damage, Caster }\nNotable Passive Skills in Radius also grant +12(8-20)% increased Attack Speed with Spears\n{ Prefix Modifier \"Name22\" (Tier: 4) — Resistance, Attack }\nNotable Passive Skills in Radius also grant +32(25-34)% to Maximum Chaos Resistance\n{ Suffix Modifier \"Name62\" (Tier: 5) — Resistance, Speed }\n+16(16-17)% chance for Remnants you pick up to count as picking up an additional Remnant",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 64,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 15,
+       "min": 15,
+       "value": 15
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Damage",
+         "Speed"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 15,
+          "min": 15,
+          "unscalable": false,
+          "value": 15
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_+%_weapon_range",
+          "matchers": [
+           {
+            "string": "#% increased Melee Strike Range with this weapon"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Melee Strike Range with this weapon"
+           }
+          ],
+          "ref": "#% increased Melee Strike Range with this weapon",
+          "trade": {
+           "ids": {
+            "enchant": [
+             "enchant.stat_548198834"
+            ],
+            "explicit": [
+             "explicit.stat_548198834"
+            ],
+            "implicit": [
+             "implicit.stat_548198834"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Melee Strike Range with this weapon"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 15,
+        "min": 15,
+        "unscalable": false,
+        "value": 15
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_+%_weapon_range",
+        "matchers": [
+         {
+          "string": "#% increased Melee Strike Range with this weapon"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Melee Strike Range with this weapon"
+         }
+        ],
+        "ref": "#% increased Melee Strike Range with this weapon",
+        "trade": {
+         "ids": {
+          "enchant": [
+           "enchant.stat_548198834"
+          ],
+          "explicit": [
+           "explicit.stat_548198834"
+          ],
+          "implicit": [
+           "implicit.stat_548198834"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Melee Strike Range with this weapon"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_+%_weapon_range",
+     "matchers": [
+      {
+       "string": "#% increased Melee Strike Range with this weapon"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Melee Strike Range with this weapon"
+      }
+     ],
+     "ref": "#% increased Melee Strike Range with this weapon",
+     "trade": {
+      "ids": {
+       "enchant": [
+        "enchant.stat_548198834"
+       ],
+       "explicit": [
+        "explicit.stat_548198834"
+       ],
+       "implicit": [
+        "implicit.stat_548198834"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 43,
+       "min": 28,
+       "value": 32
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name38",
+        "tags": [
+         "Elemental"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 43,
+          "min": 28,
+          "unscalable": false,
+          "value": 32
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_physical_damage_+%",
+          "matchers": [
+           {
+            "string": "#% increased Physical Damage"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Physical Damage"
+           },
+           {
+            "string": "No Physical Damage",
+            "value": -100
+           }
+          ],
+          "ref": "#% increased Physical Damage",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_1509134228"
+            ],
+            "desecrated": [
+             "desecrated.stat_1509134228"
+            ],
+            "enchant": [
+             "enchant.stat_1509134228"
+            ],
+            "explicit": [
+             "explicit.stat_1509134228"
+            ],
+            "fractured": [
+             "fractured.stat_1509134228"
+            ],
+            "rune": [
+             "rune.stat_1509134228"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Physical Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 43,
+        "min": 28,
+        "unscalable": false,
+        "value": 32
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_physical_damage_+%",
+        "matchers": [
+         {
+          "string": "#% increased Physical Damage"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Physical Damage"
+         },
+         {
+          "string": "No Physical Damage",
+          "value": -100
+         }
+        ],
+        "ref": "#% increased Physical Damage",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_1509134228"
+          ],
+          "desecrated": [
+           "desecrated.stat_1509134228"
+          ],
+          "enchant": [
+           "enchant.stat_1509134228"
+          ],
+          "explicit": [
+           "explicit.stat_1509134228"
+          ],
+          "fractured": [
+           "fractured.stat_1509134228"
+          ],
+          "rune": [
+           "rune.stat_1509134228"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Physical Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_physical_damage_+%",
+     "matchers": [
+      {
+       "string": "#% increased Physical Damage"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Physical Damage"
+      },
+      {
+       "string": "No Physical Damage",
+       "value": -100
+      }
+     ],
+     "ref": "#% increased Physical Damage",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_1509134228"
+       ],
+       "desecrated": [
+        "desecrated.stat_1509134228"
+       ],
+       "enchant": [
+        "enchant.stat_1509134228"
+       ],
+       "explicit": [
+        "explicit.stat_1509134228"
+       ],
+       "fractured": [
+        "fractured.stat_1509134228"
+       ],
+       "rune": [
+        "rune.stat_1509134228"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 20,
+       "min": 8,
+       "value": 12
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name68",
+        "tags": [
+         "Damage",
+         "Caster"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 20,
+          "min": 8,
+          "unscalable": false,
+          "value": 12
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Spears"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Spears",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1266413530"
+            ],
+            "explicit": [
+             "explicit.stat_1266413530"
+            ],
+            "fractured": [
+             "fractured.stat_1266413530"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Spears"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 20,
+        "min": 8,
+        "unscalable": false,
+        "value": 12
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Spears"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Spears",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1266413530"
+          ],
+          "explicit": [
+           "explicit.stat_1266413530"
+          ],
+          "fractured": [
+           "fractured.stat_1266413530"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Spears"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Spears"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Spears",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1266413530"
+       ],
+       "explicit": [
+        "explicit.stat_1266413530"
+       ],
+       "fractured": [
+        "fractured.stat_1266413530"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 34,
+       "min": 25,
+       "value": 32
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name22",
+        "tags": [
+         "Resistance",
+         "Attack"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 34,
+          "min": 25,
+          "unscalable": false,
+          "value": 32
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% to Maximum Chaos Resistance"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% to Maximum Chaos Resistance",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1731760476"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% to Maximum Chaos Resistance"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 34,
+        "min": 25,
+        "unscalable": false,
+        "value": 32
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% to Maximum Chaos Resistance"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% to Maximum Chaos Resistance",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1731760476"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% to Maximum Chaos Resistance"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% to Maximum Chaos Resistance"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% to Maximum Chaos Resistance",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1731760476"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 17,
+       "min": 16,
+       "value": 16
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name62",
+        "tags": [
+         "Resistance",
+         "Speed"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 17,
+          "min": 16,
+          "unscalable": false,
+          "value": 16
+         },
+         "stat": {
+          "better": 1,
+          "id": "created_remnants_have_%_chance_to_duplicate_pick_up_results",
+          "matchers": [
+           {
+            "string": "#% chance for Remnants you pick up to count as picking up an additional Remnant"
+           }
+          ],
+          "ref": "#% chance for Remnants you pick up to count as picking up an additional Remnant",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3422093970"
+            ],
+            "fractured": [
+             "fractured.stat_3422093970"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% chance for Remnants you pick up to count as picking up an additional Remnant"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 17,
+        "min": 16,
+        "unscalable": false,
+        "value": 16
+       },
+       "stat": {
+        "better": 1,
+        "id": "created_remnants_have_%_chance_to_duplicate_pick_up_results",
+        "matchers": [
+         {
+          "string": "#% chance for Remnants you pick up to count as picking up an additional Remnant"
+         }
+        ],
+        "ref": "#% chance for Remnants you pick up to count as picking up an additional Remnant",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3422093970"
+          ],
+          "fractured": [
+           "fractured.stat_3422093970"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% chance for Remnants you pick up to count as picking up an additional Remnant"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "created_remnants_have_%_chance_to_duplicate_pick_up_results",
+     "matchers": [
+      {
+       "string": "#% chance for Remnants you pick up to count as picking up an additional Remnant"
+      }
+     ],
+     "ref": "#% chance for Remnants you pick up to count as picking up an additional Remnant",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3422093970"
+       ],
+       "fractured": [
+        "fractured.stat_3422093970"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

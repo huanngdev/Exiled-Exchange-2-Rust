@@ -1,0 +1,618 @@
+{
+ "ok": {
+  "armourBLOCK": 21,
+  "armourEV": 92,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": null,
+  "category": "Buckler",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ev": [
+     92,
+     92
+    ]
+   },
+   "craftable": {
+    "category": "Buckler"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL0J1Y2tsZXIwOCIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e26e85892c/Buckler08.png",
+   "name": "Edged Buckler",
+   "namespace": "ITEM",
+   "refName": "Edged Buckler",
+   "tags": [
+    "dex_armour",
+    "dex_shield",
+    "vaal_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ev": [
+      92,
+      92
+     ]
+    },
+    "craftable": {
+     "category": "Buckler"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL0J1Y2tsZXIwOCIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e26e85892c/Buckler08.png",
+    "name": "Edged Buckler",
+    "namespace": "ITEM",
+    "refName": "Edged Buckler",
+    "tags": [
+     "dex_armour",
+     "dex_shield",
+     "vaal_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 74,
+  "name": "Edged Buckler",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Caster",
+      "Defences"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 21,
+       "min": 19,
+       "unscalable": false,
+       "value": 20
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_bleeding_effect_+%",
+       "matchers": [
+        {
+         "string": "#% increased Magnitude of Bleeding you inflict"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Magnitude of Bleeding you inflict"
+        }
+       ],
+       "ref": "#% increased Magnitude of Bleeding you inflict",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3166958180"
+         ],
+         "explicit": [
+          "explicit.stat_3166958180"
+         ],
+         "fractured": [
+          "fractured.stat_3166958180"
+         ],
+         "implicit": [
+          "implicit.stat_3166958180"
+         ],
+         "rune": [
+          "rune.stat_3166958180"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Magnitude of Bleeding you inflict"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name10",
+     "tags": [
+      "Mana",
+      "Attack"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 43,
+       "min": 27,
+       "unscalable": false,
+       "value": 42
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% increased Freeze Buildup with Quarterstaves"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Freeze Buildup with Quarterstaves",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_127081978"
+         ],
+         "explicit": [
+          "explicit.stat_127081978"
+         ],
+         "fractured": [
+          "fractured.stat_127081978"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% increased Freeze Buildup with Quarterstaves"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name35",
+     "tags": [
+      "Attack",
+      "Resistance"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 24.5,
+       "min": 21.7,
+       "unscalable": false,
+       "value": 23.9
+      },
+      "stat": {
+       "better": 1,
+       "fromAreaMods": true,
+       "id": "map_monsters_maximum_life_%_to_add_to_maximum_energy_shield",
+       "matchers": [
+        {
+         "string": "Monsters gain #% of maximum Life as Extra maximum Energy Shield"
+        }
+       ],
+       "ref": "Monsters gain #% of maximum Life as Extra maximum Energy Shield",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2887760183"
+         ],
+         "explicit": [
+          "explicit.stat_2887760183"
+         ],
+         "fractured": [
+          "fractured.stat_2887760183"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Monsters gain #% of maximum Life as Extra maximum Energy Shield"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Item Class: Buckler\nRarity: Magic\nPulsing Edged Buckler of Nourishment\n--------\nEvasion Rating: 92\nBlock chance: 21%\n--------\nRequires: Level 6, 15 Intelligence\n--------\nItem Level: 74\n--------\n{ Implicit Modifier — Caster, Defences }\n20(19-21)% increased Magnitude of Bleeding you inflict\n--------\n{ Prefix Modifier \"Name10\" (Tier: 1) — Mana, Attack }\nNotable Passive Skills in Radius also grant 42(27-43)% increased Freeze Buildup with Quarterstaves\n{ Suffix Modifier \"Name35\" (Tier: 1) — Attack, Resistance }\nMonsters gain +23.9(21.7-24.5)% of maximum Life as Extra maximum Energy Shield",
+  "requires": {
+   "dex": 0,
+   "int": 15,
+   "level": 6,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 21,
+       "min": 19,
+       "value": 20
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Caster",
+         "Defences"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 21,
+          "min": 19,
+          "unscalable": false,
+          "value": 20
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_bleeding_effect_+%",
+          "matchers": [
+           {
+            "string": "#% increased Magnitude of Bleeding you inflict"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Magnitude of Bleeding you inflict"
+           }
+          ],
+          "ref": "#% increased Magnitude of Bleeding you inflict",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3166958180"
+            ],
+            "explicit": [
+             "explicit.stat_3166958180"
+            ],
+            "fractured": [
+             "fractured.stat_3166958180"
+            ],
+            "implicit": [
+             "implicit.stat_3166958180"
+            ],
+            "rune": [
+             "rune.stat_3166958180"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Magnitude of Bleeding you inflict"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 21,
+        "min": 19,
+        "unscalable": false,
+        "value": 20
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_bleeding_effect_+%",
+        "matchers": [
+         {
+          "string": "#% increased Magnitude of Bleeding you inflict"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Magnitude of Bleeding you inflict"
+         }
+        ],
+        "ref": "#% increased Magnitude of Bleeding you inflict",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3166958180"
+          ],
+          "explicit": [
+           "explicit.stat_3166958180"
+          ],
+          "fractured": [
+           "fractured.stat_3166958180"
+          ],
+          "implicit": [
+           "implicit.stat_3166958180"
+          ],
+          "rune": [
+           "rune.stat_3166958180"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Magnitude of Bleeding you inflict"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_bleeding_effect_+%",
+     "matchers": [
+      {
+       "string": "#% increased Magnitude of Bleeding you inflict"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Magnitude of Bleeding you inflict"
+      }
+     ],
+     "ref": "#% increased Magnitude of Bleeding you inflict",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3166958180"
+       ],
+       "explicit": [
+        "explicit.stat_3166958180"
+       ],
+       "fractured": [
+        "fractured.stat_3166958180"
+       ],
+       "implicit": [
+        "implicit.stat_3166958180"
+       ],
+       "rune": [
+        "rune.stat_3166958180"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 43,
+       "min": 27,
+       "value": 42
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name10",
+        "tags": [
+         "Mana",
+         "Attack"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 43,
+          "min": 27,
+          "unscalable": false,
+          "value": 42
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% increased Freeze Buildup with Quarterstaves"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Freeze Buildup with Quarterstaves",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_127081978"
+            ],
+            "explicit": [
+             "explicit.stat_127081978"
+            ],
+            "fractured": [
+             "fractured.stat_127081978"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% increased Freeze Buildup with Quarterstaves"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 43,
+        "min": 27,
+        "unscalable": false,
+        "value": 42
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% increased Freeze Buildup with Quarterstaves"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Freeze Buildup with Quarterstaves",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_127081978"
+          ],
+          "explicit": [
+           "explicit.stat_127081978"
+          ],
+          "fractured": [
+           "fractured.stat_127081978"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% increased Freeze Buildup with Quarterstaves"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% increased Freeze Buildup with Quarterstaves"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Freeze Buildup with Quarterstaves",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_127081978"
+       ],
+       "explicit": [
+        "explicit.stat_127081978"
+       ],
+       "fractured": [
+        "fractured.stat_127081978"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 24.5,
+       "min": 21.7,
+       "value": 23.9
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name35",
+        "tags": [
+         "Attack",
+         "Resistance"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 24.5,
+          "min": 21.7,
+          "unscalable": false,
+          "value": 23.9
+         },
+         "stat": {
+          "better": 1,
+          "fromAreaMods": true,
+          "id": "map_monsters_maximum_life_%_to_add_to_maximum_energy_shield",
+          "matchers": [
+           {
+            "string": "Monsters gain #% of maximum Life as Extra maximum Energy Shield"
+           }
+          ],
+          "ref": "Monsters gain #% of maximum Life as Extra maximum Energy Shield",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2887760183"
+            ],
+            "explicit": [
+             "explicit.stat_2887760183"
+            ],
+            "fractured": [
+             "fractured.stat_2887760183"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Monsters gain #% of maximum Life as Extra maximum Energy Shield"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 24.5,
+        "min": 21.7,
+        "unscalable": false,
+        "value": 23.9
+       },
+       "stat": {
+        "better": 1,
+        "fromAreaMods": true,
+        "id": "map_monsters_maximum_life_%_to_add_to_maximum_energy_shield",
+        "matchers": [
+         {
+          "string": "Monsters gain #% of maximum Life as Extra maximum Energy Shield"
+         }
+        ],
+        "ref": "Monsters gain #% of maximum Life as Extra maximum Energy Shield",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2887760183"
+          ],
+          "explicit": [
+           "explicit.stat_2887760183"
+          ],
+          "fractured": [
+           "fractured.stat_2887760183"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Monsters gain #% of maximum Life as Extra maximum Energy Shield"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "fromAreaMods": true,
+     "id": "map_monsters_maximum_life_%_to_add_to_maximum_energy_shield",
+     "matchers": [
+      {
+       "string": "Monsters gain #% of maximum Life as Extra maximum Energy Shield"
+      }
+     ],
+     "ref": "Monsters gain #% of maximum Life as Extra maximum Energy Shield",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2887760183"
+       ],
+       "explicit": [
+        "explicit.stat_2887760183"
+       ],
+       "fractured": [
+        "fractured.stat_2887760183"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

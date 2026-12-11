@@ -1,0 +1,6 @@
+Item Class: Rings
+Rarity: Rare
+Rune Loop
+Prismatic Ring
+--------
+Item Level: 79

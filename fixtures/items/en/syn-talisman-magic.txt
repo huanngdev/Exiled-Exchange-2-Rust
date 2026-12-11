@@ -1,0 +1,20 @@
+Item Class: Talisman
+Rarity: Magic
+Reaver's Lumbering Talisman of Stunning
+--------
+Physical Damage: 10-125 (augmented)
+Critical Hit Chance: 7.34%
+Attacks per Second: 1.28
+--------
+Requires: Level 1, 141 Dexterity
+--------
+Sockets: S S S
+--------
+Item Level: 41
+--------
+{ Prefix Modifier "Name83" (Tier: 3) — Life, Defences }
+19(2-22)% increased maximum Life
+{ Suffix Modifier "Name19" (Tier: 2) — Resistance }
+Monster Damage Penetrates 32.5(22.7-36.8)% Elemental Resistances
+--------
+Corrupted

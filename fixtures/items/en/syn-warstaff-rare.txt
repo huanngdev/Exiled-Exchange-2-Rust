@@ -1,0 +1,22 @@
+Item Class: Warstaff
+Rarity: Rare
+Doom Storm
+Striking Quarterstaff
+--------
+Physical Damage: 29-73 (augmented)
+Critical Hit Chance: 8.96%
+Attacks per Second: 1.18
+--------
+Requires: Level 35, 98 Strength
+--------
+Item Level: 1
+--------
+{ Implicit Modifier — Damage, Defences }
+Area contains 23.2(23.2-23.1)% increased number of Remnants
+--------
+{ Prefix Modifier "Name53" (Tier: 6) — Speed, Resistance }
+Require 33(23-35) additional enemies to be Surrounded
+{ Suffix Modifier "Name92" (Tier: 4) — Caster }
+Small Passive Skills in Radius also grant 17(13-29)% increased Damage against Enemies with Fully Broken Armour
+--------
+Corrupted

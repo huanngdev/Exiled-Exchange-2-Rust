@@ -1,0 +1,255 @@
+{
+ "ok": {
+  "baseType": "Prismatic Ring",
+  "category": "Ring",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Ring"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1ByaXNtYXRpY1JpbmciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a9bd534c46/PrismaticRing.png",
+   "name": "Prismatic Ring",
+   "namespace": "ITEM",
+   "refName": "Prismatic Ring",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Ring"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1ByaXNtYXRpY1JpbmciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a9bd534c46/PrismaticRing.png",
+    "name": "Prismatic Ring",
+    "namespace": "ITEM",
+    "refName": "Prismatic Ring",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": true,
+  "isMirrored": true,
+  "isUnidentified": false,
+  "itemLevel": 79,
+  "name": "Rune Loop",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Elemental",
+      "Fire",
+      "Cold",
+      "Lightning",
+      "Resistance"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 10,
+       "min": 7,
+       "unscalable": false,
+       "value": 8
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_resist_all_elements_%",
+       "matchers": [
+        {
+         "string": "#% to all Elemental Resistances"
+        }
+       ],
+       "ref": "#% to all Elemental Resistances",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2901986750"
+         ],
+         "enchant": [
+          "enchant.stat_2901986750"
+         ],
+         "explicit": [
+          "explicit.stat_2901986750"
+         ],
+         "fractured": [
+          "fractured.stat_2901986750"
+         ],
+         "implicit": [
+          "implicit.stat_2901986750"
+         ],
+         "rune": [
+          "rune.stat_2901986750"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% to all Elemental Resistances"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: Rings\nRarity: Rare\nRune Loop\nPrismatic Ring\n--------\nRequires: Level 45\n--------\nItem Level: 79\n--------\n{ Implicit Modifier — Elemental, Fire, Cold, Lightning, Resistance }\n+8(7-10)% to all Elemental Resistances\n--------\nMirrored\n--------\nCorrupted",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 45,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 10,
+       "min": 7,
+       "value": 8
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Elemental",
+         "Fire",
+         "Cold",
+         "Lightning",
+         "Resistance"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 10,
+          "min": 7,
+          "unscalable": false,
+          "value": 8
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_resist_all_elements_%",
+          "matchers": [
+           {
+            "string": "#% to all Elemental Resistances"
+           }
+          ],
+          "ref": "#% to all Elemental Resistances",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2901986750"
+            ],
+            "enchant": [
+             "enchant.stat_2901986750"
+            ],
+            "explicit": [
+             "explicit.stat_2901986750"
+            ],
+            "fractured": [
+             "fractured.stat_2901986750"
+            ],
+            "implicit": [
+             "implicit.stat_2901986750"
+            ],
+            "rune": [
+             "rune.stat_2901986750"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% to all Elemental Resistances"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 10,
+        "min": 7,
+        "unscalable": false,
+        "value": 8
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_resist_all_elements_%",
+        "matchers": [
+         {
+          "string": "#% to all Elemental Resistances"
+         }
+        ],
+        "ref": "#% to all Elemental Resistances",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2901986750"
+          ],
+          "enchant": [
+           "enchant.stat_2901986750"
+          ],
+          "explicit": [
+           "explicit.stat_2901986750"
+          ],
+          "fractured": [
+           "fractured.stat_2901986750"
+          ],
+          "implicit": [
+           "implicit.stat_2901986750"
+          ],
+          "rune": [
+           "rune.stat_2901986750"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% to all Elemental Resistances"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_resist_all_elements_%",
+     "matchers": [
+      {
+       "string": "#% to all Elemental Resistances"
+      }
+     ],
+     "ref": "#% to all Elemental Resistances",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2901986750"
+       ],
+       "enchant": [
+        "enchant.stat_2901986750"
+       ],
+       "explicit": [
+        "explicit.stat_2901986750"
+       ],
+       "fractured": [
+        "fractured.stat_2901986750"
+       ],
+       "implicit": [
+        "implicit.stat_2901986750"
+       ],
+       "rune": [
+        "rune.stat_2901986750"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

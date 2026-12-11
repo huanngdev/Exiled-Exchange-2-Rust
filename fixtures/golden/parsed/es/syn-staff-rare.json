@@ -1,0 +1,903 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 0,
+   "empty": 2,
+   "normal": 2
+  },
+  "baseType": "Báculo pirofórico",
+  "category": "Staff",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Staff"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvQmFzZXR5cGVzL1N0YWZmMDUiLCJ3IjoxLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/b18c549d04/Staff05.png",
+   "name": "Báculo pirofórico",
+   "namespace": "ITEM",
+   "refName": "Pyrophyte Staff",
+   "tags": [
+    "no_cold_spell_mods",
+    "no_lightning_spell_mods",
+    "no_chaos_spell_mods",
+    "no_physical_spell_mods",
+    "fire_implicit_skill"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Staff"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvQmFzZXR5cGVzL1N0YWZmMDUiLCJ3IjoxLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/b18c549d04/Staff05.png",
+    "name": "Báculo pirofórico",
+    "namespace": "ITEM",
+    "refName": "Pyrophyte Staff",
+    "tags": [
+     "no_cold_spell_mods",
+     "no_lightning_spell_mods",
+     "no_chaos_spell_mods",
+     "no_physical_spell_mods",
+     "fire_implicit_skill"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 2,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Elemental",
+      "Defences"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 43,
+       "min": 28,
+       "unscalable": false,
+       "value": 29
+      },
+      "stat": {
+       "better": 1,
+       "id": "warcry_empowers_next_x_melee_attacks",
+       "matchers": [
+        {
+         "string": "Los gritos de guerra potencian # ataques adicionales"
+        },
+        {
+         "string": "Los gritos de guerra potencian un ataque adicional",
+         "value": 1
+        }
+       ],
+       "ref": "Warcries Empower an additional Attack",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1434716233"
+         ],
+         "explicit": [
+          "explicit.stat_1434716233"
+         ],
+         "implicit": [
+          "implicit.stat_1434716233"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Los gritos de guerra potencian # ataques adicionales"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name98",
+     "tags": [
+      "Elemental",
+      "Attack"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 12,
+       "min": 10,
+       "unscalable": false,
+       "value": 11
+      },
+      "stat": {
+       "better": 1,
+       "id": "fire_hit_and_dot_damage_%_taken_as_cold",
+       "matchers": [
+        {
+         "string": "El #% del daño de fuego se recibe como daño de hielo"
+        }
+       ],
+       "ref": "#% of Fire damage taken as Cold damage",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_4108426433"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "El #% del daño de fuego se recibe como daño de hielo"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name44",
+     "tags": [
+      "Defences",
+      "Attack"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 42,
+       "min": 19,
+       "unscalable": false,
+       "value": 41
+      },
+      "stat": {
+       "better": 1,
+       "id": "charm_possesed_by_cat_spirit_for_x_seconds_when_used",
+       "matchers": [
+        {
+         "string": "Te posee el  Espíritu del gato durante # segundos cuando se usa"
+        }
+       ],
+       "ref": "Possessed by Spirit Of The Cat for # seconds on use",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2839557359"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Te posee el  Espíritu del gato durante # segundos cuando se usa"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name41",
+     "tags": [
+      "Speed",
+      "Life"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 24,
+       "min": 19,
+       "unscalable": false,
+       "value": 20
+      },
+      "stat": {
+       "better": 1,
+       "id": "attack_and_cast_speed_+%",
+       "matchers": [
+        {
+         "string": "Velocidades de ataque y lanzamiento de hechizos aumentadas un #%"
+        },
+        {
+         "negate": true,
+         "string": "Velocidades de ataque y lanzamiento de hechizos reducidas un #%"
+        }
+       ],
+       "ref": "#% increased Attack and Cast Speed",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2672805335"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Velocidades de ataque y lanzamiento de hechizos aumentadas un #%"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name43",
+     "tags": [
+      "Elemental",
+      "Speed"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 35,
+       "min": 29,
+       "unscalable": false,
+       "value": 34
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_abyss_ticket_chance_+%",
+       "matchers": [
+        {
+         "string": "Probabilidad de encontrar objetos monetarios profanados aumentada un #%"
+        },
+        {
+         "string": "Probabilidad de que caigan objetos monetarios profanados en los abismos del mapa aumentada un #%"
+        },
+        {
+         "negate": true,
+         "string": "Probabilidad de encontrar objetos monetarios profanados reducida un #%"
+        },
+        {
+         "negate": true,
+         "string": "Probabilidad de que caigan objetos monetarios profanados en los abismos del mapa reducida un #%"
+        }
+       ],
+       "ref": "#% increased chance for Desecrated Currency from Abysses in Map",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1710200734"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Probabilidad de encontrar objetos monetarios profanados aumentada un #%"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name16",
+     "tags": [
+      "Damage",
+      "Attack"
+     ],
+     "tier": 1,
+     "type": "desecrated"
+    },
+    "stats": []
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Clase de objeto: Staff\nRareza: Raro\nDoom Storm\nBáculo pirofórico\n--------\nRequiere: Nivel 1, 30 Inteligencia\n--------\nNivel de objeto: 2\n--------\n{ Mod. implícito — Elemental, Defences }\nLos gritos de guerra potencian +29(28-43) ataques adicionales\n--------\n{ Mod. de prefijo \"Name98\" (Grado: 7) — Elemental, Attack }\nEl 11(10-12)% del daño de fuego se recibe como daño de hielo\n{ Mod. de sufijo \"Name44\" (Grado: 6) — Defences, Attack }\nTe posee el  Espíritu del gato durante +41(19-42) segundos cuando se usa\n{ Mod. de sufijo \"Name41\" (Grado: 4) — Speed, Life }\nVelocidades de ataque y lanzamiento de hechizos aumentadas un 20(19-24)%\n{ Mod. de sufijo \"Name43\" (Grado: 8) — Elemental, Speed }\nProbabilidad de encontrar objetos monetarios profanados aumentada un 34(29-35)%\n{ profanado Mod. de prefijo \"Name16\" (Grado: 1) — Damage, Attack }\nLos monstruos que reviven en los altares de ritual del área tienen la probabilidad de ser mágicos aumentada un +20(9-27)%",
+  "requires": {
+   "dex": 0,
+   "int": 30,
+   "level": 1,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 43,
+       "min": 28,
+       "value": 29
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Elemental",
+         "Defences"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 43,
+          "min": 28,
+          "unscalable": false,
+          "value": 29
+         },
+         "stat": {
+          "better": 1,
+          "id": "warcry_empowers_next_x_melee_attacks",
+          "matchers": [
+           {
+            "string": "Los gritos de guerra potencian # ataques adicionales"
+           },
+           {
+            "string": "Los gritos de guerra potencian un ataque adicional",
+            "value": 1
+           }
+          ],
+          "ref": "Warcries Empower an additional Attack",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1434716233"
+            ],
+            "explicit": [
+             "explicit.stat_1434716233"
+            ],
+            "implicit": [
+             "implicit.stat_1434716233"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Los gritos de guerra potencian # ataques adicionales"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 43,
+        "min": 28,
+        "unscalable": false,
+        "value": 29
+       },
+       "stat": {
+        "better": 1,
+        "id": "warcry_empowers_next_x_melee_attacks",
+        "matchers": [
+         {
+          "string": "Los gritos de guerra potencian # ataques adicionales"
+         },
+         {
+          "string": "Los gritos de guerra potencian un ataque adicional",
+          "value": 1
+         }
+        ],
+        "ref": "Warcries Empower an additional Attack",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1434716233"
+          ],
+          "explicit": [
+           "explicit.stat_1434716233"
+          ],
+          "implicit": [
+           "implicit.stat_1434716233"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Los gritos de guerra potencian # ataques adicionales"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "warcry_empowers_next_x_melee_attacks",
+     "matchers": [
+      {
+       "string": "Los gritos de guerra potencian # ataques adicionales"
+      },
+      {
+       "string": "Los gritos de guerra potencian un ataque adicional",
+       "value": 1
+      }
+     ],
+     "ref": "Warcries Empower an additional Attack",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1434716233"
+       ],
+       "explicit": [
+        "explicit.stat_1434716233"
+       ],
+       "implicit": [
+        "implicit.stat_1434716233"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 12,
+       "min": 10,
+       "value": 11
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name98",
+        "tags": [
+         "Elemental",
+         "Attack"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 12,
+          "min": 10,
+          "unscalable": false,
+          "value": 11
+         },
+         "stat": {
+          "better": 1,
+          "id": "fire_hit_and_dot_damage_%_taken_as_cold",
+          "matchers": [
+           {
+            "string": "El #% del daño de fuego se recibe como daño de hielo"
+           }
+          ],
+          "ref": "#% of Fire damage taken as Cold damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_4108426433"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "El #% del daño de fuego se recibe como daño de hielo"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 12,
+        "min": 10,
+        "unscalable": false,
+        "value": 11
+       },
+       "stat": {
+        "better": 1,
+        "id": "fire_hit_and_dot_damage_%_taken_as_cold",
+        "matchers": [
+         {
+          "string": "El #% del daño de fuego se recibe como daño de hielo"
+         }
+        ],
+        "ref": "#% of Fire damage taken as Cold damage",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_4108426433"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "El #% del daño de fuego se recibe como daño de hielo"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "fire_hit_and_dot_damage_%_taken_as_cold",
+     "matchers": [
+      {
+       "string": "El #% del daño de fuego se recibe como daño de hielo"
+      }
+     ],
+     "ref": "#% of Fire damage taken as Cold damage",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_4108426433"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 42,
+       "min": 19,
+       "value": 41
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name44",
+        "tags": [
+         "Defences",
+         "Attack"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 42,
+          "min": 19,
+          "unscalable": false,
+          "value": 41
+         },
+         "stat": {
+          "better": 1,
+          "id": "charm_possesed_by_cat_spirit_for_x_seconds_when_used",
+          "matchers": [
+           {
+            "string": "Te posee el  Espíritu del gato durante # segundos cuando se usa"
+           }
+          ],
+          "ref": "Possessed by Spirit Of The Cat for # seconds on use",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2839557359"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Te posee el  Espíritu del gato durante # segundos cuando se usa"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 42,
+        "min": 19,
+        "unscalable": false,
+        "value": 41
+       },
+       "stat": {
+        "better": 1,
+        "id": "charm_possesed_by_cat_spirit_for_x_seconds_when_used",
+        "matchers": [
+         {
+          "string": "Te posee el  Espíritu del gato durante # segundos cuando se usa"
+         }
+        ],
+        "ref": "Possessed by Spirit Of The Cat for # seconds on use",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2839557359"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Te posee el  Espíritu del gato durante # segundos cuando se usa"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "charm_possesed_by_cat_spirit_for_x_seconds_when_used",
+     "matchers": [
+      {
+       "string": "Te posee el  Espíritu del gato durante # segundos cuando se usa"
+      }
+     ],
+     "ref": "Possessed by Spirit Of The Cat for # seconds on use",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2839557359"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 24,
+       "min": 19,
+       "value": 20
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name41",
+        "tags": [
+         "Speed",
+         "Life"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 24,
+          "min": 19,
+          "unscalable": false,
+          "value": 20
+         },
+         "stat": {
+          "better": 1,
+          "id": "attack_and_cast_speed_+%",
+          "matchers": [
+           {
+            "string": "Velocidades de ataque y lanzamiento de hechizos aumentadas un #%"
+           },
+           {
+            "negate": true,
+            "string": "Velocidades de ataque y lanzamiento de hechizos reducidas un #%"
+           }
+          ],
+          "ref": "#% increased Attack and Cast Speed",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2672805335"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Velocidades de ataque y lanzamiento de hechizos aumentadas un #%"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 24,
+        "min": 19,
+        "unscalable": false,
+        "value": 20
+       },
+       "stat": {
+        "better": 1,
+        "id": "attack_and_cast_speed_+%",
+        "matchers": [
+         {
+          "string": "Velocidades de ataque y lanzamiento de hechizos aumentadas un #%"
+         },
+         {
+          "negate": true,
+          "string": "Velocidades de ataque y lanzamiento de hechizos reducidas un #%"
+         }
+        ],
+        "ref": "#% increased Attack and Cast Speed",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2672805335"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Velocidades de ataque y lanzamiento de hechizos aumentadas un #%"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "attack_and_cast_speed_+%",
+     "matchers": [
+      {
+       "string": "Velocidades de ataque y lanzamiento de hechizos aumentadas un #%"
+      },
+      {
+       "negate": true,
+       "string": "Velocidades de ataque y lanzamiento de hechizos reducidas un #%"
+      }
+     ],
+     "ref": "#% increased Attack and Cast Speed",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2672805335"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 35,
+       "min": 29,
+       "value": 34
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name43",
+        "tags": [
+         "Elemental",
+         "Speed"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 35,
+          "min": 29,
+          "unscalable": false,
+          "value": 34
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_abyss_ticket_chance_+%",
+          "matchers": [
+           {
+            "string": "Probabilidad de encontrar objetos monetarios profanados aumentada un #%"
+           },
+           {
+            "string": "Probabilidad de que caigan objetos monetarios profanados en los abismos del mapa aumentada un #%"
+           },
+           {
+            "negate": true,
+            "string": "Probabilidad de encontrar objetos monetarios profanados reducida un #%"
+           },
+           {
+            "negate": true,
+            "string": "Probabilidad de que caigan objetos monetarios profanados en los abismos del mapa reducida un #%"
+           }
+          ],
+          "ref": "#% increased chance for Desecrated Currency from Abysses in Map",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1710200734"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Probabilidad de encontrar objetos monetarios profanados aumentada un #%"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 35,
+        "min": 29,
+        "unscalable": false,
+        "value": 34
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_abyss_ticket_chance_+%",
+        "matchers": [
+         {
+          "string": "Probabilidad de encontrar objetos monetarios profanados aumentada un #%"
+         },
+         {
+          "string": "Probabilidad de que caigan objetos monetarios profanados en los abismos del mapa aumentada un #%"
+         },
+         {
+          "negate": true,
+          "string": "Probabilidad de encontrar objetos monetarios profanados reducida un #%"
+         },
+         {
+          "negate": true,
+          "string": "Probabilidad de que caigan objetos monetarios profanados en los abismos del mapa reducida un #%"
+         }
+        ],
+        "ref": "#% increased chance for Desecrated Currency from Abysses in Map",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1710200734"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Probabilidad de encontrar objetos monetarios profanados aumentada un #%"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_abyss_ticket_chance_+%",
+     "matchers": [
+      {
+       "string": "Probabilidad de encontrar objetos monetarios profanados aumentada un #%"
+      },
+      {
+       "string": "Probabilidad de que caigan objetos monetarios profanados en los abismos del mapa aumentada un #%"
+      },
+      {
+       "negate": true,
+       "string": "Probabilidad de encontrar objetos monetarios profanados reducida un #%"
+      },
+      {
+       "negate": true,
+       "string": "Probabilidad de que caigan objetos monetarios profanados en los abismos del mapa reducida un #%"
+      }
+     ],
+     "ref": "#% increased chance for Desecrated Currency from Abysses in Map",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1710200734"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [
+   {
+    "text": "Los monstruos que reviven en los altares de ritual del área tienen la probabilidad de ser mágicos aumentada un +20(9-27)%",
+    "type": "desecrated"
+   }
+  ]
+ }
+}

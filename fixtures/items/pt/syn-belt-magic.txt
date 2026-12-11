@@ -1,0 +1,16 @@
+Classe do Item: Belt
+Raridade: Mágico
+Pulsing Cinto Pesado Runimor of Warmth
+--------
+Qualidade: +14% (augmented)
+Espaços de Patuás: 1
+--------
+Nível do Item: 30
+--------
+{ Modificador Implícito — Attribute, Mana }
+Regenera 14(6-14)% de vida máxima por segundo
+--------
+{ Modificador de Prefixo "Name41" (Nível: 3) — Attribute, Defences }
++28.6(25.1-39.7)% dos custos de mana da habilidade convertidos em custos de vida
+{ Modificador de Sufixo "Name92" (Nível: 6) — Attribute, Attack }
+Dano com bastões aumentado em 40(22-41)%

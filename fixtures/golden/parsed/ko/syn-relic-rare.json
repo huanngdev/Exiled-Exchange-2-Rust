@@ -1,0 +1,150 @@
+{
+ "ok": {
+  "baseType": "향 유물",
+  "category": "Relic",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Relic"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL1JlbGljQmFzZTR4MSIsInciOjQsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d81e96268e/RelicBase4x1.png",
+   "name": "향 유물",
+   "namespace": "ITEM",
+   "refName": "Incense Relic",
+   "tags": [
+    "large_sanctum_relic"
+   ],
+   "w": 4
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Relic"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL1JlbGljQmFzZTR4MSIsInciOjQsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d81e96268e/RelicBase4x1.png",
+    "name": "향 유물",
+    "namespace": "ITEM",
+    "refName": "Incense Relic",
+    "tags": [
+     "large_sanctum_relic"
+    ],
+    "w": 4
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 2,
+  "name": "Doom Loop",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name28",
+     "tags": [
+      "Mana",
+      "Caster"
+     ],
+     "tier": 2,
+     "type": "sanctum"
+    },
+    "stats": []
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name88",
+     "tags": [
+      "Defences",
+      "Speed"
+     ],
+     "tier": 7,
+     "type": "sanctum"
+    },
+    "stats": []
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name82",
+     "tags": [
+      "Life",
+      "Defences"
+     ],
+     "tier": 7,
+     "type": "sanctum"
+    },
+    "stats": []
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name51",
+     "tags": [
+      "Attack",
+      "Life"
+     ],
+     "tier": 2,
+     "type": "sanctum"
+    },
+    "stats": []
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name9",
+     "tags": [
+      "Attribute",
+      "Attack"
+     ],
+     "tier": 1,
+     "type": "sanctum"
+    },
+    "stats": []
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name49",
+     "tags": [
+      "Defences",
+      "Attack"
+     ],
+     "tier": 2,
+     "type": "sanctum"
+    },
+    "stats": []
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "아이템 종류: Relic\n아이템 희귀도: 희귀\nDoom Loop\n향 유물\n--------\n아이템 레벨: 2\n--------\n{ 접두어 속성 부여 \"Name28\" (등급: 2) — Mana, Caster }\n생명력 플라스크가 1초마다 충전 +21(11-28) 획득\n{ 접두어 속성 부여 \"Name88\" (등급: 7) — Defences, Speed }\n냉기 피해의 37(23-46)%를 생명력으로 회생\n{ 접두어 속성 부여 \"Name82\" (등급: 7) — Life, Defences }\n접근해 있는 동료들의 시전 속도 16(14-19)% 증가\n{ 접미어 속성 부여 \"Name51\" (등급: 2) — Attack, Life }\n접근해 있는 동료들이 주는 카오스 공격 피해 29(24-31)~7(3-24) 추가\n{ 접미어 속성 부여 \"Name9\" (등급: 1) — Attribute, Attack }\n공격이 물리 피해의 34.1(26.4-35.7)%를 카오스 피해로 획득\n{ 접미어 속성 부여 \"Name49\" (등급: 2) — Defences, Attack }\n가시 치명타 명중 확률 +23(21-23)%",
+  "statsByType": [],
+  "unknownModifiers": [
+   {
+    "text": "생명력 플라스크가 1초마다 충전 +21(11-28) 획득",
+    "type": "sanctum"
+   },
+   {
+    "text": "냉기 피해의 37(23-46)%를 생명력으로 회생",
+    "type": "sanctum"
+   },
+   {
+    "text": "접근해 있는 동료들의 시전 속도 16(14-19)% 증가",
+    "type": "sanctum"
+   },
+   {
+    "text": "접근해 있는 동료들이 주는 카오스 공격 피해 29(24-31)~7(3-24) 추가",
+    "type": "sanctum"
+   },
+   {
+    "text": "공격이 물리 피해의 34.1(26.4-35.7)%를 카오스 피해로 획득",
+    "type": "sanctum"
+   },
+   {
+    "text": "가시 치명타 명중 확률 +23(21-23)%",
+    "type": "sanctum"
+   }
+  ]
+ }
+}

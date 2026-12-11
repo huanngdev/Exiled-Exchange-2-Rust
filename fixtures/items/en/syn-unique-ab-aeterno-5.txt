@@ -1,0 +1,20 @@
+Item Class: Boots
+Rarity: Unique
+Ab Aeterno
+Grand Cuisses
+--------
+Armour: 89 (augmented)
+Energy Shield: 25
+--------
+Item Level: 16
+--------
+{ Unique Modifier — Damage, Mana }
+32(27-32)% increased Charm Effect Duration
+{ Unique Modifier — Damage, Resistance }
+13(5-23)% increased Quantity of Waystones found
+{ Unique Modifier — Life, Attack }
+Abysses have 12(4-18)% increased chance to lead to an Abyssal Depths
+{ Unique Modifier — Life, Defences }
+18(11-36)% increased Global Armour, Evasion and Energy Shield per Socket filled
+{ Unique Modifier — Elemental, Defences }
+Melee Attack Skills have 27(27-37) to maximum number of Summoned Totems

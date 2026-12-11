@@ -1,0 +1,906 @@
+{
+ "ok": {
+  "baseType": "Grand Cuisses",
+  "category": "Boots",
+  "influences": [],
+  "info": {
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL0FiQWV0ZXJubyIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/516b4991b9/AbAeterno.png",
+   "name": "Ab Aeterno",
+   "namespace": "UNIQUE",
+   "refName": "Ab Aeterno",
+   "tags": [
+    "str_dex_int_armour"
+   ],
+   "unique": {
+    "base": "Grand Cuisses"
+   },
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9VbmlxdWVzL0FiQWV0ZXJubyIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/516b4991b9/AbAeterno.png",
+    "name": "Ab Aeterno",
+    "namespace": "UNIQUE",
+    "refName": "Ab Aeterno",
+    "tags": [
+     "str_dex_int_armour"
+    ],
+    "unique": {
+     "base": "Grand Cuisses"
+    },
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 16,
+  "name": "Ab Aeterno",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Damage",
+      "Mana"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 32,
+       "min": 27,
+       "unscalable": false,
+       "value": 32
+      },
+      "stat": {
+       "better": 1,
+       "id": "charm_duration_+%",
+       "matchers": [
+        {
+         "string": "#% increased Charm Effect Duration"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Charm Effect Duration"
+        }
+       ],
+       "ref": "#% increased Charm Effect Duration",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1389754388"
+         ],
+         "explicit": [
+          "explicit.stat_1389754388"
+         ],
+         "fractured": [
+          "fractured.stat_1389754388"
+         ],
+         "implicit": [
+          "implicit.stat_1389754388"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Charm Effect Duration"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Damage",
+      "Resistance"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 23,
+       "min": 5,
+       "unscalable": false,
+       "value": 13
+      },
+      "stat": {
+       "better": 1,
+       "fromAreaMods": true,
+       "id": "map_map_item_drop_chance_+%",
+       "matchers": [
+        {
+         "string": "#% increased Quantity of Waystones found"
+        },
+        {
+         "string": "#% increased Quantity of Waystones found in Map"
+        }
+       ],
+       "ref": "#% increased Quantity of Waystones found in Map",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2777224821"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Quantity of Waystones found"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Life",
+      "Attack"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 18,
+       "min": 4,
+       "unscalable": false,
+       "value": 12
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_abyss_depths_chance_+%",
+       "matchers": [
+        {
+         "string": "Abysses have #% increased chance to lead to an Abyssal Depths"
+        },
+        {
+         "string": "Abysses in Map have #% increased chance to lead to an Abyssal Depths"
+        },
+        {
+         "string": "Abysses in Area have #% increased chance to lead to an Abyssal Depths"
+        },
+        {
+         "negate": true,
+         "string": "Abysses have #% reduced chance to lead to an Abyssal Depths"
+        },
+        {
+         "negate": true,
+         "string": "Abysses in Map have #% reduced chance to lead to an Abyssal Depths"
+        },
+        {
+         "negate": true,
+         "string": "Abysses in Area have #% reduced chance to lead to an Abyssal Depths"
+        }
+       ],
+       "ref": "Abysses in Map have #% increased chance to lead to an Abyssal Depths",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2722831300"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Abysses have #% increased chance to lead to an Abyssal Depths"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Life",
+      "Defences"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 36,
+       "min": 11,
+       "unscalable": false,
+       "value": 18
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_global_armour_evasion_energy_shield_+%_per_rune_or_soul_core",
+       "matchers": [
+        {
+         "string": "#% increased Global Armour, Evasion and Energy Shield per Socket filled"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Global Armour, Evasion and Energy Shield per Socket filled"
+        }
+       ],
+       "ref": "#% increased Global Armour, Evasion and Energy Shield per Socket filled",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_933768533"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Global Armour, Evasion and Energy Shield per Socket filled"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Elemental",
+      "Defences"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 37,
+       "min": 27,
+       "unscalable": false,
+       "value": 27
+      },
+      "stat": {
+       "better": 1,
+       "id": "melee_attack_skills_additional_totems_allowed",
+       "matchers": [
+        {
+         "string": "Melee Attack Skills have # to maximum number of Summoned Totems"
+        }
+       ],
+       "ref": "Melee Attack Skills have # to maximum number of Summoned Totems",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2013356568"
+         ],
+         "explicit": [
+          "explicit.stat_2013356568"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Melee Attack Skills have # to maximum number of Summoned Totems"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Item Class: Boots\nRarity: Unique\nAb Aeterno\nGrand Cuisses\n--------\nArmour: 89 (augmented)\nEnergy Shield: 25\n--------\nItem Level: 16\n--------\n{ Unique Modifier — Damage, Mana }\n32(27-32)% increased Charm Effect Duration\n{ Unique Modifier — Damage, Resistance }\n13(5-23)% increased Quantity of Waystones found\n{ Unique Modifier — Life, Attack }\nAbysses have 12(4-18)% increased chance to lead to an Abyssal Depths\n{ Unique Modifier — Life, Defences }\n18(11-36)% increased Global Armour, Evasion and Energy Shield per Socket filled\n{ Unique Modifier — Elemental, Defences }\nMelee Attack Skills have 27(27-37) to maximum number of Summoned Totems",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 32,
+       "min": 27,
+       "value": 32
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Damage",
+         "Mana"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 32,
+          "min": 27,
+          "unscalable": false,
+          "value": 32
+         },
+         "stat": {
+          "better": 1,
+          "id": "charm_duration_+%",
+          "matchers": [
+           {
+            "string": "#% increased Charm Effect Duration"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Charm Effect Duration"
+           }
+          ],
+          "ref": "#% increased Charm Effect Duration",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1389754388"
+            ],
+            "explicit": [
+             "explicit.stat_1389754388"
+            ],
+            "fractured": [
+             "fractured.stat_1389754388"
+            ],
+            "implicit": [
+             "implicit.stat_1389754388"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Charm Effect Duration"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 32,
+        "min": 27,
+        "unscalable": false,
+        "value": 32
+       },
+       "stat": {
+        "better": 1,
+        "id": "charm_duration_+%",
+        "matchers": [
+         {
+          "string": "#% increased Charm Effect Duration"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Charm Effect Duration"
+         }
+        ],
+        "ref": "#% increased Charm Effect Duration",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1389754388"
+          ],
+          "explicit": [
+           "explicit.stat_1389754388"
+          ],
+          "fractured": [
+           "fractured.stat_1389754388"
+          ],
+          "implicit": [
+           "implicit.stat_1389754388"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Charm Effect Duration"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "charm_duration_+%",
+     "matchers": [
+      {
+       "string": "#% increased Charm Effect Duration"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Charm Effect Duration"
+      }
+     ],
+     "ref": "#% increased Charm Effect Duration",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1389754388"
+       ],
+       "explicit": [
+        "explicit.stat_1389754388"
+       ],
+       "fractured": [
+        "fractured.stat_1389754388"
+       ],
+       "implicit": [
+        "implicit.stat_1389754388"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 23,
+       "min": 5,
+       "value": 13
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Damage",
+         "Resistance"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 23,
+          "min": 5,
+          "unscalable": false,
+          "value": 13
+         },
+         "stat": {
+          "better": 1,
+          "fromAreaMods": true,
+          "id": "map_map_item_drop_chance_+%",
+          "matchers": [
+           {
+            "string": "#% increased Quantity of Waystones found"
+           },
+           {
+            "string": "#% increased Quantity of Waystones found in Map"
+           }
+          ],
+          "ref": "#% increased Quantity of Waystones found in Map",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2777224821"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Quantity of Waystones found"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 23,
+        "min": 5,
+        "unscalable": false,
+        "value": 13
+       },
+       "stat": {
+        "better": 1,
+        "fromAreaMods": true,
+        "id": "map_map_item_drop_chance_+%",
+        "matchers": [
+         {
+          "string": "#% increased Quantity of Waystones found"
+         },
+         {
+          "string": "#% increased Quantity of Waystones found in Map"
+         }
+        ],
+        "ref": "#% increased Quantity of Waystones found in Map",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2777224821"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Quantity of Waystones found"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "fromAreaMods": true,
+     "id": "map_map_item_drop_chance_+%",
+     "matchers": [
+      {
+       "string": "#% increased Quantity of Waystones found"
+      },
+      {
+       "string": "#% increased Quantity of Waystones found in Map"
+      }
+     ],
+     "ref": "#% increased Quantity of Waystones found in Map",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2777224821"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 18,
+       "min": 4,
+       "value": 12
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Life",
+         "Attack"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 18,
+          "min": 4,
+          "unscalable": false,
+          "value": 12
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_abyss_depths_chance_+%",
+          "matchers": [
+           {
+            "string": "Abysses have #% increased chance to lead to an Abyssal Depths"
+           },
+           {
+            "string": "Abysses in Map have #% increased chance to lead to an Abyssal Depths"
+           },
+           {
+            "string": "Abysses in Area have #% increased chance to lead to an Abyssal Depths"
+           },
+           {
+            "negate": true,
+            "string": "Abysses have #% reduced chance to lead to an Abyssal Depths"
+           },
+           {
+            "negate": true,
+            "string": "Abysses in Map have #% reduced chance to lead to an Abyssal Depths"
+           },
+           {
+            "negate": true,
+            "string": "Abysses in Area have #% reduced chance to lead to an Abyssal Depths"
+           }
+          ],
+          "ref": "Abysses in Map have #% increased chance to lead to an Abyssal Depths",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2722831300"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Abysses have #% increased chance to lead to an Abyssal Depths"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 18,
+        "min": 4,
+        "unscalable": false,
+        "value": 12
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_abyss_depths_chance_+%",
+        "matchers": [
+         {
+          "string": "Abysses have #% increased chance to lead to an Abyssal Depths"
+         },
+         {
+          "string": "Abysses in Map have #% increased chance to lead to an Abyssal Depths"
+         },
+         {
+          "string": "Abysses in Area have #% increased chance to lead to an Abyssal Depths"
+         },
+         {
+          "negate": true,
+          "string": "Abysses have #% reduced chance to lead to an Abyssal Depths"
+         },
+         {
+          "negate": true,
+          "string": "Abysses in Map have #% reduced chance to lead to an Abyssal Depths"
+         },
+         {
+          "negate": true,
+          "string": "Abysses in Area have #% reduced chance to lead to an Abyssal Depths"
+         }
+        ],
+        "ref": "Abysses in Map have #% increased chance to lead to an Abyssal Depths",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2722831300"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Abysses have #% increased chance to lead to an Abyssal Depths"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_abyss_depths_chance_+%",
+     "matchers": [
+      {
+       "string": "Abysses have #% increased chance to lead to an Abyssal Depths"
+      },
+      {
+       "string": "Abysses in Map have #% increased chance to lead to an Abyssal Depths"
+      },
+      {
+       "string": "Abysses in Area have #% increased chance to lead to an Abyssal Depths"
+      },
+      {
+       "negate": true,
+       "string": "Abysses have #% reduced chance to lead to an Abyssal Depths"
+      },
+      {
+       "negate": true,
+       "string": "Abysses in Map have #% reduced chance to lead to an Abyssal Depths"
+      },
+      {
+       "negate": true,
+       "string": "Abysses in Area have #% reduced chance to lead to an Abyssal Depths"
+      }
+     ],
+     "ref": "Abysses in Map have #% increased chance to lead to an Abyssal Depths",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2722831300"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 36,
+       "min": 11,
+       "value": 18
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Life",
+         "Defences"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 36,
+          "min": 11,
+          "unscalable": false,
+          "value": 18
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_global_armour_evasion_energy_shield_+%_per_rune_or_soul_core",
+          "matchers": [
+           {
+            "string": "#% increased Global Armour, Evasion and Energy Shield per Socket filled"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Global Armour, Evasion and Energy Shield per Socket filled"
+           }
+          ],
+          "ref": "#% increased Global Armour, Evasion and Energy Shield per Socket filled",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_933768533"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Global Armour, Evasion and Energy Shield per Socket filled"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 36,
+        "min": 11,
+        "unscalable": false,
+        "value": 18
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_global_armour_evasion_energy_shield_+%_per_rune_or_soul_core",
+        "matchers": [
+         {
+          "string": "#% increased Global Armour, Evasion and Energy Shield per Socket filled"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Global Armour, Evasion and Energy Shield per Socket filled"
+         }
+        ],
+        "ref": "#% increased Global Armour, Evasion and Energy Shield per Socket filled",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_933768533"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Global Armour, Evasion and Energy Shield per Socket filled"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_global_armour_evasion_energy_shield_+%_per_rune_or_soul_core",
+     "matchers": [
+      {
+       "string": "#% increased Global Armour, Evasion and Energy Shield per Socket filled"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Global Armour, Evasion and Energy Shield per Socket filled"
+      }
+     ],
+     "ref": "#% increased Global Armour, Evasion and Energy Shield per Socket filled",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_933768533"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 37,
+       "min": 27,
+       "value": 27
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Elemental",
+         "Defences"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 37,
+          "min": 27,
+          "unscalable": false,
+          "value": 27
+         },
+         "stat": {
+          "better": 1,
+          "id": "melee_attack_skills_additional_totems_allowed",
+          "matchers": [
+           {
+            "string": "Melee Attack Skills have # to maximum number of Summoned Totems"
+           }
+          ],
+          "ref": "Melee Attack Skills have # to maximum number of Summoned Totems",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2013356568"
+            ],
+            "explicit": [
+             "explicit.stat_2013356568"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Melee Attack Skills have # to maximum number of Summoned Totems"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 37,
+        "min": 27,
+        "unscalable": false,
+        "value": 27
+       },
+       "stat": {
+        "better": 1,
+        "id": "melee_attack_skills_additional_totems_allowed",
+        "matchers": [
+         {
+          "string": "Melee Attack Skills have # to maximum number of Summoned Totems"
+         }
+        ],
+        "ref": "Melee Attack Skills have # to maximum number of Summoned Totems",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2013356568"
+          ],
+          "explicit": [
+           "explicit.stat_2013356568"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Melee Attack Skills have # to maximum number of Summoned Totems"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "melee_attack_skills_additional_totems_allowed",
+     "matchers": [
+      {
+       "string": "Melee Attack Skills have # to maximum number of Summoned Totems"
+      }
+     ],
+     "ref": "Melee Attack Skills have # to maximum number of Summoned Totems",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2013356568"
+       ],
+       "explicit": [
+        "explicit.stat_2013356568"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

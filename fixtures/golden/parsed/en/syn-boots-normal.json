@@ -1,0 +1,67 @@
+{
+ "ok": {
+  "armourEV": 15,
+  "basePercentile": null,
+  "category": "Boots",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ev": [
+     15,
+     15
+    ]
+   },
+   "craftable": {
+    "category": "Boots"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9CYXNldHlwZXMvQm9vdHNEZXgwMSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b407d5e703/BootsDex01.png",
+   "name": "Rawhide Boots",
+   "namespace": "ITEM",
+   "refName": "Rawhide Boots",
+   "tags": [
+    "dex_armour",
+    "ezomyte_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ev": [
+      15,
+      15
+     ]
+    },
+    "craftable": {
+     "category": "Boots"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9CYXNldHlwZXMvQm9vdHNEZXgwMSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b407d5e703/BootsDex01.png",
+    "name": "Rawhide Boots",
+    "namespace": "ITEM",
+    "refName": "Rawhide Boots",
+    "tags": [
+     "dex_armour",
+     "ezomyte_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 46,
+  "name": "Rawhide Boots",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "Item Class: Boots\nRarity: Normal\nSuperior Rawhide Boots\n--------\nEvasion Rating: 15\n--------\nRequires: Level 12, 26 Intelligence\n--------\nItem Level: 46",
+  "requires": {
+   "dex": 0,
+   "int": 26,
+   "level": 12,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

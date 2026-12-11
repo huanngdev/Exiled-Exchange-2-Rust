@@ -1,0 +1,1073 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 0,
+   "empty": 2,
+   "normal": 2
+  },
+  "baseType": "Rider Bow",
+  "category": "Bow",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Bow"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0Jhc2V0eXBlcy9Cb3cwNSIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/8861b7f497/Bow05.png",
+   "name": "Rider Bow",
+   "namespace": "ITEM",
+   "refName": "Rider Bow",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Bow"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0Jhc2V0eXBlcy9Cb3cwNSIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/8861b7f497/Bow05.png",
+    "name": "Rider Bow",
+    "namespace": "ITEM",
+    "refName": "Rider Bow",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isFractured": true,
+  "isUnidentified": false,
+  "itemLevel": 80,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Crackling",
+     "tags": [
+      "Damage",
+      "Elemental",
+      "Lightning",
+      "Attack"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 35,
+       "min": 23.5,
+       "unscalable": false,
+       "value": 25.5
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_minimum_added_lightning_damage",
+       "matchers": [
+        {
+         "string": "Adds # to # Lightning Damage"
+        }
+       ],
+       "ref": "Adds # to # Lightning Damage",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3336890334"
+         ],
+         "desecrated": [
+          "desecrated.stat_3336890334"
+         ],
+         "enchant": [
+          "enchant.stat_3336890334"
+         ],
+         "explicit": [
+          "explicit.stat_3336890334"
+         ],
+         "fractured": [
+          "fractured.stat_3336890334"
+         ],
+         "rune": [
+          "rune.stat_3336890334"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Adds # to # Lightning Damage"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "of the Brute",
+     "tags": [
+      "Attribute"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 8,
+       "min": 5,
+       "unscalable": false,
+       "value": 8
+      },
+      "stat": {
+       "better": 1,
+       "id": "additional_strength",
+       "matchers": [
+        {
+         "string": "# to Strength"
+        }
+       ],
+       "ref": "# to Strength",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_4080418644"
+         ],
+         "desecrated": [
+          "desecrated.stat_4080418644"
+         ],
+         "enchant": [
+          "enchant.stat_4080418644"
+         ],
+         "explicit": [
+          "explicit.stat_4080418644"
+         ],
+         "fractured": [
+          "fractured.stat_4080418644"
+         ],
+         "implicit": [
+          "implicit.stat_4080418644"
+         ],
+         "rune": [
+          "rune.stat_4080418644"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to Strength"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Electrocuting",
+     "tags": [
+      "Damage",
+      "Elemental",
+      "Lightning",
+      "Attack"
+     ],
+     "tier": 2,
+     "type": "fractured"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 158,
+       "min": 120,
+       "unscalable": false,
+       "value": 141.5
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_minimum_added_lightning_damage",
+       "matchers": [
+        {
+         "string": "Adds # to # Lightning Damage"
+        }
+       ],
+       "ref": "Adds # to # Lightning Damage",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3336890334"
+         ],
+         "desecrated": [
+          "desecrated.stat_3336890334"
+         ],
+         "enchant": [
+          "enchant.stat_3336890334"
+         ],
+         "explicit": [
+          "explicit.stat_3336890334"
+         ],
+         "fractured": [
+          "fractured.stat_3336890334"
+         ],
+         "rune": [
+          "rune.stat_3336890334"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Adds # to # Lightning Damage"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "of Siphoning",
+     "tags": [
+      "Mana"
+     ],
+     "tier": 3,
+     "type": "desecrated"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 27,
+       "min": 21,
+       "unscalable": false,
+       "value": 21
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_mana_gained_on_enemy_death",
+       "matchers": [
+        {
+         "string": "Gain # Mana per enemy killed"
+        },
+        {
+         "negate": true,
+         "string": "Lose # Mana per enemy killed"
+        }
+       ],
+       "ref": "Gain # Mana per enemy killed",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1368271171"
+         ],
+         "enchant": [
+          "enchant.stat_1368271171"
+         ],
+         "explicit": [
+          "explicit.stat_1368271171"
+         ],
+         "fractured": [
+          "fractured.stat_1368271171"
+         ],
+         "implicit": [
+          "implicit.stat_1368271171"
+         ],
+         "rune": [
+          "rune.stat_1368271171"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Gain # Mana per enemy killed"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "name": "Overpowering",
+     "tags": [
+      "Damage",
+      "Elemental",
+      "Attack"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 119,
+       "min": 100,
+       "unscalable": false,
+       "value": 109
+      },
+      "stat": {
+       "better": 1,
+       "id": "elemental_damage_with_attack_skills_+%",
+       "matchers": [
+        {
+         "string": "#% increased Elemental Damage with Attacks"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Elemental Damage with Attacks"
+        }
+       ],
+       "ref": "#% increased Elemental Damage with Attacks",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_387439868"
+         ],
+         "enchant": [
+          "enchant.stat_387439868"
+         ],
+         "explicit": [
+          "explicit.stat_387439868"
+         ],
+         "fractured": [
+          "fractured.stat_387439868"
+         ],
+         "rune": [
+          "rune.stat_387439868"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Elemental Damage with Attacks"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: Bows\nRarity: Rare\nDoom Storm\nRider Bow\n--------\nItem Level: 80\n--------\n{ Prefix Modifier \"Crackling\" (Tier: 7) — Damage, Elemental, Lightning, Attack }\nAdds 1(1-4) to 50(46-66) Lightning Damage\n{ Suffix Modifier \"of the Brute\" (Tier: 8) — Attribute }\n+8(5-8) to Strength\n{ Fractured Prefix Modifier \"Electrocuting\" (Tier: 2) — Damage, Elemental, Lightning, Attack }\nAdds 10(1-16) to 273(239-300) Lightning Damage\n{ Desecrated Suffix Modifier \"of Siphoning\" (Tier: 3) — Mana }\nGain 21(21-27) Mana per enemy killed\n{ Master Crafted Prefix Modifier \"Overpowering\" (Tier: 2) — Damage, Elemental, Attack }\n109(100-119)% increased Elemental Damage with Attacks",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 35,
+       "min": 23.5,
+       "value": 25.5
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Crackling",
+        "tags": [
+         "Damage",
+         "Elemental",
+         "Lightning",
+         "Attack"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 35,
+          "min": 23.5,
+          "unscalable": false,
+          "value": 25.5
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_minimum_added_lightning_damage",
+          "matchers": [
+           {
+            "string": "Adds # to # Lightning Damage"
+           }
+          ],
+          "ref": "Adds # to # Lightning Damage",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3336890334"
+            ],
+            "desecrated": [
+             "desecrated.stat_3336890334"
+            ],
+            "enchant": [
+             "enchant.stat_3336890334"
+            ],
+            "explicit": [
+             "explicit.stat_3336890334"
+            ],
+            "fractured": [
+             "fractured.stat_3336890334"
+            ],
+            "rune": [
+             "rune.stat_3336890334"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Adds # to # Lightning Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 35,
+        "min": 23.5,
+        "unscalable": false,
+        "value": 25.5
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_minimum_added_lightning_damage",
+        "matchers": [
+         {
+          "string": "Adds # to # Lightning Damage"
+         }
+        ],
+        "ref": "Adds # to # Lightning Damage",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3336890334"
+          ],
+          "desecrated": [
+           "desecrated.stat_3336890334"
+          ],
+          "enchant": [
+           "enchant.stat_3336890334"
+          ],
+          "explicit": [
+           "explicit.stat_3336890334"
+          ],
+          "fractured": [
+           "fractured.stat_3336890334"
+          ],
+          "rune": [
+           "rune.stat_3336890334"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Adds # to # Lightning Damage"
+       }
+      }
+     },
+     {
+      "contributes": {
+       "max": 158,
+       "min": 120,
+       "value": 141.5
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Electrocuting",
+        "tags": [
+         "Damage",
+         "Elemental",
+         "Lightning",
+         "Attack"
+        ],
+        "tier": 2,
+        "type": "fractured"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 158,
+          "min": 120,
+          "unscalable": false,
+          "value": 141.5
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_minimum_added_lightning_damage",
+          "matchers": [
+           {
+            "string": "Adds # to # Lightning Damage"
+           }
+          ],
+          "ref": "Adds # to # Lightning Damage",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3336890334"
+            ],
+            "desecrated": [
+             "desecrated.stat_3336890334"
+            ],
+            "enchant": [
+             "enchant.stat_3336890334"
+            ],
+            "explicit": [
+             "explicit.stat_3336890334"
+            ],
+            "fractured": [
+             "fractured.stat_3336890334"
+            ],
+            "rune": [
+             "rune.stat_3336890334"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Adds # to # Lightning Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 158,
+        "min": 120,
+        "unscalable": false,
+        "value": 141.5
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_minimum_added_lightning_damage",
+        "matchers": [
+         {
+          "string": "Adds # to # Lightning Damage"
+         }
+        ],
+        "ref": "Adds # to # Lightning Damage",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3336890334"
+          ],
+          "desecrated": [
+           "desecrated.stat_3336890334"
+          ],
+          "enchant": [
+           "enchant.stat_3336890334"
+          ],
+          "explicit": [
+           "explicit.stat_3336890334"
+          ],
+          "fractured": [
+           "fractured.stat_3336890334"
+          ],
+          "rune": [
+           "rune.stat_3336890334"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Adds # to # Lightning Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_minimum_added_lightning_damage",
+     "matchers": [
+      {
+       "string": "Adds # to # Lightning Damage"
+      }
+     ],
+     "ref": "Adds # to # Lightning Damage",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3336890334"
+       ],
+       "desecrated": [
+        "desecrated.stat_3336890334"
+       ],
+       "enchant": [
+        "enchant.stat_3336890334"
+       ],
+       "explicit": [
+        "explicit.stat_3336890334"
+       ],
+       "fractured": [
+        "fractured.stat_3336890334"
+       ],
+       "rune": [
+        "rune.stat_3336890334"
+       ]
+      }
+     }
+    },
+    "type": "fractured"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 8,
+       "min": 5,
+       "value": 8
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "of the Brute",
+        "tags": [
+         "Attribute"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 8,
+          "min": 5,
+          "unscalable": false,
+          "value": 8
+         },
+         "stat": {
+          "better": 1,
+          "id": "additional_strength",
+          "matchers": [
+           {
+            "string": "# to Strength"
+           }
+          ],
+          "ref": "# to Strength",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_4080418644"
+            ],
+            "desecrated": [
+             "desecrated.stat_4080418644"
+            ],
+            "enchant": [
+             "enchant.stat_4080418644"
+            ],
+            "explicit": [
+             "explicit.stat_4080418644"
+            ],
+            "fractured": [
+             "fractured.stat_4080418644"
+            ],
+            "implicit": [
+             "implicit.stat_4080418644"
+            ],
+            "rune": [
+             "rune.stat_4080418644"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Strength"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 8,
+        "min": 5,
+        "unscalable": false,
+        "value": 8
+       },
+       "stat": {
+        "better": 1,
+        "id": "additional_strength",
+        "matchers": [
+         {
+          "string": "# to Strength"
+         }
+        ],
+        "ref": "# to Strength",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_4080418644"
+          ],
+          "desecrated": [
+           "desecrated.stat_4080418644"
+          ],
+          "enchant": [
+           "enchant.stat_4080418644"
+          ],
+          "explicit": [
+           "explicit.stat_4080418644"
+          ],
+          "fractured": [
+           "fractured.stat_4080418644"
+          ],
+          "implicit": [
+           "implicit.stat_4080418644"
+          ],
+          "rune": [
+           "rune.stat_4080418644"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to Strength"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "additional_strength",
+     "matchers": [
+      {
+       "string": "# to Strength"
+      }
+     ],
+     "ref": "# to Strength",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_4080418644"
+       ],
+       "desecrated": [
+        "desecrated.stat_4080418644"
+       ],
+       "enchant": [
+        "enchant.stat_4080418644"
+       ],
+       "explicit": [
+        "explicit.stat_4080418644"
+       ],
+       "fractured": [
+        "fractured.stat_4080418644"
+       ],
+       "implicit": [
+        "implicit.stat_4080418644"
+       ],
+       "rune": [
+        "rune.stat_4080418644"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 27,
+       "min": 21,
+       "value": 21
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "of Siphoning",
+        "tags": [
+         "Mana"
+        ],
+        "tier": 3,
+        "type": "desecrated"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 27,
+          "min": 21,
+          "unscalable": false,
+          "value": 21
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_mana_gained_on_enemy_death",
+          "matchers": [
+           {
+            "string": "Gain # Mana per enemy killed"
+           },
+           {
+            "negate": true,
+            "string": "Lose # Mana per enemy killed"
+           }
+          ],
+          "ref": "Gain # Mana per enemy killed",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1368271171"
+            ],
+            "enchant": [
+             "enchant.stat_1368271171"
+            ],
+            "explicit": [
+             "explicit.stat_1368271171"
+            ],
+            "fractured": [
+             "fractured.stat_1368271171"
+            ],
+            "implicit": [
+             "implicit.stat_1368271171"
+            ],
+            "rune": [
+             "rune.stat_1368271171"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Gain # Mana per enemy killed"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 27,
+        "min": 21,
+        "unscalable": false,
+        "value": 21
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_mana_gained_on_enemy_death",
+        "matchers": [
+         {
+          "string": "Gain # Mana per enemy killed"
+         },
+         {
+          "negate": true,
+          "string": "Lose # Mana per enemy killed"
+         }
+        ],
+        "ref": "Gain # Mana per enemy killed",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1368271171"
+          ],
+          "enchant": [
+           "enchant.stat_1368271171"
+          ],
+          "explicit": [
+           "explicit.stat_1368271171"
+          ],
+          "fractured": [
+           "fractured.stat_1368271171"
+          ],
+          "implicit": [
+           "implicit.stat_1368271171"
+          ],
+          "rune": [
+           "rune.stat_1368271171"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Gain # Mana per enemy killed"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_mana_gained_on_enemy_death",
+     "matchers": [
+      {
+       "string": "Gain # Mana per enemy killed"
+      },
+      {
+       "negate": true,
+       "string": "Lose # Mana per enemy killed"
+      }
+     ],
+     "ref": "Gain # Mana per enemy killed",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1368271171"
+       ],
+       "enchant": [
+        "enchant.stat_1368271171"
+       ],
+       "explicit": [
+        "explicit.stat_1368271171"
+       ],
+       "fractured": [
+        "fractured.stat_1368271171"
+       ],
+       "implicit": [
+        "implicit.stat_1368271171"
+       ],
+       "rune": [
+        "rune.stat_1368271171"
+       ]
+      }
+     }
+    },
+    "type": "desecrated"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 119,
+       "min": 100,
+       "value": 109
+      },
+      "modifier": {
+       "info": {
+        "name": "Overpowering",
+        "tags": [
+         "Damage",
+         "Elemental",
+         "Attack"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 119,
+          "min": 100,
+          "unscalable": false,
+          "value": 109
+         },
+         "stat": {
+          "better": 1,
+          "id": "elemental_damage_with_attack_skills_+%",
+          "matchers": [
+           {
+            "string": "#% increased Elemental Damage with Attacks"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Elemental Damage with Attacks"
+           }
+          ],
+          "ref": "#% increased Elemental Damage with Attacks",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_387439868"
+            ],
+            "enchant": [
+             "enchant.stat_387439868"
+            ],
+            "explicit": [
+             "explicit.stat_387439868"
+            ],
+            "fractured": [
+             "fractured.stat_387439868"
+            ],
+            "rune": [
+             "rune.stat_387439868"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Elemental Damage with Attacks"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 119,
+        "min": 100,
+        "unscalable": false,
+        "value": 109
+       },
+       "stat": {
+        "better": 1,
+        "id": "elemental_damage_with_attack_skills_+%",
+        "matchers": [
+         {
+          "string": "#% increased Elemental Damage with Attacks"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Elemental Damage with Attacks"
+         }
+        ],
+        "ref": "#% increased Elemental Damage with Attacks",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_387439868"
+          ],
+          "enchant": [
+           "enchant.stat_387439868"
+          ],
+          "explicit": [
+           "explicit.stat_387439868"
+          ],
+          "fractured": [
+           "fractured.stat_387439868"
+          ],
+          "rune": [
+           "rune.stat_387439868"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Elemental Damage with Attacks"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "elemental_damage_with_attack_skills_+%",
+     "matchers": [
+      {
+       "string": "#% increased Elemental Damage with Attacks"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Elemental Damage with Attacks"
+      }
+     ],
+     "ref": "#% increased Elemental Damage with Attacks",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_387439868"
+       ],
+       "enchant": [
+        "enchant.stat_387439868"
+       ],
+       "explicit": [
+        "explicit.stat_387439868"
+       ],
+       "fractured": [
+        "fractured.stat_387439868"
+       ],
+       "rune": [
+        "rune.stat_387439868"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

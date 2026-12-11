@@ -1,0 +1,527 @@
+{
+ "ok": {
+  "category": "Ring",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Ring"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL0dvbGRSaW5nIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/a138f2df65/GoldRing.png",
+   "name": "金の指輪",
+   "namespace": "ITEM",
+   "refName": "Gold Ring",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Ring"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL0dvbGRSaW5nIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/a138f2df65/GoldRing.png",
+    "name": "金の指輪",
+    "namespace": "ITEM",
+    "refName": "Gold Ring",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 40,
+  "name": "金の指輪",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Speed",
+      "Damage"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 30,
+       "min": 6,
+       "unscalable": false,
+       "value": 20
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_gain_x_rage_on_hit",
+       "matchers": [
+        {
+         "string": "ヒット時に憤怒を#獲得する"
+        }
+       ],
+       "ref": "Gain # Rage on Hit",
+       "trade": {
+        "ids": {
+         "enchant": [
+          "enchant.stat_1725749947"
+         ],
+         "explicit": [
+          "explicit.stat_2258007247"
+         ],
+         "implicit": [
+          "implicit.stat_1725749947"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "ヒット時に憤怒を#獲得する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name76",
+     "tags": [
+      "Life",
+      "Attack"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 30,
+       "min": 10,
+       "unscalable": false,
+       "value": 28
+      },
+      "stat": {
+       "better": 1,
+       "id": "non_skill_base_all_damage_%_to_gain_as_fire_with_attacks",
+       "matchers": [
+        {
+         "string": "アタックはダメージの#%を追加火ダメージとして獲得する"
+        }
+       ],
+       "ref": "Attacks Gain #% of Damage as Extra Fire Damage",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1049080093"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "アタックはダメージの#%を追加火ダメージとして獲得する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name10",
+     "tags": [
+      "Elemental",
+      "Resistance"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 14,
+       "min": 9,
+       "unscalable": false,
+       "value": 14
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_historic_abyss_jewel_conquered_small_passives_grant_armour_rating_+%",
+       "matchers": [
+        {
+         "string": "征服されたスモールパッシブスキルはアーマーの#%増加も付与する"
+        },
+        {
+         "negate": true,
+         "string": "征服されたスモールパッシブスキルはアーマーの#%減少も付与する"
+        }
+       ],
+       "ref": "Conquered Small Passive Skills also grant #% increased Armour",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_970480050"
+         ],
+         "explicit": [
+          "explicit.stat_970480050"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "征服されたスモールパッシブスキルはアーマーの#%増加も付与する"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "アイテムクラス: Ring\nレアリティ: マジック\nPulsing 金の指輪 of Warmth\n--------\n装備条件：レベル 8\n--------\nアイテムレベル: 40\n--------\n{ 暗黙モッド — Speed, Damage }\nヒット時に憤怒を+20(6-30)獲得する\n--------\n{ プレフィックスモッド \"Name76\" (ティア: 1) — Life, Attack }\nアタックはダメージの28(10-30)%を追加火ダメージとして獲得する\n{ サフィックスモッド \"Name10\" (ティア: 9) — Elemental, Resistance }\n征服されたスモールパッシブスキルはアーマーの14(9-14)%増加も付与する",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 8,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 30,
+       "min": 6,
+       "value": 20
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Speed",
+         "Damage"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 30,
+          "min": 6,
+          "unscalable": false,
+          "value": 20
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_gain_x_rage_on_hit",
+          "matchers": [
+           {
+            "string": "ヒット時に憤怒を#獲得する"
+           }
+          ],
+          "ref": "Gain # Rage on Hit",
+          "trade": {
+           "ids": {
+            "enchant": [
+             "enchant.stat_1725749947"
+            ],
+            "explicit": [
+             "explicit.stat_2258007247"
+            ],
+            "implicit": [
+             "implicit.stat_1725749947"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "ヒット時に憤怒を#獲得する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 30,
+        "min": 6,
+        "unscalable": false,
+        "value": 20
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_gain_x_rage_on_hit",
+        "matchers": [
+         {
+          "string": "ヒット時に憤怒を#獲得する"
+         }
+        ],
+        "ref": "Gain # Rage on Hit",
+        "trade": {
+         "ids": {
+          "enchant": [
+           "enchant.stat_1725749947"
+          ],
+          "explicit": [
+           "explicit.stat_2258007247"
+          ],
+          "implicit": [
+           "implicit.stat_1725749947"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "ヒット時に憤怒を#獲得する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_gain_x_rage_on_hit",
+     "matchers": [
+      {
+       "string": "ヒット時に憤怒を#獲得する"
+      }
+     ],
+     "ref": "Gain # Rage on Hit",
+     "trade": {
+      "ids": {
+       "enchant": [
+        "enchant.stat_1725749947"
+       ],
+       "explicit": [
+        "explicit.stat_2258007247"
+       ],
+       "implicit": [
+        "implicit.stat_1725749947"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 30,
+       "min": 10,
+       "value": 28
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name76",
+        "tags": [
+         "Life",
+         "Attack"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 30,
+          "min": 10,
+          "unscalable": false,
+          "value": 28
+         },
+         "stat": {
+          "better": 1,
+          "id": "non_skill_base_all_damage_%_to_gain_as_fire_with_attacks",
+          "matchers": [
+           {
+            "string": "アタックはダメージの#%を追加火ダメージとして獲得する"
+           }
+          ],
+          "ref": "Attacks Gain #% of Damage as Extra Fire Damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1049080093"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "アタックはダメージの#%を追加火ダメージとして獲得する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 30,
+        "min": 10,
+        "unscalable": false,
+        "value": 28
+       },
+       "stat": {
+        "better": 1,
+        "id": "non_skill_base_all_damage_%_to_gain_as_fire_with_attacks",
+        "matchers": [
+         {
+          "string": "アタックはダメージの#%を追加火ダメージとして獲得する"
+         }
+        ],
+        "ref": "Attacks Gain #% of Damage as Extra Fire Damage",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1049080093"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "アタックはダメージの#%を追加火ダメージとして獲得する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "non_skill_base_all_damage_%_to_gain_as_fire_with_attacks",
+     "matchers": [
+      {
+       "string": "アタックはダメージの#%を追加火ダメージとして獲得する"
+      }
+     ],
+     "ref": "Attacks Gain #% of Damage as Extra Fire Damage",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1049080093"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 14,
+       "min": 9,
+       "value": 14
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name10",
+        "tags": [
+         "Elemental",
+         "Resistance"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 14,
+          "min": 9,
+          "unscalable": false,
+          "value": 14
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_historic_abyss_jewel_conquered_small_passives_grant_armour_rating_+%",
+          "matchers": [
+           {
+            "string": "征服されたスモールパッシブスキルはアーマーの#%増加も付与する"
+           },
+           {
+            "negate": true,
+            "string": "征服されたスモールパッシブスキルはアーマーの#%減少も付与する"
+           }
+          ],
+          "ref": "Conquered Small Passive Skills also grant #% increased Armour",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_970480050"
+            ],
+            "explicit": [
+             "explicit.stat_970480050"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "征服されたスモールパッシブスキルはアーマーの#%増加も付与する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 14,
+        "min": 9,
+        "unscalable": false,
+        "value": 14
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_historic_abyss_jewel_conquered_small_passives_grant_armour_rating_+%",
+        "matchers": [
+         {
+          "string": "征服されたスモールパッシブスキルはアーマーの#%増加も付与する"
+         },
+         {
+          "negate": true,
+          "string": "征服されたスモールパッシブスキルはアーマーの#%減少も付与する"
+         }
+        ],
+        "ref": "Conquered Small Passive Skills also grant #% increased Armour",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_970480050"
+          ],
+          "explicit": [
+           "explicit.stat_970480050"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "征服されたスモールパッシブスキルはアーマーの#%増加も付与する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_historic_abyss_jewel_conquered_small_passives_grant_armour_rating_+%",
+     "matchers": [
+      {
+       "string": "征服されたスモールパッシブスキルはアーマーの#%増加も付与する"
+      },
+      {
+       "negate": true,
+       "string": "征服されたスモールパッシブスキルはアーマーの#%減少も付与する"
+      }
+     ],
+     "ref": "Conquered Small Passive Skills also grant #% increased Armour",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_970480050"
+       ],
+       "explicit": [
+        "explicit.stat_970480050"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

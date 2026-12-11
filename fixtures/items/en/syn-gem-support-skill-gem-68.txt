@@ -1,0 +1,13 @@
+Item Class: Skill Gems
+Rarity: Gem
+Guatelitzi's Ablation
+--------
+Spell, AoE, Fire
+Level: 5
+Quality: +9% (augmented)
+--------
+Requires: Level 66, 127 Intelligence
+--------
+Deals fire damage.
+--------
+Sockets: G G

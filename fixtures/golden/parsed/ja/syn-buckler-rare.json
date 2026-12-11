@@ -1,0 +1,776 @@
+{
+ "ok": {
+  "armourBLOCK": 21,
+  "armourEV": 108,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": 0,
+  "baseType": "ルーンマスターの革のバックラー",
+  "category": "Buckler",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ev": [
+     108,
+     108
+    ]
+   },
+   "craftable": {
+    "category": "Buckler"
+   },
+   "h": 2,
+   "icon": "%NOT_FOUND%",
+   "name": "ルーンマスターの革のバックラー",
+   "namespace": "ITEM",
+   "refName": "Runemastered Leather Buckler",
+   "tags": [
+    "dex_armour",
+    "dex_shield",
+    "ezomyte_basetype",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ev": [
+      108,
+      108
+     ]
+    },
+    "craftable": {
+     "category": "Buckler"
+    },
+    "h": 2,
+    "icon": "%NOT_FOUND%",
+    "name": "ルーンマスターの革のバックラー",
+    "namespace": "ITEM",
+    "refName": "Runemastered Leather Buckler",
+    "tags": [
+     "dex_armour",
+     "dex_shield",
+     "ezomyte_basetype",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 27,
+  "name": "Doom Wrap",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Mana",
+      "Defences"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 2,
+       "unscalable": false,
+       "value": 14
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_+%_weapon_range",
+       "matchers": [
+        {
+         "string": "この武器の近接ストライク距離が#%増加する"
+        },
+        {
+         "negate": true,
+         "string": "この武器の近接ストライク距離が#%減少する"
+        }
+       ],
+       "ref": "#% increased Melee Strike Range with this weapon",
+       "trade": {
+        "ids": {
+         "enchant": [
+          "enchant.stat_548198834"
+         ],
+         "explicit": [
+          "explicit.stat_548198834"
+         ],
+         "implicit": [
+          "implicit.stat_548198834"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "この武器の近接ストライク距離が#%増加する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name70",
+     "tags": [
+      "Life",
+      "Defences"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 32,
+       "min": 9,
+       "unscalable": false,
+       "value": 25
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_ward",
+       "matchers": [
+        {
+         "string": "最大ルーンワード #"
+        }
+       ],
+       "ref": "# to maximum Runic Ward",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3336230913"
+         ],
+         "explicit": [
+          "explicit.stat_3336230913",
+          "explicit.stat_774059442"
+         ],
+         "fractured": [
+          "fractured.stat_3336230913"
+         ],
+         "implicit": [
+          "implicit.stat_3336230913",
+          "implicit.stat_774059442"
+         ],
+         "rune": [
+          "rune.stat_774059442"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "最大ルーンワード #"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name47",
+     "tags": [
+      "Defences",
+      "Caster"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 18,
+       "min": 3,
+       "unscalable": false,
+       "value": 11
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_flask_life_to_recover_+%",
+       "matchers": [
+        {
+         "string": "ライフ回復量が#%増加する"
+        },
+        {
+         "negate": true,
+         "string": "ライフ回復量が#%減少する"
+        }
+       ],
+       "ref": "#% increased Life Recovered",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1261982764"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "ライフ回復量が#%増加する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name3",
+     "tags": [
+      "Life"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 34,
+       "min": 17,
+       "unscalable": false,
+       "value": 28
+      },
+      "stat": {
+       "better": 1,
+       "id": "additional_strength_and_intelligence",
+       "matchers": [
+        {
+         "string": "筋力および知性 #"
+        }
+       ],
+       "ref": "# to Strength and Intelligence",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1535626285"
+         ],
+         "explicit": [
+          "explicit.stat_1535626285"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "筋力および知性 #"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 14,
+  "rarity": "Rare",
+  "rawText": "アイテムクラス: Buckler\nレアリティ: レア\nDoom Wrap\nルーンマスターの革のバックラー\n--------\n品質: +14% (augmented)\n回避力: 108\nブロック率: 21%\n--------\n装備条件：レベル 38, 89 器用さ\n--------\nアイテムレベル: 27\n--------\n{ 暗黙モッド — Mana, Defences }\nこの武器の近接ストライク距離が14(2-26)%増加する\n--------\n{ プレフィックスモッド \"Name70\" (ティア: 6) — Life, Defences }\n最大ルーンワード 25(9-32)\n{ サフィックスモッド \"Name47\" (ティア: 2) — Defences, Caster }\nライフ回復量が+11(3-18)%増加する\n{ サフィックスモッド \"Name3\" (ティア: 3) — Life }\n筋力および知性 +28(17-34)",
+  "requires": {
+   "dex": 89,
+   "int": 0,
+   "level": 38,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 2,
+       "value": 14
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Mana",
+         "Defences"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 2,
+          "unscalable": false,
+          "value": 14
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_+%_weapon_range",
+          "matchers": [
+           {
+            "string": "この武器の近接ストライク距離が#%増加する"
+           },
+           {
+            "negate": true,
+            "string": "この武器の近接ストライク距離が#%減少する"
+           }
+          ],
+          "ref": "#% increased Melee Strike Range with this weapon",
+          "trade": {
+           "ids": {
+            "enchant": [
+             "enchant.stat_548198834"
+            ],
+            "explicit": [
+             "explicit.stat_548198834"
+            ],
+            "implicit": [
+             "implicit.stat_548198834"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "この武器の近接ストライク距離が#%増加する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 2,
+        "unscalable": false,
+        "value": 14
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_+%_weapon_range",
+        "matchers": [
+         {
+          "string": "この武器の近接ストライク距離が#%増加する"
+         },
+         {
+          "negate": true,
+          "string": "この武器の近接ストライク距離が#%減少する"
+         }
+        ],
+        "ref": "#% increased Melee Strike Range with this weapon",
+        "trade": {
+         "ids": {
+          "enchant": [
+           "enchant.stat_548198834"
+          ],
+          "explicit": [
+           "explicit.stat_548198834"
+          ],
+          "implicit": [
+           "implicit.stat_548198834"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "この武器の近接ストライク距離が#%増加する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_+%_weapon_range",
+     "matchers": [
+      {
+       "string": "この武器の近接ストライク距離が#%増加する"
+      },
+      {
+       "negate": true,
+       "string": "この武器の近接ストライク距離が#%減少する"
+      }
+     ],
+     "ref": "#% increased Melee Strike Range with this weapon",
+     "trade": {
+      "ids": {
+       "enchant": [
+        "enchant.stat_548198834"
+       ],
+       "explicit": [
+        "explicit.stat_548198834"
+       ],
+       "implicit": [
+        "implicit.stat_548198834"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 32,
+       "min": 9,
+       "value": 25
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name70",
+        "tags": [
+         "Life",
+         "Defences"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 32,
+          "min": 9,
+          "unscalable": false,
+          "value": 25
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_ward",
+          "matchers": [
+           {
+            "string": "最大ルーンワード #"
+           }
+          ],
+          "ref": "# to maximum Runic Ward",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3336230913"
+            ],
+            "explicit": [
+             "explicit.stat_3336230913",
+             "explicit.stat_774059442"
+            ],
+            "fractured": [
+             "fractured.stat_3336230913"
+            ],
+            "implicit": [
+             "implicit.stat_3336230913",
+             "implicit.stat_774059442"
+            ],
+            "rune": [
+             "rune.stat_774059442"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "最大ルーンワード #"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 32,
+        "min": 9,
+        "unscalable": false,
+        "value": 25
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_ward",
+        "matchers": [
+         {
+          "string": "最大ルーンワード #"
+         }
+        ],
+        "ref": "# to maximum Runic Ward",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3336230913"
+          ],
+          "explicit": [
+           "explicit.stat_3336230913",
+           "explicit.stat_774059442"
+          ],
+          "fractured": [
+           "fractured.stat_3336230913"
+          ],
+          "implicit": [
+           "implicit.stat_3336230913",
+           "implicit.stat_774059442"
+          ],
+          "rune": [
+           "rune.stat_774059442"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "最大ルーンワード #"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_ward",
+     "matchers": [
+      {
+       "string": "最大ルーンワード #"
+      }
+     ],
+     "ref": "# to maximum Runic Ward",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3336230913"
+       ],
+       "explicit": [
+        "explicit.stat_3336230913",
+        "explicit.stat_774059442"
+       ],
+       "fractured": [
+        "fractured.stat_3336230913"
+       ],
+       "implicit": [
+        "implicit.stat_3336230913",
+        "implicit.stat_774059442"
+       ],
+       "rune": [
+        "rune.stat_774059442"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 18,
+       "min": 3,
+       "value": 11
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name47",
+        "tags": [
+         "Defences",
+         "Caster"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 18,
+          "min": 3,
+          "unscalable": false,
+          "value": 11
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_flask_life_to_recover_+%",
+          "matchers": [
+           {
+            "string": "ライフ回復量が#%増加する"
+           },
+           {
+            "negate": true,
+            "string": "ライフ回復量が#%減少する"
+           }
+          ],
+          "ref": "#% increased Life Recovered",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1261982764"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "ライフ回復量が#%増加する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 18,
+        "min": 3,
+        "unscalable": false,
+        "value": 11
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_flask_life_to_recover_+%",
+        "matchers": [
+         {
+          "string": "ライフ回復量が#%増加する"
+         },
+         {
+          "negate": true,
+          "string": "ライフ回復量が#%減少する"
+         }
+        ],
+        "ref": "#% increased Life Recovered",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1261982764"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "ライフ回復量が#%増加する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_flask_life_to_recover_+%",
+     "matchers": [
+      {
+       "string": "ライフ回復量が#%増加する"
+      },
+      {
+       "negate": true,
+       "string": "ライフ回復量が#%減少する"
+      }
+     ],
+     "ref": "#% increased Life Recovered",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1261982764"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 34,
+       "min": 17,
+       "value": 28
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name3",
+        "tags": [
+         "Life"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 34,
+          "min": 17,
+          "unscalable": false,
+          "value": 28
+         },
+         "stat": {
+          "better": 1,
+          "id": "additional_strength_and_intelligence",
+          "matchers": [
+           {
+            "string": "筋力および知性 #"
+           }
+          ],
+          "ref": "# to Strength and Intelligence",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1535626285"
+            ],
+            "explicit": [
+             "explicit.stat_1535626285"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "筋力および知性 #"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 34,
+        "min": 17,
+        "unscalable": false,
+        "value": 28
+       },
+       "stat": {
+        "better": 1,
+        "id": "additional_strength_and_intelligence",
+        "matchers": [
+         {
+          "string": "筋力および知性 #"
+         }
+        ],
+        "ref": "# to Strength and Intelligence",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1535626285"
+          ],
+          "explicit": [
+           "explicit.stat_1535626285"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "筋力および知性 #"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "additional_strength_and_intelligence",
+     "matchers": [
+      {
+       "string": "筋力および知性 #"
+      }
+     ],
+     "ref": "# to Strength and Intelligence",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1535626285"
+       ],
+       "explicit": [
+        "explicit.stat_1535626285"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

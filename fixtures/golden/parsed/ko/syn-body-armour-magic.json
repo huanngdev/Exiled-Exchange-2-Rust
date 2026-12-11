@@ -1,0 +1,614 @@
+{
+ "ok": {
+  "armourES": 70,
+  "armourEV": 226,
+  "basePercentile": null,
+  "category": "Body Armour",
+  "influences": [],
+  "info": {
+   "armour": {
+    "es": [
+     70,
+     70
+    ],
+    "ev": [
+     226,
+     226
+    ]
+   },
+   "craftable": {
+    "category": "Body Armour"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9CYXNldHlwZXMvQm9keURleEludDA1IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/9875eb2d08/BodyDexInt05.png",
+   "name": "하툰고 의복",
+   "namespace": "ITEM",
+   "refName": "Hatungo Garb",
+   "tags": [
+    "dex_int_armour"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "es": [
+      70,
+      70
+     ],
+     "ev": [
+      226,
+      226
+     ]
+    },
+    "craftable": {
+     "category": "Body Armour"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9CYXNldHlwZXMvQm9keURleEludDA1IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/9875eb2d08/BodyDexInt05.png",
+    "name": "하툰고 의복",
+    "namespace": "ITEM",
+    "refName": "Hatungo Garb",
+    "tags": [
+     "dex_int_armour"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 29,
+  "name": "하툰고 의복",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Defences",
+      "Mana"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 14,
+       "min": 9,
+       "unscalable": false,
+       "value": 13
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_chance_to_pierce_%",
+       "matchers": [
+        {
+         "string": "#%의 확률로 적 관통"
+        }
+       ],
+       "ref": "#% chance to Pierce an Enemy",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2321178454"
+         ],
+         "enchant": [
+          "enchant.stat_2321178454"
+         ],
+         "explicit": [
+          "explicit.stat_2321178454"
+         ],
+         "fractured": [
+          "fractured.stat_2321178454"
+         ],
+         "implicit": [
+          "implicit.stat_2321178454"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#%의 확률로 적 관통"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name75",
+     "tags": [
+      "Elemental",
+      "Mana"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 33,
+       "min": 23,
+       "unscalable": false,
+       "value": 23
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_bleed_duration_+%",
+       "matchers": [
+        {
+         "string": "출혈 지속시간 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "출혈 지속시간 #% 감소"
+        }
+       ],
+       "ref": "#% increased Bleeding Duration",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1459321413"
+         ],
+         "explicit": [
+          "explicit.stat_1459321413"
+         ],
+         "fractured": [
+          "fractured.stat_1459321413"
+         ],
+         "implicit": [
+          "implicit.stat_1459321413"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "출혈 지속시간 #% 증가"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name33",
+     "tags": [
+      "Attack",
+      "Elemental"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 33.5,
+       "min": 16.5,
+       "unscalable": false,
+       "value": 29
+      },
+      "stat": {
+       "better": 1,
+       "id": "main_hand_attacks_with_this_weapon_minimum_added_physical_damage_per_1%_block_chance",
+       "matchers": [
+        {
+         "string": "이 무기로 명중 시 막기 확률 1%당 물리 피해 #~# 추가"
+        }
+       ],
+       "ref": "Hits with this weapon have # to # Added Physical Damage per 1% Block Chance",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2036307261"
+         ],
+         "rune": [
+          "rune.stat_2036307261"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "이 무기로 명중 시 막기 확률 1%당 물리 피해 #~# 추가"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "아이템 종류: Body Armour\n아이템 희귀도: 마법\nPulsing 하툰고 의복 of Nourishment\n--------\n회피: 226\n에너지 보호막: 70\n--------\n요구 사항: 레벨 31, 65 민첩\n--------\n아이템 레벨: 29\n--------\n{ 고정 속성 부여 — Defences, Mana }\n13(9-14)%의 확률로 적 관통\n--------\n{ 접두어 속성 부여 \"Name75\" (등급: 2) — Elemental, Mana }\n출혈 지속시간 +23(23-33)% 증가\n{ 접미어 속성 부여 \"Name33\" (등급: 7) — Attack, Elemental }\n이 무기로 명중 시 막기 확률 1%당 물리 피해 20(9-22)~38(24-45) 추가\n--------\n타락",
+  "requires": {
+   "dex": 65,
+   "int": 0,
+   "level": 31,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 14,
+       "min": 9,
+       "value": 13
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Defences",
+         "Mana"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 14,
+          "min": 9,
+          "unscalable": false,
+          "value": 13
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_chance_to_pierce_%",
+          "matchers": [
+           {
+            "string": "#%의 확률로 적 관통"
+           }
+          ],
+          "ref": "#% chance to Pierce an Enemy",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2321178454"
+            ],
+            "enchant": [
+             "enchant.stat_2321178454"
+            ],
+            "explicit": [
+             "explicit.stat_2321178454"
+            ],
+            "fractured": [
+             "fractured.stat_2321178454"
+            ],
+            "implicit": [
+             "implicit.stat_2321178454"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#%의 확률로 적 관통"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 14,
+        "min": 9,
+        "unscalable": false,
+        "value": 13
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_chance_to_pierce_%",
+        "matchers": [
+         {
+          "string": "#%의 확률로 적 관통"
+         }
+        ],
+        "ref": "#% chance to Pierce an Enemy",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2321178454"
+          ],
+          "enchant": [
+           "enchant.stat_2321178454"
+          ],
+          "explicit": [
+           "explicit.stat_2321178454"
+          ],
+          "fractured": [
+           "fractured.stat_2321178454"
+          ],
+          "implicit": [
+           "implicit.stat_2321178454"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#%의 확률로 적 관통"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_chance_to_pierce_%",
+     "matchers": [
+      {
+       "string": "#%의 확률로 적 관통"
+      }
+     ],
+     "ref": "#% chance to Pierce an Enemy",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2321178454"
+       ],
+       "enchant": [
+        "enchant.stat_2321178454"
+       ],
+       "explicit": [
+        "explicit.stat_2321178454"
+       ],
+       "fractured": [
+        "fractured.stat_2321178454"
+       ],
+       "implicit": [
+        "implicit.stat_2321178454"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 33,
+       "min": 23,
+       "value": 23
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name75",
+        "tags": [
+         "Elemental",
+         "Mana"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 33,
+          "min": 23,
+          "unscalable": false,
+          "value": 23
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_bleed_duration_+%",
+          "matchers": [
+           {
+            "string": "출혈 지속시간 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "출혈 지속시간 #% 감소"
+           }
+          ],
+          "ref": "#% increased Bleeding Duration",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1459321413"
+            ],
+            "explicit": [
+             "explicit.stat_1459321413"
+            ],
+            "fractured": [
+             "fractured.stat_1459321413"
+            ],
+            "implicit": [
+             "implicit.stat_1459321413"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "출혈 지속시간 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 33,
+        "min": 23,
+        "unscalable": false,
+        "value": 23
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_bleed_duration_+%",
+        "matchers": [
+         {
+          "string": "출혈 지속시간 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "출혈 지속시간 #% 감소"
+         }
+        ],
+        "ref": "#% increased Bleeding Duration",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1459321413"
+          ],
+          "explicit": [
+           "explicit.stat_1459321413"
+          ],
+          "fractured": [
+           "fractured.stat_1459321413"
+          ],
+          "implicit": [
+           "implicit.stat_1459321413"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "출혈 지속시간 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_bleed_duration_+%",
+     "matchers": [
+      {
+       "string": "출혈 지속시간 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "출혈 지속시간 #% 감소"
+      }
+     ],
+     "ref": "#% increased Bleeding Duration",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1459321413"
+       ],
+       "explicit": [
+        "explicit.stat_1459321413"
+       ],
+       "fractured": [
+        "fractured.stat_1459321413"
+       ],
+       "implicit": [
+        "implicit.stat_1459321413"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 33.5,
+       "min": 16.5,
+       "value": 29
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name33",
+        "tags": [
+         "Attack",
+         "Elemental"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 33.5,
+          "min": 16.5,
+          "unscalable": false,
+          "value": 29
+         },
+         "stat": {
+          "better": 1,
+          "id": "main_hand_attacks_with_this_weapon_minimum_added_physical_damage_per_1%_block_chance",
+          "matchers": [
+           {
+            "string": "이 무기로 명중 시 막기 확률 1%당 물리 피해 #~# 추가"
+           }
+          ],
+          "ref": "Hits with this weapon have # to # Added Physical Damage per 1% Block Chance",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2036307261"
+            ],
+            "rune": [
+             "rune.stat_2036307261"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "이 무기로 명중 시 막기 확률 1%당 물리 피해 #~# 추가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 33.5,
+        "min": 16.5,
+        "unscalable": false,
+        "value": 29
+       },
+       "stat": {
+        "better": 1,
+        "id": "main_hand_attacks_with_this_weapon_minimum_added_physical_damage_per_1%_block_chance",
+        "matchers": [
+         {
+          "string": "이 무기로 명중 시 막기 확률 1%당 물리 피해 #~# 추가"
+         }
+        ],
+        "ref": "Hits with this weapon have # to # Added Physical Damage per 1% Block Chance",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2036307261"
+          ],
+          "rune": [
+           "rune.stat_2036307261"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "이 무기로 명중 시 막기 확률 1%당 물리 피해 #~# 추가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "main_hand_attacks_with_this_weapon_minimum_added_physical_damage_per_1%_block_chance",
+     "matchers": [
+      {
+       "string": "이 무기로 명중 시 막기 확률 1%당 물리 피해 #~# 추가"
+      }
+     ],
+     "ref": "Hits with this weapon have # to # Added Physical Damage per 1% Block Chance",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2036307261"
+       ],
+       "rune": [
+        "rune.stat_2036307261"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

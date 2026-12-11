@@ -1,0 +1,417 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "category": "One Hand Mace",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "One Hand Mace"
+   },
+   "h": 3,
+   "icon": "%NOT_FOUND%",
+   "name": "Runeforged Kalguuran Forgehammer",
+   "namespace": "ITEM",
+   "refName": "Runeforged Kalguuran Forgehammer",
+   "tags": [
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "One Hand Mace"
+    },
+    "h": 3,
+    "icon": "%NOT_FOUND%",
+    "name": "Runeforged Kalguuran Forgehammer",
+    "namespace": "ITEM",
+    "refName": "Runeforged Kalguuran Forgehammer",
+    "tags": [
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 77,
+  "name": "Runeforged Kalguuran Forgehammer",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name49",
+     "tags": [
+      "Mana",
+      "Elemental"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 22,
+       "min": 15,
+       "unscalable": false,
+       "value": 22
+      },
+      "stat": {
+       "better": 1,
+       "id": "chill_effect_+%",
+       "matchers": [
+        {
+         "string": "#% increased Magnitude of Chill you inflict"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Magnitude of Chill you inflict"
+        }
+       ],
+       "ref": "#% increased Magnitude of Chill you inflict",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_828179689"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Magnitude of Chill you inflict"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name45",
+     "tags": [
+      "Elemental",
+      "Caster"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 41,
+       "min": 25,
+       "unscalable": false,
+       "value": 25
+      },
+      "stat": {
+       "better": 1,
+       "id": "remnant_pickup_range_+%",
+       "matchers": [
+        {
+         "string": "Remnants can be collected from #% further away"
+        }
+       ],
+       "ref": "Remnants can be collected from #% further away",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3482326075"
+         ],
+         "desecrated": [
+          "desecrated.stat_3482326075"
+         ],
+         "explicit": [
+          "explicit.stat_3482326075"
+         ],
+         "fractured": [
+          "fractured.stat_3482326075"
+         ],
+         "rune": [
+          "rune.stat_3482326075"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Remnants can be collected from #% further away"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Item Class: One Hand Mace\nRarity: Magic\nReaver's Runeforged Kalguuran Forgehammer of Stunning\n--------\nPhysical Damage: 35-108\nElemental Damage: 30-31 (fire), 9-13 (cold)\nCritical Hit Chance: 6.50%\nAttacks per Second: 1.19\n--------\nRequires: Level 41, 108 Strength\n--------\nItem Level: 77\n--------\n{ Prefix Modifier \"Name49\" (Tier: 2) — Mana, Elemental }\n22(15-22)% increased Magnitude of Chill you inflict\n{ Suffix Modifier \"Name45\" (Tier: 9) — Elemental, Caster }\nRemnants can be collected from 25(25-41)% further away",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 41,
+   "str": 108
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 22,
+       "min": 15,
+       "value": 22
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name49",
+        "tags": [
+         "Mana",
+         "Elemental"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 22,
+          "min": 15,
+          "unscalable": false,
+          "value": 22
+         },
+         "stat": {
+          "better": 1,
+          "id": "chill_effect_+%",
+          "matchers": [
+           {
+            "string": "#% increased Magnitude of Chill you inflict"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Magnitude of Chill you inflict"
+           }
+          ],
+          "ref": "#% increased Magnitude of Chill you inflict",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_828179689"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Magnitude of Chill you inflict"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 22,
+        "min": 15,
+        "unscalable": false,
+        "value": 22
+       },
+       "stat": {
+        "better": 1,
+        "id": "chill_effect_+%",
+        "matchers": [
+         {
+          "string": "#% increased Magnitude of Chill you inflict"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Magnitude of Chill you inflict"
+         }
+        ],
+        "ref": "#% increased Magnitude of Chill you inflict",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_828179689"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Magnitude of Chill you inflict"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "chill_effect_+%",
+     "matchers": [
+      {
+       "string": "#% increased Magnitude of Chill you inflict"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Magnitude of Chill you inflict"
+      }
+     ],
+     "ref": "#% increased Magnitude of Chill you inflict",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_828179689"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 41,
+       "min": 25,
+       "value": 25
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name45",
+        "tags": [
+         "Elemental",
+         "Caster"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 41,
+          "min": 25,
+          "unscalable": false,
+          "value": 25
+         },
+         "stat": {
+          "better": 1,
+          "id": "remnant_pickup_range_+%",
+          "matchers": [
+           {
+            "string": "Remnants can be collected from #% further away"
+           }
+          ],
+          "ref": "Remnants can be collected from #% further away",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3482326075"
+            ],
+            "desecrated": [
+             "desecrated.stat_3482326075"
+            ],
+            "explicit": [
+             "explicit.stat_3482326075"
+            ],
+            "fractured": [
+             "fractured.stat_3482326075"
+            ],
+            "rune": [
+             "rune.stat_3482326075"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Remnants can be collected from #% further away"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 41,
+        "min": 25,
+        "unscalable": false,
+        "value": 25
+       },
+       "stat": {
+        "better": 1,
+        "id": "remnant_pickup_range_+%",
+        "matchers": [
+         {
+          "string": "Remnants can be collected from #% further away"
+         }
+        ],
+        "ref": "Remnants can be collected from #% further away",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3482326075"
+          ],
+          "desecrated": [
+           "desecrated.stat_3482326075"
+          ],
+          "explicit": [
+           "explicit.stat_3482326075"
+          ],
+          "fractured": [
+           "fractured.stat_3482326075"
+          ],
+          "rune": [
+           "rune.stat_3482326075"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Remnants can be collected from #% further away"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "remnant_pickup_range_+%",
+     "matchers": [
+      {
+       "string": "Remnants can be collected from #% further away"
+      }
+     ],
+     "ref": "Remnants can be collected from #% further away",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3482326075"
+       ],
+       "desecrated": [
+        "desecrated.stat_3482326075"
+       ],
+       "explicit": [
+        "explicit.stat_3482326075"
+       ],
+       "fractured": [
+        "fractured.stat_3482326075"
+       ],
+       "rune": [
+        "rune.stat_3482326075"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.19,
+  "weaponCRIT": 6.5,
+  "weaponELEMENTAL": 41.5,
+  "weaponPHYSICAL": 71.5
+ }
+}

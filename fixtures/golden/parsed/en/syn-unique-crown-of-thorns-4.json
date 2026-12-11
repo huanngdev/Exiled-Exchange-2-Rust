@@ -1,0 +1,914 @@
+{
+ "ok": {
+  "baseType": "Runemastered Twig Circlet",
+  "category": "Helmet",
+  "influences": [],
+  "info": {
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvQ3Jvd25PZlRob3JucyIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/9fa4aff8d2/CrownOfThorns.png",
+   "name": "Crown of Thorns",
+   "namespace": "UNIQUE",
+   "refName": "Crown of Thorns",
+   "tags": [
+    "int_armour",
+    "ezomyte_basetype",
+    "runeforged"
+   ],
+   "unique": {
+    "base": "Runemastered Twig Circlet"
+   },
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1VuaXF1ZXMvQ3Jvd25PZlRob3JucyIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/9fa4aff8d2/CrownOfThorns.png",
+    "name": "Crown of Thorns",
+    "namespace": "UNIQUE",
+    "refName": "Crown of Thorns",
+    "tags": [
+     "int_armour",
+     "ezomyte_basetype",
+     "runeforged"
+    ],
+    "unique": {
+     "base": "Runemastered Twig Circlet"
+    },
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 40,
+  "name": "Crown of Thorns",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Elemental",
+      "Attack"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 34,
+       "min": 9,
+       "unscalable": false,
+       "value": 32
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_reduce_enemy_fire_resistance_%",
+       "matchers": [
+        {
+         "string": "Damage Penetrates #% Fire Resistance"
+        },
+        {
+         "negate": true,
+         "string": "Your Hits treat Fire Resistance as #% higher than actual value"
+        }
+       ],
+       "ref": "Damage Penetrates #% Fire Resistance",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2653955271"
+         ],
+         "enchant": [
+          "enchant.stat_2653955271"
+         ],
+         "explicit": [
+          "explicit.stat_2653955271"
+         ],
+         "fractured": [
+          "fractured.stat_2653955271"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Damage Penetrates #% Fire Resistance"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Elemental",
+      "Caster"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 23.6,
+       "min": 12.5,
+       "unscalable": false,
+       "value": 13.9
+      },
+      "stat": {
+       "better": 1,
+       "id": "mana_regeneration_rate_+%_while_moving",
+       "matchers": [
+        {
+         "string": "#% increased Mana Regeneration Rate while moving"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Mana Regeneration Rate while moving"
+        }
+       ],
+       "ref": "#% increased Mana Regeneration Rate while moving",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1327522346"
+         ],
+         "explicit": [
+          "explicit.stat_1327522346"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Mana Regeneration Rate while moving"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Damage"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "legacy": true,
+       "max": 37.4,
+       "min": 25.9,
+       "unscalable": false,
+       "value": 36.5
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_minimum_added_lightning_damage",
+       "matchers": [
+        {
+         "string": "Adds # to # Lightning Damage"
+        }
+       ],
+       "ref": "Adds # to # Lightning Damage",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3336890334"
+         ],
+         "desecrated": [
+          "desecrated.stat_3336890334"
+         ],
+         "enchant": [
+          "enchant.stat_3336890334"
+         ],
+         "explicit": [
+          "explicit.stat_3336890334"
+         ],
+         "fractured": [
+          "fractured.stat_3336890334"
+         ],
+         "rune": [
+          "rune.stat_3336890334"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Adds # to # Lightning Damage"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Attribute",
+      "Caster"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 50,
+       "min": 30,
+       "unscalable": false,
+       "value": 40
+      },
+      "stat": {
+       "better": 1,
+       "id": "warcry_buff_effect_+%",
+       "matchers": [
+        {
+         "string": "#% increased Warcry Buff Effect"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Warcry Buff Effect"
+        }
+       ],
+       "ref": "#% increased Warcry Buff Effect",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3037553757"
+         ],
+         "explicit": [
+          "explicit.stat_3037553757"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Warcry Buff Effect"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Elemental",
+      "Defences"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "legacy": true,
+       "max": 25.3,
+       "min": 24.6,
+       "unscalable": false,
+       "value": 24.6
+      },
+      "stat": {
+       "better": 1,
+       "id": "life_regeneration_rate_per_minute_%_per_fragile_regrowth",
+       "matchers": [
+        {
+         "string": "#% of maximum Life Regenerated per second per Fragile Regrowth"
+        }
+       ],
+       "ref": "#% of maximum Life Regenerated per second per Fragile Regrowth",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3175722882"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% of maximum Life Regenerated per second per Fragile Regrowth"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Item Class: Helmet\nRarity: Unique\nCrown of Thorns\nRunemastered Twig Circlet\n--------\nEnergy Shield: 48\n--------\nItem Level: 40\n--------\n{ Unique Modifier — Elemental, Attack }\nDamage Penetrates +32(9-34)% Fire Resistance\n{ Unique Modifier — Elemental, Caster }\n13.9(12.5-23.6)% increased Mana Regeneration Rate while moving\n{ Unique Modifier — Damage }\nAdds 27.9(27.5-27.2) to 45.1(24.6-46.9) Lightning Damage\n{ Unique Modifier — Attribute, Caster }\n40(30-50)% increased Warcry Buff Effect\n{ Unique Modifier — Elemental, Defences }\n24.6(24.8-25.3)% of maximum Life Regenerated per second per Fragile Regrowth",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 34,
+       "min": 9,
+       "value": 32
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Elemental",
+         "Attack"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 34,
+          "min": 9,
+          "unscalable": false,
+          "value": 32
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_reduce_enemy_fire_resistance_%",
+          "matchers": [
+           {
+            "string": "Damage Penetrates #% Fire Resistance"
+           },
+           {
+            "negate": true,
+            "string": "Your Hits treat Fire Resistance as #% higher than actual value"
+           }
+          ],
+          "ref": "Damage Penetrates #% Fire Resistance",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2653955271"
+            ],
+            "enchant": [
+             "enchant.stat_2653955271"
+            ],
+            "explicit": [
+             "explicit.stat_2653955271"
+            ],
+            "fractured": [
+             "fractured.stat_2653955271"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Damage Penetrates #% Fire Resistance"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 34,
+        "min": 9,
+        "unscalable": false,
+        "value": 32
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_reduce_enemy_fire_resistance_%",
+        "matchers": [
+         {
+          "string": "Damage Penetrates #% Fire Resistance"
+         },
+         {
+          "negate": true,
+          "string": "Your Hits treat Fire Resistance as #% higher than actual value"
+         }
+        ],
+        "ref": "Damage Penetrates #% Fire Resistance",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2653955271"
+          ],
+          "enchant": [
+           "enchant.stat_2653955271"
+          ],
+          "explicit": [
+           "explicit.stat_2653955271"
+          ],
+          "fractured": [
+           "fractured.stat_2653955271"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Damage Penetrates #% Fire Resistance"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_reduce_enemy_fire_resistance_%",
+     "matchers": [
+      {
+       "string": "Damage Penetrates #% Fire Resistance"
+      },
+      {
+       "negate": true,
+       "string": "Your Hits treat Fire Resistance as #% higher than actual value"
+      }
+     ],
+     "ref": "Damage Penetrates #% Fire Resistance",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2653955271"
+       ],
+       "enchant": [
+        "enchant.stat_2653955271"
+       ],
+       "explicit": [
+        "explicit.stat_2653955271"
+       ],
+       "fractured": [
+        "fractured.stat_2653955271"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 23.6,
+       "min": 12.5,
+       "value": 13.9
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Elemental",
+         "Caster"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 23.6,
+          "min": 12.5,
+          "unscalable": false,
+          "value": 13.9
+         },
+         "stat": {
+          "better": 1,
+          "id": "mana_regeneration_rate_+%_while_moving",
+          "matchers": [
+           {
+            "string": "#% increased Mana Regeneration Rate while moving"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Mana Regeneration Rate while moving"
+           }
+          ],
+          "ref": "#% increased Mana Regeneration Rate while moving",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1327522346"
+            ],
+            "explicit": [
+             "explicit.stat_1327522346"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Mana Regeneration Rate while moving"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 23.6,
+        "min": 12.5,
+        "unscalable": false,
+        "value": 13.9
+       },
+       "stat": {
+        "better": 1,
+        "id": "mana_regeneration_rate_+%_while_moving",
+        "matchers": [
+         {
+          "string": "#% increased Mana Regeneration Rate while moving"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Mana Regeneration Rate while moving"
+         }
+        ],
+        "ref": "#% increased Mana Regeneration Rate while moving",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1327522346"
+          ],
+          "explicit": [
+           "explicit.stat_1327522346"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Mana Regeneration Rate while moving"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "mana_regeneration_rate_+%_while_moving",
+     "matchers": [
+      {
+       "string": "#% increased Mana Regeneration Rate while moving"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Mana Regeneration Rate while moving"
+      }
+     ],
+     "ref": "#% increased Mana Regeneration Rate while moving",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1327522346"
+       ],
+       "explicit": [
+        "explicit.stat_1327522346"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 37.4,
+       "min": 25.9,
+       "value": 36.5
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Damage"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "legacy": true,
+          "max": 37.4,
+          "min": 25.9,
+          "unscalable": false,
+          "value": 36.5
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_minimum_added_lightning_damage",
+          "matchers": [
+           {
+            "string": "Adds # to # Lightning Damage"
+           }
+          ],
+          "ref": "Adds # to # Lightning Damage",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3336890334"
+            ],
+            "desecrated": [
+             "desecrated.stat_3336890334"
+            ],
+            "enchant": [
+             "enchant.stat_3336890334"
+            ],
+            "explicit": [
+             "explicit.stat_3336890334"
+            ],
+            "fractured": [
+             "fractured.stat_3336890334"
+            ],
+            "rune": [
+             "rune.stat_3336890334"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Adds # to # Lightning Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "legacy": true,
+        "max": 37.4,
+        "min": 25.9,
+        "unscalable": false,
+        "value": 36.5
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_minimum_added_lightning_damage",
+        "matchers": [
+         {
+          "string": "Adds # to # Lightning Damage"
+         }
+        ],
+        "ref": "Adds # to # Lightning Damage",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3336890334"
+          ],
+          "desecrated": [
+           "desecrated.stat_3336890334"
+          ],
+          "enchant": [
+           "enchant.stat_3336890334"
+          ],
+          "explicit": [
+           "explicit.stat_3336890334"
+          ],
+          "fractured": [
+           "fractured.stat_3336890334"
+          ],
+          "rune": [
+           "rune.stat_3336890334"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Adds # to # Lightning Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_minimum_added_lightning_damage",
+     "matchers": [
+      {
+       "string": "Adds # to # Lightning Damage"
+      }
+     ],
+     "ref": "Adds # to # Lightning Damage",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3336890334"
+       ],
+       "desecrated": [
+        "desecrated.stat_3336890334"
+       ],
+       "enchant": [
+        "enchant.stat_3336890334"
+       ],
+       "explicit": [
+        "explicit.stat_3336890334"
+       ],
+       "fractured": [
+        "fractured.stat_3336890334"
+       ],
+       "rune": [
+        "rune.stat_3336890334"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 50,
+       "min": 30,
+       "value": 40
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute",
+         "Caster"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 50,
+          "min": 30,
+          "unscalable": false,
+          "value": 40
+         },
+         "stat": {
+          "better": 1,
+          "id": "warcry_buff_effect_+%",
+          "matchers": [
+           {
+            "string": "#% increased Warcry Buff Effect"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Warcry Buff Effect"
+           }
+          ],
+          "ref": "#% increased Warcry Buff Effect",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3037553757"
+            ],
+            "explicit": [
+             "explicit.stat_3037553757"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Warcry Buff Effect"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 50,
+        "min": 30,
+        "unscalable": false,
+        "value": 40
+       },
+       "stat": {
+        "better": 1,
+        "id": "warcry_buff_effect_+%",
+        "matchers": [
+         {
+          "string": "#% increased Warcry Buff Effect"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Warcry Buff Effect"
+         }
+        ],
+        "ref": "#% increased Warcry Buff Effect",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3037553757"
+          ],
+          "explicit": [
+           "explicit.stat_3037553757"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Warcry Buff Effect"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "warcry_buff_effect_+%",
+     "matchers": [
+      {
+       "string": "#% increased Warcry Buff Effect"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Warcry Buff Effect"
+      }
+     ],
+     "ref": "#% increased Warcry Buff Effect",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3037553757"
+       ],
+       "explicit": [
+        "explicit.stat_3037553757"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 25.3,
+       "min": 24.6,
+       "value": 24.6
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Elemental",
+         "Defences"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "legacy": true,
+          "max": 25.3,
+          "min": 24.6,
+          "unscalable": false,
+          "value": 24.6
+         },
+         "stat": {
+          "better": 1,
+          "id": "life_regeneration_rate_per_minute_%_per_fragile_regrowth",
+          "matchers": [
+           {
+            "string": "#% of maximum Life Regenerated per second per Fragile Regrowth"
+           }
+          ],
+          "ref": "#% of maximum Life Regenerated per second per Fragile Regrowth",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3175722882"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% of maximum Life Regenerated per second per Fragile Regrowth"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "legacy": true,
+        "max": 25.3,
+        "min": 24.6,
+        "unscalable": false,
+        "value": 24.6
+       },
+       "stat": {
+        "better": 1,
+        "id": "life_regeneration_rate_per_minute_%_per_fragile_regrowth",
+        "matchers": [
+         {
+          "string": "#% of maximum Life Regenerated per second per Fragile Regrowth"
+         }
+        ],
+        "ref": "#% of maximum Life Regenerated per second per Fragile Regrowth",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3175722882"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% of maximum Life Regenerated per second per Fragile Regrowth"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "life_regeneration_rate_per_minute_%_per_fragile_regrowth",
+     "matchers": [
+      {
+       "string": "#% of maximum Life Regenerated per second per Fragile Regrowth"
+      }
+     ],
+     "ref": "#% of maximum Life Regenerated per second per Fragile Regrowth",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3175722882"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

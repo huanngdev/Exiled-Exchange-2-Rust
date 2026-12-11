@@ -1,0 +1,67 @@
+{
+ "ok": {
+  "armourEV": 129,
+  "basePercentile": null,
+  "category": "Helmet",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ev": [
+     129,
+     129
+    ]
+   },
+   "craftable": {
+    "category": "Helmet"
+   },
+   "h": 2,
+   "icon": "%NOT_FOUND%",
+   "name": "Capuz da Dissimulação Runimor",
+   "namespace": "ITEM",
+   "refName": "Runemastered Covert Hood",
+   "tags": [
+    "dex_armour",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ev": [
+      129,
+      129
+     ]
+    },
+    "craftable": {
+     "category": "Helmet"
+    },
+    "h": 2,
+    "icon": "%NOT_FOUND%",
+    "name": "Capuz da Dissimulação Runimor",
+    "namespace": "ITEM",
+    "refName": "Runemastered Covert Hood",
+    "tags": [
+     "dex_armour",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 6,
+  "name": "Capuz da Dissimulação Runimor",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "Classe do Item: Helmet\nRaridade: Normal\nCapuz da Dissimulação Runimor\n--------\nEvasão: 129\n--------\nRequer: Nível 41, 107 Destreza\n--------\nNível do Item: 6",
+  "requires": {
+   "dex": 107,
+   "int": 0,
+   "level": 41,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

@@ -1,0 +1,934 @@
+{
+ "ok": {
+  "baseType": "황혼 목걸이",
+  "category": "Amulet",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Amulet"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9IZWlzdEFtdWxldDEiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/aa9c53b2c8/HeistAmulet1.png",
+   "name": "황혼 목걸이",
+   "namespace": "ITEM",
+   "refName": "Dusk Amulet",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Amulet"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9IZWlzdEFtdWxldDEiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/aa9c53b2c8/HeistAmulet1.png",
+    "name": "황혼 목걸이",
+    "namespace": "ITEM",
+    "refName": "Dusk Amulet",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 6,
+  "name": "Doom Loop",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name67",
+     "tags": [
+      "Attack",
+      "Caster"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 14,
+       "min": 7,
+       "unscalable": false,
+       "value": 12
+      },
+      "stat": {
+       "better": 1,
+       "id": "light_radius_+%",
+       "matchers": [
+        {
+         "string": "시야 반경 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "시야 반경 #% 감소"
+        }
+       ],
+       "ref": "#% increased Light Radius",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1263695895"
+         ],
+         "explicit": [
+          "explicit.stat_1263695895"
+         ],
+         "fractured": [
+          "fractured.stat_1263695895"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "시야 반경 #% 증가"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name48",
+     "tags": [
+      "Mana",
+      "Life"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 8,
+       "min": 2,
+       "unscalable": false,
+       "value": 6
+      },
+      "stat": {
+       "better": 1,
+       "id": "warcry_monster_power_+%",
+       "matchers": [
+        {
+         "string": "함성이 적용된 총 위세 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "함성이 적용된 총 위세 #% 감소"
+        }
+       ],
+       "ref": "#% increased total Power counted by Warcries",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2663359259"
+         ],
+         "explicit": [
+          "explicit.stat_2663359259"
+         ],
+         "fractured": [
+          "fractured.stat_2663359259"
+         ],
+         "rune": [
+          "rune.stat_2663359259"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "함성이 적용된 총 위세 #% 증가"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name37",
+     "tags": [
+      "Caster",
+      "Speed"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 54,
+       "min": 30,
+       "unscalable": false,
+       "value": 40
+      },
+      "stat": {
+       "better": 1,
+       "id": "grenade_skill_damage_+%",
+       "matchers": [
+        {
+         "string": "유탄 피해 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "유탄 피해 #% 감소"
+        }
+       ],
+       "ref": "#% increased Grenade Damage",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3131442032"
+         ],
+         "explicit": [
+          "explicit.stat_3131442032"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "유탄 피해 #% 증가"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name26",
+     "tags": [
+      "Attribute",
+      "Caster"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 29,
+       "min": 19,
+       "unscalable": false,
+       "value": 21
+      },
+      "stat": {
+       "better": 1,
+       "id": "armour_+%_final_vs_hits_per_1%_current_energy_shield",
+       "matchers": [
+        {
+         "string": "현재 에너지 보호막 1%당 방어도가 #% 증폭된 것처럼 명중 방어"
+        }
+       ],
+       "ref": "Defend against Hits as though you had #% more Armour per 1% current Energy Shield",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_679087890"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "현재 에너지 보호막 1%당 방어도가 #% 증폭된 것처럼 명중 방어"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name60",
+     "tags": [
+      "Damage",
+      "Caster"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 16,
+       "min": 15,
+       "unscalable": false,
+       "value": 16
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_unstable_breach_additional_x_seconds_before_collapse",
+       "matchers": [
+        {
+         "string": "불안정한 균열이 타이머가 차고 #초 후 무너짐"
+        },
+        {
+         "string": "지도 내 불안정한 균열이 타이머가 차고 #초 후 무너짐"
+        },
+        {
+         "string": "불안정한 균열이 타이머가 차고 1초 후 무너짐",
+         "value": 1
+        },
+        {
+         "string": "지도 내 불안정한 균열이 타이머가 차고 1초 후 무너짐",
+         "value": 1
+        }
+       ],
+       "ref": "Unstable Breaches in Map take an additional second to collapse after timer is filled",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_4104094246"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "지도 내 불안정한 균열이 타이머가 차고 #초 후 무너짐"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "아이템 종류: Amulet\n아이템 희귀도: 희귀\nDoom Loop\n황혼 목걸이\n--------\n요구 사항: 레벨 55\n--------\n아이템 레벨: 6\n--------\n{ 접두어 속성 부여 \"Name67\" (등급: 7) — Attack, Caster }\n시야 반경 12(7-14)% 증가\n{ 접두어 속성 부여 \"Name48\" (등급: 2) — Mana, Life }\n함성이 적용된 총 위세 6(2-8)% 증가\n{ 접두어 속성 부여 \"Name37\" (등급: 8) — Caster, Speed }\n유탄 피해 40(30-54)% 증가\n{ 접미어 속성 부여 \"Name26\" (등급: 8) — Attribute, Caster }\n현재 에너지 보호막 1%당 방어도가 21(19-29)% 증폭된 것처럼 명중 방어\n{ 접미어 속성 부여 \"Name60\" (등급: 1) — Damage, Caster }\n지도 내 불안정한 균열이 타이머가 차고 +16(15-16)초 후 무너짐",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 55,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 14,
+       "min": 7,
+       "value": 12
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name67",
+        "tags": [
+         "Attack",
+         "Caster"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 14,
+          "min": 7,
+          "unscalable": false,
+          "value": 12
+         },
+         "stat": {
+          "better": 1,
+          "id": "light_radius_+%",
+          "matchers": [
+           {
+            "string": "시야 반경 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "시야 반경 #% 감소"
+           }
+          ],
+          "ref": "#% increased Light Radius",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1263695895"
+            ],
+            "explicit": [
+             "explicit.stat_1263695895"
+            ],
+            "fractured": [
+             "fractured.stat_1263695895"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "시야 반경 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 14,
+        "min": 7,
+        "unscalable": false,
+        "value": 12
+       },
+       "stat": {
+        "better": 1,
+        "id": "light_radius_+%",
+        "matchers": [
+         {
+          "string": "시야 반경 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "시야 반경 #% 감소"
+         }
+        ],
+        "ref": "#% increased Light Radius",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1263695895"
+          ],
+          "explicit": [
+           "explicit.stat_1263695895"
+          ],
+          "fractured": [
+           "fractured.stat_1263695895"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "시야 반경 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "light_radius_+%",
+     "matchers": [
+      {
+       "string": "시야 반경 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "시야 반경 #% 감소"
+      }
+     ],
+     "ref": "#% increased Light Radius",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1263695895"
+       ],
+       "explicit": [
+        "explicit.stat_1263695895"
+       ],
+       "fractured": [
+        "fractured.stat_1263695895"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 8,
+       "min": 2,
+       "value": 6
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name48",
+        "tags": [
+         "Mana",
+         "Life"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 8,
+          "min": 2,
+          "unscalable": false,
+          "value": 6
+         },
+         "stat": {
+          "better": 1,
+          "id": "warcry_monster_power_+%",
+          "matchers": [
+           {
+            "string": "함성이 적용된 총 위세 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "함성이 적용된 총 위세 #% 감소"
+           }
+          ],
+          "ref": "#% increased total Power counted by Warcries",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2663359259"
+            ],
+            "explicit": [
+             "explicit.stat_2663359259"
+            ],
+            "fractured": [
+             "fractured.stat_2663359259"
+            ],
+            "rune": [
+             "rune.stat_2663359259"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "함성이 적용된 총 위세 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 8,
+        "min": 2,
+        "unscalable": false,
+        "value": 6
+       },
+       "stat": {
+        "better": 1,
+        "id": "warcry_monster_power_+%",
+        "matchers": [
+         {
+          "string": "함성이 적용된 총 위세 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "함성이 적용된 총 위세 #% 감소"
+         }
+        ],
+        "ref": "#% increased total Power counted by Warcries",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2663359259"
+          ],
+          "explicit": [
+           "explicit.stat_2663359259"
+          ],
+          "fractured": [
+           "fractured.stat_2663359259"
+          ],
+          "rune": [
+           "rune.stat_2663359259"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "함성이 적용된 총 위세 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "warcry_monster_power_+%",
+     "matchers": [
+      {
+       "string": "함성이 적용된 총 위세 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "함성이 적용된 총 위세 #% 감소"
+      }
+     ],
+     "ref": "#% increased total Power counted by Warcries",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2663359259"
+       ],
+       "explicit": [
+        "explicit.stat_2663359259"
+       ],
+       "fractured": [
+        "fractured.stat_2663359259"
+       ],
+       "rune": [
+        "rune.stat_2663359259"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 54,
+       "min": 30,
+       "value": 40
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name37",
+        "tags": [
+         "Caster",
+         "Speed"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 54,
+          "min": 30,
+          "unscalable": false,
+          "value": 40
+         },
+         "stat": {
+          "better": 1,
+          "id": "grenade_skill_damage_+%",
+          "matchers": [
+           {
+            "string": "유탄 피해 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "유탄 피해 #% 감소"
+           }
+          ],
+          "ref": "#% increased Grenade Damage",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3131442032"
+            ],
+            "explicit": [
+             "explicit.stat_3131442032"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "유탄 피해 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 54,
+        "min": 30,
+        "unscalable": false,
+        "value": 40
+       },
+       "stat": {
+        "better": 1,
+        "id": "grenade_skill_damage_+%",
+        "matchers": [
+         {
+          "string": "유탄 피해 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "유탄 피해 #% 감소"
+         }
+        ],
+        "ref": "#% increased Grenade Damage",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3131442032"
+          ],
+          "explicit": [
+           "explicit.stat_3131442032"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "유탄 피해 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "grenade_skill_damage_+%",
+     "matchers": [
+      {
+       "string": "유탄 피해 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "유탄 피해 #% 감소"
+      }
+     ],
+     "ref": "#% increased Grenade Damage",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3131442032"
+       ],
+       "explicit": [
+        "explicit.stat_3131442032"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 29,
+       "min": 19,
+       "value": 21
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name26",
+        "tags": [
+         "Attribute",
+         "Caster"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 29,
+          "min": 19,
+          "unscalable": false,
+          "value": 21
+         },
+         "stat": {
+          "better": 1,
+          "id": "armour_+%_final_vs_hits_per_1%_current_energy_shield",
+          "matchers": [
+           {
+            "string": "현재 에너지 보호막 1%당 방어도가 #% 증폭된 것처럼 명중 방어"
+           }
+          ],
+          "ref": "Defend against Hits as though you had #% more Armour per 1% current Energy Shield",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_679087890"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "현재 에너지 보호막 1%당 방어도가 #% 증폭된 것처럼 명중 방어"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 29,
+        "min": 19,
+        "unscalable": false,
+        "value": 21
+       },
+       "stat": {
+        "better": 1,
+        "id": "armour_+%_final_vs_hits_per_1%_current_energy_shield",
+        "matchers": [
+         {
+          "string": "현재 에너지 보호막 1%당 방어도가 #% 증폭된 것처럼 명중 방어"
+         }
+        ],
+        "ref": "Defend against Hits as though you had #% more Armour per 1% current Energy Shield",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_679087890"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "현재 에너지 보호막 1%당 방어도가 #% 증폭된 것처럼 명중 방어"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "armour_+%_final_vs_hits_per_1%_current_energy_shield",
+     "matchers": [
+      {
+       "string": "현재 에너지 보호막 1%당 방어도가 #% 증폭된 것처럼 명중 방어"
+      }
+     ],
+     "ref": "Defend against Hits as though you had #% more Armour per 1% current Energy Shield",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_679087890"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 16,
+       "min": 15,
+       "value": 16
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name60",
+        "tags": [
+         "Damage",
+         "Caster"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 16,
+          "min": 15,
+          "unscalable": false,
+          "value": 16
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_unstable_breach_additional_x_seconds_before_collapse",
+          "matchers": [
+           {
+            "string": "불안정한 균열이 타이머가 차고 #초 후 무너짐"
+           },
+           {
+            "string": "지도 내 불안정한 균열이 타이머가 차고 #초 후 무너짐"
+           },
+           {
+            "string": "불안정한 균열이 타이머가 차고 1초 후 무너짐",
+            "value": 1
+           },
+           {
+            "string": "지도 내 불안정한 균열이 타이머가 차고 1초 후 무너짐",
+            "value": 1
+           }
+          ],
+          "ref": "Unstable Breaches in Map take an additional second to collapse after timer is filled",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_4104094246"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "지도 내 불안정한 균열이 타이머가 차고 #초 후 무너짐"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 16,
+        "min": 15,
+        "unscalable": false,
+        "value": 16
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_unstable_breach_additional_x_seconds_before_collapse",
+        "matchers": [
+         {
+          "string": "불안정한 균열이 타이머가 차고 #초 후 무너짐"
+         },
+         {
+          "string": "지도 내 불안정한 균열이 타이머가 차고 #초 후 무너짐"
+         },
+         {
+          "string": "불안정한 균열이 타이머가 차고 1초 후 무너짐",
+          "value": 1
+         },
+         {
+          "string": "지도 내 불안정한 균열이 타이머가 차고 1초 후 무너짐",
+          "value": 1
+         }
+        ],
+        "ref": "Unstable Breaches in Map take an additional second to collapse after timer is filled",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_4104094246"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "지도 내 불안정한 균열이 타이머가 차고 #초 후 무너짐"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_unstable_breach_additional_x_seconds_before_collapse",
+     "matchers": [
+      {
+       "string": "불안정한 균열이 타이머가 차고 #초 후 무너짐"
+      },
+      {
+       "string": "지도 내 불안정한 균열이 타이머가 차고 #초 후 무너짐"
+      },
+      {
+       "string": "불안정한 균열이 타이머가 차고 1초 후 무너짐",
+       "value": 1
+      },
+      {
+       "string": "지도 내 불안정한 균열이 타이머가 차고 1초 후 무너짐",
+       "value": 1
+      }
+     ],
+     "ref": "Unstable Breaches in Map take an additional second to collapse after timer is filled",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_4104094246"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

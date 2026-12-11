@@ -1,0 +1,723 @@
+{
+ "ok": {
+  "baseType": "Waystone (Tier 14)",
+  "category": "Map",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Map"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FbmRnYW1lTWFwcy9FbmRnYW1lTWFwMTQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/6038c7e458/EndgameMap14.png",
+   "map": {
+    "tier": 14
+   },
+   "name": "Waystone (Tier 14)",
+   "namespace": "ITEM",
+   "refName": "Waystone (Tier 14)",
+   "tags": [
+    "high_level_map",
+    "map_key_high"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Map"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FbmRnYW1lTWFwcy9FbmRnYW1lTWFwMTQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/6038c7e458/EndgameMap14.png",
+    "map": {
+     "tier": 14
+    },
+    "name": "Waystone (Tier 14)",
+    "namespace": "ITEM",
+    "refName": "Waystone (Tier 14)",
+    "tags": [
+     "high_level_map",
+     "map_key_high"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 79,
+  "mapDropChance": 52,
+  "mapItemRarity": 24,
+  "mapMagicMonsters": 42,
+  "mapPackSize": 38,
+  "mapRareMonsters": 24,
+  "mapRevives": 4,
+  "mapTier": 14,
+  "name": "Desolate Route",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name13",
+     "tags": [],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 24,
+       "min": 14,
+       "unscalable": false,
+       "value": 19
+      },
+      "stat": {
+       "better": 1,
+       "id": "attack_minimum_added_cold_damage",
+       "matchers": [
+        {
+         "string": "Adds # to # Cold damage to Attacks"
+        }
+       ],
+       "ref": "Adds # to # Cold damage to Attacks",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_4067062424"
+         ],
+         "explicit": [
+          "explicit.stat_4067062424"
+         ],
+         "fractured": [
+          "fractured.stat_4067062424"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Adds # to # Cold damage to Attacks"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name13",
+     "tags": [],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 8.1,
+       "min": 2.2,
+       "unscalable": false,
+       "value": 4.5
+      },
+      "stat": {
+       "better": 1,
+       "id": "non_skill_base_physical_damage_%_to_gain_as_cold",
+       "matchers": [
+        {
+         "string": "Gain #% of Physical Damage as Extra Cold Damage"
+        }
+       ],
+       "ref": "Gain #% of Physical Damage as Extra Cold Damage",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_758893621"
+         ],
+         "desecrated": [
+          "desecrated.stat_758893621"
+         ],
+         "explicit": [
+          "explicit.stat_758893621"
+         ],
+         "fractured": [
+          "fractured.stat_758893621"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Gain #% of Physical Damage as Extra Cold Damage"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name99",
+     "tags": [],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 44,
+       "min": 24,
+       "unscalable": false,
+       "value": 38
+      },
+      "stat": {
+       "better": 1,
+       "fromAreaMods": true,
+       "id": "map_monsters_armour_break_physical_damage_%_dealt_as_armour_break",
+       "matchers": [
+        {
+         "string": "Monsters Break Armour equal to #% of Physical Damage dealt"
+        }
+       ],
+       "ref": "Monsters Break Armour equal to #% of Physical Damage dealt",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1879340377"
+         ],
+         "explicit": [
+          "explicit.stat_1879340377"
+         ],
+         "fractured": [
+          "fractured.stat_1879340377"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Monsters Break Armour equal to #% of Physical Damage dealt"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name2",
+     "tags": [],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 46,
+       "min": 27,
+       "unscalable": false,
+       "value": 37
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant #% increased Accuracy Rating with Bows"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Accuracy Rating with Bows",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1285594161"
+         ],
+         "explicit": [
+          "explicit.stat_1285594161"
+         ],
+         "fractured": [
+          "fractured.stat_1285594161"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant #% increased Accuracy Rating with Bows"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: Waystones\nRarity: Rare\nDesolate Route\nWaystone (Tier 14)\n--------\nRevives Available: 4 (augmented)\nPack Size: +38% (augmented)\nMagic Monsters: +42% (augmented)\nRare Monsters: +24% (augmented)\nWaystone Drop Chance: +52% (augmented)\nItem Rarity: +24% (augmented)\n--------\nItem Level: 79\n--------\n{ Prefix Modifier \"Name13\" (Tier: 9) }\nAdds 18(16-22) to 20(12-26) Cold damage to Attacks\n{ Prefix Modifier \"Name13\" (Tier: 8) }\nGain 4.5(2.2-8.1)% of Physical Damage as Extra Cold Damage\n{ Suffix Modifier \"Name99\" (Tier: 9) }\nMonsters Break Armour equal to 38(24-44)% of Physical Damage dealt\n{ Suffix Modifier \"Name2\" (Tier: 7) }\nSmall Passive Skills in Radius also grant 37(27-46)% increased Accuracy Rating with Bows",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 24,
+       "min": 14,
+       "value": 19
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name13",
+        "tags": [],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 24,
+          "min": 14,
+          "unscalable": false,
+          "value": 19
+         },
+         "stat": {
+          "better": 1,
+          "id": "attack_minimum_added_cold_damage",
+          "matchers": [
+           {
+            "string": "Adds # to # Cold damage to Attacks"
+           }
+          ],
+          "ref": "Adds # to # Cold damage to Attacks",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_4067062424"
+            ],
+            "explicit": [
+             "explicit.stat_4067062424"
+            ],
+            "fractured": [
+             "fractured.stat_4067062424"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Adds # to # Cold damage to Attacks"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 24,
+        "min": 14,
+        "unscalable": false,
+        "value": 19
+       },
+       "stat": {
+        "better": 1,
+        "id": "attack_minimum_added_cold_damage",
+        "matchers": [
+         {
+          "string": "Adds # to # Cold damage to Attacks"
+         }
+        ],
+        "ref": "Adds # to # Cold damage to Attacks",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_4067062424"
+          ],
+          "explicit": [
+           "explicit.stat_4067062424"
+          ],
+          "fractured": [
+           "fractured.stat_4067062424"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Adds # to # Cold damage to Attacks"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "attack_minimum_added_cold_damage",
+     "matchers": [
+      {
+       "string": "Adds # to # Cold damage to Attacks"
+      }
+     ],
+     "ref": "Adds # to # Cold damage to Attacks",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_4067062424"
+       ],
+       "explicit": [
+        "explicit.stat_4067062424"
+       ],
+       "fractured": [
+        "fractured.stat_4067062424"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 8.1,
+       "min": 2.2,
+       "value": 4.5
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name13",
+        "tags": [],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 8.1,
+          "min": 2.2,
+          "unscalable": false,
+          "value": 4.5
+         },
+         "stat": {
+          "better": 1,
+          "id": "non_skill_base_physical_damage_%_to_gain_as_cold",
+          "matchers": [
+           {
+            "string": "Gain #% of Physical Damage as Extra Cold Damage"
+           }
+          ],
+          "ref": "Gain #% of Physical Damage as Extra Cold Damage",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_758893621"
+            ],
+            "desecrated": [
+             "desecrated.stat_758893621"
+            ],
+            "explicit": [
+             "explicit.stat_758893621"
+            ],
+            "fractured": [
+             "fractured.stat_758893621"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Gain #% of Physical Damage as Extra Cold Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 8.1,
+        "min": 2.2,
+        "unscalable": false,
+        "value": 4.5
+       },
+       "stat": {
+        "better": 1,
+        "id": "non_skill_base_physical_damage_%_to_gain_as_cold",
+        "matchers": [
+         {
+          "string": "Gain #% of Physical Damage as Extra Cold Damage"
+         }
+        ],
+        "ref": "Gain #% of Physical Damage as Extra Cold Damage",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_758893621"
+          ],
+          "desecrated": [
+           "desecrated.stat_758893621"
+          ],
+          "explicit": [
+           "explicit.stat_758893621"
+          ],
+          "fractured": [
+           "fractured.stat_758893621"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Gain #% of Physical Damage as Extra Cold Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "non_skill_base_physical_damage_%_to_gain_as_cold",
+     "matchers": [
+      {
+       "string": "Gain #% of Physical Damage as Extra Cold Damage"
+      }
+     ],
+     "ref": "Gain #% of Physical Damage as Extra Cold Damage",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_758893621"
+       ],
+       "desecrated": [
+        "desecrated.stat_758893621"
+       ],
+       "explicit": [
+        "explicit.stat_758893621"
+       ],
+       "fractured": [
+        "fractured.stat_758893621"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 44,
+       "min": 24,
+       "value": 38
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name99",
+        "tags": [],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 44,
+          "min": 24,
+          "unscalable": false,
+          "value": 38
+         },
+         "stat": {
+          "better": 1,
+          "fromAreaMods": true,
+          "id": "map_monsters_armour_break_physical_damage_%_dealt_as_armour_break",
+          "matchers": [
+           {
+            "string": "Monsters Break Armour equal to #% of Physical Damage dealt"
+           }
+          ],
+          "ref": "Monsters Break Armour equal to #% of Physical Damage dealt",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1879340377"
+            ],
+            "explicit": [
+             "explicit.stat_1879340377"
+            ],
+            "fractured": [
+             "fractured.stat_1879340377"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Monsters Break Armour equal to #% of Physical Damage dealt"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 44,
+        "min": 24,
+        "unscalable": false,
+        "value": 38
+       },
+       "stat": {
+        "better": 1,
+        "fromAreaMods": true,
+        "id": "map_monsters_armour_break_physical_damage_%_dealt_as_armour_break",
+        "matchers": [
+         {
+          "string": "Monsters Break Armour equal to #% of Physical Damage dealt"
+         }
+        ],
+        "ref": "Monsters Break Armour equal to #% of Physical Damage dealt",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1879340377"
+          ],
+          "explicit": [
+           "explicit.stat_1879340377"
+          ],
+          "fractured": [
+           "fractured.stat_1879340377"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Monsters Break Armour equal to #% of Physical Damage dealt"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "fromAreaMods": true,
+     "id": "map_monsters_armour_break_physical_damage_%_dealt_as_armour_break",
+     "matchers": [
+      {
+       "string": "Monsters Break Armour equal to #% of Physical Damage dealt"
+      }
+     ],
+     "ref": "Monsters Break Armour equal to #% of Physical Damage dealt",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1879340377"
+       ],
+       "explicit": [
+        "explicit.stat_1879340377"
+       ],
+       "fractured": [
+        "fractured.stat_1879340377"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 46,
+       "min": 27,
+       "value": 37
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name2",
+        "tags": [],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 46,
+          "min": 27,
+          "unscalable": false,
+          "value": 37
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant #% increased Accuracy Rating with Bows"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Accuracy Rating with Bows",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1285594161"
+            ],
+            "explicit": [
+             "explicit.stat_1285594161"
+            ],
+            "fractured": [
+             "fractured.stat_1285594161"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant #% increased Accuracy Rating with Bows"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 46,
+        "min": 27,
+        "unscalable": false,
+        "value": 37
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant #% increased Accuracy Rating with Bows"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Accuracy Rating with Bows",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1285594161"
+          ],
+          "explicit": [
+           "explicit.stat_1285594161"
+          ],
+          "fractured": [
+           "fractured.stat_1285594161"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant #% increased Accuracy Rating with Bows"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant #% increased Accuracy Rating with Bows"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Accuracy Rating with Bows",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1285594161"
+       ],
+       "explicit": [
+        "explicit.stat_1285594161"
+       ],
+       "fractured": [
+        "fractured.stat_1285594161"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

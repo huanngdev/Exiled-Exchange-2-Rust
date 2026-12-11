@@ -1,0 +1,563 @@
+{
+ "ok": {
+  "armourAR": 160,
+  "armourBLOCK": 25,
+  "basePercentile": 0,
+  "category": "Shield",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ar": [
+     160,
+     160
+    ]
+   },
+   "craftable": {
+    "category": "Shield"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1Rvd2VyMTAiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8efda96f5b/Tower10.png",
+   "name": "Ancestor Tower Shield",
+   "namespace": "ITEM",
+   "refName": "Ancestor Tower Shield",
+   "tags": [
+    "str_armour",
+    "str_shield",
+    "karui_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ar": [
+      160,
+      160
+     ]
+    },
+    "craftable": {
+     "category": "Shield"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1Rvd2VyMTAiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8efda96f5b/Tower10.png",
+    "name": "Ancestor Tower Shield",
+    "namespace": "ITEM",
+    "refName": "Ancestor Tower Shield",
+    "tags": [
+     "str_armour",
+     "str_shield",
+     "karui_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 8,
+  "name": "Ancestor Tower Shield",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Life",
+      "Attack"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 32,
+       "min": 25,
+       "unscalable": false,
+       "value": 27
+      },
+      "stat": {
+       "better": 1,
+       "id": "flask_life_to_recover_+%",
+       "matchers": [
+        {
+         "string": "#% increased Life Recovery from Flasks"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Life Recovery from Flasks"
+        }
+       ],
+       "ref": "#% increased Life Recovery from Flasks",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_821241191"
+         ],
+         "explicit": [
+          "explicit.stat_821241191"
+         ],
+         "fractured": [
+          "fractured.stat_821241191"
+         ],
+         "implicit": [
+          "implicit.stat_821241191"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Life Recovery from Flasks"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name53",
+     "tags": [
+      "Damage",
+      "Defences"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 42,
+       "min": 20,
+       "unscalable": false,
+       "value": 42
+      },
+      "stat": {
+       "better": 1,
+       "id": "%_chance_for_crossbow_reload_to_be_instant",
+       "matchers": [
+        {
+         "string": "#% chance when you Reload a Crossbow to be immediate"
+        }
+       ],
+       "ref": "#% chance when you Reload a Crossbow to be immediate",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2760344900"
+         ],
+         "explicit": [
+          "explicit.stat_2760344900"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% chance when you Reload a Crossbow to be immediate"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name40",
+     "tags": [
+      "Attack",
+      "Life"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 36,
+       "min": 11,
+       "unscalable": false,
+       "value": 15
+      },
+      "stat": {
+       "better": 1,
+       "id": "charm_ignite_ground_as_though_dealing_fire_damage_equal_to_x%_of_your_maximum_life_when_used",
+       "matchers": [
+        {
+         "string": "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to #% of your maximum Life"
+        }
+       ],
+       "ref": "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to #% of your maximum Life",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_39209842"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to #% of your maximum Life"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 16,
+  "rarity": "Magic",
+  "rawText": "Item Class: Shield\nRarity: Magic\nPulsing Ancestor Tower Shield of Nourishment\n--------\nQuality: +16% (augmented)\nArmour: 160\nBlock chance: 25%\n--------\nRequires: Level 40, 52 Intelligence\n--------\nItem Level: 8\n--------\n{ Implicit Modifier — Life, Attack }\n27(25-32)% increased Life Recovery from Flasks\n--------\n{ Prefix Modifier \"Name53\" (Tier: 2) — Damage, Defences }\n+42(20-42)% chance when you Reload a Crossbow to be immediate\n{ Suffix Modifier \"Name40\" (Tier: 9) — Attack, Life }\nCreates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to 15(11-36)% of your maximum Life\n--------\nCorrupted",
+  "requires": {
+   "dex": 0,
+   "int": 52,
+   "level": 40,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 32,
+       "min": 25,
+       "value": 27
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Life",
+         "Attack"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 32,
+          "min": 25,
+          "unscalable": false,
+          "value": 27
+         },
+         "stat": {
+          "better": 1,
+          "id": "flask_life_to_recover_+%",
+          "matchers": [
+           {
+            "string": "#% increased Life Recovery from Flasks"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Life Recovery from Flasks"
+           }
+          ],
+          "ref": "#% increased Life Recovery from Flasks",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_821241191"
+            ],
+            "explicit": [
+             "explicit.stat_821241191"
+            ],
+            "fractured": [
+             "fractured.stat_821241191"
+            ],
+            "implicit": [
+             "implicit.stat_821241191"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Life Recovery from Flasks"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 32,
+        "min": 25,
+        "unscalable": false,
+        "value": 27
+       },
+       "stat": {
+        "better": 1,
+        "id": "flask_life_to_recover_+%",
+        "matchers": [
+         {
+          "string": "#% increased Life Recovery from Flasks"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Life Recovery from Flasks"
+         }
+        ],
+        "ref": "#% increased Life Recovery from Flasks",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_821241191"
+          ],
+          "explicit": [
+           "explicit.stat_821241191"
+          ],
+          "fractured": [
+           "fractured.stat_821241191"
+          ],
+          "implicit": [
+           "implicit.stat_821241191"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Life Recovery from Flasks"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "flask_life_to_recover_+%",
+     "matchers": [
+      {
+       "string": "#% increased Life Recovery from Flasks"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Life Recovery from Flasks"
+      }
+     ],
+     "ref": "#% increased Life Recovery from Flasks",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_821241191"
+       ],
+       "explicit": [
+        "explicit.stat_821241191"
+       ],
+       "fractured": [
+        "fractured.stat_821241191"
+       ],
+       "implicit": [
+        "implicit.stat_821241191"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 42,
+       "min": 20,
+       "value": 42
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name53",
+        "tags": [
+         "Damage",
+         "Defences"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 42,
+          "min": 20,
+          "unscalable": false,
+          "value": 42
+         },
+         "stat": {
+          "better": 1,
+          "id": "%_chance_for_crossbow_reload_to_be_instant",
+          "matchers": [
+           {
+            "string": "#% chance when you Reload a Crossbow to be immediate"
+           }
+          ],
+          "ref": "#% chance when you Reload a Crossbow to be immediate",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2760344900"
+            ],
+            "explicit": [
+             "explicit.stat_2760344900"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% chance when you Reload a Crossbow to be immediate"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 42,
+        "min": 20,
+        "unscalable": false,
+        "value": 42
+       },
+       "stat": {
+        "better": 1,
+        "id": "%_chance_for_crossbow_reload_to_be_instant",
+        "matchers": [
+         {
+          "string": "#% chance when you Reload a Crossbow to be immediate"
+         }
+        ],
+        "ref": "#% chance when you Reload a Crossbow to be immediate",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2760344900"
+          ],
+          "explicit": [
+           "explicit.stat_2760344900"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% chance when you Reload a Crossbow to be immediate"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "%_chance_for_crossbow_reload_to_be_instant",
+     "matchers": [
+      {
+       "string": "#% chance when you Reload a Crossbow to be immediate"
+      }
+     ],
+     "ref": "#% chance when you Reload a Crossbow to be immediate",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2760344900"
+       ],
+       "explicit": [
+        "explicit.stat_2760344900"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 36,
+       "min": 11,
+       "value": 15
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name40",
+        "tags": [
+         "Attack",
+         "Life"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 36,
+          "min": 11,
+          "unscalable": false,
+          "value": 15
+         },
+         "stat": {
+          "better": 1,
+          "id": "charm_ignite_ground_as_though_dealing_fire_damage_equal_to_x%_of_your_maximum_life_when_used",
+          "matchers": [
+           {
+            "string": "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to #% of your maximum Life"
+           }
+          ],
+          "ref": "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to #% of your maximum Life",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_39209842"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to #% of your maximum Life"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 36,
+        "min": 11,
+        "unscalable": false,
+        "value": 15
+       },
+       "stat": {
+        "better": 1,
+        "id": "charm_ignite_ground_as_though_dealing_fire_damage_equal_to_x%_of_your_maximum_life_when_used",
+        "matchers": [
+         {
+          "string": "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to #% of your maximum Life"
+         }
+        ],
+        "ref": "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to #% of your maximum Life",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_39209842"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to #% of your maximum Life"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "charm_ignite_ground_as_though_dealing_fire_damage_equal_to_x%_of_your_maximum_life_when_used",
+     "matchers": [
+      {
+       "string": "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to #% of your maximum Life"
+      }
+     ],
+     "ref": "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to #% of your maximum Life",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_39209842"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

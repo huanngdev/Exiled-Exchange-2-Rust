@@ -1,0 +1,391 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 0,
+   "empty": 2,
+   "normal": 2
+  },
+  "category": "Two Hand Sword",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Two Hand Sword"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL0Jhc2V0eXBlcy8ySFN3b3JkMDMiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/876b1e586c/2HSword03.png",
+   "name": "Blessed Claymore",
+   "namespace": "ITEM",
+   "refName": "Blessed Claymore",
+   "tags": [
+    "ezomyte_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Two Hand Sword"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL0Jhc2V0eXBlcy8ySFN3b3JkMDMiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/876b1e586c/2HSword03.png",
+    "name": "Blessed Claymore",
+    "namespace": "ITEM",
+    "refName": "Blessed Claymore",
+    "tags": [
+     "ezomyte_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 50,
+  "name": "Blessed Claymore",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name36",
+     "tags": [
+      "Resistance",
+      "Attribute"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 33.6,
+       "min": 9.2,
+       "unscalable": false,
+       "value": 14.5
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_maximum_life_+%_per_rune_or_soul_core",
+       "matchers": [
+        {
+         "string": "#% increased Maximum Life per Socket filled"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Maximum Life per Socket filled"
+        }
+       ],
+       "ref": "#% increased Maximum Life per Socket filled",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2702182380"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Maximum Life per Socket filled"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name38",
+     "tags": [
+      "Mana"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 32,
+       "min": 18,
+       "unscalable": false,
+       "value": 28
+      },
+      "stat": {
+       "better": 1,
+       "id": "mark_skill_gem_level_+",
+       "matchers": [
+        {
+         "string": "# to Level of all Mark Skills"
+        }
+       ],
+       "ref": "# to Level of all Mark Skills",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1992191903"
+         ],
+         "explicit": [
+          "explicit.stat_1992191903"
+         ],
+         "fractured": [
+          "fractured.stat_1992191903"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to Level of all Mark Skills"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Item Class: Two Hand Sword\nRarity: Magic\nReaver's Blessed Claymore of Stunning\n--------\nPhysical Damage: 30-79 (augmented)\nCritical Hit Chance: 6.54%\nAttacks per Second: 1.94\n--------\nRequires: Level 33, 146 Strength\n--------\nItem Level: 50\n--------\n{ Prefix Modifier \"Name36\" (Tier: 1) — Resistance, Attribute }\n14.5(9.2-33.6)% increased Maximum Life per Socket filled\n{ Suffix Modifier \"Name38\" (Tier: 4) — Mana }\n+28(18-32) to Level of all Mark Skills",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 33,
+   "str": 146
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 33.6,
+       "min": 9.2,
+       "value": 14.5
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name36",
+        "tags": [
+         "Resistance",
+         "Attribute"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 33.6,
+          "min": 9.2,
+          "unscalable": false,
+          "value": 14.5
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_maximum_life_+%_per_rune_or_soul_core",
+          "matchers": [
+           {
+            "string": "#% increased Maximum Life per Socket filled"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Maximum Life per Socket filled"
+           }
+          ],
+          "ref": "#% increased Maximum Life per Socket filled",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2702182380"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Maximum Life per Socket filled"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 33.6,
+        "min": 9.2,
+        "unscalable": false,
+        "value": 14.5
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_maximum_life_+%_per_rune_or_soul_core",
+        "matchers": [
+         {
+          "string": "#% increased Maximum Life per Socket filled"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Maximum Life per Socket filled"
+         }
+        ],
+        "ref": "#% increased Maximum Life per Socket filled",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2702182380"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Maximum Life per Socket filled"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_maximum_life_+%_per_rune_or_soul_core",
+     "matchers": [
+      {
+       "string": "#% increased Maximum Life per Socket filled"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Maximum Life per Socket filled"
+      }
+     ],
+     "ref": "#% increased Maximum Life per Socket filled",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2702182380"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 32,
+       "min": 18,
+       "value": 28
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name38",
+        "tags": [
+         "Mana"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 32,
+          "min": 18,
+          "unscalable": false,
+          "value": 28
+         },
+         "stat": {
+          "better": 1,
+          "id": "mark_skill_gem_level_+",
+          "matchers": [
+           {
+            "string": "# to Level of all Mark Skills"
+           }
+          ],
+          "ref": "# to Level of all Mark Skills",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1992191903"
+            ],
+            "explicit": [
+             "explicit.stat_1992191903"
+            ],
+            "fractured": [
+             "fractured.stat_1992191903"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Level of all Mark Skills"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 32,
+        "min": 18,
+        "unscalable": false,
+        "value": 28
+       },
+       "stat": {
+        "better": 1,
+        "id": "mark_skill_gem_level_+",
+        "matchers": [
+         {
+          "string": "# to Level of all Mark Skills"
+         }
+        ],
+        "ref": "# to Level of all Mark Skills",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1992191903"
+          ],
+          "explicit": [
+           "explicit.stat_1992191903"
+          ],
+          "fractured": [
+           "fractured.stat_1992191903"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to Level of all Mark Skills"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "mark_skill_gem_level_+",
+     "matchers": [
+      {
+       "string": "# to Level of all Mark Skills"
+      }
+     ],
+     "ref": "# to Level of all Mark Skills",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1992191903"
+       ],
+       "explicit": [
+        "explicit.stat_1992191903"
+       ],
+       "fractured": [
+        "fractured.stat_1992191903"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.94,
+  "weaponCRIT": 6.54,
+  "weaponPHYSICAL": 54.5
+ }
+}

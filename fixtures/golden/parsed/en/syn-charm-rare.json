@@ -1,0 +1,559 @@
+{
+ "ok": {
+  "baseType": "Amethyst Charm",
+  "category": "Charm",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Charm"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL0Jhc2V0eXBlcy9BbWV0aHlzdENoYXJtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2cd6c21b36/AmethystCharm.png",
+   "name": "Amethyst Charm",
+   "namespace": "ITEM",
+   "refName": "Amethyst Charm",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Charm"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL0Jhc2V0eXBlcy9BbWV0aHlzdENoYXJtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2cd6c21b36/AmethystCharm.png",
+    "name": "Amethyst Charm",
+    "namespace": "ITEM",
+    "refName": "Amethyst Charm",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 17,
+  "name": "Doom Loop",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name67",
+     "tags": [
+      "Mana",
+      "Resistance"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 16,
+       "min": 5,
+       "unscalable": false,
+       "value": 13
+      },
+      "stat": {
+       "better": 1,
+       "fromAreaMods": true,
+       "id": "map_pack_size_+%",
+       "matchers": [
+        {
+         "string": "#% increased Pack Size"
+        },
+        {
+         "string": "#% reduced Pack Size in Map"
+        },
+        {
+         "string": "#% increased Pack Size in Map"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Pack Size"
+        }
+       ],
+       "ref": "#% increased Pack Size in Map",
+       "trade": {
+        "ids": {
+         "enchant": [
+          "enchant.stat_2017682521"
+         ],
+         "explicit": [
+          "explicit.stat_2017682521"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Pack Size"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name46",
+     "tags": [
+      "Speed",
+      "Caster"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 42,
+       "min": 18,
+       "unscalable": false,
+       "value": 34
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_incursion_vaal_beacon_extra_packs_chance_%",
+       "matchers": [
+        {
+         "string": "#% chance for an extra packs of Monsters around Vaal Beacons in Map"
+        }
+       ],
+       "ref": "#% chance for an extra packs of Monsters around Vaal Beacons in Map",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1359775981"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% chance for an extra packs of Monsters around Vaal Beacons in Map"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name81",
+     "tags": [
+      "Damage"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 44,
+       "min": 28,
+       "unscalable": false,
+       "value": 31
+      },
+      "stat": {
+       "better": -1,
+       "id": "shocked_effect_on_self_+%",
+       "matchers": [
+        {
+         "string": "#% increased effect of Shock on you"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced effect of Shock on you"
+        }
+       ],
+       "ref": "#% reduced effect of Shock on you",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3801067695"
+         ],
+         "rune": [
+          "rune.stat_3801067695"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased effect of Shock on you"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 11,
+  "rarity": "Rare",
+  "rawText": "Item Class: Charm\nRarity: Rare\nDoom Loop\nAmethyst Charm\n--------\nQuality: +11% (augmented)\n--------\nItem Level: 17\n--------\n{ Prefix Modifier \"Name67\" (Tier: 7) — Mana, Resistance }\n13(5-16)% increased Pack Size\n{ Suffix Modifier \"Name46\" (Tier: 7) — Speed, Caster }\n+34(18-42)% chance for an extra packs of Monsters around Vaal Beacons in Map\n{ Suffix Modifier \"Name81\" (Tier: 3) — Damage }\n+31(28-44)% increased effect of Shock on you",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 16,
+       "min": 5,
+       "value": 13
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name67",
+        "tags": [
+         "Mana",
+         "Resistance"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 16,
+          "min": 5,
+          "unscalable": false,
+          "value": 13
+         },
+         "stat": {
+          "better": 1,
+          "fromAreaMods": true,
+          "id": "map_pack_size_+%",
+          "matchers": [
+           {
+            "string": "#% increased Pack Size"
+           },
+           {
+            "string": "#% reduced Pack Size in Map"
+           },
+           {
+            "string": "#% increased Pack Size in Map"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Pack Size"
+           }
+          ],
+          "ref": "#% increased Pack Size in Map",
+          "trade": {
+           "ids": {
+            "enchant": [
+             "enchant.stat_2017682521"
+            ],
+            "explicit": [
+             "explicit.stat_2017682521"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Pack Size"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 16,
+        "min": 5,
+        "unscalable": false,
+        "value": 13
+       },
+       "stat": {
+        "better": 1,
+        "fromAreaMods": true,
+        "id": "map_pack_size_+%",
+        "matchers": [
+         {
+          "string": "#% increased Pack Size"
+         },
+         {
+          "string": "#% reduced Pack Size in Map"
+         },
+         {
+          "string": "#% increased Pack Size in Map"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Pack Size"
+         }
+        ],
+        "ref": "#% increased Pack Size in Map",
+        "trade": {
+         "ids": {
+          "enchant": [
+           "enchant.stat_2017682521"
+          ],
+          "explicit": [
+           "explicit.stat_2017682521"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Pack Size"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "fromAreaMods": true,
+     "id": "map_pack_size_+%",
+     "matchers": [
+      {
+       "string": "#% increased Pack Size"
+      },
+      {
+       "string": "#% reduced Pack Size in Map"
+      },
+      {
+       "string": "#% increased Pack Size in Map"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Pack Size"
+      }
+     ],
+     "ref": "#% increased Pack Size in Map",
+     "trade": {
+      "ids": {
+       "enchant": [
+        "enchant.stat_2017682521"
+       ],
+       "explicit": [
+        "explicit.stat_2017682521"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 42,
+       "min": 18,
+       "value": 34
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name46",
+        "tags": [
+         "Speed",
+         "Caster"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 42,
+          "min": 18,
+          "unscalable": false,
+          "value": 34
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_incursion_vaal_beacon_extra_packs_chance_%",
+          "matchers": [
+           {
+            "string": "#% chance for an extra packs of Monsters around Vaal Beacons in Map"
+           }
+          ],
+          "ref": "#% chance for an extra packs of Monsters around Vaal Beacons in Map",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1359775981"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% chance for an extra packs of Monsters around Vaal Beacons in Map"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 42,
+        "min": 18,
+        "unscalable": false,
+        "value": 34
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_incursion_vaal_beacon_extra_packs_chance_%",
+        "matchers": [
+         {
+          "string": "#% chance for an extra packs of Monsters around Vaal Beacons in Map"
+         }
+        ],
+        "ref": "#% chance for an extra packs of Monsters around Vaal Beacons in Map",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1359775981"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% chance for an extra packs of Monsters around Vaal Beacons in Map"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_incursion_vaal_beacon_extra_packs_chance_%",
+     "matchers": [
+      {
+       "string": "#% chance for an extra packs of Monsters around Vaal Beacons in Map"
+      }
+     ],
+     "ref": "#% chance for an extra packs of Monsters around Vaal Beacons in Map",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1359775981"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 44,
+       "min": 28,
+       "value": 31
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name81",
+        "tags": [
+         "Damage"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 44,
+          "min": 28,
+          "unscalable": false,
+          "value": 31
+         },
+         "stat": {
+          "better": -1,
+          "id": "shocked_effect_on_self_+%",
+          "matchers": [
+           {
+            "string": "#% increased effect of Shock on you"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced effect of Shock on you"
+           }
+          ],
+          "ref": "#% reduced effect of Shock on you",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3801067695"
+            ],
+            "rune": [
+             "rune.stat_3801067695"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased effect of Shock on you"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 44,
+        "min": 28,
+        "unscalable": false,
+        "value": 31
+       },
+       "stat": {
+        "better": -1,
+        "id": "shocked_effect_on_self_+%",
+        "matchers": [
+         {
+          "string": "#% increased effect of Shock on you"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced effect of Shock on you"
+         }
+        ],
+        "ref": "#% reduced effect of Shock on you",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3801067695"
+          ],
+          "rune": [
+           "rune.stat_3801067695"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased effect of Shock on you"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": -1,
+     "id": "shocked_effect_on_self_+%",
+     "matchers": [
+      {
+       "string": "#% increased effect of Shock on you"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced effect of Shock on you"
+      }
+     ],
+     "ref": "#% reduced effect of Shock on you",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3801067695"
+       ],
+       "rune": [
+        "rune.stat_3801067695"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

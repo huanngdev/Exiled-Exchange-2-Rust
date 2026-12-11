@@ -1,0 +1,10 @@
+Item Class: Breachstone
+Rarity: Currency
+Breachstone
+--------
+Stack Size: 1/10
+--------
+Area Level: 74
+Number of Trials: 4
+--------
+Use it somewhere.

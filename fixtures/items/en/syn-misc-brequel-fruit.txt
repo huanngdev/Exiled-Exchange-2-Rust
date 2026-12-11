@@ -1,0 +1,10 @@
+Item Class: BrequelFruit
+Rarity: Currency
+Ornate Wombgift
+--------
+Stack Size: 1/10
+--------
+Area Level: 77
+Number of Trials: 2
+--------
+Use it somewhere.

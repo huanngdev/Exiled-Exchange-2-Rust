@@ -1,0 +1,19 @@
+Gegenstandsklasse: Body Armour
+Seltenheit: Einzigartig
+Messingkuppel
+Runengeschmiedeter Streiterkürass
+--------
+Gegenstandsstufe: 65
+--------
+{ Einzigartiger Modifikator — Defences }
+19(18-23)% des Trefferschadens werden zuerst vom Leben Eurer Schemen abgezogen
+{ Einzigartiger Modifikator — Caster }
+19(8-27)% Chance, dass Angriffstreffer Einschnitt anwenden
+{ Einzigartiger Modifikator — Resistance, Mana }
+Phiolen erhalten 5(5-14) Füllungen pro Sekunde
+{ Einzigartiger Modifikator — Caster, Life }
+Bedeutende Passive Fertigkeiten im Radius gewähren auch Erhaltet +31(29-35) Rausch bei Nahkampftreffer
+{ Einzigartiger Modifikator — Attack, Speed }
+Von Euch erzeugte Überreste haben 24(21-44)% erhöhte Wirkung
+--------
+Foil-Relikt

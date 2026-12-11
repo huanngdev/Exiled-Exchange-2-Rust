@@ -1,0 +1,10 @@
+Item Class: VaultKey
+Rarity: Currency
+Azmeri Reliquary Key
+--------
+Stack Size: 1/10
+--------
+Area Level: 68
+Number of Trials: 1
+--------
+Use it somewhere.

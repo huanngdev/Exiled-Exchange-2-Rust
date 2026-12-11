@@ -1,0 +1,27 @@
+Item Class: Shield
+Rarity: Rare
+Doom Grip
+Runeforged Stone Targe
+--------
+Quality: +10% (augmented)
+Armour: 94
+Evasion Rating: 85
+Block chance: 27%
+--------
+Requires: Level 21, 79 Intelligence
+--------
+Item Level: 79
+--------
+{ Implicit Modifier — Attribute, Damage }
+27(21-39) to Accuracy Rating
+--------
+{ Prefix Modifier "Name75" (Tier: 6) — Defences, Mana }
+36(23-39)% increased Armour Break Duration
+{ Prefix Modifier "Name22" (Tier: 4) — Defences, Attribute }
+8(4-10)% of Physical damage dealt by your Hits causes Blood Loss
+{ Suffix Modifier "Name28" (Tier: 7) — Resistance, Attack }
+11(11-13)% of Armour also applies to Chaos Damage
+{ Suffix Modifier "Name26" (Tier: 6) — Resistance, Attack }
+Notable Passive Skills in Radius also grant Gain 17(14-37)% of Damage as Extra Fire Damage
+--------
+Corrupted

@@ -1,0 +1,397 @@
+{
+ "ok": {
+  "category": "Quiver",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Quiver"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9CYXNldHlwZXMvUXVpdmVyUGVuZXRyYXRpbmciLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/6cbfc659c0/QuiverPenetrating.png",
+   "name": "Penetrating Quiver",
+   "namespace": "ITEM",
+   "refName": "Penetrating Quiver",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Quiver"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9CYXNldHlwZXMvUXVpdmVyUGVuZXRyYXRpbmciLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/6cbfc659c0/QuiverPenetrating.png",
+    "name": "Penetrating Quiver",
+    "namespace": "ITEM",
+    "refName": "Penetrating Quiver",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 24,
+  "name": "Penetrating Quiver",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name35",
+     "tags": [
+      "Resistance",
+      "Elemental"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 13.2,
+       "min": 8.1,
+       "unscalable": false,
+       "value": 12.2
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant Recover #% of maximum Mana on Kill"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant Recover #% of maximum Mana on Kill",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_525523040"
+         ],
+         "desecrated": [
+          "desecrated.stat_525523040"
+         ],
+         "explicit": [
+          "explicit.stat_525523040"
+         ],
+         "fractured": [
+          "fractured.stat_525523040"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant Recover #% of maximum Mana on Kill"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name89",
+     "tags": [
+      "Resistance",
+      "Speed"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 35.3,
+       "min": 29.2,
+       "unscalable": false,
+       "value": 29.8
+      },
+      "stat": {
+       "better": 1,
+       "id": "hit_damage_freeze_multiplier_+%_if_consumed_power_charge_recently",
+       "matchers": [
+        {
+         "string": "#% increased Freeze Buildup if you've consumed an Power Charge Recently"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Freeze Buildup if you've consumed an Power Charge Recently"
+        }
+       ],
+       "ref": "#% increased Freeze Buildup if you've consumed an Power Charge Recently",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_232701452"
+         ],
+         "explicit": [
+          "explicit.stat_232701452"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Freeze Buildup if you've consumed an Power Charge Recently"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Item Class: Quiver\nRarity: Magic\nReaver's Penetrating Quiver of Stunning\n--------\nRequires: Level 6, 105 Strength\n--------\nItem Level: 24\n--------\n{ Prefix Modifier \"Name35\" (Tier: 6) — Resistance, Elemental }\nNotable Passive Skills in Radius also grant Recover 12.2(8.1-13.2)% of maximum Mana on Kill\n{ Suffix Modifier \"Name89\" (Tier: 5) — Resistance, Speed }\n29.8(29.2-35.3)% increased Freeze Buildup if you've consumed an Power Charge Recently",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 6,
+   "str": 105
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 13.2,
+       "min": 8.1,
+       "value": 12.2
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name35",
+        "tags": [
+         "Resistance",
+         "Elemental"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 13.2,
+          "min": 8.1,
+          "unscalable": false,
+          "value": 12.2
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant Recover #% of maximum Mana on Kill"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant Recover #% of maximum Mana on Kill",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_525523040"
+            ],
+            "desecrated": [
+             "desecrated.stat_525523040"
+            ],
+            "explicit": [
+             "explicit.stat_525523040"
+            ],
+            "fractured": [
+             "fractured.stat_525523040"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant Recover #% of maximum Mana on Kill"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 13.2,
+        "min": 8.1,
+        "unscalable": false,
+        "value": 12.2
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant Recover #% of maximum Mana on Kill"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant Recover #% of maximum Mana on Kill",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_525523040"
+          ],
+          "desecrated": [
+           "desecrated.stat_525523040"
+          ],
+          "explicit": [
+           "explicit.stat_525523040"
+          ],
+          "fractured": [
+           "fractured.stat_525523040"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant Recover #% of maximum Mana on Kill"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant Recover #% of maximum Mana on Kill"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant Recover #% of maximum Mana on Kill",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_525523040"
+       ],
+       "desecrated": [
+        "desecrated.stat_525523040"
+       ],
+       "explicit": [
+        "explicit.stat_525523040"
+       ],
+       "fractured": [
+        "fractured.stat_525523040"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 35.3,
+       "min": 29.2,
+       "value": 29.8
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name89",
+        "tags": [
+         "Resistance",
+         "Speed"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 35.3,
+          "min": 29.2,
+          "unscalable": false,
+          "value": 29.8
+         },
+         "stat": {
+          "better": 1,
+          "id": "hit_damage_freeze_multiplier_+%_if_consumed_power_charge_recently",
+          "matchers": [
+           {
+            "string": "#% increased Freeze Buildup if you've consumed an Power Charge Recently"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Freeze Buildup if you've consumed an Power Charge Recently"
+           }
+          ],
+          "ref": "#% increased Freeze Buildup if you've consumed an Power Charge Recently",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_232701452"
+            ],
+            "explicit": [
+             "explicit.stat_232701452"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Freeze Buildup if you've consumed an Power Charge Recently"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 35.3,
+        "min": 29.2,
+        "unscalable": false,
+        "value": 29.8
+       },
+       "stat": {
+        "better": 1,
+        "id": "hit_damage_freeze_multiplier_+%_if_consumed_power_charge_recently",
+        "matchers": [
+         {
+          "string": "#% increased Freeze Buildup if you've consumed an Power Charge Recently"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Freeze Buildup if you've consumed an Power Charge Recently"
+         }
+        ],
+        "ref": "#% increased Freeze Buildup if you've consumed an Power Charge Recently",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_232701452"
+          ],
+          "explicit": [
+           "explicit.stat_232701452"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Freeze Buildup if you've consumed an Power Charge Recently"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "hit_damage_freeze_multiplier_+%_if_consumed_power_charge_recently",
+     "matchers": [
+      {
+       "string": "#% increased Freeze Buildup if you've consumed an Power Charge Recently"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Freeze Buildup if you've consumed an Power Charge Recently"
+      }
+     ],
+     "ref": "#% increased Freeze Buildup if you've consumed an Power Charge Recently",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_232701452"
+       ],
+       "explicit": [
+        "explicit.stat_232701452"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

@@ -1,0 +1,10 @@
+Item Class: PinnacleKey
+Rarity: Currency
+Secondary Calamity Fragment
+--------
+Stack Size: 3/10
+--------
+Area Level: 73
+Number of Trials: 2
+--------
+Use it somewhere.

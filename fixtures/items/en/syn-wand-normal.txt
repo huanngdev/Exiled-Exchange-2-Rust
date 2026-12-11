@@ -1,0 +1,7 @@
+Item Class: Wand
+Rarity: Normal
+Siphoning Wand
+--------
+Requires: Level 62, 141 Intelligence
+--------
+Item Level: 5

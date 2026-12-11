@@ -1,0 +1,12 @@
+Item Class: One Hand Axe
+Rarity: Normal
+Hook Axe
+--------
+Quality: +1% (augmented)
+Physical Damage: 39-53
+Critical Hit Chance: 6.67%
+Attacks per Second: 1.91
+--------
+Requires: Level 54, 17 Intelligence
+--------
+Item Level: 59

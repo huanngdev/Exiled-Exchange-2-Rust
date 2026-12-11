@@ -1,0 +1,414 @@
+{
+ "ok": {
+  "baseType": "Lança de Ponta de Ferro",
+  "category": "Spear",
+  "influences": [],
+  "info": {
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kQXhlcy9CYXNldHlwZXMvMUhBeGUwNCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/14f4c34acd/1HAxe04.png",
+   "name": "INCOMPLETO",
+   "namespace": "UNIQUE",
+   "refName": "INCOMPLETE",
+   "tags": [
+    "ezomyte_basetype"
+   ],
+   "unique": {
+    "base": "Ironhead Spear"
+   },
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kQXhlcy9CYXNldHlwZXMvMUhBeGUwNCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/14f4c34acd/1HAxe04.png",
+    "name": "INCOMPLETO",
+    "namespace": "UNIQUE",
+    "refName": "INCOMPLETE",
+    "tags": [
+     "ezomyte_basetype"
+    ],
+    "unique": {
+     "base": "Ironhead Spear"
+    },
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 11,
+  "name": "INCOMPLETO",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Mana"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 9,
+       "unscalable": false,
+       "value": 16
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_maximum_fire_damage_resistance_%",
+       "matchers": [
+        {
+         "string": "#% à resistência a dano de fogo máxima"
+        }
+       ],
+       "ref": "#% to Maximum Fire Resistance",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_4095671657"
+         ],
+         "desecrated": [
+          "desecrated.stat_4095671657"
+         ],
+         "enchant": [
+          "enchant.stat_4095671657"
+         ],
+         "explicit": [
+          "explicit.stat_4095671657"
+         ],
+         "fractured": [
+          "fractured.stat_4095671657"
+         ],
+         "rune": [
+          "rune.stat_4095671657"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% à resistência a dano de fogo máxima"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Life",
+      "Defences"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 31,
+       "min": 6,
+       "unscalable": false,
+       "value": 8
+      },
+      "stat": {
+       "better": 1,
+       "fromAreaMods": true,
+       "id": "map_player_speed_+%_final_per_recent_skill_use",
+       "matchers": [
+        {
+         "string": "Jogadores têm +#% de velocidade de habilidade e de movimento a cada vez que usaram uma habilidade recentemente"
+        },
+        {
+         "negate": true,
+         "string": "Jogadores têm -#% de velocidade de habilidade e de movimento a cada vez que usaram uma habilidade recentemente"
+        }
+       ],
+       "ref": "Players have #% more Movement and Skill Speed for each time they've used a Skill Recently",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_4274247770"
+         ],
+         "explicit": [
+          "explicit.stat_4274247770"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Jogadores têm +#% de velocidade de habilidade e de movimento a cada vez que usaram uma habilidade recentemente"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Classe do Item: Spear\nRaridade: Único\nINCOMPLETO\nLança de Ponta de Ferro\n--------\nNível do Item: 11\n--------\n{ Modificador Único — Mana }\n16(9-26)% à resistência a dano de fogo máxima\n{ Modificador Único — Life, Defences }\nJogadores têm ++8(6-31)% de velocidade de habilidade e de movimento a cada vez que usaram uma habilidade recentemente",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 9,
+       "value": 16
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Mana"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 9,
+          "unscalable": false,
+          "value": 16
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_maximum_fire_damage_resistance_%",
+          "matchers": [
+           {
+            "string": "#% à resistência a dano de fogo máxima"
+           }
+          ],
+          "ref": "#% to Maximum Fire Resistance",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_4095671657"
+            ],
+            "desecrated": [
+             "desecrated.stat_4095671657"
+            ],
+            "enchant": [
+             "enchant.stat_4095671657"
+            ],
+            "explicit": [
+             "explicit.stat_4095671657"
+            ],
+            "fractured": [
+             "fractured.stat_4095671657"
+            ],
+            "rune": [
+             "rune.stat_4095671657"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% à resistência a dano de fogo máxima"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 9,
+        "unscalable": false,
+        "value": 16
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_maximum_fire_damage_resistance_%",
+        "matchers": [
+         {
+          "string": "#% à resistência a dano de fogo máxima"
+         }
+        ],
+        "ref": "#% to Maximum Fire Resistance",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_4095671657"
+          ],
+          "desecrated": [
+           "desecrated.stat_4095671657"
+          ],
+          "enchant": [
+           "enchant.stat_4095671657"
+          ],
+          "explicit": [
+           "explicit.stat_4095671657"
+          ],
+          "fractured": [
+           "fractured.stat_4095671657"
+          ],
+          "rune": [
+           "rune.stat_4095671657"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% à resistência a dano de fogo máxima"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_maximum_fire_damage_resistance_%",
+     "matchers": [
+      {
+       "string": "#% à resistência a dano de fogo máxima"
+      }
+     ],
+     "ref": "#% to Maximum Fire Resistance",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_4095671657"
+       ],
+       "desecrated": [
+        "desecrated.stat_4095671657"
+       ],
+       "enchant": [
+        "enchant.stat_4095671657"
+       ],
+       "explicit": [
+        "explicit.stat_4095671657"
+       ],
+       "fractured": [
+        "fractured.stat_4095671657"
+       ],
+       "rune": [
+        "rune.stat_4095671657"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 31,
+       "min": 6,
+       "value": 8
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Life",
+         "Defences"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 31,
+          "min": 6,
+          "unscalable": false,
+          "value": 8
+         },
+         "stat": {
+          "better": 1,
+          "fromAreaMods": true,
+          "id": "map_player_speed_+%_final_per_recent_skill_use",
+          "matchers": [
+           {
+            "string": "Jogadores têm +#% de velocidade de habilidade e de movimento a cada vez que usaram uma habilidade recentemente"
+           },
+           {
+            "negate": true,
+            "string": "Jogadores têm -#% de velocidade de habilidade e de movimento a cada vez que usaram uma habilidade recentemente"
+           }
+          ],
+          "ref": "Players have #% more Movement and Skill Speed for each time they've used a Skill Recently",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_4274247770"
+            ],
+            "explicit": [
+             "explicit.stat_4274247770"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Jogadores têm +#% de velocidade de habilidade e de movimento a cada vez que usaram uma habilidade recentemente"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 31,
+        "min": 6,
+        "unscalable": false,
+        "value": 8
+       },
+       "stat": {
+        "better": 1,
+        "fromAreaMods": true,
+        "id": "map_player_speed_+%_final_per_recent_skill_use",
+        "matchers": [
+         {
+          "string": "Jogadores têm +#% de velocidade de habilidade e de movimento a cada vez que usaram uma habilidade recentemente"
+         },
+         {
+          "negate": true,
+          "string": "Jogadores têm -#% de velocidade de habilidade e de movimento a cada vez que usaram uma habilidade recentemente"
+         }
+        ],
+        "ref": "Players have #% more Movement and Skill Speed for each time they've used a Skill Recently",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_4274247770"
+          ],
+          "explicit": [
+           "explicit.stat_4274247770"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Jogadores têm +#% de velocidade de habilidade e de movimento a cada vez que usaram uma habilidade recentemente"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "fromAreaMods": true,
+     "id": "map_player_speed_+%_final_per_recent_skill_use",
+     "matchers": [
+      {
+       "string": "Jogadores têm +#% de velocidade de habilidade e de movimento a cada vez que usaram uma habilidade recentemente"
+      },
+      {
+       "negate": true,
+       "string": "Jogadores têm -#% de velocidade de habilidade e de movimento a cada vez que usaram uma habilidade recentemente"
+      }
+     ],
+     "ref": "Players have #% more Movement and Skill Speed for each time they've used a Skill Recently",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_4274247770"
+       ],
+       "explicit": [
+        "explicit.stat_4274247770"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "ok": {
+  "category": "Ring",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Ring"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL0FtZXRoeXN0UmluZyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/352427171d/AmethystRing.png",
+   "name": "Amethyst Ring",
+   "namespace": "ITEM",
+   "refName": "Amethyst Ring",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Ring"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL0FtZXRoeXN0UmluZyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/352427171d/AmethystRing.png",
+    "name": "Amethyst Ring",
+    "namespace": "ITEM",
+    "refName": "Amethyst Ring",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": true,
+  "itemLevel": 79,
+  "name": "Amethyst Ring",
+  "newMods": [],
+  "rarity": "Magic",
+  "rawText": "Item Class: Rings\nRarity: Magic\nAmethyst Ring\n--------\nUnidentified (Tier 3)\n--------\nItem Level: 79",
+  "statsByType": [],
+  "unidentifiedTier": 3,
+  "unknownModifiers": []
+ }
+}

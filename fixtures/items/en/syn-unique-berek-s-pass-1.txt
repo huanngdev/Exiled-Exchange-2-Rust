@@ -1,0 +1,17 @@
+Item Class: Ring
+Rarity: Unique
+Berek's Pass
+Two-Stone Ring
+--------
+Item Level: 40
+--------
+{ Unique Modifier — Mana }
+20.2(18.5-23.4)% increased maximum Mana
+{ Unique Modifier — Attack, Speed }
++20(18-23)% to Thorns Critical Hit Chance
+{ Unique Modifier — Defences, Resistance }
++18(18-19)% increased Lightning Damage if you've collected a Lightning Infusion in the last 8 seconds
+{ Unique Modifier — Speed, Elemental }
+Revived Monsters from Ritual Altars have 16(14-18)% increased chance to be Rare
+{ Unique Modifier — Elemental, Resistance }
+Notable Passive Skills in Radius also grant 26(23-36)% increased Movement Speed

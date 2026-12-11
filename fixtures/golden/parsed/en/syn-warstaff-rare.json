@@ -1,0 +1,513 @@
+{
+ "ok": {
+  "baseType": "Striking Quarterstaff",
+  "category": "Warstaff",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Warstaff"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9XYXJTdGF2ZXMvV2Fyc3RhZmYwMiIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/23459cf5a8/Warstaff02.png",
+   "name": "Striking Quarterstaff",
+   "namespace": "ITEM",
+   "refName": "Striking Quarterstaff",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Warstaff"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9XYXJTdGF2ZXMvV2Fyc3RhZmYwMiIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/23459cf5a8/Warstaff02.png",
+    "name": "Striking Quarterstaff",
+    "namespace": "ITEM",
+    "refName": "Striking Quarterstaff",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 1,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Damage",
+      "Defences"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 23.2,
+       "min": 23.1,
+       "unscalable": false,
+       "value": 23.2
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_expedition_relics_+%",
+       "matchers": [
+        {
+         "string": "Area contains #% increased number of Remnants"
+        }
+       ],
+       "ref": "Area contains #% increased number of Remnants",
+       "trade": {
+        "ids": {
+         "implicit": [
+          "implicit.stat_2991413918"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Area contains #% increased number of Remnants"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name53",
+     "tags": [
+      "Speed",
+      "Resistance"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 35,
+       "min": 23,
+       "unscalable": false,
+       "value": 33
+      },
+      "stat": {
+       "better": -1,
+       "id": "required_enemies_to_be_considered_surrounded_offset",
+       "matchers": [
+        {
+         "string": "Require # additional enemies to be Surrounded"
+        },
+        {
+         "negate": true,
+         "string": "Require # fewer enemies to be Surrounded"
+        }
+       ],
+       "ref": "Require # additional enemies to be Surrounded",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2267564181"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Require # additional enemies to be Surrounded"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name92",
+     "tags": [
+      "Caster"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 29,
+       "min": 13,
+       "unscalable": false,
+       "value": 17
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1834658952"
+         ],
+         "explicit": [
+          "explicit.stat_1834658952"
+         ],
+         "fractured": [
+          "fractured.stat_1834658952"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: Warstaff\nRarity: Rare\nDoom Storm\nStriking Quarterstaff\n--------\nPhysical Damage: 29-73 (augmented)\nCritical Hit Chance: 8.96%\nAttacks per Second: 1.18\n--------\nRequires: Level 35, 98 Strength\n--------\nItem Level: 1\n--------\n{ Implicit Modifier — Damage, Defences }\nArea contains 23.2(23.2-23.1)% increased number of Remnants\n--------\n{ Prefix Modifier \"Name53\" (Tier: 6) — Speed, Resistance }\nRequire 33(23-35) additional enemies to be Surrounded\n{ Suffix Modifier \"Name92\" (Tier: 4) — Caster }\nSmall Passive Skills in Radius also grant 17(13-29)% increased Damage against Enemies with Fully Broken Armour\n--------\nCorrupted",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 35,
+   "str": 98
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 23.2,
+       "min": 23.1,
+       "value": 23.2
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Damage",
+         "Defences"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 23.2,
+          "min": 23.1,
+          "unscalable": false,
+          "value": 23.2
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_expedition_relics_+%",
+          "matchers": [
+           {
+            "string": "Area contains #% increased number of Remnants"
+           }
+          ],
+          "ref": "Area contains #% increased number of Remnants",
+          "trade": {
+           "ids": {
+            "implicit": [
+             "implicit.stat_2991413918"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Area contains #% increased number of Remnants"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 23.2,
+        "min": 23.1,
+        "unscalable": false,
+        "value": 23.2
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_expedition_relics_+%",
+        "matchers": [
+         {
+          "string": "Area contains #% increased number of Remnants"
+         }
+        ],
+        "ref": "Area contains #% increased number of Remnants",
+        "trade": {
+         "ids": {
+          "implicit": [
+           "implicit.stat_2991413918"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Area contains #% increased number of Remnants"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_expedition_relics_+%",
+     "matchers": [
+      {
+       "string": "Area contains #% increased number of Remnants"
+      }
+     ],
+     "ref": "Area contains #% increased number of Remnants",
+     "trade": {
+      "ids": {
+       "implicit": [
+        "implicit.stat_2991413918"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 35,
+       "min": 23,
+       "value": 33
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name53",
+        "tags": [
+         "Speed",
+         "Resistance"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 35,
+          "min": 23,
+          "unscalable": false,
+          "value": 33
+         },
+         "stat": {
+          "better": -1,
+          "id": "required_enemies_to_be_considered_surrounded_offset",
+          "matchers": [
+           {
+            "string": "Require # additional enemies to be Surrounded"
+           },
+           {
+            "negate": true,
+            "string": "Require # fewer enemies to be Surrounded"
+           }
+          ],
+          "ref": "Require # additional enemies to be Surrounded",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2267564181"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Require # additional enemies to be Surrounded"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 35,
+        "min": 23,
+        "unscalable": false,
+        "value": 33
+       },
+       "stat": {
+        "better": -1,
+        "id": "required_enemies_to_be_considered_surrounded_offset",
+        "matchers": [
+         {
+          "string": "Require # additional enemies to be Surrounded"
+         },
+         {
+          "negate": true,
+          "string": "Require # fewer enemies to be Surrounded"
+         }
+        ],
+        "ref": "Require # additional enemies to be Surrounded",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2267564181"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Require # additional enemies to be Surrounded"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": -1,
+     "id": "required_enemies_to_be_considered_surrounded_offset",
+     "matchers": [
+      {
+       "string": "Require # additional enemies to be Surrounded"
+      },
+      {
+       "negate": true,
+       "string": "Require # fewer enemies to be Surrounded"
+      }
+     ],
+     "ref": "Require # additional enemies to be Surrounded",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2267564181"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 29,
+       "min": 13,
+       "value": 17
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name92",
+        "tags": [
+         "Caster"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 29,
+          "min": 13,
+          "unscalable": false,
+          "value": 17
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1834658952"
+            ],
+            "explicit": [
+             "explicit.stat_1834658952"
+            ],
+            "fractured": [
+             "fractured.stat_1834658952"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 29,
+        "min": 13,
+        "unscalable": false,
+        "value": 17
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1834658952"
+          ],
+          "explicit": [
+           "explicit.stat_1834658952"
+          ],
+          "fractured": [
+           "fractured.stat_1834658952"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1834658952"
+       ],
+       "explicit": [
+        "explicit.stat_1834658952"
+       ],
+       "fractured": [
+        "fractured.stat_1834658952"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.18,
+  "weaponCRIT": 8.96,
+  "weaponPHYSICAL": 51
+ }
+}

@@ -1,0 +1,1361 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 2,
+   "empty": 2,
+   "normal": 1
+  },
+  "baseType": "Obsidian Dagger",
+  "category": "Dagger",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Dagger"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9EYWdnZXJzL0Jhc2V0eXBlcy9EYWdnZXIwNyIsInciOjEsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/307c2652b8/Dagger07.png",
+   "name": "Obsidian Dagger",
+   "namespace": "ITEM",
+   "refName": "Obsidian Dagger",
+   "tags": [
+    "vaal_basetype"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Dagger"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9EYWdnZXJzL0Jhc2V0eXBlcy9EYWdnZXIwNyIsInciOjEsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/307c2652b8/Dagger07.png",
+    "name": "Obsidian Dagger",
+    "namespace": "ITEM",
+    "refName": "Obsidian Dagger",
+    "tags": [
+     "vaal_basetype"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 57,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Elemental",
+      "Life"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 40,
+       "min": 19,
+       "unscalable": false,
+       "value": 29
+      },
+      "stat": {
+       "better": -1,
+       "id": "base_damage_taken_+%",
+       "matchers": [
+        {
+         "string": "#% increased Damage taken"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Damage taken"
+        }
+       ],
+       "ref": "#% increased Damage taken",
+       "trade": {
+        "ids": {
+         "implicit": [
+          "implicit.stat_3691641145"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Damage taken"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name71",
+     "tags": [
+      "Mana",
+      "Speed"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 17,
+       "min": 5,
+       "unscalable": false,
+       "value": 6
+      },
+      "stat": {
+       "better": 1,
+       "fromAreaMods": true,
+       "id": "map_monster_additional_ezomyte_packs",
+       "matchers": [
+        {
+         "string": "Area contains # additional packs of Ezomyte Monsters"
+        }
+       ],
+       "ref": "Area contains # additional packs of Ezomyte Monsters",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1436812886"
+         ],
+         "explicit": [
+          "explicit.stat_1436812886"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Area contains # additional packs of Ezomyte Monsters"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name42",
+     "tags": [
+      "Attribute",
+      "Caster"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 35,
+       "min": 20,
+       "unscalable": false,
+       "value": 25
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant Charms gain # charge per Second"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant Charms gain # charge per Second",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1034611536"
+         ],
+         "explicit": [
+          "explicit.stat_1034611536"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant Charms gain # charge per Second"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name72",
+     "tags": [
+      "Attack"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 14.6,
+       "min": 8.5,
+       "unscalable": false,
+       "value": 11.4
+      },
+      "stat": {
+       "better": 1,
+       "id": "stun_threshold_+%",
+       "matchers": [
+        {
+         "string": "#% increased Stun Threshold"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Stun Threshold"
+        }
+       ],
+       "ref": "#% increased Stun Threshold",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_680068163"
+         ],
+         "enchant": [
+          "enchant.stat_680068163"
+         ],
+         "explicit": [
+          "explicit.stat_680068163"
+         ],
+         "fractured": [
+          "fractured.stat_680068163"
+         ],
+         "implicit": [
+          "implicit.stat_680068163"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Stun Threshold"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name51",
+     "tags": [
+      "Elemental",
+      "Caster"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 24,
+       "unscalable": false,
+       "value": 25
+      },
+      "stat": {
+       "better": 1,
+       "id": "chaos_skill_gem_level_+",
+       "matchers": [
+        {
+         "string": "# to Level of all Chaos Skills"
+        }
+       ],
+       "ref": "# to Level of all Chaos Skills",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_67169579"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to Level of all Chaos Skills"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name60",
+     "tags": [
+      "Attribute"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 30,
+       "min": 11,
+       "unscalable": false,
+       "value": 22
+      },
+      "stat": {
+       "better": 1,
+       "id": "vivisection_spirit_+%_final",
+       "matchers": [
+        {
+         "string": "#% more Spirit"
+        },
+        {
+         "negate": true,
+         "string": "#% less Spirit"
+        }
+       ],
+       "ref": "#% less Spirit",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_537850431"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% more Spirit"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name51",
+     "tags": [
+      "Attack",
+      "Life"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 24,
+       "min": 18,
+       "unscalable": false,
+       "value": 21
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% increased Armour Break Duration"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Armour Break Duration",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_504915064"
+         ],
+         "explicit": [
+          "explicit.stat_504915064"
+         ],
+         "fractured": [
+          "fractured.stat_504915064"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% increased Armour Break Duration"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name66",
+     "tags": [
+      "Attack",
+      "Elemental"
+     ],
+     "tier": 4,
+     "type": "desecrated"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 11,
+       "min": 5,
+       "unscalable": false,
+       "value": 6
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_lightning_penetration_%",
+       "matchers": [
+        {
+         "string": "Attacks with this Weapon Penetrate #% Lightning Resistance"
+        }
+       ],
+       "ref": "Attacks with this Weapon Penetrate #% Lightning Resistance",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2387539034"
+         ],
+         "explicit": [
+          "explicit.stat_2387539034"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Attacks with this Weapon Penetrate #% Lightning Resistance"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 2,
+  "rarity": "Rare",
+  "rawText": "Item Class: Dagger\nRarity: Rare\nDoom Storm\nObsidian Dagger\n--------\nQuality: +2% (augmented)\nPhysical Damage: 34-43\nCritical Hit Chance: 5.07%\nAttacks per Second: 1.01\n--------\nRequires: Level 19, 52 Strength\n--------\nSockets: S S\n--------\nItem Level: 57\n--------\n{ Implicit Modifier — Elemental, Life }\n29(19-40)% increased Damage taken\n--------\n{ Prefix Modifier \"Name71\" (Tier: 5) — Mana, Speed }\nArea contains 6(5-17) additional packs of Ezomyte Monsters\n{ Prefix Modifier \"Name42\" (Tier: 5) — Attribute, Caster }\nNotable Passive Skills in Radius also grant Charms gain +25(20-35) charge per Second\n{ Prefix Modifier \"Name72\" (Tier: 8) — Attack }\n11.4(8.5-14.6)% increased Stun Threshold\n{ Suffix Modifier \"Name51\" (Tier: 7) — Elemental, Caster }\n25(24-26) to Level of all Chaos Skills\n{ Suffix Modifier \"Name60\" (Tier: 9) — Attribute }\n22(11-30)% more Spirit\n{ Suffix Modifier \"Name51\" (Tier: 7) — Attack, Life }\nNotable Passive Skills in Radius also grant 21(18-24)% increased Armour Break Duration\n{ Desecrated Prefix Modifier \"Name66\" (Tier: 4) — Attack, Elemental }\nAttacks with this Weapon Penetrate +6(5-11)% Lightning Resistance",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 19,
+   "str": 52
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 40,
+       "min": 19,
+       "value": 29
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Elemental",
+         "Life"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 40,
+          "min": 19,
+          "unscalable": false,
+          "value": 29
+         },
+         "stat": {
+          "better": -1,
+          "id": "base_damage_taken_+%",
+          "matchers": [
+           {
+            "string": "#% increased Damage taken"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Damage taken"
+           }
+          ],
+          "ref": "#% increased Damage taken",
+          "trade": {
+           "ids": {
+            "implicit": [
+             "implicit.stat_3691641145"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Damage taken"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 40,
+        "min": 19,
+        "unscalable": false,
+        "value": 29
+       },
+       "stat": {
+        "better": -1,
+        "id": "base_damage_taken_+%",
+        "matchers": [
+         {
+          "string": "#% increased Damage taken"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Damage taken"
+         }
+        ],
+        "ref": "#% increased Damage taken",
+        "trade": {
+         "ids": {
+          "implicit": [
+           "implicit.stat_3691641145"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Damage taken"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": -1,
+     "id": "base_damage_taken_+%",
+     "matchers": [
+      {
+       "string": "#% increased Damage taken"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Damage taken"
+      }
+     ],
+     "ref": "#% increased Damage taken",
+     "trade": {
+      "ids": {
+       "implicit": [
+        "implicit.stat_3691641145"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 17,
+       "min": 5,
+       "value": 6
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name71",
+        "tags": [
+         "Mana",
+         "Speed"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 17,
+          "min": 5,
+          "unscalable": false,
+          "value": 6
+         },
+         "stat": {
+          "better": 1,
+          "fromAreaMods": true,
+          "id": "map_monster_additional_ezomyte_packs",
+          "matchers": [
+           {
+            "string": "Area contains # additional packs of Ezomyte Monsters"
+           }
+          ],
+          "ref": "Area contains # additional packs of Ezomyte Monsters",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1436812886"
+            ],
+            "explicit": [
+             "explicit.stat_1436812886"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Area contains # additional packs of Ezomyte Monsters"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 17,
+        "min": 5,
+        "unscalable": false,
+        "value": 6
+       },
+       "stat": {
+        "better": 1,
+        "fromAreaMods": true,
+        "id": "map_monster_additional_ezomyte_packs",
+        "matchers": [
+         {
+          "string": "Area contains # additional packs of Ezomyte Monsters"
+         }
+        ],
+        "ref": "Area contains # additional packs of Ezomyte Monsters",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1436812886"
+          ],
+          "explicit": [
+           "explicit.stat_1436812886"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Area contains # additional packs of Ezomyte Monsters"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "fromAreaMods": true,
+     "id": "map_monster_additional_ezomyte_packs",
+     "matchers": [
+      {
+       "string": "Area contains # additional packs of Ezomyte Monsters"
+      }
+     ],
+     "ref": "Area contains # additional packs of Ezomyte Monsters",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1436812886"
+       ],
+       "explicit": [
+        "explicit.stat_1436812886"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 35,
+       "min": 20,
+       "value": 25
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name42",
+        "tags": [
+         "Attribute",
+         "Caster"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 35,
+          "min": 20,
+          "unscalable": false,
+          "value": 25
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant Charms gain # charge per Second"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant Charms gain # charge per Second",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1034611536"
+            ],
+            "explicit": [
+             "explicit.stat_1034611536"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant Charms gain # charge per Second"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 35,
+        "min": 20,
+        "unscalable": false,
+        "value": 25
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant Charms gain # charge per Second"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant Charms gain # charge per Second",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1034611536"
+          ],
+          "explicit": [
+           "explicit.stat_1034611536"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant Charms gain # charge per Second"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant Charms gain # charge per Second"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant Charms gain # charge per Second",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1034611536"
+       ],
+       "explicit": [
+        "explicit.stat_1034611536"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 14.6,
+       "min": 8.5,
+       "value": 11.4
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name72",
+        "tags": [
+         "Attack"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 14.6,
+          "min": 8.5,
+          "unscalable": false,
+          "value": 11.4
+         },
+         "stat": {
+          "better": 1,
+          "id": "stun_threshold_+%",
+          "matchers": [
+           {
+            "string": "#% increased Stun Threshold"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Stun Threshold"
+           }
+          ],
+          "ref": "#% increased Stun Threshold",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_680068163"
+            ],
+            "enchant": [
+             "enchant.stat_680068163"
+            ],
+            "explicit": [
+             "explicit.stat_680068163"
+            ],
+            "fractured": [
+             "fractured.stat_680068163"
+            ],
+            "implicit": [
+             "implicit.stat_680068163"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Stun Threshold"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 14.6,
+        "min": 8.5,
+        "unscalable": false,
+        "value": 11.4
+       },
+       "stat": {
+        "better": 1,
+        "id": "stun_threshold_+%",
+        "matchers": [
+         {
+          "string": "#% increased Stun Threshold"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Stun Threshold"
+         }
+        ],
+        "ref": "#% increased Stun Threshold",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_680068163"
+          ],
+          "enchant": [
+           "enchant.stat_680068163"
+          ],
+          "explicit": [
+           "explicit.stat_680068163"
+          ],
+          "fractured": [
+           "fractured.stat_680068163"
+          ],
+          "implicit": [
+           "implicit.stat_680068163"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Stun Threshold"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "stun_threshold_+%",
+     "matchers": [
+      {
+       "string": "#% increased Stun Threshold"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Stun Threshold"
+      }
+     ],
+     "ref": "#% increased Stun Threshold",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_680068163"
+       ],
+       "enchant": [
+        "enchant.stat_680068163"
+       ],
+       "explicit": [
+        "explicit.stat_680068163"
+       ],
+       "fractured": [
+        "fractured.stat_680068163"
+       ],
+       "implicit": [
+        "implicit.stat_680068163"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 24,
+       "value": 25
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name51",
+        "tags": [
+         "Elemental",
+         "Caster"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 24,
+          "unscalable": false,
+          "value": 25
+         },
+         "stat": {
+          "better": 1,
+          "id": "chaos_skill_gem_level_+",
+          "matchers": [
+           {
+            "string": "# to Level of all Chaos Skills"
+           }
+          ],
+          "ref": "# to Level of all Chaos Skills",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_67169579"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Level of all Chaos Skills"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 24,
+        "unscalable": false,
+        "value": 25
+       },
+       "stat": {
+        "better": 1,
+        "id": "chaos_skill_gem_level_+",
+        "matchers": [
+         {
+          "string": "# to Level of all Chaos Skills"
+         }
+        ],
+        "ref": "# to Level of all Chaos Skills",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_67169579"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to Level of all Chaos Skills"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "chaos_skill_gem_level_+",
+     "matchers": [
+      {
+       "string": "# to Level of all Chaos Skills"
+      }
+     ],
+     "ref": "# to Level of all Chaos Skills",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_67169579"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 30,
+       "min": 11,
+       "value": 22
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name60",
+        "tags": [
+         "Attribute"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 30,
+          "min": 11,
+          "unscalable": false,
+          "value": 22
+         },
+         "stat": {
+          "better": 1,
+          "id": "vivisection_spirit_+%_final",
+          "matchers": [
+           {
+            "string": "#% more Spirit"
+           },
+           {
+            "negate": true,
+            "string": "#% less Spirit"
+           }
+          ],
+          "ref": "#% less Spirit",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_537850431"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% more Spirit"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 30,
+        "min": 11,
+        "unscalable": false,
+        "value": 22
+       },
+       "stat": {
+        "better": 1,
+        "id": "vivisection_spirit_+%_final",
+        "matchers": [
+         {
+          "string": "#% more Spirit"
+         },
+         {
+          "negate": true,
+          "string": "#% less Spirit"
+         }
+        ],
+        "ref": "#% less Spirit",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_537850431"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% more Spirit"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "vivisection_spirit_+%_final",
+     "matchers": [
+      {
+       "string": "#% more Spirit"
+      },
+      {
+       "negate": true,
+       "string": "#% less Spirit"
+      }
+     ],
+     "ref": "#% less Spirit",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_537850431"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 24,
+       "min": 18,
+       "value": 21
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name51",
+        "tags": [
+         "Attack",
+         "Life"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 24,
+          "min": 18,
+          "unscalable": false,
+          "value": 21
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% increased Armour Break Duration"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Armour Break Duration",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_504915064"
+            ],
+            "explicit": [
+             "explicit.stat_504915064"
+            ],
+            "fractured": [
+             "fractured.stat_504915064"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% increased Armour Break Duration"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 24,
+        "min": 18,
+        "unscalable": false,
+        "value": 21
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% increased Armour Break Duration"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Armour Break Duration",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_504915064"
+          ],
+          "explicit": [
+           "explicit.stat_504915064"
+          ],
+          "fractured": [
+           "fractured.stat_504915064"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% increased Armour Break Duration"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% increased Armour Break Duration"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Armour Break Duration",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_504915064"
+       ],
+       "explicit": [
+        "explicit.stat_504915064"
+       ],
+       "fractured": [
+        "fractured.stat_504915064"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 11,
+       "min": 5,
+       "value": 6
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name66",
+        "tags": [
+         "Attack",
+         "Elemental"
+        ],
+        "tier": 4,
+        "type": "desecrated"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 11,
+          "min": 5,
+          "unscalable": false,
+          "value": 6
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_lightning_penetration_%",
+          "matchers": [
+           {
+            "string": "Attacks with this Weapon Penetrate #% Lightning Resistance"
+           }
+          ],
+          "ref": "Attacks with this Weapon Penetrate #% Lightning Resistance",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2387539034"
+            ],
+            "explicit": [
+             "explicit.stat_2387539034"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Attacks with this Weapon Penetrate #% Lightning Resistance"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 11,
+        "min": 5,
+        "unscalable": false,
+        "value": 6
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_lightning_penetration_%",
+        "matchers": [
+         {
+          "string": "Attacks with this Weapon Penetrate #% Lightning Resistance"
+         }
+        ],
+        "ref": "Attacks with this Weapon Penetrate #% Lightning Resistance",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2387539034"
+          ],
+          "explicit": [
+           "explicit.stat_2387539034"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Attacks with this Weapon Penetrate #% Lightning Resistance"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_lightning_penetration_%",
+     "matchers": [
+      {
+       "string": "Attacks with this Weapon Penetrate #% Lightning Resistance"
+      }
+     ],
+     "ref": "Attacks with this Weapon Penetrate #% Lightning Resistance",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2387539034"
+       ],
+       "explicit": [
+        "explicit.stat_2387539034"
+       ]
+      }
+     }
+    },
+    "type": "desecrated"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.01,
+  "weaponCRIT": 5.07,
+  "weaponPHYSICAL": 38.5
+ }
+}

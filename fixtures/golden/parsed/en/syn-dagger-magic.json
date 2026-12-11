@@ -1,0 +1,409 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 1,
+   "empty": 1,
+   "normal": 1
+  },
+  "category": "Dagger",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Dagger"
+   },
+   "h": 3,
+   "icon": "%NOT_FOUND%",
+   "name": "Bloodletting Dagger",
+   "namespace": "ITEM",
+   "refName": "Bloodletting Dagger",
+   "tags": [
+    "vaal_basetype"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Dagger"
+    },
+    "h": 3,
+    "icon": "%NOT_FOUND%",
+    "name": "Bloodletting Dagger",
+    "namespace": "ITEM",
+    "refName": "Bloodletting Dagger",
+    "tags": [
+     "vaal_basetype"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 14,
+  "name": "Bloodletting Dagger",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name75",
+     "tags": [
+      "Defences",
+      "Life"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 43,
+       "min": 29,
+       "unscalable": false,
+       "value": 30
+      },
+      "stat": {
+       "better": 1,
+       "dp": true,
+       "id": "override_weapon_base_critical_strike_chance",
+       "matchers": [
+        {
+         "string": "Base Critical Hit Chance for Attacks with Weapons is #%"
+        }
+       ],
+       "ref": "Base Critical Hit Chance for Attacks with Weapons is #%",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2635559734"
+         ],
+         "rune": [
+          "rune.stat_2635559734"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Base Critical Hit Chance for Attacks with Weapons is #%"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name50",
+     "tags": [
+      "Attribute",
+      "Caster"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 10,
+       "min": 6,
+       "unscalable": false,
+       "value": 8
+      },
+      "stat": {
+       "better": 1,
+       "id": "ailment_chance_+%",
+       "matchers": [
+        {
+         "string": "#% increased chance to inflict Ailments"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced chance to inflict Ailments"
+        }
+       ],
+       "ref": "#% increased chance to inflict Ailments",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1772247089"
+         ],
+         "explicit": [
+          "explicit.stat_1772247089"
+         ],
+         "fractured": [
+          "fractured.stat_1772247089"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased chance to inflict Ailments"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Item Class: Dagger\nRarity: Magic\nReaver's Bloodletting Dagger of Stunning\n--------\nPhysical Damage: 11-53\nElemental Damage: 22-34 (fire), 9-10 (cold)\nCritical Hit Chance: 8.46%\nAttacks per Second: 1.13\n--------\nRequires: Level 30, 92 Intelligence\n--------\nSockets: S\n--------\nItem Level: 14\n--------\n{ Prefix Modifier \"Name75\" (Tier: 6) — Defences, Life }\nBase Critical Hit Chance for Attacks with Weapons is +30(29-43)%\n{ Suffix Modifier \"Name50\" (Tier: 5) — Attribute, Caster }\n8(6-10)% increased chance to inflict Ailments",
+  "requires": {
+   "dex": 0,
+   "int": 92,
+   "level": 30,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 43,
+       "min": 29,
+       "value": 30
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name75",
+        "tags": [
+         "Defences",
+         "Life"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 43,
+          "min": 29,
+          "unscalable": false,
+          "value": 30
+         },
+         "stat": {
+          "better": 1,
+          "dp": true,
+          "id": "override_weapon_base_critical_strike_chance",
+          "matchers": [
+           {
+            "string": "Base Critical Hit Chance for Attacks with Weapons is #%"
+           }
+          ],
+          "ref": "Base Critical Hit Chance for Attacks with Weapons is #%",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2635559734"
+            ],
+            "rune": [
+             "rune.stat_2635559734"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Base Critical Hit Chance for Attacks with Weapons is #%"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 43,
+        "min": 29,
+        "unscalable": false,
+        "value": 30
+       },
+       "stat": {
+        "better": 1,
+        "dp": true,
+        "id": "override_weapon_base_critical_strike_chance",
+        "matchers": [
+         {
+          "string": "Base Critical Hit Chance for Attacks with Weapons is #%"
+         }
+        ],
+        "ref": "Base Critical Hit Chance for Attacks with Weapons is #%",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2635559734"
+          ],
+          "rune": [
+           "rune.stat_2635559734"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Base Critical Hit Chance for Attacks with Weapons is #%"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "dp": true,
+     "id": "override_weapon_base_critical_strike_chance",
+     "matchers": [
+      {
+       "string": "Base Critical Hit Chance for Attacks with Weapons is #%"
+      }
+     ],
+     "ref": "Base Critical Hit Chance for Attacks with Weapons is #%",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2635559734"
+       ],
+       "rune": [
+        "rune.stat_2635559734"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 10,
+       "min": 6,
+       "value": 8
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name50",
+        "tags": [
+         "Attribute",
+         "Caster"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 10,
+          "min": 6,
+          "unscalable": false,
+          "value": 8
+         },
+         "stat": {
+          "better": 1,
+          "id": "ailment_chance_+%",
+          "matchers": [
+           {
+            "string": "#% increased chance to inflict Ailments"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced chance to inflict Ailments"
+           }
+          ],
+          "ref": "#% increased chance to inflict Ailments",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1772247089"
+            ],
+            "explicit": [
+             "explicit.stat_1772247089"
+            ],
+            "fractured": [
+             "fractured.stat_1772247089"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased chance to inflict Ailments"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 10,
+        "min": 6,
+        "unscalable": false,
+        "value": 8
+       },
+       "stat": {
+        "better": 1,
+        "id": "ailment_chance_+%",
+        "matchers": [
+         {
+          "string": "#% increased chance to inflict Ailments"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced chance to inflict Ailments"
+         }
+        ],
+        "ref": "#% increased chance to inflict Ailments",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1772247089"
+          ],
+          "explicit": [
+           "explicit.stat_1772247089"
+          ],
+          "fractured": [
+           "fractured.stat_1772247089"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased chance to inflict Ailments"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "ailment_chance_+%",
+     "matchers": [
+      {
+       "string": "#% increased chance to inflict Ailments"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced chance to inflict Ailments"
+      }
+     ],
+     "ref": "#% increased chance to inflict Ailments",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1772247089"
+       ],
+       "explicit": [
+        "explicit.stat_1772247089"
+       ],
+       "fractured": [
+        "fractured.stat_1772247089"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.13,
+  "weaponCRIT": 8.46,
+  "weaponELEMENTAL": 37.5,
+  "weaponPHYSICAL": 32
+ }
+}

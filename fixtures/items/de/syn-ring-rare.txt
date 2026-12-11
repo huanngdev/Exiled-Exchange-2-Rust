@@ -1,0 +1,28 @@
+Gegenstandsklasse: Ring
+Seltenheit: Selten
+Doom Loop
+Mnemonischer Ring
+--------
+Qualität: +11% (augmented)
+--------
+Erfordert: Stufe 25
+--------
+Gegenstandsstufe: 22
+--------
+{ Impliziter Modifikator — Attribute, Life }
+Bewirkt Benommenheitsaufbau in Höhe von 31(9-34)% des verursachten Schadens
+--------
+{ Präfix-Modifikator "Name26" (Level: 8) — Resistance, Elemental }
+Kleine Passive Fertigkeiten im Radius gewähren auch Herold-Fertigkeiten verursachen 25(22-45)% erhöhten Schaden
+{ Präfix-Modifikator "Name36" (Level: 1) — Defences, Life }
+25.4(22.4-44.3) Lebensregeneration pro Sekunde pro belegter Fassung
+{ Präfix-Modifikator "Name12" (Level: 2) — Speed, Caster }
+26(8-32)% erhöhte Chance auf Azmeri-Geister
+{ Suffix-Modifikator "Name69" (Level: 1) — Elemental, Damage }
+Monsterschaden durchdringt 18(16-21)% des Blitzwiderstands
+{ Suffix-Modifikator "Name87" (Level: 1) — Elemental, Speed }
+14(14-14)% erhöhter Schaden gegen immobilisierte Gegner
+{ Brüchig Suffix-Modifikator "Name28" (Level: 5) — Speed, Defences }
+31(25-37)% erhöhte Wirkung von Flüchen auf Euch
+--------
+Hinweis: ~b/o 21 exalted

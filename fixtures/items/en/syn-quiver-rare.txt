@@ -1,0 +1,24 @@
+Item Class: Quiver
+Rarity: Rare
+Doom Storm
+Volant Quiver
+--------
+Requires: Level 69, 90 Strength
+--------
+Sockets: S S
+--------
+Item Level: 63
+--------
+{ Implicit Modifier — Elemental, Speed }
+Grants 17(17-25) additional Skill Slots
+--------
+{ Prefix Modifier "Name38" (Tier: 8) — Attribute, Life }
+30(30-34)% increased Accuracy Rating against Enemies affected by Abyssal Wasting
+{ Prefix Modifier "Name95" (Tier: 9) — Attack, Caster }
+Notable Passive Skills in Radius also grant 20.7(14.5-24.5)% increased Attack Speed with Quarterstaves
+{ Prefix Modifier "Name24" (Tier: 9) — Mana, Life }
+26(15-35)% increased Endurance Charge Duration
+{ Suffix Modifier "Name24" (Tier: 9) — Caster, Resistance }
+39(21-40) to Evasion Rating
+{ Desecrated Prefix Modifier "Name61" (Tier: 2) — Life, Defences }
++19(19-19) to Maximum Power Charges

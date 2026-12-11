@@ -1,0 +1,586 @@
+{
+ "ok": {
+  "baseType": "Прожорливый посох",
+  "category": "Staff",
+  "influences": [],
+  "info": {
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvVW5pcXVlcy9LdWxlbWFrc0JpcnRoIiwidyI6MSwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/8460c512f8/KulemaksBirth.png",
+   "name": "Нерождённый лич",
+   "namespace": "UNIQUE",
+   "refName": "The Unborn Lich",
+   "tags": [],
+   "unique": {
+    "base": "Ravenous Staff",
+    "fixedStats": [
+     "#% increased Desecrated Modifier magnitudes"
+    ]
+   },
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvVW5pcXVlcy9LdWxlbWFrc0JpcnRoIiwidyI6MSwiaCI6NCwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/8460c512f8/KulemaksBirth.png",
+    "name": "Нерождённый лич",
+    "namespace": "UNIQUE",
+    "refName": "The Unborn Lich",
+    "tags": [],
+    "unique": {
+     "base": "Ravenous Staff",
+     "fixedStats": [
+      "#% increased Desecrated Modifier magnitudes"
+     ]
+    },
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 12,
+  "name": "Нерождённый лич",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Resistance"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 39.4,
+       "min": 19.7,
+       "unscalable": false,
+       "value": 34.7
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_monsters_hit_damage_freeze_multiplier_+%",
+       "matchers": [
+        {
+         "string": "Монстры имеют #% увеличение накопления шкалы заморозки"
+        }
+       ],
+       "ref": "Monsters have #% increased Freeze Buildup",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3998863698"
+         ],
+         "explicit": [
+          "explicit.stat_3998863698"
+         ],
+         "fractured": [
+          "fractured.stat_3998863698"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Монстры имеют #% увеличение накопления шкалы заморозки"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Resistance",
+      "Defences"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 30,
+       "min": 8,
+       "unscalable": false,
+       "value": 26
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_expedition_artifact_quantity_+%",
+       "matchers": [
+        {
+         "string": "#% увеличение количества выпадающих из монстров артефактов"
+        },
+        {
+         "string": "#% увеличение количества выпадающих из монстров артефактов на ваших картах"
+        },
+        {
+         "string": "#% увеличение количества выпадающих из монстров на карте артефактов Экспедиции"
+        },
+        {
+         "negate": true,
+         "string": "#% уменьшение количества выпадающих из монстров артефактов"
+        },
+        {
+         "negate": true,
+         "string": "#% уменьшение количества выпадающих из монстров артефактов на ваших картах"
+        },
+        {
+         "negate": true,
+         "string": "#% уменьшение количества выпадающих из монстров на карте артефактов Экспедиции"
+        }
+       ],
+       "ref": "#% increased quantity of Expedition Artifacts dropped by Monsters in Map",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_4219583418"
+         ],
+         "implicit": [
+          "implicit.stat_4219583418"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% увеличение количества выпадающих из монстров артефактов на ваших картах"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Attack",
+      "Caster"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 37,
+       "min": 12,
+       "unscalable": false,
+       "value": 20
+      },
+      "stat": {
+       "better": 1,
+       "id": "skill_area_of_effect_+%_if_enemy_killed_recently",
+       "matchers": [
+        {
+         "string": "#% увеличение области действия, если вы недавно совершали убийство"
+        },
+        {
+         "negate": true,
+         "string": "#% уменьшение области действия, если вы недавно совершали убийство"
+        }
+       ],
+       "ref": "#% increased Area of Effect if you've Killed Recently",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3481736410"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% увеличение области действия, если вы недавно совершали убийство"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Класс предмета: Staff\nРедкость: Уникальный\nНерождённый лич\nПрожорливый посох\n--------\nУровень предмета: 12\n--------\n{ Уникальное свойство — Resistance }\nМонстры имеют 34.7(19.7-39.4)% увеличение накопления шкалы заморозки\n{ Уникальное свойство — Resistance, Defences }\n26(8-30)% увеличение количества выпадающих из монстров артефактов на ваших картах\n{ Уникальное свойство — Attack, Caster }\n20(12-37)% увеличение области действия, если вы недавно совершали убийство",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 39.4,
+       "min": 19.7,
+       "value": 34.7
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Resistance"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 39.4,
+          "min": 19.7,
+          "unscalable": false,
+          "value": 34.7
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_monsters_hit_damage_freeze_multiplier_+%",
+          "matchers": [
+           {
+            "string": "Монстры имеют #% увеличение накопления шкалы заморозки"
+           }
+          ],
+          "ref": "Monsters have #% increased Freeze Buildup",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3998863698"
+            ],
+            "explicit": [
+             "explicit.stat_3998863698"
+            ],
+            "fractured": [
+             "fractured.stat_3998863698"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Монстры имеют #% увеличение накопления шкалы заморозки"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 39.4,
+        "min": 19.7,
+        "unscalable": false,
+        "value": 34.7
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_monsters_hit_damage_freeze_multiplier_+%",
+        "matchers": [
+         {
+          "string": "Монстры имеют #% увеличение накопления шкалы заморозки"
+         }
+        ],
+        "ref": "Monsters have #% increased Freeze Buildup",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3998863698"
+          ],
+          "explicit": [
+           "explicit.stat_3998863698"
+          ],
+          "fractured": [
+           "fractured.stat_3998863698"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Монстры имеют #% увеличение накопления шкалы заморозки"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_monsters_hit_damage_freeze_multiplier_+%",
+     "matchers": [
+      {
+       "string": "Монстры имеют #% увеличение накопления шкалы заморозки"
+      }
+     ],
+     "ref": "Monsters have #% increased Freeze Buildup",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3998863698"
+       ],
+       "explicit": [
+        "explicit.stat_3998863698"
+       ],
+       "fractured": [
+        "fractured.stat_3998863698"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 30,
+       "min": 8,
+       "value": 26
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Resistance",
+         "Defences"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 30,
+          "min": 8,
+          "unscalable": false,
+          "value": 26
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_expedition_artifact_quantity_+%",
+          "matchers": [
+           {
+            "string": "#% увеличение количества выпадающих из монстров артефактов"
+           },
+           {
+            "string": "#% увеличение количества выпадающих из монстров артефактов на ваших картах"
+           },
+           {
+            "string": "#% увеличение количества выпадающих из монстров на карте артефактов Экспедиции"
+           },
+           {
+            "negate": true,
+            "string": "#% уменьшение количества выпадающих из монстров артефактов"
+           },
+           {
+            "negate": true,
+            "string": "#% уменьшение количества выпадающих из монстров артефактов на ваших картах"
+           },
+           {
+            "negate": true,
+            "string": "#% уменьшение количества выпадающих из монстров на карте артефактов Экспедиции"
+           }
+          ],
+          "ref": "#% increased quantity of Expedition Artifacts dropped by Monsters in Map",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_4219583418"
+            ],
+            "implicit": [
+             "implicit.stat_4219583418"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% увеличение количества выпадающих из монстров артефактов на ваших картах"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 30,
+        "min": 8,
+        "unscalable": false,
+        "value": 26
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_expedition_artifact_quantity_+%",
+        "matchers": [
+         {
+          "string": "#% увеличение количества выпадающих из монстров артефактов"
+         },
+         {
+          "string": "#% увеличение количества выпадающих из монстров артефактов на ваших картах"
+         },
+         {
+          "string": "#% увеличение количества выпадающих из монстров на карте артефактов Экспедиции"
+         },
+         {
+          "negate": true,
+          "string": "#% уменьшение количества выпадающих из монстров артефактов"
+         },
+         {
+          "negate": true,
+          "string": "#% уменьшение количества выпадающих из монстров артефактов на ваших картах"
+         },
+         {
+          "negate": true,
+          "string": "#% уменьшение количества выпадающих из монстров на карте артефактов Экспедиции"
+         }
+        ],
+        "ref": "#% increased quantity of Expedition Artifacts dropped by Monsters in Map",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_4219583418"
+          ],
+          "implicit": [
+           "implicit.stat_4219583418"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% увеличение количества выпадающих из монстров артефактов на ваших картах"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_expedition_artifact_quantity_+%",
+     "matchers": [
+      {
+       "string": "#% увеличение количества выпадающих из монстров артефактов"
+      },
+      {
+       "string": "#% увеличение количества выпадающих из монстров артефактов на ваших картах"
+      },
+      {
+       "string": "#% увеличение количества выпадающих из монстров на карте артефактов Экспедиции"
+      },
+      {
+       "negate": true,
+       "string": "#% уменьшение количества выпадающих из монстров артефактов"
+      },
+      {
+       "negate": true,
+       "string": "#% уменьшение количества выпадающих из монстров артефактов на ваших картах"
+      },
+      {
+       "negate": true,
+       "string": "#% уменьшение количества выпадающих из монстров на карте артефактов Экспедиции"
+      }
+     ],
+     "ref": "#% increased quantity of Expedition Artifacts dropped by Monsters in Map",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_4219583418"
+       ],
+       "implicit": [
+        "implicit.stat_4219583418"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 37,
+       "min": 12,
+       "value": 20
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attack",
+         "Caster"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 37,
+          "min": 12,
+          "unscalable": false,
+          "value": 20
+         },
+         "stat": {
+          "better": 1,
+          "id": "skill_area_of_effect_+%_if_enemy_killed_recently",
+          "matchers": [
+           {
+            "string": "#% увеличение области действия, если вы недавно совершали убийство"
+           },
+           {
+            "negate": true,
+            "string": "#% уменьшение области действия, если вы недавно совершали убийство"
+           }
+          ],
+          "ref": "#% increased Area of Effect if you've Killed Recently",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3481736410"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% увеличение области действия, если вы недавно совершали убийство"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 37,
+        "min": 12,
+        "unscalable": false,
+        "value": 20
+       },
+       "stat": {
+        "better": 1,
+        "id": "skill_area_of_effect_+%_if_enemy_killed_recently",
+        "matchers": [
+         {
+          "string": "#% увеличение области действия, если вы недавно совершали убийство"
+         },
+         {
+          "negate": true,
+          "string": "#% уменьшение области действия, если вы недавно совершали убийство"
+         }
+        ],
+        "ref": "#% increased Area of Effect if you've Killed Recently",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3481736410"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% увеличение области действия, если вы недавно совершали убийство"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "skill_area_of_effect_+%_if_enemy_killed_recently",
+     "matchers": [
+      {
+       "string": "#% увеличение области действия, если вы недавно совершали убийство"
+      },
+      {
+       "negate": true,
+       "string": "#% уменьшение области действия, если вы недавно совершали убийство"
+      }
+     ],
+     "ref": "#% increased Area of Effect if you've Killed Recently",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3481736410"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

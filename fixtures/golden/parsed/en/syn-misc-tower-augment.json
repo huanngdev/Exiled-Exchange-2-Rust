@@ -1,0 +1,49 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "TowerAugment"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRJbmN1cnNpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9beb68ac5d/PrecursorTabletIncursion.png",
+   "name": "Temple Tablet",
+   "namespace": "ITEM",
+   "refName": "Temple Tablet",
+   "tags": [
+    "tower_augment_incursion",
+    "tower_augment"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "TowerAugment"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRJbmN1cnNpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9beb68ac5d/PrecursorTabletIncursion.png",
+    "name": "Temple Tablet",
+    "namespace": "ITEM",
+    "refName": "Temple Tablet",
+    "tags": [
+     "tower_augment_incursion",
+     "tower_augment"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Temple Tablet",
+  "newMods": [],
+  "rawText": "Item Class: TowerAugment\nRarity: Currency\nTemple Tablet\n--------\nStack Size: 3/10\n--------\nArea Level: 74\nNumber of Trials: 2\n--------\nUse it somewhere.",
+  "stackSize": {
+   "max": 10,
+   "value": 3
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

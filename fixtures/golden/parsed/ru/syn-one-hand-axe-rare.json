@@ -1,0 +1,882 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 1,
+   "empty": 1,
+   "normal": 1
+  },
+  "baseType": "Жертвенный топор",
+  "category": "One Hand Axe",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "One Hand Axe"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kQXhlcy9CYXNldHlwZXMvMUhBeGUwOCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3995fe89e5/1HAxe08.png",
+   "name": "Жертвенный топор",
+   "namespace": "ITEM",
+   "refName": "Sacrificial Axe",
+   "tags": [
+    "vaal_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "One Hand Axe"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kQXhlcy9CYXNldHlwZXMvMUhBeGUwOCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3995fe89e5/1HAxe08.png",
+    "name": "Жертвенный топор",
+    "namespace": "ITEM",
+    "refName": "Sacrificial Axe",
+    "tags": [
+     "vaal_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 15,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Speed"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 40,
+       "min": 25,
+       "unscalable": false,
+       "value": 35
+      },
+      "stat": {
+       "better": 1,
+       "id": "bleed_on_hit_with_attacks_%",
+       "matchers": [
+        {
+         "string": "Атаки имеют #% шанс вызвать кровотечение"
+        },
+        {
+         "string": "Атаки вызывают кровотечение",
+         "value": 100
+        },
+        {
+         "string": "Атаки не могут вызывать кровотечение",
+         "value": 0
+        }
+       ],
+       "ref": "Attacks have #% chance to cause Bleeding",
+       "trade": {
+        "ids": {
+         "implicit": [
+          "implicit.stat_2055966527"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Атаки имеют #% шанс вызвать кровотечение"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name91",
+     "tags": [
+      "Attack",
+      "Defences"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 51,
+       "min": 29,
+       "unscalable": false,
+       "value": 38
+      },
+      "stat": {
+       "better": 1,
+       "id": "spell_critical_strike_chance_+%_per_100_max_life_with_non_channelling_skills",
+       "matchers": [
+        {
+         "string": "#% увеличение шанса критического удара неподдерживаемыми чарами за каждые 100 максимума здоровья"
+        },
+        {
+         "negate": true,
+         "string": "#% уменьшение шанса критического удара неподдерживаемыми чарами за каждые 100 максимума здоровья"
+        }
+       ],
+       "ref": "Non-Channelling Spells have #% increased Critical Hit Chance per 100 maximum Life",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_170426423"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% увеличение шанса критического удара неподдерживаемыми чарами за каждые 100 максимума здоровья"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name33",
+     "tags": [
+      "Elemental",
+      "Caster"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 39,
+       "min": 29,
+       "unscalable": false,
+       "value": 32
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_mana_leech_amount_+%",
+       "matchers": [
+        {
+         "string": "#% увеличение количества похищенной маны"
+        },
+        {
+         "negate": true,
+         "string": "#% уменьшение количества похищенной маны"
+        }
+       ],
+       "ref": "#% increased amount of Mana Leeched",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2839066308"
+         ],
+         "explicit": [
+          "explicit.stat_2839066308"
+         ],
+         "fractured": [
+          "fractured.stat_2839066308"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% увеличение количества похищенной маны"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name94",
+     "tags": [
+      "Life",
+      "Attribute"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 30,
+       "min": 6,
+       "unscalable": false,
+       "value": 6
+      },
+      "stat": {
+       "better": 1,
+       "id": "explode_burning_enemies_for_10%_life_as_fire_on_kill_chance_%",
+       "matchers": [
+        {
+         "string": "Убитые вами горящие враги с #% шансом могут взорваться, нанеся десятую часть их максимума здоровья в виде урона от огня"
+        }
+       ],
+       "ref": "Burning Enemies you kill have a #% chance to Explode, dealing a\ntenth of their maximum Life as Fire Damage",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1617268696"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Убитые вами горящие враги с #% шансом могут взорваться, нанеся десятую часть их максимума здоровья в виде урона от огня"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name17",
+     "tags": [
+      "Attribute",
+      "Damage"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 20,
+       "min": 14,
+       "unscalable": false,
+       "value": 19
+      },
+      "stat": {
+       "better": 1,
+       "id": "unique_body_armour_life_flask_life_recovery_+%_final",
+       "matchers": [
+        {
+         "string": "На #% больше восстановления от флакона здоровья"
+        },
+        {
+         "negate": true,
+         "string": "На #% меньше восстановления от флакона здоровья"
+        }
+       ],
+       "ref": "#% more Life Flask Recovery",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1972661424"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "На #% больше восстановления от флакона здоровья"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Класс предмета: One Hand Axe\nРедкость: Редкий\nDoom Storm\nЖертвенный топор\n--------\nФизический урон: 12-42\nУрон от стихий: 12-45 (fire), 6-11 (cold)\nШанс крит. попадания: 6.71%\nАтак в секунду: 1.19\n--------\nТребуется: Уровень 58, 30 Интеллект\n--------\nГнезда: S\n--------\nУровень предмета: 15\n--------\n{ Собственное свойство — Speed }\nАтаки имеют +35(25-40)% шанс вызвать кровотечение\n--------\n{ Префикс \"Name91\" (Уровень: 7) — Attack, Defences }\n38(29-51)% увеличение шанса критического удара неподдерживаемыми чарами за каждые 100 максимума здоровья\n{ Префикс \"Name33\" (Уровень: 7) — Elemental, Caster }\n+32(29-39)% увеличение количества похищенной маны\n{ Суффикс \"Name94\" (Уровень: 2) — Life, Attribute }\nУбитые вами горящие враги с +6(6-30)% шансом могут взорваться, нанеся десятую часть их максимума здоровья в виде урона от огня\n{ Суффикс \"Name17\" (Уровень: 2) — Attribute, Damage }\nНа 19(14-20)% больше восстановления от флакона здоровья\n--------\nОсквернено ",
+  "requires": {
+   "dex": 0,
+   "int": 30,
+   "level": 58,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 40,
+       "min": 25,
+       "value": 35
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Speed"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 40,
+          "min": 25,
+          "unscalable": false,
+          "value": 35
+         },
+         "stat": {
+          "better": 1,
+          "id": "bleed_on_hit_with_attacks_%",
+          "matchers": [
+           {
+            "string": "Атаки имеют #% шанс вызвать кровотечение"
+           },
+           {
+            "string": "Атаки вызывают кровотечение",
+            "value": 100
+           },
+           {
+            "string": "Атаки не могут вызывать кровотечение",
+            "value": 0
+           }
+          ],
+          "ref": "Attacks have #% chance to cause Bleeding",
+          "trade": {
+           "ids": {
+            "implicit": [
+             "implicit.stat_2055966527"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Атаки имеют #% шанс вызвать кровотечение"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 40,
+        "min": 25,
+        "unscalable": false,
+        "value": 35
+       },
+       "stat": {
+        "better": 1,
+        "id": "bleed_on_hit_with_attacks_%",
+        "matchers": [
+         {
+          "string": "Атаки имеют #% шанс вызвать кровотечение"
+         },
+         {
+          "string": "Атаки вызывают кровотечение",
+          "value": 100
+         },
+         {
+          "string": "Атаки не могут вызывать кровотечение",
+          "value": 0
+         }
+        ],
+        "ref": "Attacks have #% chance to cause Bleeding",
+        "trade": {
+         "ids": {
+          "implicit": [
+           "implicit.stat_2055966527"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Атаки имеют #% шанс вызвать кровотечение"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "bleed_on_hit_with_attacks_%",
+     "matchers": [
+      {
+       "string": "Атаки имеют #% шанс вызвать кровотечение"
+      },
+      {
+       "string": "Атаки вызывают кровотечение",
+       "value": 100
+      },
+      {
+       "string": "Атаки не могут вызывать кровотечение",
+       "value": 0
+      }
+     ],
+     "ref": "Attacks have #% chance to cause Bleeding",
+     "trade": {
+      "ids": {
+       "implicit": [
+        "implicit.stat_2055966527"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 51,
+       "min": 29,
+       "value": 38
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name91",
+        "tags": [
+         "Attack",
+         "Defences"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 51,
+          "min": 29,
+          "unscalable": false,
+          "value": 38
+         },
+         "stat": {
+          "better": 1,
+          "id": "spell_critical_strike_chance_+%_per_100_max_life_with_non_channelling_skills",
+          "matchers": [
+           {
+            "string": "#% увеличение шанса критического удара неподдерживаемыми чарами за каждые 100 максимума здоровья"
+           },
+           {
+            "negate": true,
+            "string": "#% уменьшение шанса критического удара неподдерживаемыми чарами за каждые 100 максимума здоровья"
+           }
+          ],
+          "ref": "Non-Channelling Spells have #% increased Critical Hit Chance per 100 maximum Life",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_170426423"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% увеличение шанса критического удара неподдерживаемыми чарами за каждые 100 максимума здоровья"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 51,
+        "min": 29,
+        "unscalable": false,
+        "value": 38
+       },
+       "stat": {
+        "better": 1,
+        "id": "spell_critical_strike_chance_+%_per_100_max_life_with_non_channelling_skills",
+        "matchers": [
+         {
+          "string": "#% увеличение шанса критического удара неподдерживаемыми чарами за каждые 100 максимума здоровья"
+         },
+         {
+          "negate": true,
+          "string": "#% уменьшение шанса критического удара неподдерживаемыми чарами за каждые 100 максимума здоровья"
+         }
+        ],
+        "ref": "Non-Channelling Spells have #% increased Critical Hit Chance per 100 maximum Life",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_170426423"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% увеличение шанса критического удара неподдерживаемыми чарами за каждые 100 максимума здоровья"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "spell_critical_strike_chance_+%_per_100_max_life_with_non_channelling_skills",
+     "matchers": [
+      {
+       "string": "#% увеличение шанса критического удара неподдерживаемыми чарами за каждые 100 максимума здоровья"
+      },
+      {
+       "negate": true,
+       "string": "#% уменьшение шанса критического удара неподдерживаемыми чарами за каждые 100 максимума здоровья"
+      }
+     ],
+     "ref": "Non-Channelling Spells have #% increased Critical Hit Chance per 100 maximum Life",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_170426423"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 39,
+       "min": 29,
+       "value": 32
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name33",
+        "tags": [
+         "Elemental",
+         "Caster"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 39,
+          "min": 29,
+          "unscalable": false,
+          "value": 32
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_mana_leech_amount_+%",
+          "matchers": [
+           {
+            "string": "#% увеличение количества похищенной маны"
+           },
+           {
+            "negate": true,
+            "string": "#% уменьшение количества похищенной маны"
+           }
+          ],
+          "ref": "#% increased amount of Mana Leeched",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2839066308"
+            ],
+            "explicit": [
+             "explicit.stat_2839066308"
+            ],
+            "fractured": [
+             "fractured.stat_2839066308"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% увеличение количества похищенной маны"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 39,
+        "min": 29,
+        "unscalable": false,
+        "value": 32
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_mana_leech_amount_+%",
+        "matchers": [
+         {
+          "string": "#% увеличение количества похищенной маны"
+         },
+         {
+          "negate": true,
+          "string": "#% уменьшение количества похищенной маны"
+         }
+        ],
+        "ref": "#% increased amount of Mana Leeched",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2839066308"
+          ],
+          "explicit": [
+           "explicit.stat_2839066308"
+          ],
+          "fractured": [
+           "fractured.stat_2839066308"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% увеличение количества похищенной маны"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_mana_leech_amount_+%",
+     "matchers": [
+      {
+       "string": "#% увеличение количества похищенной маны"
+      },
+      {
+       "negate": true,
+       "string": "#% уменьшение количества похищенной маны"
+      }
+     ],
+     "ref": "#% increased amount of Mana Leeched",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2839066308"
+       ],
+       "explicit": [
+        "explicit.stat_2839066308"
+       ],
+       "fractured": [
+        "fractured.stat_2839066308"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 30,
+       "min": 6,
+       "value": 6
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name94",
+        "tags": [
+         "Life",
+         "Attribute"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 30,
+          "min": 6,
+          "unscalable": false,
+          "value": 6
+         },
+         "stat": {
+          "better": 1,
+          "id": "explode_burning_enemies_for_10%_life_as_fire_on_kill_chance_%",
+          "matchers": [
+           {
+            "string": "Убитые вами горящие враги с #% шансом могут взорваться, нанеся десятую часть их максимума здоровья в виде урона от огня"
+           }
+          ],
+          "ref": "Burning Enemies you kill have a #% chance to Explode, dealing a\ntenth of their maximum Life as Fire Damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1617268696"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Убитые вами горящие враги с #% шансом могут взорваться, нанеся десятую часть их максимума здоровья в виде урона от огня"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 30,
+        "min": 6,
+        "unscalable": false,
+        "value": 6
+       },
+       "stat": {
+        "better": 1,
+        "id": "explode_burning_enemies_for_10%_life_as_fire_on_kill_chance_%",
+        "matchers": [
+         {
+          "string": "Убитые вами горящие враги с #% шансом могут взорваться, нанеся десятую часть их максимума здоровья в виде урона от огня"
+         }
+        ],
+        "ref": "Burning Enemies you kill have a #% chance to Explode, dealing a\ntenth of their maximum Life as Fire Damage",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1617268696"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Убитые вами горящие враги с #% шансом могут взорваться, нанеся десятую часть их максимума здоровья в виде урона от огня"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "explode_burning_enemies_for_10%_life_as_fire_on_kill_chance_%",
+     "matchers": [
+      {
+       "string": "Убитые вами горящие враги с #% шансом могут взорваться, нанеся десятую часть их максимума здоровья в виде урона от огня"
+      }
+     ],
+     "ref": "Burning Enemies you kill have a #% chance to Explode, dealing a\ntenth of their maximum Life as Fire Damage",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1617268696"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 20,
+       "min": 14,
+       "value": 19
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name17",
+        "tags": [
+         "Attribute",
+         "Damage"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 20,
+          "min": 14,
+          "unscalable": false,
+          "value": 19
+         },
+         "stat": {
+          "better": 1,
+          "id": "unique_body_armour_life_flask_life_recovery_+%_final",
+          "matchers": [
+           {
+            "string": "На #% больше восстановления от флакона здоровья"
+           },
+           {
+            "negate": true,
+            "string": "На #% меньше восстановления от флакона здоровья"
+           }
+          ],
+          "ref": "#% more Life Flask Recovery",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1972661424"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "На #% больше восстановления от флакона здоровья"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 20,
+        "min": 14,
+        "unscalable": false,
+        "value": 19
+       },
+       "stat": {
+        "better": 1,
+        "id": "unique_body_armour_life_flask_life_recovery_+%_final",
+        "matchers": [
+         {
+          "string": "На #% больше восстановления от флакона здоровья"
+         },
+         {
+          "negate": true,
+          "string": "На #% меньше восстановления от флакона здоровья"
+         }
+        ],
+        "ref": "#% more Life Flask Recovery",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1972661424"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "На #% больше восстановления от флакона здоровья"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "unique_body_armour_life_flask_life_recovery_+%_final",
+     "matchers": [
+      {
+       "string": "На #% больше восстановления от флакона здоровья"
+      },
+      {
+       "negate": true,
+       "string": "На #% меньше восстановления от флакона здоровья"
+      }
+     ],
+     "ref": "#% more Life Flask Recovery",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1972661424"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.19,
+  "weaponCRIT": 6.71,
+  "weaponELEMENTAL": 37,
+  "weaponPHYSICAL": 27
+ }
+}

@@ -1,0 +1,10 @@
+Item Class: Omen
+Rarity: Currency
+Omen of Greater Exaltation
+--------
+Stack Size: 5/10
+--------
+Area Level: 65
+Number of Trials: 1
+--------
+Use it somewhere.

@@ -1,0 +1,27 @@
+Item Class: Bow
+Rarity: Rare
+Doom Storm
+Heartwood Shortbow
+--------
+Quality: +9% (augmented)
+Physical Damage: 24-51
+Critical Hit Chance: 8.26%
+Attacks per Second: 1.59
+--------
+Requires: Level 45, 60 Intelligence
+--------
+Sockets: S S
+--------
+Item Level: 79
+--------
+{ Implicit Modifier — Defences, Resistance }
+5(5-14)% increased Flask Charges gained
+--------
+{ Prefix Modifier "Name13" (Tier: 2) — Mana, Defences }
+Conquered Small Passive Skills also grant +12.1(11.7-23.5)% increased Armour
+{ Prefix Modifier "Name32" (Tier: 4) — Attribute, Resistance }
+4(3-19)% increased Monster Cast Speed
+{ Suffix Modifier "Name65" (Tier: 2) — Damage }
+32(25-32)% to Fire Spell Critical Hit Chance
+{ Desecrated Prefix Modifier "Name76" (Tier: 6) — Speed, Attack }
+13(11-28) to maximum Runic Ward

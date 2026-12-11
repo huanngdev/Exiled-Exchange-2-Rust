@@ -1,0 +1,15 @@
+Item Class: Charm
+Rarity: Rare
+Doom Loop
+Amethyst Charm
+--------
+Quality: +11% (augmented)
+--------
+Item Level: 17
+--------
+{ Prefix Modifier "Name67" (Tier: 7) — Mana, Resistance }
+13(5-16)% increased Pack Size
+{ Suffix Modifier "Name46" (Tier: 7) — Speed, Caster }
++34(18-42)% chance for an extra packs of Monsters around Vaal Beacons in Map
+{ Suffix Modifier "Name81" (Tier: 3) — Damage }
++31(28-44)% increased effect of Shock on you

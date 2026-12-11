@@ -1,0 +1,10 @@
+Item Class: TowerAugment
+Rarity: Currency
+Temple Tablet
+--------
+Stack Size: 3/10
+--------
+Area Level: 74
+Number of Trials: 2
+--------
+Use it somewhere.

@@ -1,0 +1,394 @@
+{
+ "ok": {
+  "category": "Jewel",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Jewel"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1NwZWNpYWxSdWJ5SmV3ZWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/3c28c96282/SpecialRubyJewel.png",
+   "name": "タイムロストルビー",
+   "namespace": "ITEM",
+   "refName": "Time-Lost Ruby",
+   "tags": [
+    "jewel",
+    "not_for_sale",
+    "str_radius_jewel",
+    "radius_jewel"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Jewel"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1NwZWNpYWxSdWJ5SmV3ZWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/3c28c96282/SpecialRubyJewel.png",
+    "name": "タイムロストルビー",
+    "namespace": "ITEM",
+    "refName": "Time-Lost Ruby",
+    "tags": [
+     "jewel",
+     "not_for_sale",
+     "str_radius_jewel",
+     "radius_jewel"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 66,
+  "name": "タイムロストルビー",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name87",
+     "tags": [
+      "Attribute",
+      "Resistance"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 18,
+       "min": 5,
+       "unscalable": false,
+       "value": 7
+      },
+      "stat": {
+       "better": 1,
+       "id": "reservation_efficiency_+%_of_herald_skills",
+       "matchers": [
+        {
+         "string": "へラルドスキルのリザーブ効率が#%増加する"
+        },
+        {
+         "negate": true,
+         "string": "へラルドスキルのリザーブ効率が#%減少する"
+        }
+       ],
+       "ref": "#% increased Reservation Efficiency of Herald Skills",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1697191405"
+         ],
+         "explicit": [
+          "explicit.stat_1697191405"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "へラルドスキルのリザーブ効率が#%増加する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name85",
+     "tags": [
+      "Damage",
+      "Attack"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 15,
+       "min": 9,
+       "unscalable": false,
+       "value": 12
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_chance_to_gain_onslaught_on_killing_blow_%",
+       "matchers": [
+        {
+         "string": "この武器でキリングヒット時に#%の確率で猛攻を獲得する"
+        }
+       ],
+       "ref": "#% chance to gain Onslaught on Killing Hits with this Weapon",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_1881230714"
+         ],
+         "explicit": [
+          "explicit.stat_1881230714"
+         ],
+         "fractured": [
+          "fractured.stat_1881230714"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "この武器でキリングヒット時に#%の確率で猛攻を獲得する"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 7,
+  "rarity": "Magic",
+  "rawText": "アイテムクラス: Jewel\nレアリティ: マジック\nPulsing タイムロストルビー of Warmth\n--------\n品質: +7% (augmented)\n--------\nアイテムレベル: 66\n--------\n{ プレフィックスモッド \"Name87\" (ティア: 3) — Attribute, Resistance }\nへラルドスキルのリザーブ効率が+7(5-18)%増加する\n{ サフィックスモッド \"Name85\" (ティア: 7) — Damage, Attack }\nこの武器でキリングヒット時に12(9-15)%の確率で猛攻を獲得する",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 18,
+       "min": 5,
+       "value": 7
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name87",
+        "tags": [
+         "Attribute",
+         "Resistance"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 18,
+          "min": 5,
+          "unscalable": false,
+          "value": 7
+         },
+         "stat": {
+          "better": 1,
+          "id": "reservation_efficiency_+%_of_herald_skills",
+          "matchers": [
+           {
+            "string": "へラルドスキルのリザーブ効率が#%増加する"
+           },
+           {
+            "negate": true,
+            "string": "へラルドスキルのリザーブ効率が#%減少する"
+           }
+          ],
+          "ref": "#% increased Reservation Efficiency of Herald Skills",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1697191405"
+            ],
+            "explicit": [
+             "explicit.stat_1697191405"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "へラルドスキルのリザーブ効率が#%増加する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 18,
+        "min": 5,
+        "unscalable": false,
+        "value": 7
+       },
+       "stat": {
+        "better": 1,
+        "id": "reservation_efficiency_+%_of_herald_skills",
+        "matchers": [
+         {
+          "string": "へラルドスキルのリザーブ効率が#%増加する"
+         },
+         {
+          "negate": true,
+          "string": "へラルドスキルのリザーブ効率が#%減少する"
+         }
+        ],
+        "ref": "#% increased Reservation Efficiency of Herald Skills",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1697191405"
+          ],
+          "explicit": [
+           "explicit.stat_1697191405"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "へラルドスキルのリザーブ効率が#%増加する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "reservation_efficiency_+%_of_herald_skills",
+     "matchers": [
+      {
+       "string": "へラルドスキルのリザーブ効率が#%増加する"
+      },
+      {
+       "negate": true,
+       "string": "へラルドスキルのリザーブ効率が#%減少する"
+      }
+     ],
+     "ref": "#% increased Reservation Efficiency of Herald Skills",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1697191405"
+       ],
+       "explicit": [
+        "explicit.stat_1697191405"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 15,
+       "min": 9,
+       "value": 12
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name85",
+        "tags": [
+         "Damage",
+         "Attack"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 15,
+          "min": 9,
+          "unscalable": false,
+          "value": 12
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_chance_to_gain_onslaught_on_killing_blow_%",
+          "matchers": [
+           {
+            "string": "この武器でキリングヒット時に#%の確率で猛攻を獲得する"
+           }
+          ],
+          "ref": "#% chance to gain Onslaught on Killing Hits with this Weapon",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_1881230714"
+            ],
+            "explicit": [
+             "explicit.stat_1881230714"
+            ],
+            "fractured": [
+             "fractured.stat_1881230714"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "この武器でキリングヒット時に#%の確率で猛攻を獲得する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 15,
+        "min": 9,
+        "unscalable": false,
+        "value": 12
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_chance_to_gain_onslaught_on_killing_blow_%",
+        "matchers": [
+         {
+          "string": "この武器でキリングヒット時に#%の確率で猛攻を獲得する"
+         }
+        ],
+        "ref": "#% chance to gain Onslaught on Killing Hits with this Weapon",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_1881230714"
+          ],
+          "explicit": [
+           "explicit.stat_1881230714"
+          ],
+          "fractured": [
+           "fractured.stat_1881230714"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "この武器でキリングヒット時に#%の確率で猛攻を獲得する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_chance_to_gain_onslaught_on_killing_blow_%",
+     "matchers": [
+      {
+       "string": "この武器でキリングヒット時に#%の確率で猛攻を獲得する"
+      }
+     ],
+     "ref": "#% chance to gain Onslaught on Killing Hits with this Weapon",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_1881230714"
+       ],
+       "explicit": [
+        "explicit.stat_1881230714"
+       ],
+       "fractured": [
+        "fractured.stat_1881230714"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

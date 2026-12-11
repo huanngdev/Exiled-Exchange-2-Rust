@@ -1,0 +1,944 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 0,
+   "empty": 2,
+   "normal": 2
+  },
+  "baseType": "Runeforged Makeshift Crossbow",
+  "category": "Crossbow",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Crossbow"
+   },
+   "h": 4,
+   "icon": "%NOT_FOUND%",
+   "name": "Runeforged Makeshift Crossbow",
+   "namespace": "ITEM",
+   "refName": "Runeforged Makeshift Crossbow",
+   "tags": [
+    "ezomyte_basetype",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Crossbow"
+    },
+    "h": 4,
+    "icon": "%NOT_FOUND%",
+    "name": "Runeforged Makeshift Crossbow",
+    "namespace": "ITEM",
+    "refName": "Runeforged Makeshift Crossbow",
+    "tags": [
+     "ezomyte_basetype",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 42,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Speed",
+      "Life"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 53,
+       "min": 28,
+       "unscalable": false,
+       "value": 37
+      },
+      "stat": {
+       "better": -1,
+       "id": "charm_charges_used_+%",
+       "matchers": [
+        {
+         "string": "#% increased Charm Charges used"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Charm Charges used"
+        }
+       ],
+       "ref": "#% reduced Charm Charges used",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1570770415"
+         ],
+         "explicit": [
+          "explicit.stat_1570770415"
+         ],
+         "fractured": [
+          "fractured.stat_1570770415"
+         ],
+         "implicit": [
+          "implicit.stat_1570770415"
+         ]
+        },
+        "inverted": true
+       }
+      },
+      "translation": {
+       "string": "#% increased Charm Charges used"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name79",
+     "tags": [
+      "Resistance",
+      "Mana"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 18.7,
+       "min": 14.3,
+       "unscalable": false,
+       "value": 15.1
+      },
+      "stat": {
+       "better": 1,
+       "id": "fire_spell_skill_gem_level_+",
+       "matchers": [
+        {
+         "string": "# to Level of all Fire Spell Skills"
+        }
+       ],
+       "ref": "# to Level of all Fire Spell Skills",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_591105508"
+         ],
+         "enchant": [
+          "enchant.stat_591105508"
+         ],
+         "explicit": [
+          "explicit.stat_591105508"
+         ],
+         "fractured": [
+          "fractured.stat_591105508"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to Level of all Fire Spell Skills"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name35",
+     "tags": [
+      "Caster",
+      "Damage"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 28,
+       "min": 4,
+       "unscalable": false,
+       "value": 25
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% increased Charm Charges gained"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Charm Charges gained",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2320654813"
+         ],
+         "explicit": [
+          "explicit.stat_2320654813"
+         ],
+         "fractured": [
+          "fractured.stat_2320654813"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% increased Charm Charges gained"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name73",
+     "tags": [
+      "Speed",
+      "Life"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 36,
+       "min": 23,
+       "unscalable": false,
+       "value": 26
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant #% increased Warcry Speed"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Warcry Speed",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_1602294220"
+         ],
+         "desecrated": [
+          "desecrated.stat_1602294220"
+         ],
+         "explicit": [
+          "explicit.stat_1602294220"
+         ],
+         "fractured": [
+          "fractured.stat_1602294220"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant #% increased Warcry Speed"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name92",
+     "tags": [
+      "Elemental",
+      "Resistance"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 27,
+       "min": 10,
+       "unscalable": false,
+       "value": 27
+      },
+      "stat": {
+       "better": 1,
+       "id": "attack_speed_+%_while_on_full_mana",
+       "matchers": [
+        {
+         "string": "#% increased Attack Speed while on Full Mana"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Attack Speed while on Full Mana"
+        }
+       ],
+       "ref": "#% increased Attack Speed while on Full Mana",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_4145314483"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Attack Speed while on Full Mana"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: Crossbow\nRarity: Rare\nDoom Storm\nRuneforged Makeshift Crossbow\n--------\nPhysical Damage: 9-75 (augmented)\nElemental Damage: 18-38 (fire), 3-19 (cold)\nCritical Hit Chance: 7.37%\nAttacks per Second: 1.57\nReload Time: 0.65\n--------\nRequires: Level 3, 53 Intelligence\n--------\nItem Level: 42\n--------\n{ Implicit Modifier — Speed, Life }\n37(28-53)% increased Charm Charges used\n--------\n{ Prefix Modifier \"Name79\" (Tier: 6) — Resistance, Mana }\n15.1(14.3-18.7) to Level of all Fire Spell Skills\n{ Suffix Modifier \"Name35\" (Tier: 8) — Caster, Damage }\nNotable Passive Skills in Radius also grant +25(4-28)% increased Charm Charges gained\n{ Suffix Modifier \"Name73\" (Tier: 4) — Speed, Life }\nSmall Passive Skills in Radius also grant 26(23-36)% increased Warcry Speed\n{ Suffix Modifier \"Name92\" (Tier: 3) — Elemental, Resistance }\n+27(10-27)% increased Attack Speed while on Full Mana",
+  "requires": {
+   "dex": 0,
+   "int": 53,
+   "level": 3,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 53,
+       "min": 28,
+       "value": 37
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Speed",
+         "Life"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 53,
+          "min": 28,
+          "unscalable": false,
+          "value": 37
+         },
+         "stat": {
+          "better": -1,
+          "id": "charm_charges_used_+%",
+          "matchers": [
+           {
+            "string": "#% increased Charm Charges used"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Charm Charges used"
+           }
+          ],
+          "ref": "#% reduced Charm Charges used",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1570770415"
+            ],
+            "explicit": [
+             "explicit.stat_1570770415"
+            ],
+            "fractured": [
+             "fractured.stat_1570770415"
+            ],
+            "implicit": [
+             "implicit.stat_1570770415"
+            ]
+           },
+           "inverted": true
+          }
+         },
+         "translation": {
+          "string": "#% increased Charm Charges used"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 53,
+        "min": 28,
+        "unscalable": false,
+        "value": 37
+       },
+       "stat": {
+        "better": -1,
+        "id": "charm_charges_used_+%",
+        "matchers": [
+         {
+          "string": "#% increased Charm Charges used"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Charm Charges used"
+         }
+        ],
+        "ref": "#% reduced Charm Charges used",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1570770415"
+          ],
+          "explicit": [
+           "explicit.stat_1570770415"
+          ],
+          "fractured": [
+           "fractured.stat_1570770415"
+          ],
+          "implicit": [
+           "implicit.stat_1570770415"
+          ]
+         },
+         "inverted": true
+        }
+       },
+       "translation": {
+        "string": "#% increased Charm Charges used"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": -1,
+     "id": "charm_charges_used_+%",
+     "matchers": [
+      {
+       "string": "#% increased Charm Charges used"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Charm Charges used"
+      }
+     ],
+     "ref": "#% reduced Charm Charges used",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1570770415"
+       ],
+       "explicit": [
+        "explicit.stat_1570770415"
+       ],
+       "fractured": [
+        "fractured.stat_1570770415"
+       ],
+       "implicit": [
+        "implicit.stat_1570770415"
+       ]
+      },
+      "inverted": true
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 18.7,
+       "min": 14.3,
+       "value": 15.1
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name79",
+        "tags": [
+         "Resistance",
+         "Mana"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 18.7,
+          "min": 14.3,
+          "unscalable": false,
+          "value": 15.1
+         },
+         "stat": {
+          "better": 1,
+          "id": "fire_spell_skill_gem_level_+",
+          "matchers": [
+           {
+            "string": "# to Level of all Fire Spell Skills"
+           }
+          ],
+          "ref": "# to Level of all Fire Spell Skills",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_591105508"
+            ],
+            "enchant": [
+             "enchant.stat_591105508"
+            ],
+            "explicit": [
+             "explicit.stat_591105508"
+            ],
+            "fractured": [
+             "fractured.stat_591105508"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Level of all Fire Spell Skills"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 18.7,
+        "min": 14.3,
+        "unscalable": false,
+        "value": 15.1
+       },
+       "stat": {
+        "better": 1,
+        "id": "fire_spell_skill_gem_level_+",
+        "matchers": [
+         {
+          "string": "# to Level of all Fire Spell Skills"
+         }
+        ],
+        "ref": "# to Level of all Fire Spell Skills",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_591105508"
+          ],
+          "enchant": [
+           "enchant.stat_591105508"
+          ],
+          "explicit": [
+           "explicit.stat_591105508"
+          ],
+          "fractured": [
+           "fractured.stat_591105508"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to Level of all Fire Spell Skills"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "fire_spell_skill_gem_level_+",
+     "matchers": [
+      {
+       "string": "# to Level of all Fire Spell Skills"
+      }
+     ],
+     "ref": "# to Level of all Fire Spell Skills",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_591105508"
+       ],
+       "enchant": [
+        "enchant.stat_591105508"
+       ],
+       "explicit": [
+        "explicit.stat_591105508"
+       ],
+       "fractured": [
+        "fractured.stat_591105508"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 28,
+       "min": 4,
+       "value": 25
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name35",
+        "tags": [
+         "Caster",
+         "Damage"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 28,
+          "min": 4,
+          "unscalable": false,
+          "value": 25
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% increased Charm Charges gained"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Charm Charges gained",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2320654813"
+            ],
+            "explicit": [
+             "explicit.stat_2320654813"
+            ],
+            "fractured": [
+             "fractured.stat_2320654813"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% increased Charm Charges gained"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 28,
+        "min": 4,
+        "unscalable": false,
+        "value": 25
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% increased Charm Charges gained"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Charm Charges gained",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2320654813"
+          ],
+          "explicit": [
+           "explicit.stat_2320654813"
+          ],
+          "fractured": [
+           "fractured.stat_2320654813"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% increased Charm Charges gained"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% increased Charm Charges gained"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Charm Charges gained",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2320654813"
+       ],
+       "explicit": [
+        "explicit.stat_2320654813"
+       ],
+       "fractured": [
+        "fractured.stat_2320654813"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 36,
+       "min": 23,
+       "value": 26
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name73",
+        "tags": [
+         "Speed",
+         "Life"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 36,
+          "min": 23,
+          "unscalable": false,
+          "value": 26
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant #% increased Warcry Speed"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Warcry Speed",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_1602294220"
+            ],
+            "desecrated": [
+             "desecrated.stat_1602294220"
+            ],
+            "explicit": [
+             "explicit.stat_1602294220"
+            ],
+            "fractured": [
+             "fractured.stat_1602294220"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant #% increased Warcry Speed"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 36,
+        "min": 23,
+        "unscalable": false,
+        "value": 26
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant #% increased Warcry Speed"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Warcry Speed",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_1602294220"
+          ],
+          "desecrated": [
+           "desecrated.stat_1602294220"
+          ],
+          "explicit": [
+           "explicit.stat_1602294220"
+          ],
+          "fractured": [
+           "fractured.stat_1602294220"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant #% increased Warcry Speed"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant #% increased Warcry Speed"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Warcry Speed",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_1602294220"
+       ],
+       "desecrated": [
+        "desecrated.stat_1602294220"
+       ],
+       "explicit": [
+        "explicit.stat_1602294220"
+       ],
+       "fractured": [
+        "fractured.stat_1602294220"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 27,
+       "min": 10,
+       "value": 27
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name92",
+        "tags": [
+         "Elemental",
+         "Resistance"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 27,
+          "min": 10,
+          "unscalable": false,
+          "value": 27
+         },
+         "stat": {
+          "better": 1,
+          "id": "attack_speed_+%_while_on_full_mana",
+          "matchers": [
+           {
+            "string": "#% increased Attack Speed while on Full Mana"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Attack Speed while on Full Mana"
+           }
+          ],
+          "ref": "#% increased Attack Speed while on Full Mana",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_4145314483"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Attack Speed while on Full Mana"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 27,
+        "min": 10,
+        "unscalable": false,
+        "value": 27
+       },
+       "stat": {
+        "better": 1,
+        "id": "attack_speed_+%_while_on_full_mana",
+        "matchers": [
+         {
+          "string": "#% increased Attack Speed while on Full Mana"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Attack Speed while on Full Mana"
+         }
+        ],
+        "ref": "#% increased Attack Speed while on Full Mana",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_4145314483"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Attack Speed while on Full Mana"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "attack_speed_+%_while_on_full_mana",
+     "matchers": [
+      {
+       "string": "#% increased Attack Speed while on Full Mana"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Attack Speed while on Full Mana"
+      }
+     ],
+     "ref": "#% increased Attack Speed while on Full Mana",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_4145314483"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.57,
+  "weaponCRIT": 7.37,
+  "weaponELEMENTAL": 39,
+  "weaponPHYSICAL": 42,
+  "weaponRELOAD": 0.65
+ }
+}

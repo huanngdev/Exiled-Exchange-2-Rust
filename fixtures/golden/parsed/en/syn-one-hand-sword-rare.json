@@ -1,0 +1,1089 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 2,
+   "empty": 2,
+   "normal": 1
+  },
+  "baseType": "Messer",
+  "category": "One Hand Sword",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "One Hand Sword"
+   },
+   "h": 3,
+   "icon": "%NOT_FOUND%",
+   "name": "Messer",
+   "namespace": "ITEM",
+   "refName": "Messer",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "One Hand Sword"
+    },
+    "h": 3,
+    "icon": "%NOT_FOUND%",
+    "name": "Messer",
+    "namespace": "ITEM",
+    "refName": "Messer",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 74,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attack",
+      "Life"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 9,
+       "min": 7,
+       "unscalable": false,
+       "value": 9
+      },
+      "stat": {
+       "better": 1,
+       "dp": true,
+       "id": "base_life_regeneration_rate_per_minute",
+       "matchers": [
+        {
+         "string": "# Life Regeneration per second"
+        }
+       ],
+       "ref": "# Life Regeneration per second",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3325883026"
+         ],
+         "explicit": [
+          "explicit.stat_3325883026"
+         ],
+         "fractured": [
+          "fractured.stat_3325883026"
+         ],
+         "implicit": [
+          "implicit.stat_3325883026"
+         ],
+         "rune": [
+          "rune.stat_3325883026"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# Life Regeneration per second"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name30",
+     "tags": [
+      "Speed",
+      "Mana"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 24,
+       "min": 16,
+       "unscalable": false,
+       "value": 22
+      },
+      "stat": {
+       "better": 1,
+       "fromAreaMods": true,
+       "id": "map_additional_player_maximum_resistances_%",
+       "matchers": [
+        {
+         "string": "#% maximum Player Resistances"
+        }
+       ],
+       "ref": "#% maximum Player Resistances",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3376488707"
+         ],
+         "explicit": [
+          "explicit.stat_3376488707"
+         ],
+         "fractured": [
+          "fractured.stat_3376488707"
+         ],
+         "sanctum": [
+          "sanctum.stat_3376488707"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% maximum Player Resistances"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name47",
+     "tags": [
+      "Attribute",
+      "Life"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 30,
+       "min": 15,
+       "unscalable": false,
+       "value": 16
+      },
+      "stat": {
+       "better": 1,
+       "id": "unique_redblade_banner_enemies_in_presence_monster_power_+%_final",
+       "matchers": [
+        {
+         "string": "Enemies in your Presence count as having #% more Power"
+        },
+        {
+         "negate": true,
+         "string": "Enemies in your Presence count as having #% less Power"
+        },
+        {
+         "string": "Enemies in your Presence count as having double Power",
+         "value": 100
+        }
+       ],
+       "ref": "Enemies in your Presence count as having double Power",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2836928993"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Enemies in your Presence count as having #% more Power"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name56",
+     "tags": [
+      "Damage",
+      "Attribute"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 16,
+       "min": 11,
+       "unscalable": false,
+       "value": 11
+      },
+      "stat": {
+       "better": 1,
+       "id": "recoup_%_of_damage_taken_from_enemies_with_open_weakness_as_life",
+       "matchers": [
+        {
+         "string": "#% of damage taken from enemies with an Open Weakness Recouped as Life"
+        }
+       ],
+       "ref": "#% of damage taken from enemies with an Open Weakness Recouped as Life",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2285766967"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% of damage taken from enemies with an Open Weakness Recouped as Life"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name9",
+     "tags": [
+      "Attack",
+      "Resistance"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 23,
+       "unscalable": false,
+       "value": 23
+      },
+      "stat": {
+       "better": 1,
+       "id": "movement_speed_+%_while_affected_by_ailment",
+       "matchers": [
+        {
+         "string": "#% increased Movement Speed while affected by an Ailment"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Movement Speed while affected by an Ailment"
+        }
+       ],
+       "ref": "#% increased Movement Speed while affected by an Ailment",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_610276769"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Movement Speed while affected by an Ailment"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name49",
+     "tags": [
+      "Attribute",
+      "Attack"
+     ],
+     "tier": 2,
+     "type": "desecrated"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 48.2,
+       "min": 28.5,
+       "unscalable": false,
+       "value": 32.9
+      },
+      "stat": {
+       "better": 1,
+       "id": "body_armour_evasion_rating_+%",
+       "matchers": [
+        {
+         "string": "#% increased Evasion Rating from Equipped Body Armour"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Evasion Rating from Equipped Body Armour"
+        }
+       ],
+       "ref": "#% increased Evasion Rating from Equipped Body Armour",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3509362078"
+         ],
+         "explicit": [
+          "explicit.stat_3509362078"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Evasion Rating from Equipped Body Armour"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: One Hand Sword\nRarity: Rare\nDoom Storm\nMesser\n--------\nPhysical Damage: 18-80 (augmented)\nElemental Damage: 9-57 (fire), 5-19 (cold)\nCritical Hit Chance: 6.72%\nAttacks per Second: 1.48\n--------\nRequires: Level 76, 124 Dexterity\n--------\nSockets: S S\n--------\nItem Level: 74\n--------\n{ Implicit Modifier — Attack, Life }\n9(7-9) Life Regeneration per second\n--------\n{ Prefix Modifier \"Name30\" (Tier: 7) — Speed, Mana }\n22(16-24)% maximum Player Resistances\n{ Prefix Modifier \"Name47\" (Tier: 3) — Attribute, Life }\nEnemies in your Presence count as having +16(15-30)% more Power\n{ Prefix Modifier \"Name56\" (Tier: 1) — Damage, Attribute }\n11(11-16)% of damage taken from enemies with an Open Weakness Recouped as Life\n{ Suffix Modifier \"Name9\" (Tier: 9) — Attack, Resistance }\n23(23-26)% increased Movement Speed while affected by an Ailment\n{ Desecrated Prefix Modifier \"Name49\" (Tier: 2) — Attribute, Attack }\n+32.9(28.5-48.2)% increased Evasion Rating from Equipped Body Armour",
+  "requires": {
+   "dex": 124,
+   "int": 0,
+   "level": 76,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 9,
+       "min": 7,
+       "value": 9
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attack",
+         "Life"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 9,
+          "min": 7,
+          "unscalable": false,
+          "value": 9
+         },
+         "stat": {
+          "better": 1,
+          "dp": true,
+          "id": "base_life_regeneration_rate_per_minute",
+          "matchers": [
+           {
+            "string": "# Life Regeneration per second"
+           }
+          ],
+          "ref": "# Life Regeneration per second",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3325883026"
+            ],
+            "explicit": [
+             "explicit.stat_3325883026"
+            ],
+            "fractured": [
+             "fractured.stat_3325883026"
+            ],
+            "implicit": [
+             "implicit.stat_3325883026"
+            ],
+            "rune": [
+             "rune.stat_3325883026"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# Life Regeneration per second"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 9,
+        "min": 7,
+        "unscalable": false,
+        "value": 9
+       },
+       "stat": {
+        "better": 1,
+        "dp": true,
+        "id": "base_life_regeneration_rate_per_minute",
+        "matchers": [
+         {
+          "string": "# Life Regeneration per second"
+         }
+        ],
+        "ref": "# Life Regeneration per second",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3325883026"
+          ],
+          "explicit": [
+           "explicit.stat_3325883026"
+          ],
+          "fractured": [
+           "fractured.stat_3325883026"
+          ],
+          "implicit": [
+           "implicit.stat_3325883026"
+          ],
+          "rune": [
+           "rune.stat_3325883026"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# Life Regeneration per second"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "dp": true,
+     "id": "base_life_regeneration_rate_per_minute",
+     "matchers": [
+      {
+       "string": "# Life Regeneration per second"
+      }
+     ],
+     "ref": "# Life Regeneration per second",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3325883026"
+       ],
+       "explicit": [
+        "explicit.stat_3325883026"
+       ],
+       "fractured": [
+        "fractured.stat_3325883026"
+       ],
+       "implicit": [
+        "implicit.stat_3325883026"
+       ],
+       "rune": [
+        "rune.stat_3325883026"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 24,
+       "min": 16,
+       "value": 22
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name30",
+        "tags": [
+         "Speed",
+         "Mana"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 24,
+          "min": 16,
+          "unscalable": false,
+          "value": 22
+         },
+         "stat": {
+          "better": 1,
+          "fromAreaMods": true,
+          "id": "map_additional_player_maximum_resistances_%",
+          "matchers": [
+           {
+            "string": "#% maximum Player Resistances"
+           }
+          ],
+          "ref": "#% maximum Player Resistances",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3376488707"
+            ],
+            "explicit": [
+             "explicit.stat_3376488707"
+            ],
+            "fractured": [
+             "fractured.stat_3376488707"
+            ],
+            "sanctum": [
+             "sanctum.stat_3376488707"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% maximum Player Resistances"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 24,
+        "min": 16,
+        "unscalable": false,
+        "value": 22
+       },
+       "stat": {
+        "better": 1,
+        "fromAreaMods": true,
+        "id": "map_additional_player_maximum_resistances_%",
+        "matchers": [
+         {
+          "string": "#% maximum Player Resistances"
+         }
+        ],
+        "ref": "#% maximum Player Resistances",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3376488707"
+          ],
+          "explicit": [
+           "explicit.stat_3376488707"
+          ],
+          "fractured": [
+           "fractured.stat_3376488707"
+          ],
+          "sanctum": [
+           "sanctum.stat_3376488707"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% maximum Player Resistances"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "fromAreaMods": true,
+     "id": "map_additional_player_maximum_resistances_%",
+     "matchers": [
+      {
+       "string": "#% maximum Player Resistances"
+      }
+     ],
+     "ref": "#% maximum Player Resistances",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3376488707"
+       ],
+       "explicit": [
+        "explicit.stat_3376488707"
+       ],
+       "fractured": [
+        "fractured.stat_3376488707"
+       ],
+       "sanctum": [
+        "sanctum.stat_3376488707"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 30,
+       "min": 15,
+       "value": 16
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name47",
+        "tags": [
+         "Attribute",
+         "Life"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 30,
+          "min": 15,
+          "unscalable": false,
+          "value": 16
+         },
+         "stat": {
+          "better": 1,
+          "id": "unique_redblade_banner_enemies_in_presence_monster_power_+%_final",
+          "matchers": [
+           {
+            "string": "Enemies in your Presence count as having #% more Power"
+           },
+           {
+            "negate": true,
+            "string": "Enemies in your Presence count as having #% less Power"
+           },
+           {
+            "string": "Enemies in your Presence count as having double Power",
+            "value": 100
+           }
+          ],
+          "ref": "Enemies in your Presence count as having double Power",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2836928993"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Enemies in your Presence count as having #% more Power"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 30,
+        "min": 15,
+        "unscalable": false,
+        "value": 16
+       },
+       "stat": {
+        "better": 1,
+        "id": "unique_redblade_banner_enemies_in_presence_monster_power_+%_final",
+        "matchers": [
+         {
+          "string": "Enemies in your Presence count as having #% more Power"
+         },
+         {
+          "negate": true,
+          "string": "Enemies in your Presence count as having #% less Power"
+         },
+         {
+          "string": "Enemies in your Presence count as having double Power",
+          "value": 100
+         }
+        ],
+        "ref": "Enemies in your Presence count as having double Power",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2836928993"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Enemies in your Presence count as having #% more Power"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "unique_redblade_banner_enemies_in_presence_monster_power_+%_final",
+     "matchers": [
+      {
+       "string": "Enemies in your Presence count as having #% more Power"
+      },
+      {
+       "negate": true,
+       "string": "Enemies in your Presence count as having #% less Power"
+      },
+      {
+       "string": "Enemies in your Presence count as having double Power",
+       "value": 100
+      }
+     ],
+     "ref": "Enemies in your Presence count as having double Power",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2836928993"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 16,
+       "min": 11,
+       "value": 11
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name56",
+        "tags": [
+         "Damage",
+         "Attribute"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 16,
+          "min": 11,
+          "unscalable": false,
+          "value": 11
+         },
+         "stat": {
+          "better": 1,
+          "id": "recoup_%_of_damage_taken_from_enemies_with_open_weakness_as_life",
+          "matchers": [
+           {
+            "string": "#% of damage taken from enemies with an Open Weakness Recouped as Life"
+           }
+          ],
+          "ref": "#% of damage taken from enemies with an Open Weakness Recouped as Life",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2285766967"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% of damage taken from enemies with an Open Weakness Recouped as Life"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 16,
+        "min": 11,
+        "unscalable": false,
+        "value": 11
+       },
+       "stat": {
+        "better": 1,
+        "id": "recoup_%_of_damage_taken_from_enemies_with_open_weakness_as_life",
+        "matchers": [
+         {
+          "string": "#% of damage taken from enemies with an Open Weakness Recouped as Life"
+         }
+        ],
+        "ref": "#% of damage taken from enemies with an Open Weakness Recouped as Life",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2285766967"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% of damage taken from enemies with an Open Weakness Recouped as Life"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "recoup_%_of_damage_taken_from_enemies_with_open_weakness_as_life",
+     "matchers": [
+      {
+       "string": "#% of damage taken from enemies with an Open Weakness Recouped as Life"
+      }
+     ],
+     "ref": "#% of damage taken from enemies with an Open Weakness Recouped as Life",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2285766967"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 23,
+       "value": 23
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name9",
+        "tags": [
+         "Attack",
+         "Resistance"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 23,
+          "unscalable": false,
+          "value": 23
+         },
+         "stat": {
+          "better": 1,
+          "id": "movement_speed_+%_while_affected_by_ailment",
+          "matchers": [
+           {
+            "string": "#% increased Movement Speed while affected by an Ailment"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Movement Speed while affected by an Ailment"
+           }
+          ],
+          "ref": "#% increased Movement Speed while affected by an Ailment",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_610276769"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Movement Speed while affected by an Ailment"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 23,
+        "unscalable": false,
+        "value": 23
+       },
+       "stat": {
+        "better": 1,
+        "id": "movement_speed_+%_while_affected_by_ailment",
+        "matchers": [
+         {
+          "string": "#% increased Movement Speed while affected by an Ailment"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Movement Speed while affected by an Ailment"
+         }
+        ],
+        "ref": "#% increased Movement Speed while affected by an Ailment",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_610276769"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Movement Speed while affected by an Ailment"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "movement_speed_+%_while_affected_by_ailment",
+     "matchers": [
+      {
+       "string": "#% increased Movement Speed while affected by an Ailment"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Movement Speed while affected by an Ailment"
+      }
+     ],
+     "ref": "#% increased Movement Speed while affected by an Ailment",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_610276769"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 48.2,
+       "min": 28.5,
+       "value": 32.9
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name49",
+        "tags": [
+         "Attribute",
+         "Attack"
+        ],
+        "tier": 2,
+        "type": "desecrated"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 48.2,
+          "min": 28.5,
+          "unscalable": false,
+          "value": 32.9
+         },
+         "stat": {
+          "better": 1,
+          "id": "body_armour_evasion_rating_+%",
+          "matchers": [
+           {
+            "string": "#% increased Evasion Rating from Equipped Body Armour"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Evasion Rating from Equipped Body Armour"
+           }
+          ],
+          "ref": "#% increased Evasion Rating from Equipped Body Armour",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3509362078"
+            ],
+            "explicit": [
+             "explicit.stat_3509362078"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Evasion Rating from Equipped Body Armour"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 48.2,
+        "min": 28.5,
+        "unscalable": false,
+        "value": 32.9
+       },
+       "stat": {
+        "better": 1,
+        "id": "body_armour_evasion_rating_+%",
+        "matchers": [
+         {
+          "string": "#% increased Evasion Rating from Equipped Body Armour"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Evasion Rating from Equipped Body Armour"
+         }
+        ],
+        "ref": "#% increased Evasion Rating from Equipped Body Armour",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3509362078"
+          ],
+          "explicit": [
+           "explicit.stat_3509362078"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Evasion Rating from Equipped Body Armour"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "body_armour_evasion_rating_+%",
+     "matchers": [
+      {
+       "string": "#% increased Evasion Rating from Equipped Body Armour"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Evasion Rating from Equipped Body Armour"
+      }
+     ],
+     "ref": "#% increased Evasion Rating from Equipped Body Armour",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3509362078"
+       ],
+       "explicit": [
+        "explicit.stat_3509362078"
+       ]
+      }
+     }
+    },
+    "type": "desecrated"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.48,
+  "weaponCRIT": 6.72,
+  "weaponELEMENTAL": 45,
+  "weaponPHYSICAL": 49
+ }
+}

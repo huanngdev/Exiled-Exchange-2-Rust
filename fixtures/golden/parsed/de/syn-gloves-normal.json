@@ -1,0 +1,70 @@
+{
+ "ok": {
+  "armourES": 15,
+  "basePercentile": 0,
+  "category": "Gloves",
+  "influences": [],
+  "info": {
+   "armour": {
+    "es": [
+     15,
+     15
+    ]
+   },
+   "craftable": {
+    "category": "Gloves"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvQmFzZXR5cGVzL0dsb3Zlc0ludDAyIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/5da448ad79/GlovesInt02.png",
+   "name": "Runengeschmiedete Düstere Handschuhe",
+   "namespace": "ITEM",
+   "refName": "Runeforged Sombre Gloves",
+   "tags": [
+    "int_armour",
+    "ezomyte_basetype",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "es": [
+      15,
+      15
+     ]
+    },
+    "craftable": {
+     "category": "Gloves"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvQmFzZXR5cGVzL0dsb3Zlc0ludDAyIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/5da448ad79/GlovesInt02.png",
+    "name": "Runengeschmiedete Düstere Handschuhe",
+    "namespace": "ITEM",
+    "refName": "Runeforged Sombre Gloves",
+    "tags": [
+     "int_armour",
+     "ezomyte_basetype",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 8,
+  "name": "Runengeschmiedete Düstere Handschuhe",
+  "newMods": [],
+  "quality": 2,
+  "rarity": "Normal",
+  "rawText": "Gegenstandsklasse: Gloves\nSeltenheit: Normal\nSuperior Runengeschmiedete Düstere Handschuhe\n--------\nQualität: +2% (augmented)\nEnergieschild: 15\n--------\nErfordert: Stufe 61, 77 Geschick \n--------\nGegenstandsstufe: 8",
+  "requires": {
+   "dex": 77,
+   "int": 0,
+   "level": 61,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Currency"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9GaXJlRXNzZW5jZVBlcmZlY3QiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/d5669e7c9c/FireEssencePerfect.png",
+   "name": "Perfect Essence of Flames",
+   "namespace": "ITEM",
+   "refName": "Perfect Essence of Flames",
+   "tags": [
+    "essence"
+   ],
+   "tradeTag": "perfect-essence-of-flames",
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Currency"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9GaXJlRXNzZW5jZVBlcmZlY3QiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/d5669e7c9c/FireEssencePerfect.png",
+    "name": "Perfect Essence of Flames",
+    "namespace": "ITEM",
+    "refName": "Perfect Essence of Flames",
+    "tags": [
+     "essence"
+    ],
+    "tradeTag": "perfect-essence-of-flames",
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Perfect Essence of Flames",
+  "newMods": [],
+  "rawText": "Item Class: Stackable Currency\nRarity: Currency\nPerfect Essence of Flames\n--------\nStack Size: 50/40\n--------\nSomething happens when used.",
+  "stackSize": {
+   "max": 40,
+   "value": 50
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

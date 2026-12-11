@@ -1,0 +1,13 @@
+Clase de objeto: Skill Gems
+Rareza: Gema
+Rayo atronador
+--------
+Spell, AoE, Fire
+Nivel: 2
+Calidad: +1% (augmented)
+--------
+Requiere: Nivel 78, 19 Inteligencia
+--------
+Deals fire damage.
+--------
+Engarces: G G

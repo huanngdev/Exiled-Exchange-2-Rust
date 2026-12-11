@@ -1,0 +1,1128 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "baseType": "Extended Cleaver",
+  "category": "One Hand Axe",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "One Hand Axe"
+   },
+   "h": 3,
+   "icon": "%NOT_FOUND%",
+   "name": "Extended Cleaver",
+   "namespace": "ITEM",
+   "refName": "Extended Cleaver",
+   "tags": [
+    "maraketh_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "One Hand Axe"
+    },
+    "h": 3,
+    "icon": "%NOT_FOUND%",
+    "name": "Extended Cleaver",
+    "namespace": "ITEM",
+    "refName": "Extended Cleaver",
+    "tags": [
+     "maraketh_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 32,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attribute",
+      "Elemental"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 39,
+       "min": 17,
+       "unscalable": false,
+       "value": 18
+      },
+      "stat": {
+       "better": 1,
+       "id": "flask_mana_to_recover_+%",
+       "matchers": [
+        {
+         "string": "#% increased Mana Recovery from Flasks"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Mana Recovery from Flasks"
+        }
+       ],
+       "ref": "#% increased Mana Recovery from Flasks",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2222186378"
+         ],
+         "explicit": [
+          "explicit.stat_2222186378"
+         ],
+         "fractured": [
+          "fractured.stat_2222186378"
+         ],
+         "implicit": [
+          "implicit.stat_2222186378"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Mana Recovery from Flasks"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name18",
+     "tags": [
+      "Defences",
+      "Elemental"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 29,
+       "min": 9,
+       "unscalable": false,
+       "value": 9
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_flask_amount_to_recover_+%_when_on_low_mana",
+       "matchers": [
+        {
+         "string": "#% more Recovery if used while on Low Mana"
+        }
+       ],
+       "ref": "#% more Recovery if used while on Low Mana",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3276224428"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% more Recovery if used while on Low Mana"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name75",
+     "tags": [
+      "Speed",
+      "Attack"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 8,
+       "min": 6,
+       "unscalable": false,
+       "value": 8
+      },
+      "stat": {
+       "better": 1,
+       "id": "spell_skill_gem_level_+",
+       "matchers": [
+        {
+         "string": "# to Level of all Spell Skills"
+        }
+       ],
+       "ref": "# to Level of all Spell Skills",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_124131830"
+         ],
+         "desecrated": [
+          "desecrated.stat_124131830"
+         ],
+         "explicit": [
+          "explicit.stat_124131830"
+         ],
+         "fractured": [
+          "fractured.stat_124131830"
+         ],
+         "rune": [
+          "rune.stat_124131830"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to Level of all Spell Skills"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name71",
+     "tags": [
+      "Attribute"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 27,
+       "min": 7,
+       "unscalable": false,
+       "value": 24
+      },
+      "stat": {
+       "better": 1,
+       "id": "blind_effect_+%",
+       "matchers": [
+        {
+         "string": "#% increased Blind Effect"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Blind Effect"
+        }
+       ],
+       "ref": "#% increased Blind Effect",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1585769763"
+         ],
+         "explicit": [
+          "explicit.stat_1585769763"
+         ],
+         "fractured": [
+          "fractured.stat_1585769763"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Blind Effect"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name79",
+     "tags": [
+      "Attack",
+      "Mana"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 16,
+       "min": 7,
+       "unscalable": false,
+       "value": 15
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% increased Mana Flask Charges gained"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Mana Flask Charges gained",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3171212276"
+         ],
+         "explicit": [
+          "explicit.stat_3171212276"
+         ],
+         "fractured": [
+          "fractured.stat_3171212276"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% increased Mana Flask Charges gained"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name54",
+     "tags": [
+      "Resistance"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 43,
+       "min": 28,
+       "unscalable": false,
+       "value": 28
+      },
+      "stat": {
+       "better": 1,
+       "id": "gain_x_rage_on_melee_hit",
+       "matchers": [
+        {
+         "string": "Gain # Rage on Melee Hit"
+        }
+       ],
+       "ref": "Gain # Rage on Melee Hit",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_2709367754"
+         ],
+         "desecrated": [
+          "desecrated.stat_2709367754"
+         ],
+         "explicit": [
+          "explicit.stat_2709367754"
+         ],
+         "fractured": [
+          "fractured.stat_2709367754"
+         ],
+         "rune": [
+          "rune.stat_2709367754"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Gain # Rage on Melee Hit"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: One Hand Axe\nRarity: Rare\nDoom Storm\nExtended Cleaver\n--------\nPhysical Damage: 32-83 (augmented)\nElemental Damage: 12-49 (fire), 3-11 (cold)\nCritical Hit Chance: 6.22%\nAttacks per Second: 1.85\n--------\nRequires: Level 7, 148 Dexterity\n--------\nItem Level: 32\n--------\n{ Implicit Modifier — Attribute, Elemental }\n+18(17-39)% increased Mana Recovery from Flasks\n--------\n{ Prefix Modifier \"Name18\" (Tier: 9) — Defences, Elemental }\n9(9-29)% more Recovery if used while on Low Mana\n{ Prefix Modifier \"Name75\" (Tier: 5) — Speed, Attack }\n+8(6-8) to Level of all Spell Skills\n{ Suffix Modifier \"Name71\" (Tier: 4) — Attribute }\n24(7-27)% increased Blind Effect\n{ Suffix Modifier \"Name79\" (Tier: 2) — Attack, Mana }\nNotable Passive Skills in Radius also grant 15(7-16)% increased Mana Flask Charges gained\n{ Suffix Modifier \"Name54\" (Tier: 8) — Resistance }\nGain 28(28-43) Rage on Melee Hit",
+  "requires": {
+   "dex": 148,
+   "int": 0,
+   "level": 7,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 39,
+       "min": 17,
+       "value": 18
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute",
+         "Elemental"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 39,
+          "min": 17,
+          "unscalable": false,
+          "value": 18
+         },
+         "stat": {
+          "better": 1,
+          "id": "flask_mana_to_recover_+%",
+          "matchers": [
+           {
+            "string": "#% increased Mana Recovery from Flasks"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Mana Recovery from Flasks"
+           }
+          ],
+          "ref": "#% increased Mana Recovery from Flasks",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2222186378"
+            ],
+            "explicit": [
+             "explicit.stat_2222186378"
+            ],
+            "fractured": [
+             "fractured.stat_2222186378"
+            ],
+            "implicit": [
+             "implicit.stat_2222186378"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Mana Recovery from Flasks"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 39,
+        "min": 17,
+        "unscalable": false,
+        "value": 18
+       },
+       "stat": {
+        "better": 1,
+        "id": "flask_mana_to_recover_+%",
+        "matchers": [
+         {
+          "string": "#% increased Mana Recovery from Flasks"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Mana Recovery from Flasks"
+         }
+        ],
+        "ref": "#% increased Mana Recovery from Flasks",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2222186378"
+          ],
+          "explicit": [
+           "explicit.stat_2222186378"
+          ],
+          "fractured": [
+           "fractured.stat_2222186378"
+          ],
+          "implicit": [
+           "implicit.stat_2222186378"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Mana Recovery from Flasks"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "flask_mana_to_recover_+%",
+     "matchers": [
+      {
+       "string": "#% increased Mana Recovery from Flasks"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Mana Recovery from Flasks"
+      }
+     ],
+     "ref": "#% increased Mana Recovery from Flasks",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2222186378"
+       ],
+       "explicit": [
+        "explicit.stat_2222186378"
+       ],
+       "fractured": [
+        "fractured.stat_2222186378"
+       ],
+       "implicit": [
+        "implicit.stat_2222186378"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 29,
+       "min": 9,
+       "value": 9
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name18",
+        "tags": [
+         "Defences",
+         "Elemental"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 29,
+          "min": 9,
+          "unscalable": false,
+          "value": 9
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_flask_amount_to_recover_+%_when_on_low_mana",
+          "matchers": [
+           {
+            "string": "#% more Recovery if used while on Low Mana"
+           }
+          ],
+          "ref": "#% more Recovery if used while on Low Mana",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3276224428"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% more Recovery if used while on Low Mana"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 29,
+        "min": 9,
+        "unscalable": false,
+        "value": 9
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_flask_amount_to_recover_+%_when_on_low_mana",
+        "matchers": [
+         {
+          "string": "#% more Recovery if used while on Low Mana"
+         }
+        ],
+        "ref": "#% more Recovery if used while on Low Mana",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3276224428"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% more Recovery if used while on Low Mana"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_flask_amount_to_recover_+%_when_on_low_mana",
+     "matchers": [
+      {
+       "string": "#% more Recovery if used while on Low Mana"
+      }
+     ],
+     "ref": "#% more Recovery if used while on Low Mana",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3276224428"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 8,
+       "min": 6,
+       "value": 8
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name75",
+        "tags": [
+         "Speed",
+         "Attack"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 8,
+          "min": 6,
+          "unscalable": false,
+          "value": 8
+         },
+         "stat": {
+          "better": 1,
+          "id": "spell_skill_gem_level_+",
+          "matchers": [
+           {
+            "string": "# to Level of all Spell Skills"
+           }
+          ],
+          "ref": "# to Level of all Spell Skills",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_124131830"
+            ],
+            "desecrated": [
+             "desecrated.stat_124131830"
+            ],
+            "explicit": [
+             "explicit.stat_124131830"
+            ],
+            "fractured": [
+             "fractured.stat_124131830"
+            ],
+            "rune": [
+             "rune.stat_124131830"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Level of all Spell Skills"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 8,
+        "min": 6,
+        "unscalable": false,
+        "value": 8
+       },
+       "stat": {
+        "better": 1,
+        "id": "spell_skill_gem_level_+",
+        "matchers": [
+         {
+          "string": "# to Level of all Spell Skills"
+         }
+        ],
+        "ref": "# to Level of all Spell Skills",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_124131830"
+          ],
+          "desecrated": [
+           "desecrated.stat_124131830"
+          ],
+          "explicit": [
+           "explicit.stat_124131830"
+          ],
+          "fractured": [
+           "fractured.stat_124131830"
+          ],
+          "rune": [
+           "rune.stat_124131830"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to Level of all Spell Skills"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "spell_skill_gem_level_+",
+     "matchers": [
+      {
+       "string": "# to Level of all Spell Skills"
+      }
+     ],
+     "ref": "# to Level of all Spell Skills",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_124131830"
+       ],
+       "desecrated": [
+        "desecrated.stat_124131830"
+       ],
+       "explicit": [
+        "explicit.stat_124131830"
+       ],
+       "fractured": [
+        "fractured.stat_124131830"
+       ],
+       "rune": [
+        "rune.stat_124131830"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 27,
+       "min": 7,
+       "value": 24
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name71",
+        "tags": [
+         "Attribute"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 27,
+          "min": 7,
+          "unscalable": false,
+          "value": 24
+         },
+         "stat": {
+          "better": 1,
+          "id": "blind_effect_+%",
+          "matchers": [
+           {
+            "string": "#% increased Blind Effect"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Blind Effect"
+           }
+          ],
+          "ref": "#% increased Blind Effect",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1585769763"
+            ],
+            "explicit": [
+             "explicit.stat_1585769763"
+            ],
+            "fractured": [
+             "fractured.stat_1585769763"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Blind Effect"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 27,
+        "min": 7,
+        "unscalable": false,
+        "value": 24
+       },
+       "stat": {
+        "better": 1,
+        "id": "blind_effect_+%",
+        "matchers": [
+         {
+          "string": "#% increased Blind Effect"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Blind Effect"
+         }
+        ],
+        "ref": "#% increased Blind Effect",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1585769763"
+          ],
+          "explicit": [
+           "explicit.stat_1585769763"
+          ],
+          "fractured": [
+           "fractured.stat_1585769763"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Blind Effect"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "blind_effect_+%",
+     "matchers": [
+      {
+       "string": "#% increased Blind Effect"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Blind Effect"
+      }
+     ],
+     "ref": "#% increased Blind Effect",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1585769763"
+       ],
+       "explicit": [
+        "explicit.stat_1585769763"
+       ],
+       "fractured": [
+        "fractured.stat_1585769763"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 16,
+       "min": 7,
+       "value": 15
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name79",
+        "tags": [
+         "Attack",
+         "Mana"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 16,
+          "min": 7,
+          "unscalable": false,
+          "value": 15
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% increased Mana Flask Charges gained"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Mana Flask Charges gained",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3171212276"
+            ],
+            "explicit": [
+             "explicit.stat_3171212276"
+            ],
+            "fractured": [
+             "fractured.stat_3171212276"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% increased Mana Flask Charges gained"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 16,
+        "min": 7,
+        "unscalable": false,
+        "value": 15
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% increased Mana Flask Charges gained"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Mana Flask Charges gained",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3171212276"
+          ],
+          "explicit": [
+           "explicit.stat_3171212276"
+          ],
+          "fractured": [
+           "fractured.stat_3171212276"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% increased Mana Flask Charges gained"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% increased Mana Flask Charges gained"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Mana Flask Charges gained",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3171212276"
+       ],
+       "explicit": [
+        "explicit.stat_3171212276"
+       ],
+       "fractured": [
+        "fractured.stat_3171212276"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 43,
+       "min": 28,
+       "value": 28
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name54",
+        "tags": [
+         "Resistance"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 43,
+          "min": 28,
+          "unscalable": false,
+          "value": 28
+         },
+         "stat": {
+          "better": 1,
+          "id": "gain_x_rage_on_melee_hit",
+          "matchers": [
+           {
+            "string": "Gain # Rage on Melee Hit"
+           }
+          ],
+          "ref": "Gain # Rage on Melee Hit",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_2709367754"
+            ],
+            "desecrated": [
+             "desecrated.stat_2709367754"
+            ],
+            "explicit": [
+             "explicit.stat_2709367754"
+            ],
+            "fractured": [
+             "fractured.stat_2709367754"
+            ],
+            "rune": [
+             "rune.stat_2709367754"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Gain # Rage on Melee Hit"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 43,
+        "min": 28,
+        "unscalable": false,
+        "value": 28
+       },
+       "stat": {
+        "better": 1,
+        "id": "gain_x_rage_on_melee_hit",
+        "matchers": [
+         {
+          "string": "Gain # Rage on Melee Hit"
+         }
+        ],
+        "ref": "Gain # Rage on Melee Hit",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_2709367754"
+          ],
+          "desecrated": [
+           "desecrated.stat_2709367754"
+          ],
+          "explicit": [
+           "explicit.stat_2709367754"
+          ],
+          "fractured": [
+           "fractured.stat_2709367754"
+          ],
+          "rune": [
+           "rune.stat_2709367754"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Gain # Rage on Melee Hit"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "gain_x_rage_on_melee_hit",
+     "matchers": [
+      {
+       "string": "Gain # Rage on Melee Hit"
+      }
+     ],
+     "ref": "Gain # Rage on Melee Hit",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_2709367754"
+       ],
+       "desecrated": [
+        "desecrated.stat_2709367754"
+       ],
+       "explicit": [
+        "explicit.stat_2709367754"
+       ],
+       "fractured": [
+        "fractured.stat_2709367754"
+       ],
+       "rune": [
+        "rune.stat_2709367754"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.85,
+  "weaponCRIT": 6.22,
+  "weaponELEMENTAL": 37.5,
+  "weaponPHYSICAL": 57.5
+ }
+}

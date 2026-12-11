@@ -1,0 +1,19 @@
+Item Class: Bow
+Rarity: Magic
+Reaver's Heavy Bow of Stunning
+--------
+Quality: +19% (augmented)
+Physical Damage: 26-125 (augmented)
+Critical Hit Chance: 5.53%
+Attacks per Second: 1.53
+--------
+Requires: Level 68, 95 Dexterity
+--------
+Sockets: S S S
+--------
+Item Level: 63
+--------
+{ Prefix Modifier "Name70" (Tier: 2) — Resistance, Life }
+5(5-5)% increased Damage with Crossbows
+{ Suffix Modifier "Name10" (Tier: 7) — Attribute, Elemental }
++9.9(7.7-25.1)% increased Flask Mana Recovery rate

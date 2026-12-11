@@ -1,0 +1,9 @@
+Classe d'objet: Miscellaneous Map Items
+Rareté: Normal
+Ultimatum gravé
+--------
+Niveau de la zone : 66
+Nombre d'Épreuves: 2
+Victorieux
+--------
+Text.

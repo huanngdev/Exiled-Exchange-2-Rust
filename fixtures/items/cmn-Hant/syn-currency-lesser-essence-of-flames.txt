@@ -1,0 +1,7 @@
+物品種類: Stackable Currency
+稀有度: 通貨
+低階烈焰精髓
+--------
+堆疊數量: 87/40
+--------
+Something happens when used.

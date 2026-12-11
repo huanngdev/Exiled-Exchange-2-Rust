@@ -1,0 +1,665 @@
+{
+ "ok": {
+  "armourAR": 59,
+  "armourES": 24,
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 0,
+   "empty": 2,
+   "normal": 2
+  },
+  "basePercentile": 0,
+  "baseType": "Pelzmantel",
+  "category": "Body Armour",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ar": [
+     59,
+     59
+    ],
+    "es": [
+     24,
+     24
+    ]
+   },
+   "craftable": {
+    "category": "Body Armour"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9CYXNldHlwZXMvQm9keUludFN0cjAyIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/79f27dfa2e/BodyIntStr02.png",
+   "name": "Pelzmantel",
+   "namespace": "ITEM",
+   "refName": "Pelt Mantle",
+   "tags": [
+    "str_int_armour",
+    "ezomyte_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ar": [
+      59,
+      59
+     ],
+     "es": [
+      24,
+      24
+     ]
+    },
+    "craftable": {
+     "category": "Body Armour"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9CYXNldHlwZXMvQm9keUludFN0cjAyIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/79f27dfa2e/BodyIntStr02.png",
+    "name": "Pelzmantel",
+    "namespace": "ITEM",
+    "refName": "Pelt Mantle",
+    "tags": [
+     "str_int_armour",
+     "ezomyte_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 23,
+  "name": "Doom Grip",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attribute",
+      "Mana"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 21,
+       "min": 17,
+       "unscalable": false,
+       "value": 21
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_ignite_effect_+%",
+       "matchers": [
+        {
+         "string": "#% erhöhte Magnitude von Entzünden"
+        },
+        {
+         "negate": true,
+         "string": "#% verringerte Magnitude von Entzünden"
+        }
+       ],
+       "ref": "#% increased Ignite Magnitude",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3791899485"
+         ],
+         "enchant": [
+          "enchant.stat_3791899485"
+         ],
+         "explicit": [
+          "explicit.stat_3791899485"
+         ],
+         "fractured": [
+          "fractured.stat_3791899485"
+         ],
+         "implicit": [
+          "implicit.stat_3791899485"
+         ],
+         "rune": [
+          "rune.stat_3791899485"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% erhöhte Magnitude von Entzünden"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name13",
+     "tags": [
+      "Life",
+      "Speed"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 45,
+       "min": 20,
+       "unscalable": false,
+       "value": 27
+      },
+      "stat": {
+       "better": 1,
+       "id": "mana_gained_on_block",
+       "matchers": [
+        {
+         "string": "Erhaltet # Mana, wenn Ihr blockt"
+        },
+        {
+         "negate": true,
+         "string": "Verliert # Mana, wenn Ihr blockt"
+        }
+       ],
+       "ref": "# Mana gained when you Block",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2122183138"
+         ],
+         "enchant": [
+          "enchant.stat_2122183138"
+         ],
+         "explicit": [
+          "explicit.stat_2122183138"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Erhaltet # Mana, wenn Ihr blockt"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name51",
+     "tags": [
+      "Life"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 7,
+       "min": 7,
+       "unscalable": false,
+       "value": 7
+      },
+      "stat": {
+       "better": 1,
+       "id": "additional_ballista_totems_allowed",
+       "matchers": [
+        {
+         "string": "# zu maximaler Anzahl beschworener Ballistentotems"
+        }
+       ],
+       "ref": "# to maximum number of Summoned Ballista Totems",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_1823942939"
+         ],
+         "desecrated": [
+          "desecrated.stat_1823942939"
+         ],
+         "explicit": [
+          "explicit.stat_1823942939"
+         ],
+         "fractured": [
+          "fractured.stat_1823942939"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# zu maximaler Anzahl beschworener Ballistentotems"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 10,
+  "rarity": "Rare",
+  "rawText": "Gegenstandsklasse: Body Armour\nSeltenheit: Selten\nDoom Grip\nPelzmantel\n--------\nQualität: +10% (augmented)\nRüstung: 59 (augmented)\nEnergieschild: 24\n--------\nErfordert: Stufe 65, 91 Intelligenz\n--------\nGegenstandsstufe: 23\n--------\n{ Impliziter Modifikator — Attribute, Mana }\n21(17-21)% erhöhte Magnitude von Entzünden\n--------\n{ Präfix-Modifikator \"Name13\" (Level: 4) — Life, Speed }\nErhaltet 27(20-45) Mana, wenn Ihr blockt\n{ Suffix-Modifikator \"Name51\" (Level: 7) — Life }\n7(7-7) zu maximaler Anzahl beschworener Ballistentotems",
+  "requires": {
+   "dex": 0,
+   "int": 91,
+   "level": 65,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 21,
+       "min": 17,
+       "value": 21
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute",
+         "Mana"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 21,
+          "min": 17,
+          "unscalable": false,
+          "value": 21
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_ignite_effect_+%",
+          "matchers": [
+           {
+            "string": "#% erhöhte Magnitude von Entzünden"
+           },
+           {
+            "negate": true,
+            "string": "#% verringerte Magnitude von Entzünden"
+           }
+          ],
+          "ref": "#% increased Ignite Magnitude",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3791899485"
+            ],
+            "enchant": [
+             "enchant.stat_3791899485"
+            ],
+            "explicit": [
+             "explicit.stat_3791899485"
+            ],
+            "fractured": [
+             "fractured.stat_3791899485"
+            ],
+            "implicit": [
+             "implicit.stat_3791899485"
+            ],
+            "rune": [
+             "rune.stat_3791899485"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% erhöhte Magnitude von Entzünden"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 21,
+        "min": 17,
+        "unscalable": false,
+        "value": 21
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_ignite_effect_+%",
+        "matchers": [
+         {
+          "string": "#% erhöhte Magnitude von Entzünden"
+         },
+         {
+          "negate": true,
+          "string": "#% verringerte Magnitude von Entzünden"
+         }
+        ],
+        "ref": "#% increased Ignite Magnitude",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3791899485"
+          ],
+          "enchant": [
+           "enchant.stat_3791899485"
+          ],
+          "explicit": [
+           "explicit.stat_3791899485"
+          ],
+          "fractured": [
+           "fractured.stat_3791899485"
+          ],
+          "implicit": [
+           "implicit.stat_3791899485"
+          ],
+          "rune": [
+           "rune.stat_3791899485"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% erhöhte Magnitude von Entzünden"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_ignite_effect_+%",
+     "matchers": [
+      {
+       "string": "#% erhöhte Magnitude von Entzünden"
+      },
+      {
+       "negate": true,
+       "string": "#% verringerte Magnitude von Entzünden"
+      }
+     ],
+     "ref": "#% increased Ignite Magnitude",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3791899485"
+       ],
+       "enchant": [
+        "enchant.stat_3791899485"
+       ],
+       "explicit": [
+        "explicit.stat_3791899485"
+       ],
+       "fractured": [
+        "fractured.stat_3791899485"
+       ],
+       "implicit": [
+        "implicit.stat_3791899485"
+       ],
+       "rune": [
+        "rune.stat_3791899485"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 45,
+       "min": 20,
+       "value": 27
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name13",
+        "tags": [
+         "Life",
+         "Speed"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 45,
+          "min": 20,
+          "unscalable": false,
+          "value": 27
+         },
+         "stat": {
+          "better": 1,
+          "id": "mana_gained_on_block",
+          "matchers": [
+           {
+            "string": "Erhaltet # Mana, wenn Ihr blockt"
+           },
+           {
+            "negate": true,
+            "string": "Verliert # Mana, wenn Ihr blockt"
+           }
+          ],
+          "ref": "# Mana gained when you Block",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2122183138"
+            ],
+            "enchant": [
+             "enchant.stat_2122183138"
+            ],
+            "explicit": [
+             "explicit.stat_2122183138"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Erhaltet # Mana, wenn Ihr blockt"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 45,
+        "min": 20,
+        "unscalable": false,
+        "value": 27
+       },
+       "stat": {
+        "better": 1,
+        "id": "mana_gained_on_block",
+        "matchers": [
+         {
+          "string": "Erhaltet # Mana, wenn Ihr blockt"
+         },
+         {
+          "negate": true,
+          "string": "Verliert # Mana, wenn Ihr blockt"
+         }
+        ],
+        "ref": "# Mana gained when you Block",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2122183138"
+          ],
+          "enchant": [
+           "enchant.stat_2122183138"
+          ],
+          "explicit": [
+           "explicit.stat_2122183138"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Erhaltet # Mana, wenn Ihr blockt"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "mana_gained_on_block",
+     "matchers": [
+      {
+       "string": "Erhaltet # Mana, wenn Ihr blockt"
+      },
+      {
+       "negate": true,
+       "string": "Verliert # Mana, wenn Ihr blockt"
+      }
+     ],
+     "ref": "# Mana gained when you Block",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2122183138"
+       ],
+       "enchant": [
+        "enchant.stat_2122183138"
+       ],
+       "explicit": [
+        "explicit.stat_2122183138"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 7,
+       "min": 7,
+       "value": 7
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name51",
+        "tags": [
+         "Life"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 7,
+          "min": 7,
+          "unscalable": false,
+          "value": 7
+         },
+         "stat": {
+          "better": 1,
+          "id": "additional_ballista_totems_allowed",
+          "matchers": [
+           {
+            "string": "# zu maximaler Anzahl beschworener Ballistentotems"
+           }
+          ],
+          "ref": "# to maximum number of Summoned Ballista Totems",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_1823942939"
+            ],
+            "desecrated": [
+             "desecrated.stat_1823942939"
+            ],
+            "explicit": [
+             "explicit.stat_1823942939"
+            ],
+            "fractured": [
+             "fractured.stat_1823942939"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# zu maximaler Anzahl beschworener Ballistentotems"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 7,
+        "min": 7,
+        "unscalable": false,
+        "value": 7
+       },
+       "stat": {
+        "better": 1,
+        "id": "additional_ballista_totems_allowed",
+        "matchers": [
+         {
+          "string": "# zu maximaler Anzahl beschworener Ballistentotems"
+         }
+        ],
+        "ref": "# to maximum number of Summoned Ballista Totems",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_1823942939"
+          ],
+          "desecrated": [
+           "desecrated.stat_1823942939"
+          ],
+          "explicit": [
+           "explicit.stat_1823942939"
+          ],
+          "fractured": [
+           "fractured.stat_1823942939"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# zu maximaler Anzahl beschworener Ballistentotems"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "additional_ballista_totems_allowed",
+     "matchers": [
+      {
+       "string": "# zu maximaler Anzahl beschworener Ballistentotems"
+      }
+     ],
+     "ref": "# to maximum number of Summoned Ballista Totems",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_1823942939"
+       ],
+       "desecrated": [
+        "desecrated.stat_1823942939"
+       ],
+       "explicit": [
+        "explicit.stat_1823942939"
+       ],
+       "fractured": [
+        "fractured.stat_1823942939"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

@@ -1,0 +1,511 @@
+{
+ "ok": {
+  "baseType": "Coffer Relic",
+  "category": "Relic",
+  "influences": [],
+  "info": {
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL1JlbGljVW5pcXVlMngyIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/62e8095f89/RelicUnique2x2.png",
+   "name": "The Remembered Tales",
+   "namespace": "UNIQUE",
+   "refName": "The Remembered Tales",
+   "tags": [
+    "large_sanctum_relic"
+   ],
+   "unique": {
+    "base": "Coffer Relic"
+   },
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL1JlbGljVW5pcXVlMngyIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/62e8095f89/RelicUnique2x2.png",
+    "name": "The Remembered Tales",
+    "namespace": "UNIQUE",
+    "refName": "The Remembered Tales",
+    "tags": [
+     "large_sanctum_relic"
+    ],
+    "unique": {
+     "base": "Coffer Relic"
+    },
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isFoil": true,
+  "isUnidentified": false,
+  "itemLevel": 79,
+  "name": "The Remembered Tales",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Damage",
+      "Speed"
+     ],
+     "type": "sanctum"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 36.9,
+       "min": 15.6,
+       "unscalable": false,
+       "value": 23.2
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% increased Stun Threshold while Parrying"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Stun Threshold while Parrying",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1495814176"
+         ],
+         "explicit": [
+          "explicit.stat_1495814176"
+         ],
+         "fractured": [
+          "fractured.stat_1495814176"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% increased Stun Threshold while Parrying"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Life",
+      "Resistance"
+     ],
+     "type": "sanctum"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 31,
+       "min": 10,
+       "unscalable": false,
+       "value": 13
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Damage Bonus"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Damage Bonus",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_593241812"
+         ],
+         "explicit": [
+          "explicit.stat_593241812"
+         ],
+         "fractured": [
+          "fractured.stat_593241812"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Damage Bonus"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Attack",
+      "Speed"
+     ],
+     "type": "sanctum"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 39.7,
+       "min": 28.8,
+       "unscalable": false,
+       "value": 29.4
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Conquered Small Passive Skills also grant #% increased Chaos damage"
+        }
+       ],
+       "ref": "Conquered Small Passive Skills also grant #% increased Chaos damage",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2601021356"
+         ],
+         "explicit": [
+          "explicit.stat_2601021356"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Conquered Small Passive Skills also grant #% increased Chaos damage"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Item Class: Relic\nRarity: Unique\nThe Remembered Tales\nCoffer Relic\n--------\nItem Level: 79\n--------\n{ Unique Modifier — Damage, Speed }\nNotable Passive Skills in Radius also grant 23.2(15.6-36.9)% increased Stun Threshold while Parrying\n{ Unique Modifier — Life, Resistance }\nNotable Passive Skills in Radius also grant Minions have 13(10-31)% increased Critical Damage Bonus\n{ Unique Modifier — Attack, Speed }\nConquered Small Passive Skills also grant 29.4(28.8-39.7)% increased Chaos damage\n--------\nFoil Unique",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 36.9,
+       "min": 15.6,
+       "value": 23.2
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Damage",
+         "Speed"
+        ],
+        "type": "sanctum"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 36.9,
+          "min": 15.6,
+          "unscalable": false,
+          "value": 23.2
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% increased Stun Threshold while Parrying"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Stun Threshold while Parrying",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1495814176"
+            ],
+            "explicit": [
+             "explicit.stat_1495814176"
+            ],
+            "fractured": [
+             "fractured.stat_1495814176"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% increased Stun Threshold while Parrying"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 36.9,
+        "min": 15.6,
+        "unscalable": false,
+        "value": 23.2
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% increased Stun Threshold while Parrying"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Stun Threshold while Parrying",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1495814176"
+          ],
+          "explicit": [
+           "explicit.stat_1495814176"
+          ],
+          "fractured": [
+           "fractured.stat_1495814176"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% increased Stun Threshold while Parrying"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% increased Stun Threshold while Parrying"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Stun Threshold while Parrying",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1495814176"
+       ],
+       "explicit": [
+        "explicit.stat_1495814176"
+       ],
+       "fractured": [
+        "fractured.stat_1495814176"
+       ]
+      }
+     }
+    },
+    "type": "sanctum"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 31,
+       "min": 10,
+       "value": 13
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Life",
+         "Resistance"
+        ],
+        "type": "sanctum"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 31,
+          "min": 10,
+          "unscalable": false,
+          "value": 13
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Damage Bonus"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Damage Bonus",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_593241812"
+            ],
+            "explicit": [
+             "explicit.stat_593241812"
+            ],
+            "fractured": [
+             "fractured.stat_593241812"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Damage Bonus"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 31,
+        "min": 10,
+        "unscalable": false,
+        "value": 13
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Damage Bonus"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Damage Bonus",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_593241812"
+          ],
+          "explicit": [
+           "explicit.stat_593241812"
+          ],
+          "fractured": [
+           "fractured.stat_593241812"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Damage Bonus"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Damage Bonus"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant Minions have #% increased Critical Damage Bonus",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_593241812"
+       ],
+       "explicit": [
+        "explicit.stat_593241812"
+       ],
+       "fractured": [
+        "fractured.stat_593241812"
+       ]
+      }
+     }
+    },
+    "type": "sanctum"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 39.7,
+       "min": 28.8,
+       "value": 29.4
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attack",
+         "Speed"
+        ],
+        "type": "sanctum"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 39.7,
+          "min": 28.8,
+          "unscalable": false,
+          "value": 29.4
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Conquered Small Passive Skills also grant #% increased Chaos damage"
+           }
+          ],
+          "ref": "Conquered Small Passive Skills also grant #% increased Chaos damage",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2601021356"
+            ],
+            "explicit": [
+             "explicit.stat_2601021356"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Conquered Small Passive Skills also grant #% increased Chaos damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 39.7,
+        "min": 28.8,
+        "unscalable": false,
+        "value": 29.4
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Conquered Small Passive Skills also grant #% increased Chaos damage"
+         }
+        ],
+        "ref": "Conquered Small Passive Skills also grant #% increased Chaos damage",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2601021356"
+          ],
+          "explicit": [
+           "explicit.stat_2601021356"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Conquered Small Passive Skills also grant #% increased Chaos damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Conquered Small Passive Skills also grant #% increased Chaos damage"
+      }
+     ],
+     "ref": "Conquered Small Passive Skills also grant #% increased Chaos damage",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2601021356"
+       ],
+       "explicit": [
+        "explicit.stat_2601021356"
+       ]
+      }
+     }
+    },
+    "type": "sanctum"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

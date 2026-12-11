@@ -1,0 +1,380 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "category": "One Hand Sword",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "One Hand Sword"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL0Jhc2V0eXBlcy8xSFN3b3JkMTIiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/dcf3421daa/1HSword12.png",
+   "name": "指揮官劍",
+   "namespace": "ITEM",
+   "refName": "Commander Sword",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "One Hand Sword"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL0Jhc2V0eXBlcy8xSFN3b3JkMTIiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/dcf3421daa/1HSword12.png",
+    "name": "指揮官劍",
+    "namespace": "ITEM",
+    "refName": "Commander Sword",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 20,
+  "name": "指揮官劍",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name16",
+     "tags": [
+      "Resistance",
+      "Speed"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 14,
+       "min": 4,
+       "unscalable": false,
+       "value": 9
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "範圍內核心天賦也會賦予 擊殺時恢復#%生命"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant Recover #% of maximum Life on Kill",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_2726713579"
+         ],
+         "desecrated": [
+          "desecrated.stat_2726713579"
+         ],
+         "explicit": [
+          "explicit.stat_2726713579"
+         ],
+         "fractured": [
+          "fractured.stat_2726713579"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "範圍內核心天賦也會賦予 擊殺時恢復#%生命"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name58",
+     "tags": [
+      "Resistance",
+      "Defences"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 48,
+       "min": 29,
+       "unscalable": false,
+       "value": 43
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_aggravate_bleeding_on_hit_chance_%",
+       "matchers": [
+        {
+         "string": "擊中時有#%機率加劇流血"
+        }
+       ],
+       "ref": "#% chance to Aggravate Bleeding on Hit",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1009412152"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "擊中時有#%機率加劇流血"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "物品種類: One Hand Sword\n稀有度: 魔法\nReaver's 指揮官劍 of Stunning\n--------\n物理傷害: 27到140 (augmented)\n暴擊率: 6.83%\n每秒攻擊次數: 1.87\n--------\n需求: 等級 61, 93 力量\n--------\n物品等級: 20\n--------\n{ 前綴 \"Name16\" (階層：7) — Resistance, Speed }\n範圍內核心天賦也會賦予 擊殺時恢復9(4-14)%生命\n{ 後綴 \"Name58\" (階層：3) — Resistance, Defences }\n擊中時有43(29-48)%機率加劇流血",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 61,
+   "str": 93
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 14,
+       "min": 4,
+       "value": 9
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name16",
+        "tags": [
+         "Resistance",
+         "Speed"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 14,
+          "min": 4,
+          "unscalable": false,
+          "value": 9
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "範圍內核心天賦也會賦予 擊殺時恢復#%生命"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant Recover #% of maximum Life on Kill",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_2726713579"
+            ],
+            "desecrated": [
+             "desecrated.stat_2726713579"
+            ],
+            "explicit": [
+             "explicit.stat_2726713579"
+            ],
+            "fractured": [
+             "fractured.stat_2726713579"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "範圍內核心天賦也會賦予 擊殺時恢復#%生命"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 14,
+        "min": 4,
+        "unscalable": false,
+        "value": 9
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "範圍內核心天賦也會賦予 擊殺時恢復#%生命"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant Recover #% of maximum Life on Kill",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_2726713579"
+          ],
+          "desecrated": [
+           "desecrated.stat_2726713579"
+          ],
+          "explicit": [
+           "explicit.stat_2726713579"
+          ],
+          "fractured": [
+           "fractured.stat_2726713579"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "範圍內核心天賦也會賦予 擊殺時恢復#%生命"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "範圍內核心天賦也會賦予 擊殺時恢復#%生命"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant Recover #% of maximum Life on Kill",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_2726713579"
+       ],
+       "desecrated": [
+        "desecrated.stat_2726713579"
+       ],
+       "explicit": [
+        "explicit.stat_2726713579"
+       ],
+       "fractured": [
+        "fractured.stat_2726713579"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 48,
+       "min": 29,
+       "value": 43
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name58",
+        "tags": [
+         "Resistance",
+         "Defences"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 48,
+          "min": 29,
+          "unscalable": false,
+          "value": 43
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_aggravate_bleeding_on_hit_chance_%",
+          "matchers": [
+           {
+            "string": "擊中時有#%機率加劇流血"
+           }
+          ],
+          "ref": "#% chance to Aggravate Bleeding on Hit",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1009412152"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "擊中時有#%機率加劇流血"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 48,
+        "min": 29,
+        "unscalable": false,
+        "value": 43
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_aggravate_bleeding_on_hit_chance_%",
+        "matchers": [
+         {
+          "string": "擊中時有#%機率加劇流血"
+         }
+        ],
+        "ref": "#% chance to Aggravate Bleeding on Hit",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1009412152"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "擊中時有#%機率加劇流血"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_aggravate_bleeding_on_hit_chance_%",
+     "matchers": [
+      {
+       "string": "擊中時有#%機率加劇流血"
+      }
+     ],
+     "ref": "#% chance to Aggravate Bleeding on Hit",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1009412152"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.87,
+  "weaponCRIT": 6.83,
+  "weaponPHYSICAL": 83.5
+ }
+}

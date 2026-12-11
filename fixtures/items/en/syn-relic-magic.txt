@@ -1,0 +1,13 @@
+Item Class: Relic
+Rarity: Magic
+Pulsing Seal Relic of Warmth
+--------
+Item Level: 28
+--------
+{ Implicit Modifier — Caster, Life }
+20(8-25)% increased Charm Charges gained
+--------
+{ Prefix Modifier "Name65" (Tier: 7) — Defences, Life }
+Leeches 15(13-25)% of maximum Life when you Cast a Spell
+{ Suffix Modifier "Name36" (Tier: 6) — Attribute, Resistance }
+Gain Finality for 17.8(13.7-22.3) seconds per Combo expended when using Skills

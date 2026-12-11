@@ -1,0 +1,636 @@
+{
+ "ok": {
+  "armourES": 33,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": 0,
+  "category": "Gloves",
+  "influences": [],
+  "info": {
+   "armour": {
+    "es": [
+     33,
+     33
+    ]
+   },
+   "craftable": {
+    "category": "Gloves"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvQmFzZXR5cGVzL0dsb3Zlc0ludDA0IiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/8882887a8e/GlovesInt04.png",
+   "name": "ルーンフォージの絢爛な手袋",
+   "namespace": "ITEM",
+   "refName": "Runeforged Opulent Gloves",
+   "tags": [
+    "int_armour",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "es": [
+      33,
+      33
+     ]
+    },
+    "craftable": {
+     "category": "Gloves"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvQmFzZXR5cGVzL0dsb3Zlc0ludDA0IiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/8882887a8e/GlovesInt04.png",
+    "name": "ルーンフォージの絢爛な手袋",
+    "namespace": "ITEM",
+    "refName": "Runeforged Opulent Gloves",
+    "tags": [
+     "int_armour",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 23,
+  "name": "ルーンフォージの絢爛な手袋",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Mana",
+      "Damage"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 13,
+       "unscalable": false,
+       "value": 25
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_maximum_quality_+",
+       "matchers": [
+        {
+         "string": "品質の最大値 #%"
+        }
+       ],
+       "ref": "#% to Maximum Quality",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_2039822488"
+         ],
+         "explicit": [
+          "explicit.stat_2039822488",
+          "explicit.stat_275498888"
+         ],
+         "fractured": [
+          "fractured.stat_2039822488"
+         ],
+         "implicit": [
+          "implicit.stat_2039822488",
+          "implicit.stat_275498888"
+         ],
+         "rune": [
+          "rune.stat_275498888"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "品質の最大値 #%"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name14",
+     "tags": [
+      "Resistance",
+      "Mana"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 27.9,
+       "min": 10.2,
+       "unscalable": false,
+       "value": 21.2
+      },
+      "stat": {
+       "better": 1,
+       "id": "non_skill_base_all_damage_%_to_gain_as_cold_with_spells",
+       "matchers": [
+        {
+         "string": "スペルによるダメージの#%を追加冷気ダメージとして獲得する"
+        }
+       ],
+       "ref": "Gain #% of Damage as Extra Cold Damage with Spells",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_825116955"
+         ],
+         "desecrated": [
+          "desecrated.stat_825116955"
+         ],
+         "explicit": [
+          "explicit.stat_825116955"
+         ],
+         "fractured": [
+          "fractured.stat_825116955"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "スペルによるダメージの#%を追加冷気ダメージとして獲得する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name9",
+     "tags": [
+      "Resistance",
+      "Damage"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 30,
+       "min": 21,
+       "unscalable": false,
+       "value": 29
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_self_chill_duration_-%",
+       "matchers": [
+        {
+         "string": "受ける冷却の持続時間が#%減少する"
+        },
+        {
+         "negate": true,
+         "string": "受ける冷却の持続時間が#%増加する"
+        }
+       ],
+       "ref": "#% reduced Chill Duration on you",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1874553720"
+         ],
+         "explicit": [
+          "explicit.stat_1874553720"
+         ],
+         "fractured": [
+          "fractured.stat_1874553720"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "受ける冷却の持続時間が#%減少する"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 6,
+  "rarity": "Magic",
+  "rawText": "アイテムクラス: Gloves\nレアリティ: マジック\nPulsing ルーンフォージの絢爛な手袋 of Nourishment\n--------\n品質: +6% (augmented)\nエナジーシールド: 33\n--------\n装備条件：レベル 65, 71 器用さ\n--------\nアイテムレベル: 23\n--------\n{ 暗黙モッド — Mana, Damage }\n品質の最大値 +25(13-26)%\n--------\n{ プレフィックスモッド \"Name14\" (ティア: 3) — Resistance, Mana }\nスペルによるダメージの+21.2(10.2-27.9)%を追加冷気ダメージとして獲得する\n{ サフィックスモッド \"Name9\" (ティア: 6) — Resistance, Damage }\n受ける冷却の持続時間が29(21-30)%減少する",
+  "requires": {
+   "dex": 71,
+   "int": 0,
+   "level": 65,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 13,
+       "value": 25
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Mana",
+         "Damage"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 13,
+          "unscalable": false,
+          "value": 25
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_maximum_quality_+",
+          "matchers": [
+           {
+            "string": "品質の最大値 #%"
+           }
+          ],
+          "ref": "#% to Maximum Quality",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_2039822488"
+            ],
+            "explicit": [
+             "explicit.stat_2039822488",
+             "explicit.stat_275498888"
+            ],
+            "fractured": [
+             "fractured.stat_2039822488"
+            ],
+            "implicit": [
+             "implicit.stat_2039822488",
+             "implicit.stat_275498888"
+            ],
+            "rune": [
+             "rune.stat_275498888"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "品質の最大値 #%"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 13,
+        "unscalable": false,
+        "value": 25
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_maximum_quality_+",
+        "matchers": [
+         {
+          "string": "品質の最大値 #%"
+         }
+        ],
+        "ref": "#% to Maximum Quality",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_2039822488"
+          ],
+          "explicit": [
+           "explicit.stat_2039822488",
+           "explicit.stat_275498888"
+          ],
+          "fractured": [
+           "fractured.stat_2039822488"
+          ],
+          "implicit": [
+           "implicit.stat_2039822488",
+           "implicit.stat_275498888"
+          ],
+          "rune": [
+           "rune.stat_275498888"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "品質の最大値 #%"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_maximum_quality_+",
+     "matchers": [
+      {
+       "string": "品質の最大値 #%"
+      }
+     ],
+     "ref": "#% to Maximum Quality",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_2039822488"
+       ],
+       "explicit": [
+        "explicit.stat_2039822488",
+        "explicit.stat_275498888"
+       ],
+       "fractured": [
+        "fractured.stat_2039822488"
+       ],
+       "implicit": [
+        "implicit.stat_2039822488",
+        "implicit.stat_275498888"
+       ],
+       "rune": [
+        "rune.stat_275498888"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 27.9,
+       "min": 10.2,
+       "value": 21.2
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name14",
+        "tags": [
+         "Resistance",
+         "Mana"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 27.9,
+          "min": 10.2,
+          "unscalable": false,
+          "value": 21.2
+         },
+         "stat": {
+          "better": 1,
+          "id": "non_skill_base_all_damage_%_to_gain_as_cold_with_spells",
+          "matchers": [
+           {
+            "string": "スペルによるダメージの#%を追加冷気ダメージとして獲得する"
+           }
+          ],
+          "ref": "Gain #% of Damage as Extra Cold Damage with Spells",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_825116955"
+            ],
+            "desecrated": [
+             "desecrated.stat_825116955"
+            ],
+            "explicit": [
+             "explicit.stat_825116955"
+            ],
+            "fractured": [
+             "fractured.stat_825116955"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "スペルによるダメージの#%を追加冷気ダメージとして獲得する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 27.9,
+        "min": 10.2,
+        "unscalable": false,
+        "value": 21.2
+       },
+       "stat": {
+        "better": 1,
+        "id": "non_skill_base_all_damage_%_to_gain_as_cold_with_spells",
+        "matchers": [
+         {
+          "string": "スペルによるダメージの#%を追加冷気ダメージとして獲得する"
+         }
+        ],
+        "ref": "Gain #% of Damage as Extra Cold Damage with Spells",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_825116955"
+          ],
+          "desecrated": [
+           "desecrated.stat_825116955"
+          ],
+          "explicit": [
+           "explicit.stat_825116955"
+          ],
+          "fractured": [
+           "fractured.stat_825116955"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "スペルによるダメージの#%を追加冷気ダメージとして獲得する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "non_skill_base_all_damage_%_to_gain_as_cold_with_spells",
+     "matchers": [
+      {
+       "string": "スペルによるダメージの#%を追加冷気ダメージとして獲得する"
+      }
+     ],
+     "ref": "Gain #% of Damage as Extra Cold Damage with Spells",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_825116955"
+       ],
+       "desecrated": [
+        "desecrated.stat_825116955"
+       ],
+       "explicit": [
+        "explicit.stat_825116955"
+       ],
+       "fractured": [
+        "fractured.stat_825116955"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 30,
+       "min": 21,
+       "value": 29
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name9",
+        "tags": [
+         "Resistance",
+         "Damage"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 30,
+          "min": 21,
+          "unscalable": false,
+          "value": 29
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_self_chill_duration_-%",
+          "matchers": [
+           {
+            "string": "受ける冷却の持続時間が#%減少する"
+           },
+           {
+            "negate": true,
+            "string": "受ける冷却の持続時間が#%増加する"
+           }
+          ],
+          "ref": "#% reduced Chill Duration on you",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1874553720"
+            ],
+            "explicit": [
+             "explicit.stat_1874553720"
+            ],
+            "fractured": [
+             "fractured.stat_1874553720"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "受ける冷却の持続時間が#%減少する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 30,
+        "min": 21,
+        "unscalable": false,
+        "value": 29
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_self_chill_duration_-%",
+        "matchers": [
+         {
+          "string": "受ける冷却の持続時間が#%減少する"
+         },
+         {
+          "negate": true,
+          "string": "受ける冷却の持続時間が#%増加する"
+         }
+        ],
+        "ref": "#% reduced Chill Duration on you",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1874553720"
+          ],
+          "explicit": [
+           "explicit.stat_1874553720"
+          ],
+          "fractured": [
+           "fractured.stat_1874553720"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "受ける冷却の持続時間が#%減少する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_self_chill_duration_-%",
+     "matchers": [
+      {
+       "string": "受ける冷却の持続時間が#%減少する"
+      },
+      {
+       "negate": true,
+       "string": "受ける冷却の持続時間が#%増加する"
+      }
+     ],
+     "ref": "#% reduced Chill Duration on you",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1874553720"
+       ],
+       "explicit": [
+        "explicit.stat_1874553720"
+       ],
+       "fractured": [
+        "fractured.stat_1874553720"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

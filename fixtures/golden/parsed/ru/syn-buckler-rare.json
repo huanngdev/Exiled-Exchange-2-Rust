@@ -1,0 +1,883 @@
+{
+ "ok": {
+  "armourBLOCK": 26,
+  "armourEV": 124,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": 0,
+  "baseType": "Баклер с колющим шипом",
+  "category": "Buckler",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ev": [
+     124,
+     124
+    ]
+   },
+   "craftable": {
+    "category": "Buckler"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL0J1Y2tsZXIwNiIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b523f2b5bb/Buckler06.png",
+   "name": "Баклер с колющим шипом",
+   "namespace": "ITEM",
+   "refName": "Spikeward Buckler",
+   "tags": [
+    "dex_armour",
+    "dex_shield"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ev": [
+      124,
+      124
+     ]
+    },
+    "craftable": {
+     "category": "Buckler"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL0J1Y2tsZXIwNiIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b523f2b5bb/Buckler06.png",
+    "name": "Баклер с колющим шипом",
+    "namespace": "ITEM",
+    "refName": "Spikeward Buckler",
+    "tags": [
+     "dex_armour",
+     "dex_shield"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 71,
+  "name": "Doom Crest",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Speed",
+      "Attribute"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 18.5,
+       "min": 14.1,
+       "unscalable": false,
+       "value": 16.2
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_weapon_damage_%_to_gain_as_daze_build_up",
+       "matchers": [
+        {
+         "string": "Заставляет накапливать оцепенение, равное #% от нанесенного урона"
+        }
+       ],
+       "ref": "Causes Daze buildup equal to #% of Damage dealt",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1559935218"
+         ],
+         "implicit": [
+          "implicit.stat_1559935218"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Заставляет накапливать оцепенение, равное #% от нанесенного урона"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name41",
+     "tags": [
+      "Attribute",
+      "Defences"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 15,
+       "unscalable": false,
+       "value": 19
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_explicit_elemental_damage_mod_effect_+%",
+       "matchers": [
+        {
+         "string": "#% повышение значений добавленных свойств урона от стихий"
+        },
+        {
+         "negate": true,
+         "string": "#% снижение значений добавленных свойств урона от стихий"
+        }
+       ],
+       "ref": "#% increased Explicit Elemental Damage Modifier magnitudes",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_231689132"
+         ],
+         "explicit": [
+          "explicit.stat_231689132"
+         ],
+         "fractured": [
+          "fractured.stat_231689132"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% повышение значений добавленных свойств урона от стихий"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name17",
+     "tags": [
+      "Defences"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "legacy": true,
+       "max": 24.4,
+       "min": 24.1,
+       "unscalable": false,
+       "value": 24.1
+      },
+      "stat": {
+       "better": 1,
+       "id": "abyssal_wasting_cold_resistance_%",
+       "matchers": [
+        {
+         "string": "Истощение Бездны также накладывает #% к сопротивлению холоду"
+        }
+       ],
+       "ref": "Abyssal Wasting also applies #% to Cold Resistance",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3979226081"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Истощение Бездны также накладывает #% к сопротивлению холоду"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name84",
+     "tags": [
+      "Life",
+      "Damage"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 14,
+       "min": 4,
+       "unscalable": false,
+       "value": 14
+      },
+      "stat": {
+       "better": 1,
+       "fromAreaMods": true,
+       "id": "map_monsters_area_of_effect_+%",
+       "matchers": [
+        {
+         "string": "Монстры имеют #% увеличение области действия"
+        },
+        {
+         "negate": true,
+         "string": "Монстры имеют #% уменьшение области действия"
+        }
+       ],
+       "ref": "Monsters have #% increased Area of Effect",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1708461270"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Монстры имеют #% увеличение области действия"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name46",
+     "tags": [
+      "Caster",
+      "Life"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 37,
+       "min": 24,
+       "unscalable": false,
+       "value": 26
+      },
+      "stat": {
+       "better": 1,
+       "id": "maximum_life_+%_per_stackable_unique_jewel",
+       "matchers": [
+        {
+         "string": "#% увеличение максимума здоровья за каждый Великий образ"
+        },
+        {
+         "negate": true,
+         "string": "#% уменьшение максимума здоровья за каждый Великий образ"
+        }
+       ],
+       "ref": "#% increased Maximum Life per socketed Grand Spectrum",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_332217711"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% увеличение максимума здоровья за каждый Великий образ"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 19,
+  "rarity": "Rare",
+  "rawText": "Класс предмета: Buckler\nРедкость: Редкий\nDoom Crest\nБаклер с колющим шипом\n--------\nКачество: +19% (augmented)\nУклонение: 124\nШанс блока: 26%\n--------\nТребуется: Уровень 54, 135 Сила\n--------\nУровень предмета: 71\n--------\n{ Собственное свойство — Speed, Attribute }\nЗаставляет накапливать оцепенение, равное 16.2(14.1-18.5)% от нанесенного урона\n--------\n{ Префикс \"Name41\" (Уровень: 9) — Attribute, Defences }\n+19(15-26)% повышение значений добавленных свойств урона от стихий\n{ Префикс \"Name17\" (Уровень: 1) — Defences }\nИстощение Бездны также накладывает 24.1(24.4-24.4)% к сопротивлению холоду\n{ Префикс \"Name84\" (Уровень: 8) — Life, Damage }\nМонстры имеют 14(4-14)% увеличение области действия\n{ Суффикс \"Name46\" (Уровень: 6) — Caster, Life }\n26(24-37)% увеличение максимума здоровья за каждый Великий образ",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 54,
+   "str": 135
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 18.5,
+       "min": 14.1,
+       "value": 16.2
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Speed",
+         "Attribute"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 18.5,
+          "min": 14.1,
+          "unscalable": false,
+          "value": 16.2
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_weapon_damage_%_to_gain_as_daze_build_up",
+          "matchers": [
+           {
+            "string": "Заставляет накапливать оцепенение, равное #% от нанесенного урона"
+           }
+          ],
+          "ref": "Causes Daze buildup equal to #% of Damage dealt",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1559935218"
+            ],
+            "implicit": [
+             "implicit.stat_1559935218"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Заставляет накапливать оцепенение, равное #% от нанесенного урона"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 18.5,
+        "min": 14.1,
+        "unscalable": false,
+        "value": 16.2
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_weapon_damage_%_to_gain_as_daze_build_up",
+        "matchers": [
+         {
+          "string": "Заставляет накапливать оцепенение, равное #% от нанесенного урона"
+         }
+        ],
+        "ref": "Causes Daze buildup equal to #% of Damage dealt",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1559935218"
+          ],
+          "implicit": [
+           "implicit.stat_1559935218"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Заставляет накапливать оцепенение, равное #% от нанесенного урона"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_weapon_damage_%_to_gain_as_daze_build_up",
+     "matchers": [
+      {
+       "string": "Заставляет накапливать оцепенение, равное #% от нанесенного урона"
+      }
+     ],
+     "ref": "Causes Daze buildup equal to #% of Damage dealt",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1559935218"
+       ],
+       "implicit": [
+        "implicit.stat_1559935218"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 15,
+       "value": 19
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name41",
+        "tags": [
+         "Attribute",
+         "Defences"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 15,
+          "unscalable": false,
+          "value": 19
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_explicit_elemental_damage_mod_effect_+%",
+          "matchers": [
+           {
+            "string": "#% повышение значений добавленных свойств урона от стихий"
+           },
+           {
+            "negate": true,
+            "string": "#% снижение значений добавленных свойств урона от стихий"
+           }
+          ],
+          "ref": "#% increased Explicit Elemental Damage Modifier magnitudes",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_231689132"
+            ],
+            "explicit": [
+             "explicit.stat_231689132"
+            ],
+            "fractured": [
+             "fractured.stat_231689132"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% повышение значений добавленных свойств урона от стихий"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 15,
+        "unscalable": false,
+        "value": 19
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_explicit_elemental_damage_mod_effect_+%",
+        "matchers": [
+         {
+          "string": "#% повышение значений добавленных свойств урона от стихий"
+         },
+         {
+          "negate": true,
+          "string": "#% снижение значений добавленных свойств урона от стихий"
+         }
+        ],
+        "ref": "#% increased Explicit Elemental Damage Modifier magnitudes",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_231689132"
+          ],
+          "explicit": [
+           "explicit.stat_231689132"
+          ],
+          "fractured": [
+           "fractured.stat_231689132"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% повышение значений добавленных свойств урона от стихий"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_explicit_elemental_damage_mod_effect_+%",
+     "matchers": [
+      {
+       "string": "#% повышение значений добавленных свойств урона от стихий"
+      },
+      {
+       "negate": true,
+       "string": "#% снижение значений добавленных свойств урона от стихий"
+      }
+     ],
+     "ref": "#% increased Explicit Elemental Damage Modifier magnitudes",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_231689132"
+       ],
+       "explicit": [
+        "explicit.stat_231689132"
+       ],
+       "fractured": [
+        "fractured.stat_231689132"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 24.4,
+       "min": 24.1,
+       "value": 24.1
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name17",
+        "tags": [
+         "Defences"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "legacy": true,
+          "max": 24.4,
+          "min": 24.1,
+          "unscalable": false,
+          "value": 24.1
+         },
+         "stat": {
+          "better": 1,
+          "id": "abyssal_wasting_cold_resistance_%",
+          "matchers": [
+           {
+            "string": "Истощение Бездны также накладывает #% к сопротивлению холоду"
+           }
+          ],
+          "ref": "Abyssal Wasting also applies #% to Cold Resistance",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3979226081"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Истощение Бездны также накладывает #% к сопротивлению холоду"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "legacy": true,
+        "max": 24.4,
+        "min": 24.1,
+        "unscalable": false,
+        "value": 24.1
+       },
+       "stat": {
+        "better": 1,
+        "id": "abyssal_wasting_cold_resistance_%",
+        "matchers": [
+         {
+          "string": "Истощение Бездны также накладывает #% к сопротивлению холоду"
+         }
+        ],
+        "ref": "Abyssal Wasting also applies #% to Cold Resistance",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3979226081"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Истощение Бездны также накладывает #% к сопротивлению холоду"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "abyssal_wasting_cold_resistance_%",
+     "matchers": [
+      {
+       "string": "Истощение Бездны также накладывает #% к сопротивлению холоду"
+      }
+     ],
+     "ref": "Abyssal Wasting also applies #% to Cold Resistance",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3979226081"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 14,
+       "min": 4,
+       "value": 14
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name84",
+        "tags": [
+         "Life",
+         "Damage"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 14,
+          "min": 4,
+          "unscalable": false,
+          "value": 14
+         },
+         "stat": {
+          "better": 1,
+          "fromAreaMods": true,
+          "id": "map_monsters_area_of_effect_+%",
+          "matchers": [
+           {
+            "string": "Монстры имеют #% увеличение области действия"
+           },
+           {
+            "negate": true,
+            "string": "Монстры имеют #% уменьшение области действия"
+           }
+          ],
+          "ref": "Monsters have #% increased Area of Effect",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1708461270"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Монстры имеют #% увеличение области действия"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 14,
+        "min": 4,
+        "unscalable": false,
+        "value": 14
+       },
+       "stat": {
+        "better": 1,
+        "fromAreaMods": true,
+        "id": "map_monsters_area_of_effect_+%",
+        "matchers": [
+         {
+          "string": "Монстры имеют #% увеличение области действия"
+         },
+         {
+          "negate": true,
+          "string": "Монстры имеют #% уменьшение области действия"
+         }
+        ],
+        "ref": "Monsters have #% increased Area of Effect",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1708461270"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Монстры имеют #% увеличение области действия"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "fromAreaMods": true,
+     "id": "map_monsters_area_of_effect_+%",
+     "matchers": [
+      {
+       "string": "Монстры имеют #% увеличение области действия"
+      },
+      {
+       "negate": true,
+       "string": "Монстры имеют #% уменьшение области действия"
+      }
+     ],
+     "ref": "Monsters have #% increased Area of Effect",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1708461270"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 37,
+       "min": 24,
+       "value": 26
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name46",
+        "tags": [
+         "Caster",
+         "Life"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 37,
+          "min": 24,
+          "unscalable": false,
+          "value": 26
+         },
+         "stat": {
+          "better": 1,
+          "id": "maximum_life_+%_per_stackable_unique_jewel",
+          "matchers": [
+           {
+            "string": "#% увеличение максимума здоровья за каждый Великий образ"
+           },
+           {
+            "negate": true,
+            "string": "#% уменьшение максимума здоровья за каждый Великий образ"
+           }
+          ],
+          "ref": "#% increased Maximum Life per socketed Grand Spectrum",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_332217711"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% увеличение максимума здоровья за каждый Великий образ"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 37,
+        "min": 24,
+        "unscalable": false,
+        "value": 26
+       },
+       "stat": {
+        "better": 1,
+        "id": "maximum_life_+%_per_stackable_unique_jewel",
+        "matchers": [
+         {
+          "string": "#% увеличение максимума здоровья за каждый Великий образ"
+         },
+         {
+          "negate": true,
+          "string": "#% уменьшение максимума здоровья за каждый Великий образ"
+         }
+        ],
+        "ref": "#% increased Maximum Life per socketed Grand Spectrum",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_332217711"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% увеличение максимума здоровья за каждый Великий образ"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "maximum_life_+%_per_stackable_unique_jewel",
+     "matchers": [
+      {
+       "string": "#% увеличение максимума здоровья за каждый Великий образ"
+      },
+      {
+       "negate": true,
+       "string": "#% уменьшение максимума здоровья за каждый Великий образ"
+      }
+     ],
+     "ref": "#% increased Maximum Life per socketed Grand Spectrum",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_332217711"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

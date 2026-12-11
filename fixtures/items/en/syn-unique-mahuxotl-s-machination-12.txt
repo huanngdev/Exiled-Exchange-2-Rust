@@ -1,0 +1,14 @@
+Item Class: Shield
+Rarity: Unique
+Mahuxotl's Machination
+Omen Crest Shield
+--------
+Armour: 66 (augmented)
+Energy Shield: 20
+--------
+Item Level: 14
+--------
+{ Unique Modifier — Caster, Resistance }
+Rerolling Favours at Ritual Altars costs 32(28-45)% increased Tribute
+{ Unique Modifier — Defences, Life }
+12(7-19)% increased Cost Efficiency of Skills if you've consumed a Power Charge Recently

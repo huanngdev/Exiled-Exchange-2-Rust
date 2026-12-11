@@ -1,0 +1,27 @@
+Item Class: One Hand Axe
+Rarity: Rare
+Doom Storm
+Extended Cleaver
+--------
+Physical Damage: 32-83 (augmented)
+Elemental Damage: 12-49 (fire), 3-11 (cold)
+Critical Hit Chance: 6.22%
+Attacks per Second: 1.85
+--------
+Requires: Level 7, 148 Dexterity
+--------
+Item Level: 32
+--------
+{ Implicit Modifier — Attribute, Elemental }
++18(17-39)% increased Mana Recovery from Flasks
+--------
+{ Prefix Modifier "Name18" (Tier: 9) — Defences, Elemental }
+9(9-29)% more Recovery if used while on Low Mana
+{ Prefix Modifier "Name75" (Tier: 5) — Speed, Attack }
++8(6-8) to Level of all Spell Skills
+{ Suffix Modifier "Name71" (Tier: 4) — Attribute }
+24(7-27)% increased Blind Effect
+{ Suffix Modifier "Name79" (Tier: 2) — Attack, Mana }
+Notable Passive Skills in Radius also grant 15(7-16)% increased Mana Flask Charges gained
+{ Suffix Modifier "Name54" (Tier: 8) — Resistance }
+Gain 28(28-43) Rage on Melee Hit

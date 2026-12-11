@@ -1,0 +1,67 @@
+{
+ "ok": {
+  "armourEV": 109,
+  "basePercentile": null,
+  "category": "Gloves",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ev": [
+     109,
+     109
+    ]
+   },
+   "craftable": {
+    "category": "Gloves"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvQmFzZXR5cGVzL0dsb3Zlc0RleDA0IiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/d8dac34445/GlovesDex04.png",
+   "name": "Braçais Imponentes Runiforjados",
+   "namespace": "ITEM",
+   "refName": "Runeforged Grand Bracers",
+   "tags": [
+    "dex_armour",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ev": [
+      109,
+      109
+     ]
+    },
+    "craftable": {
+     "category": "Gloves"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvQmFzZXR5cGVzL0dsb3Zlc0RleDA0IiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/d8dac34445/GlovesDex04.png",
+    "name": "Braçais Imponentes Runiforjados",
+    "namespace": "ITEM",
+    "refName": "Runeforged Grand Bracers",
+    "tags": [
+     "dex_armour",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 38,
+  "name": "Braçais Imponentes Runiforjados",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "Classe do Item: Gloves\nRaridade: Normal\nSuperior Braçais Imponentes Runiforjados\n--------\nEvasão: 109\n--------\nRequer: Nível 67, 133 Inteligência\n--------\nNível do Item: 38",
+  "requires": {
+   "dex": 0,
+   "int": 133,
+   "level": 67,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

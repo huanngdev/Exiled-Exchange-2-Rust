@@ -1,0 +1,45 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "PinnacleKey"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9VYmVyUGlubmFjbGVLZXkyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/0fec2b1925/UberPinnacleKey2.png",
+   "name": "Secondary Calamity Fragment",
+   "namespace": "ITEM",
+   "refName": "Secondary Calamity Fragment",
+   "tags": [],
+   "tradeTag": "secondary-calamity-fragment",
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "PinnacleKey"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9VYmVyUGlubmFjbGVLZXkyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/0fec2b1925/UberPinnacleKey2.png",
+    "name": "Secondary Calamity Fragment",
+    "namespace": "ITEM",
+    "refName": "Secondary Calamity Fragment",
+    "tags": [],
+    "tradeTag": "secondary-calamity-fragment",
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Secondary Calamity Fragment",
+  "newMods": [],
+  "rawText": "Item Class: PinnacleKey\nRarity: Currency\nSecondary Calamity Fragment\n--------\nStack Size: 3/10\n--------\nArea Level: 73\nNumber of Trials: 2\n--------\nUse it somewhere.",
+  "stackSize": {
+   "max": 10,
+   "value": 3
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

@@ -1,0 +1,468 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null,
+    null
+   ],
+   "current": 3,
+   "empty": 3,
+   "normal": 2
+  },
+  "category": "Talisman",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Talisman"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9UYWxpc21hbnMvTHVtYmVyaW5nVGFsaXNtYW4iLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/75c7ed525d/LumberingTalisman.png",
+   "name": "Lumbering Talisman",
+   "namespace": "ITEM",
+   "refName": "Lumbering Talisman",
+   "tags": [
+    "karui_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Talisman"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9UYWxpc21hbnMvTHVtYmVyaW5nVGFsaXNtYW4iLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/75c7ed525d/LumberingTalisman.png",
+    "name": "Lumbering Talisman",
+    "namespace": "ITEM",
+    "refName": "Lumbering Talisman",
+    "tags": [
+     "karui_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 41,
+  "name": "Lumbering Talisman",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name83",
+     "tags": [
+      "Life",
+      "Defences"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 22,
+       "min": 2,
+       "unscalable": false,
+       "value": 19
+      },
+      "stat": {
+       "better": 1,
+       "id": "maximum_life_+%",
+       "matchers": [
+        {
+         "string": "#% increased maximum Life"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced maximum Life"
+        }
+       ],
+       "ref": "#% increased maximum Life",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_983749596"
+         ],
+         "desecrated": [
+          "desecrated.stat_983749596"
+         ],
+         "explicit": [
+          "explicit.stat_983749596"
+         ],
+         "fractured": [
+          "fractured.stat_983749596"
+         ],
+         "implicit": [
+          "implicit.stat_983749596"
+         ],
+         "rune": [
+          "rune.stat_983749596"
+         ],
+         "sanctum": [
+          "sanctum.stat_1200789871"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased maximum Life"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name19",
+     "tags": [
+      "Resistance"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 36.8,
+       "min": 22.7,
+       "unscalable": false,
+       "value": 32.5
+      },
+      "stat": {
+       "better": 1,
+       "fromAreaMods": true,
+       "id": "map_monsters_penetrate_elemental_resistances_%",
+       "matchers": [
+        {
+         "string": "Monster Damage Penetrates #% Elemental Resistances"
+        }
+       ],
+       "ref": "Monster Damage Penetrates #% Elemental Resistances",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1898978455"
+         ],
+         "explicit": [
+          "explicit.stat_1898978455"
+         ],
+         "fractured": [
+          "fractured.stat_1898978455"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Monster Damage Penetrates #% Elemental Resistances"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Item Class: Talisman\nRarity: Magic\nReaver's Lumbering Talisman of Stunning\n--------\nPhysical Damage: 10-125 (augmented)\nCritical Hit Chance: 7.34%\nAttacks per Second: 1.28\n--------\nRequires: Level 1, 141 Dexterity\n--------\nSockets: S S S\n--------\nItem Level: 41\n--------\n{ Prefix Modifier \"Name83\" (Tier: 3) — Life, Defences }\n19(2-22)% increased maximum Life\n{ Suffix Modifier \"Name19\" (Tier: 2) — Resistance }\nMonster Damage Penetrates 32.5(22.7-36.8)% Elemental Resistances\n--------\nCorrupted",
+  "requires": {
+   "dex": 141,
+   "int": 0,
+   "level": 1,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 22,
+       "min": 2,
+       "value": 19
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name83",
+        "tags": [
+         "Life",
+         "Defences"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 22,
+          "min": 2,
+          "unscalable": false,
+          "value": 19
+         },
+         "stat": {
+          "better": 1,
+          "id": "maximum_life_+%",
+          "matchers": [
+           {
+            "string": "#% increased maximum Life"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced maximum Life"
+           }
+          ],
+          "ref": "#% increased maximum Life",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_983749596"
+            ],
+            "desecrated": [
+             "desecrated.stat_983749596"
+            ],
+            "explicit": [
+             "explicit.stat_983749596"
+            ],
+            "fractured": [
+             "fractured.stat_983749596"
+            ],
+            "implicit": [
+             "implicit.stat_983749596"
+            ],
+            "rune": [
+             "rune.stat_983749596"
+            ],
+            "sanctum": [
+             "sanctum.stat_1200789871"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased maximum Life"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 22,
+        "min": 2,
+        "unscalable": false,
+        "value": 19
+       },
+       "stat": {
+        "better": 1,
+        "id": "maximum_life_+%",
+        "matchers": [
+         {
+          "string": "#% increased maximum Life"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced maximum Life"
+         }
+        ],
+        "ref": "#% increased maximum Life",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_983749596"
+          ],
+          "desecrated": [
+           "desecrated.stat_983749596"
+          ],
+          "explicit": [
+           "explicit.stat_983749596"
+          ],
+          "fractured": [
+           "fractured.stat_983749596"
+          ],
+          "implicit": [
+           "implicit.stat_983749596"
+          ],
+          "rune": [
+           "rune.stat_983749596"
+          ],
+          "sanctum": [
+           "sanctum.stat_1200789871"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased maximum Life"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "maximum_life_+%",
+     "matchers": [
+      {
+       "string": "#% increased maximum Life"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced maximum Life"
+      }
+     ],
+     "ref": "#% increased maximum Life",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_983749596"
+       ],
+       "desecrated": [
+        "desecrated.stat_983749596"
+       ],
+       "explicit": [
+        "explicit.stat_983749596"
+       ],
+       "fractured": [
+        "fractured.stat_983749596"
+       ],
+       "implicit": [
+        "implicit.stat_983749596"
+       ],
+       "rune": [
+        "rune.stat_983749596"
+       ],
+       "sanctum": [
+        "sanctum.stat_1200789871"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 36.8,
+       "min": 22.7,
+       "value": 32.5
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name19",
+        "tags": [
+         "Resistance"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 36.8,
+          "min": 22.7,
+          "unscalable": false,
+          "value": 32.5
+         },
+         "stat": {
+          "better": 1,
+          "fromAreaMods": true,
+          "id": "map_monsters_penetrate_elemental_resistances_%",
+          "matchers": [
+           {
+            "string": "Monster Damage Penetrates #% Elemental Resistances"
+           }
+          ],
+          "ref": "Monster Damage Penetrates #% Elemental Resistances",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1898978455"
+            ],
+            "explicit": [
+             "explicit.stat_1898978455"
+            ],
+            "fractured": [
+             "fractured.stat_1898978455"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Monster Damage Penetrates #% Elemental Resistances"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 36.8,
+        "min": 22.7,
+        "unscalable": false,
+        "value": 32.5
+       },
+       "stat": {
+        "better": 1,
+        "fromAreaMods": true,
+        "id": "map_monsters_penetrate_elemental_resistances_%",
+        "matchers": [
+         {
+          "string": "Monster Damage Penetrates #% Elemental Resistances"
+         }
+        ],
+        "ref": "Monster Damage Penetrates #% Elemental Resistances",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1898978455"
+          ],
+          "explicit": [
+           "explicit.stat_1898978455"
+          ],
+          "fractured": [
+           "fractured.stat_1898978455"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Monster Damage Penetrates #% Elemental Resistances"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "fromAreaMods": true,
+     "id": "map_monsters_penetrate_elemental_resistances_%",
+     "matchers": [
+      {
+       "string": "Monster Damage Penetrates #% Elemental Resistances"
+      }
+     ],
+     "ref": "Monster Damage Penetrates #% Elemental Resistances",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1898978455"
+       ],
+       "explicit": [
+        "explicit.stat_1898978455"
+       ],
+       "fractured": [
+        "fractured.stat_1898978455"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.28,
+  "weaponCRIT": 7.34,
+  "weaponPHYSICAL": 67.5
+ }
+}

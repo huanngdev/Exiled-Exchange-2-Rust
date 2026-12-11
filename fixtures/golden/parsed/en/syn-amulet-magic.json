@@ -1,0 +1,366 @@
+{
+ "ok": {
+  "category": "Amulet",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Amulet"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9IZWlzdEFtdWxldDIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/236c01fe8a/HeistAmulet2.png",
+   "name": "Penumbra Amulet",
+   "namespace": "ITEM",
+   "refName": "Penumbra Amulet",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Amulet"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9IZWlzdEFtdWxldDIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/236c01fe8a/HeistAmulet2.png",
+    "name": "Penumbra Amulet",
+    "namespace": "ITEM",
+    "refName": "Penumbra Amulet",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 59,
+  "name": "Penumbra Amulet",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name68",
+     "tags": [
+      "Damage",
+      "Caster"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 28.5,
+       "min": 16.5,
+       "unscalable": false,
+       "value": 19.5
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_attacks_have_added_min_cold_damage_equal_to_%_of_maximum_mana",
+       "matchers": [
+        {
+         "string": "Attacks with this Weapon have Added Cold Damage equal to #% to #% of maximum Mana"
+        }
+       ],
+       "ref": "Attacks with this Weapon have Added Cold Damage equal to #% to #% of maximum Mana",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_566086661"
+         ],
+         "rune": [
+          "rune.stat_566086661"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Attacks with this Weapon have Added Cold Damage equal to #% to #% of maximum Mana"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name62",
+     "tags": [
+      "Attack",
+      "Speed"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 25,
+       "min": 17,
+       "unscalable": false,
+       "value": 18
+      },
+      "stat": {
+       "better": 1,
+       "id": "cast_speed_+%_per_20_spirit",
+       "matchers": [
+        {
+         "string": "#% increased Cast Speed per 20 Spirit"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Cast Speed per 20 Spirit"
+        }
+       ],
+       "ref": "#% increased Cast Speed per 20 Spirit",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_34174842"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Cast Speed per 20 Spirit"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 5,
+  "rarity": "Magic",
+  "rawText": "Item Class: Amulet\nRarity: Magic\nPulsing Penumbra Amulet of Warmth\n--------\nQuality: +5% (augmented)\n--------\nRequires: Level 20\n--------\nItem Level: 59\n--------\n{ Prefix Modifier \"Name68\" (Tier: 7) — Damage, Caster }\nAttacks with this Weapon have Added Cold Damage equal to +28(28-30)% to 11(5-27)% of maximum Mana\n{ Suffix Modifier \"Name62\" (Tier: 9) — Attack, Speed }\n18(17-25)% increased Cast Speed per 20 Spirit\n--------\nCorrupted",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 20,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 28.5,
+       "min": 16.5,
+       "value": 19.5
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name68",
+        "tags": [
+         "Damage",
+         "Caster"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 28.5,
+          "min": 16.5,
+          "unscalable": false,
+          "value": 19.5
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_attacks_have_added_min_cold_damage_equal_to_%_of_maximum_mana",
+          "matchers": [
+           {
+            "string": "Attacks with this Weapon have Added Cold Damage equal to #% to #% of maximum Mana"
+           }
+          ],
+          "ref": "Attacks with this Weapon have Added Cold Damage equal to #% to #% of maximum Mana",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_566086661"
+            ],
+            "rune": [
+             "rune.stat_566086661"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Attacks with this Weapon have Added Cold Damage equal to #% to #% of maximum Mana"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 28.5,
+        "min": 16.5,
+        "unscalable": false,
+        "value": 19.5
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_attacks_have_added_min_cold_damage_equal_to_%_of_maximum_mana",
+        "matchers": [
+         {
+          "string": "Attacks with this Weapon have Added Cold Damage equal to #% to #% of maximum Mana"
+         }
+        ],
+        "ref": "Attacks with this Weapon have Added Cold Damage equal to #% to #% of maximum Mana",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_566086661"
+          ],
+          "rune": [
+           "rune.stat_566086661"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Attacks with this Weapon have Added Cold Damage equal to #% to #% of maximum Mana"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_attacks_have_added_min_cold_damage_equal_to_%_of_maximum_mana",
+     "matchers": [
+      {
+       "string": "Attacks with this Weapon have Added Cold Damage equal to #% to #% of maximum Mana"
+      }
+     ],
+     "ref": "Attacks with this Weapon have Added Cold Damage equal to #% to #% of maximum Mana",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_566086661"
+       ],
+       "rune": [
+        "rune.stat_566086661"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 25,
+       "min": 17,
+       "value": 18
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name62",
+        "tags": [
+         "Attack",
+         "Speed"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 25,
+          "min": 17,
+          "unscalable": false,
+          "value": 18
+         },
+         "stat": {
+          "better": 1,
+          "id": "cast_speed_+%_per_20_spirit",
+          "matchers": [
+           {
+            "string": "#% increased Cast Speed per 20 Spirit"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Cast Speed per 20 Spirit"
+           }
+          ],
+          "ref": "#% increased Cast Speed per 20 Spirit",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_34174842"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Cast Speed per 20 Spirit"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 25,
+        "min": 17,
+        "unscalable": false,
+        "value": 18
+       },
+       "stat": {
+        "better": 1,
+        "id": "cast_speed_+%_per_20_spirit",
+        "matchers": [
+         {
+          "string": "#% increased Cast Speed per 20 Spirit"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Cast Speed per 20 Spirit"
+         }
+        ],
+        "ref": "#% increased Cast Speed per 20 Spirit",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_34174842"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Cast Speed per 20 Spirit"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "cast_speed_+%_per_20_spirit",
+     "matchers": [
+      {
+       "string": "#% increased Cast Speed per 20 Spirit"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Cast Speed per 20 Spirit"
+      }
+     ],
+     "ref": "#% increased Cast Speed per 20 Spirit",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_34174842"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

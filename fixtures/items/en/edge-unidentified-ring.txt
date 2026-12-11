@@ -1,0 +1,9 @@
+Item Class: Rings
+Rarity: Rare
+Prismatic Ring
+--------
+Unidentified
+--------
+Requires: Level 45
+--------
+Item Level: 79

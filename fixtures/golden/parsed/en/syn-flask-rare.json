@@ -1,0 +1,861 @@
+{
+ "ok": {
+  "baseType": "Gargantuan Life Flask",
+  "category": "Flask",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Flask"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQmFzZXR5cGVzL0ZsYXNrTGlmZTA3IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiIsImxldmVsIjoxfV0/fceb177d4a/FlaskLife07.png",
+   "name": "Gargantuan Life Flask",
+   "namespace": "ITEM",
+   "refName": "Gargantuan Life Flask",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Flask"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQmFzZXR5cGVzL0ZsYXNrTGlmZTA3IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiIsImxldmVsIjoxfV0/fceb177d4a/FlaskLife07.png",
+    "name": "Gargantuan Life Flask",
+    "namespace": "ITEM",
+    "refName": "Gargantuan Life Flask",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isFractured": true,
+  "isMirrored": true,
+  "isUnidentified": false,
+  "itemLevel": 17,
+  "name": "Doom Loop",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attribute",
+      "Caster"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 2,
+       "unscalable": false,
+       "value": 15
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_maximum_energy_shield",
+       "matchers": [
+        {
+         "string": "# to maximum Energy Shield"
+        }
+       ],
+       "ref": "# to maximum Energy Shield",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3489782002",
+          "desecrated.stat_4052037485"
+         ],
+         "explicit": [
+          "explicit.stat_3489782002",
+          "explicit.stat_4052037485"
+         ],
+         "fractured": [
+          "fractured.stat_3489782002",
+          "fractured.stat_4052037485"
+         ],
+         "implicit": [
+          "implicit.stat_3489782002"
+         ],
+         "rune": [
+          "rune.stat_3489782002",
+          "rune.stat_4052037485"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to maximum Energy Shield"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name23",
+     "tags": [
+      "Damage",
+      "Elemental"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 30,
+       "min": 25,
+       "unscalable": false,
+       "value": 27
+      },
+      "stat": {
+       "better": 1,
+       "id": "energy_generated_+%_on_full_mana",
+       "matchers": [
+        {
+         "string": "Meta Skills gain #% increased Energy while on Full Mana"
+        },
+        {
+         "negate": true,
+         "string": "Meta Skills gain #% reduced Energy while on Full Mana"
+        }
+       ],
+       "ref": "Meta Skills gain #% increased Energy while on Full Mana",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_173471035"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Meta Skills gain #% increased Energy while on Full Mana"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name78",
+     "tags": [
+      "Speed",
+      "Attribute"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 26,
+       "min": 19,
+       "unscalable": false,
+       "value": 21
+      },
+      "stat": {
+       "better": 1,
+       "dp": true,
+       "id": "recover_permyriad_maximum_life_per_poison_on_enemy_on_kill",
+       "matchers": [
+        {
+         "string": "Recover #% of maximum Life per Poison affecting Enemies you Kill"
+        }
+       ],
+       "ref": "Recover #% of maximum Life per Poison affecting Enemies you Kill",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2535713562"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Recover #% of maximum Life per Poison affecting Enemies you Kill"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name82",
+     "tags": [
+      "Caster",
+      "Mana"
+     ],
+     "tier": 9,
+     "type": "fractured"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 45,
+       "min": 29,
+       "unscalable": false,
+       "value": 41
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant #% increased Damage if you have Consumed a Corpse Recently"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Damage if you have Consumed a Corpse Recently",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1892122971"
+         ],
+         "explicit": [
+          "explicit.stat_1892122971"
+         ],
+         "fractured": [
+          "fractured.stat_1892122971"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant #% increased Damage if you have Consumed a Corpse Recently"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name14",
+     "tags": [
+      "Attribute",
+      "Defences"
+     ],
+     "tier": 3,
+     "type": "crafted"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 31,
+       "min": 12,
+       "unscalable": false,
+       "value": 30
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Enemies in your Presence have at least #% of Life Reserved"
+        }
+       ],
+       "ref": "Enemies in your Presence have at least #% of Life Reserved",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3840716439"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Enemies in your Presence have at least #% of Life Reserved"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 17,
+  "rarity": "Rare",
+  "rawText": "Item Class: Flask\nRarity: Rare\nDoom Loop\nGargantuan Life Flask\n--------\nQuality: +17% (augmented)\n--------\nItem Level: 17\n--------\n{ Implicit Modifier — Attribute, Caster }\n15(2-26) to maximum Energy Shield\n--------\n{ Prefix Modifier \"Name23\" (Tier: 9) — Damage, Elemental }\nMeta Skills gain +27(25-30)% increased Energy while on Full Mana\n{ Suffix Modifier \"Name78\" (Tier: 7) — Speed, Attribute }\nRecover 21(19-26)% of maximum Life per Poison affecting Enemies you Kill\n{ Fractured Suffix Modifier \"Name82\" (Tier: 9) — Caster, Mana }\nSmall Passive Skills in Radius also grant 41(29-45)% increased Damage if you have Consumed a Corpse Recently\n{ Crafted Suffix Modifier \"Name14\" (Tier: 3) — Attribute, Defences }\nEnemies in your Presence have at least 30(12-31)% of Life Reserved\n--------\nMirrored",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 2,
+       "value": 15
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute",
+         "Caster"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 2,
+          "unscalable": false,
+          "value": 15
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_maximum_energy_shield",
+          "matchers": [
+           {
+            "string": "# to maximum Energy Shield"
+           }
+          ],
+          "ref": "# to maximum Energy Shield",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3489782002",
+             "desecrated.stat_4052037485"
+            ],
+            "explicit": [
+             "explicit.stat_3489782002",
+             "explicit.stat_4052037485"
+            ],
+            "fractured": [
+             "fractured.stat_3489782002",
+             "fractured.stat_4052037485"
+            ],
+            "implicit": [
+             "implicit.stat_3489782002"
+            ],
+            "rune": [
+             "rune.stat_3489782002",
+             "rune.stat_4052037485"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to maximum Energy Shield"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 2,
+        "unscalable": false,
+        "value": 15
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_maximum_energy_shield",
+        "matchers": [
+         {
+          "string": "# to maximum Energy Shield"
+         }
+        ],
+        "ref": "# to maximum Energy Shield",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3489782002",
+           "desecrated.stat_4052037485"
+          ],
+          "explicit": [
+           "explicit.stat_3489782002",
+           "explicit.stat_4052037485"
+          ],
+          "fractured": [
+           "fractured.stat_3489782002",
+           "fractured.stat_4052037485"
+          ],
+          "implicit": [
+           "implicit.stat_3489782002"
+          ],
+          "rune": [
+           "rune.stat_3489782002",
+           "rune.stat_4052037485"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to maximum Energy Shield"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_maximum_energy_shield",
+     "matchers": [
+      {
+       "string": "# to maximum Energy Shield"
+      }
+     ],
+     "ref": "# to maximum Energy Shield",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3489782002",
+        "desecrated.stat_4052037485"
+       ],
+       "explicit": [
+        "explicit.stat_3489782002",
+        "explicit.stat_4052037485"
+       ],
+       "fractured": [
+        "fractured.stat_3489782002",
+        "fractured.stat_4052037485"
+       ],
+       "implicit": [
+        "implicit.stat_3489782002"
+       ],
+       "rune": [
+        "rune.stat_3489782002",
+        "rune.stat_4052037485"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 30,
+       "min": 25,
+       "value": 27
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name23",
+        "tags": [
+         "Damage",
+         "Elemental"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 30,
+          "min": 25,
+          "unscalable": false,
+          "value": 27
+         },
+         "stat": {
+          "better": 1,
+          "id": "energy_generated_+%_on_full_mana",
+          "matchers": [
+           {
+            "string": "Meta Skills gain #% increased Energy while on Full Mana"
+           },
+           {
+            "negate": true,
+            "string": "Meta Skills gain #% reduced Energy while on Full Mana"
+           }
+          ],
+          "ref": "Meta Skills gain #% increased Energy while on Full Mana",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_173471035"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Meta Skills gain #% increased Energy while on Full Mana"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 30,
+        "min": 25,
+        "unscalable": false,
+        "value": 27
+       },
+       "stat": {
+        "better": 1,
+        "id": "energy_generated_+%_on_full_mana",
+        "matchers": [
+         {
+          "string": "Meta Skills gain #% increased Energy while on Full Mana"
+         },
+         {
+          "negate": true,
+          "string": "Meta Skills gain #% reduced Energy while on Full Mana"
+         }
+        ],
+        "ref": "Meta Skills gain #% increased Energy while on Full Mana",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_173471035"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Meta Skills gain #% increased Energy while on Full Mana"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "energy_generated_+%_on_full_mana",
+     "matchers": [
+      {
+       "string": "Meta Skills gain #% increased Energy while on Full Mana"
+      },
+      {
+       "negate": true,
+       "string": "Meta Skills gain #% reduced Energy while on Full Mana"
+      }
+     ],
+     "ref": "Meta Skills gain #% increased Energy while on Full Mana",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_173471035"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 19,
+       "value": 21
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name78",
+        "tags": [
+         "Speed",
+         "Attribute"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 26,
+          "min": 19,
+          "unscalable": false,
+          "value": 21
+         },
+         "stat": {
+          "better": 1,
+          "dp": true,
+          "id": "recover_permyriad_maximum_life_per_poison_on_enemy_on_kill",
+          "matchers": [
+           {
+            "string": "Recover #% of maximum Life per Poison affecting Enemies you Kill"
+           }
+          ],
+          "ref": "Recover #% of maximum Life per Poison affecting Enemies you Kill",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2535713562"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Recover #% of maximum Life per Poison affecting Enemies you Kill"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 26,
+        "min": 19,
+        "unscalable": false,
+        "value": 21
+       },
+       "stat": {
+        "better": 1,
+        "dp": true,
+        "id": "recover_permyriad_maximum_life_per_poison_on_enemy_on_kill",
+        "matchers": [
+         {
+          "string": "Recover #% of maximum Life per Poison affecting Enemies you Kill"
+         }
+        ],
+        "ref": "Recover #% of maximum Life per Poison affecting Enemies you Kill",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2535713562"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Recover #% of maximum Life per Poison affecting Enemies you Kill"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "dp": true,
+     "id": "recover_permyriad_maximum_life_per_poison_on_enemy_on_kill",
+     "matchers": [
+      {
+       "string": "Recover #% of maximum Life per Poison affecting Enemies you Kill"
+      }
+     ],
+     "ref": "Recover #% of maximum Life per Poison affecting Enemies you Kill",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2535713562"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 45,
+       "min": 29,
+       "value": 41
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name82",
+        "tags": [
+         "Caster",
+         "Mana"
+        ],
+        "tier": 9,
+        "type": "fractured"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 45,
+          "min": 29,
+          "unscalable": false,
+          "value": 41
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant #% increased Damage if you have Consumed a Corpse Recently"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Damage if you have Consumed a Corpse Recently",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1892122971"
+            ],
+            "explicit": [
+             "explicit.stat_1892122971"
+            ],
+            "fractured": [
+             "fractured.stat_1892122971"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant #% increased Damage if you have Consumed a Corpse Recently"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 45,
+        "min": 29,
+        "unscalable": false,
+        "value": 41
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant #% increased Damage if you have Consumed a Corpse Recently"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Damage if you have Consumed a Corpse Recently",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1892122971"
+          ],
+          "explicit": [
+           "explicit.stat_1892122971"
+          ],
+          "fractured": [
+           "fractured.stat_1892122971"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant #% increased Damage if you have Consumed a Corpse Recently"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant #% increased Damage if you have Consumed a Corpse Recently"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Damage if you have Consumed a Corpse Recently",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1892122971"
+       ],
+       "explicit": [
+        "explicit.stat_1892122971"
+       ],
+       "fractured": [
+        "fractured.stat_1892122971"
+       ]
+      }
+     }
+    },
+    "type": "fractured"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 31,
+       "min": 12,
+       "value": 30
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name14",
+        "tags": [
+         "Attribute",
+         "Defences"
+        ],
+        "tier": 3,
+        "type": "crafted"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 31,
+          "min": 12,
+          "unscalable": false,
+          "value": 30
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Enemies in your Presence have at least #% of Life Reserved"
+           }
+          ],
+          "ref": "Enemies in your Presence have at least #% of Life Reserved",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3840716439"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Enemies in your Presence have at least #% of Life Reserved"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 31,
+        "min": 12,
+        "unscalable": false,
+        "value": 30
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Enemies in your Presence have at least #% of Life Reserved"
+         }
+        ],
+        "ref": "Enemies in your Presence have at least #% of Life Reserved",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3840716439"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Enemies in your Presence have at least #% of Life Reserved"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Enemies in your Presence have at least #% of Life Reserved"
+      }
+     ],
+     "ref": "Enemies in your Presence have at least #% of Life Reserved",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3840716439"
+       ]
+      }
+     }
+    },
+    "type": "crafted"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

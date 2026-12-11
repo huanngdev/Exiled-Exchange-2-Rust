@@ -1,0 +1,47 @@
+{
+ "ok": {
+  "category": "Ring",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Ring"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1ByaXNtYXRpY1JpbmciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a9bd534c46/PrismaticRing.png",
+   "name": "Prismatic Ring",
+   "namespace": "ITEM",
+   "refName": "Prismatic Ring",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Ring"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1ByaXNtYXRpY1JpbmciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a9bd534c46/PrismaticRing.png",
+    "name": "Prismatic Ring",
+    "namespace": "ITEM",
+    "refName": "Prismatic Ring",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": true,
+  "itemLevel": 79,
+  "name": "Prismatic Ring",
+  "newMods": [],
+  "rarity": "Rare",
+  "rawText": "Item Class: Rings\nRarity: Rare\nPrismatic Ring\n--------\nUnidentified\n--------\nRequires: Level 45\n--------\nItem Level: 79",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 45,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

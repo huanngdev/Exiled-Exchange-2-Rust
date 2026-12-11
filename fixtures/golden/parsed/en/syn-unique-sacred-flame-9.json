@@ -1,0 +1,594 @@
+{
+ "ok": {
+  "baseType": "Shrine Sceptre",
+  "category": "Sceptre",
+  "influences": [],
+  "info": {
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9VbmlxdWVzL1NhY3JlZEZsYW1lIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f6c6572ac6/SacredFlame.png",
+   "name": "Sacred Flame",
+   "namespace": "UNIQUE",
+   "refName": "Sacred Flame",
+   "tags": [
+    "fire_implicit_skill"
+   ],
+   "unique": {
+    "base": "Shrine Sceptre"
+   },
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9VbmlxdWVzL1NhY3JlZEZsYW1lIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f6c6572ac6/SacredFlame.png",
+    "name": "Sacred Flame",
+    "namespace": "UNIQUE",
+    "refName": "Sacred Flame",
+    "tags": [
+     "fire_implicit_skill"
+    ],
+    "unique": {
+     "base": "Shrine Sceptre"
+    },
+    "w": 2
+   },
+   {
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9VbmlxdWVzL1NhY3JlZEZsYW1lIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f6c6572ac6/SacredFlame.png",
+    "name": "Sacred Flame",
+    "namespace": "UNIQUE",
+    "refName": "Sacred Flame",
+    "tags": [
+     "cold_implicit_skill"
+    ],
+    "unique": {
+     "base": "Shrine Sceptre"
+    },
+    "w": 2
+   },
+   {
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9VbmlxdWVzL1NhY3JlZEZsYW1lIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f6c6572ac6/SacredFlame.png",
+    "name": "Sacred Flame",
+    "namespace": "UNIQUE",
+    "refName": "Sacred Flame",
+    "tags": [
+     "lightning_implicit_skill"
+    ],
+    "unique": {
+     "base": "Shrine Sceptre"
+    },
+    "w": 2
+   },
+   {
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9VbmlxdWVzL1NhY3JlZEZsYW1lIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f6c6572ac6/SacredFlame.png",
+    "name": "Sacred Flame",
+    "namespace": "UNIQUE",
+    "refName": "Sacred Flame",
+    "tags": [],
+    "unique": {
+     "base": "Shrine Sceptre"
+    },
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 45,
+  "name": "Sacred Flame",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Caster",
+      "Attack"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 9.3,
+       "min": 7.2,
+       "unscalable": false,
+       "value": 9.2
+      },
+      "stat": {
+       "better": 1,
+       "id": "vivisection_damage_+%_final",
+       "matchers": [
+        {
+         "string": "#% more Damage"
+        },
+        {
+         "negate": true,
+         "string": "#% less Damage"
+        }
+       ],
+       "ref": "#% less Damage",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1274947822"
+         ]
+        },
+        "inverted": true
+       }
+      },
+      "translation": {
+       "string": "#% more Damage"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Attribute",
+      "Elemental"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 19.5,
+       "min": 10.2,
+       "unscalable": false,
+       "value": 12.4
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% increased Magnitude of Bleeding you inflict"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Magnitude of Bleeding you inflict",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_391602279"
+         ],
+         "explicit": [
+          "explicit.stat_391602279"
+         ],
+         "fractured": [
+          "fractured.stat_391602279"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% increased Magnitude of Bleeding you inflict"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Speed",
+      "Elemental"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 36,
+       "min": 18,
+       "unscalable": false,
+       "value": 34
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_poison_duration_+%",
+       "matchers": [
+        {
+         "string": "#% increased Poison Duration"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Poison Duration"
+        }
+       ],
+       "ref": "#% increased Poison Duration",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2011656677"
+         ],
+         "explicit": [
+          "explicit.stat_2011656677"
+         ],
+         "fractured": [
+          "fractured.stat_2011656677"
+         ],
+         "rune": [
+          "rune.stat_2011656677"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Poison Duration"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Item Class: Sceptre\nRarity: Unique\nSacred Flame\nShrine Sceptre\n--------\nItem Level: 45\n--------\n{ Unique Modifier — Caster, Attack }\n9.2(7.2-9.3)% more Damage\n{ Unique Modifier — Attribute, Elemental }\nNotable Passive Skills in Radius also grant 12.4(10.2-19.5)% increased Magnitude of Bleeding you inflict\n{ Unique Modifier — Speed, Elemental }\n34(18-36)% increased Poison Duration",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 9.3,
+       "min": 7.2,
+       "value": 9.2
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Caster",
+         "Attack"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 9.3,
+          "min": 7.2,
+          "unscalable": false,
+          "value": 9.2
+         },
+         "stat": {
+          "better": 1,
+          "id": "vivisection_damage_+%_final",
+          "matchers": [
+           {
+            "string": "#% more Damage"
+           },
+           {
+            "negate": true,
+            "string": "#% less Damage"
+           }
+          ],
+          "ref": "#% less Damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1274947822"
+            ]
+           },
+           "inverted": true
+          }
+         },
+         "translation": {
+          "string": "#% more Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 9.3,
+        "min": 7.2,
+        "unscalable": false,
+        "value": 9.2
+       },
+       "stat": {
+        "better": 1,
+        "id": "vivisection_damage_+%_final",
+        "matchers": [
+         {
+          "string": "#% more Damage"
+         },
+         {
+          "negate": true,
+          "string": "#% less Damage"
+         }
+        ],
+        "ref": "#% less Damage",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1274947822"
+          ]
+         },
+         "inverted": true
+        }
+       },
+       "translation": {
+        "string": "#% more Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "vivisection_damage_+%_final",
+     "matchers": [
+      {
+       "string": "#% more Damage"
+      },
+      {
+       "negate": true,
+       "string": "#% less Damage"
+      }
+     ],
+     "ref": "#% less Damage",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1274947822"
+       ]
+      },
+      "inverted": true
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 19.5,
+       "min": 10.2,
+       "value": 12.4
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute",
+         "Elemental"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 19.5,
+          "min": 10.2,
+          "unscalable": false,
+          "value": 12.4
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% increased Magnitude of Bleeding you inflict"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Magnitude of Bleeding you inflict",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_391602279"
+            ],
+            "explicit": [
+             "explicit.stat_391602279"
+            ],
+            "fractured": [
+             "fractured.stat_391602279"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% increased Magnitude of Bleeding you inflict"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 19.5,
+        "min": 10.2,
+        "unscalable": false,
+        "value": 12.4
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% increased Magnitude of Bleeding you inflict"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Magnitude of Bleeding you inflict",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_391602279"
+          ],
+          "explicit": [
+           "explicit.stat_391602279"
+          ],
+          "fractured": [
+           "fractured.stat_391602279"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% increased Magnitude of Bleeding you inflict"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% increased Magnitude of Bleeding you inflict"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Magnitude of Bleeding you inflict",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_391602279"
+       ],
+       "explicit": [
+        "explicit.stat_391602279"
+       ],
+       "fractured": [
+        "fractured.stat_391602279"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 36,
+       "min": 18,
+       "value": 34
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Speed",
+         "Elemental"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 36,
+          "min": 18,
+          "unscalable": false,
+          "value": 34
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_poison_duration_+%",
+          "matchers": [
+           {
+            "string": "#% increased Poison Duration"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Poison Duration"
+           }
+          ],
+          "ref": "#% increased Poison Duration",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2011656677"
+            ],
+            "explicit": [
+             "explicit.stat_2011656677"
+            ],
+            "fractured": [
+             "fractured.stat_2011656677"
+            ],
+            "rune": [
+             "rune.stat_2011656677"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Poison Duration"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 36,
+        "min": 18,
+        "unscalable": false,
+        "value": 34
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_poison_duration_+%",
+        "matchers": [
+         {
+          "string": "#% increased Poison Duration"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Poison Duration"
+         }
+        ],
+        "ref": "#% increased Poison Duration",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2011656677"
+          ],
+          "explicit": [
+           "explicit.stat_2011656677"
+          ],
+          "fractured": [
+           "fractured.stat_2011656677"
+          ],
+          "rune": [
+           "rune.stat_2011656677"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Poison Duration"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_poison_duration_+%",
+     "matchers": [
+      {
+       "string": "#% increased Poison Duration"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Poison Duration"
+      }
+     ],
+     "ref": "#% increased Poison Duration",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2011656677"
+       ],
+       "explicit": [
+        "explicit.stat_2011656677"
+       ],
+       "fractured": [
+        "fractured.stat_2011656677"
+       ],
+       "rune": [
+        "rune.stat_2011656677"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

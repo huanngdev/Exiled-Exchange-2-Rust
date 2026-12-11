@@ -1,0 +1,927 @@
+{
+ "ok": {
+  "armourES": 22,
+  "armourEV": 65,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": null,
+  "baseType": "Hunting Shoes",
+  "category": "Boots",
+  "influences": [],
+  "info": {
+   "armour": {
+    "es": [
+     22,
+     22
+    ],
+    "ev": [
+     65,
+     65
+    ]
+   },
+   "craftable": {
+    "category": "Boots"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9CYXNldHlwZXMvQm9vdHNEZXhJbnQwMyIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/f36ea8ace2/BootsDexInt03.png",
+   "name": "Hunting Shoes",
+   "namespace": "ITEM",
+   "refName": "Hunting Shoes",
+   "tags": [
+    "dex_int_armour",
+    "vaal_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "es": [
+      22,
+      22
+     ],
+     "ev": [
+      65,
+      65
+     ]
+    },
+    "craftable": {
+     "category": "Boots"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9CYXNldHlwZXMvQm9vdHNEZXhJbnQwMyIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/f36ea8ace2/BootsDexInt03.png",
+    "name": "Hunting Shoes",
+    "namespace": "ITEM",
+    "refName": "Hunting Shoes",
+    "tags": [
+     "dex_int_armour",
+     "vaal_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 71,
+  "name": "Doom Crest",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Speed",
+      "Damage"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 38,
+       "min": 30,
+       "unscalable": false,
+       "value": 33
+      },
+      "stat": {
+       "better": 1,
+       "id": "flask_life_to_recover_+%",
+       "matchers": [
+        {
+         "string": "#% increased Life Recovery from Flasks"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Life Recovery from Flasks"
+        }
+       ],
+       "ref": "#% increased Life Recovery from Flasks",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_821241191"
+         ],
+         "explicit": [
+          "explicit.stat_821241191"
+         ],
+         "fractured": [
+          "fractured.stat_821241191"
+         ],
+         "implicit": [
+          "implicit.stat_821241191"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Life Recovery from Flasks"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name74",
+     "tags": [
+      "Mana"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 18,
+       "min": 12,
+       "unscalable": false,
+       "value": 12
+      },
+      "stat": {
+       "better": 1,
+       "id": "allies_in_presence_resist_all_elements_%",
+       "matchers": [
+        {
+         "string": "Allies in your Presence have #% to all Elemental Resistances"
+        }
+       ],
+       "ref": "Allies in your Presence have #% to all Elemental Resistances",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3850614073"
+         ],
+         "explicit": [
+          "explicit.stat_3850614073"
+         ],
+         "fractured": [
+          "fractured.stat_3850614073"
+         ],
+         "rune": [
+          "rune.stat_3850614073"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Allies in your Presence have #% to all Elemental Resistances"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name55",
+     "tags": [
+      "Defences"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 20,
+       "min": 3,
+       "unscalable": false,
+       "value": 15
+      },
+      "stat": {
+       "better": 1,
+       "id": "reservation_efficiency_+%_of_remnant_skills",
+       "matchers": [
+        {
+         "string": "#% increased Reservation Efficiency of Remnant Skills"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Reservation Efficiency of Remnant Skills"
+        }
+       ],
+       "ref": "#% increased Reservation Efficiency of Remnant Skills",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1350127730"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Reservation Efficiency of Remnant Skills"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name3",
+     "tags": [
+      "Life"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 27,
+       "min": 24,
+       "unscalable": false,
+       "value": 24
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_incursion_vaal_beacon_extra_packs_chance_%",
+       "matchers": [
+        {
+         "string": "#% chance for an extra packs of Monsters around Vaal Beacons in Map"
+        }
+       ],
+       "ref": "#% chance for an extra packs of Monsters around Vaal Beacons in Map",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1359775981"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% chance for an extra packs of Monsters around Vaal Beacons in Map"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name97",
+     "tags": [
+      "Attack",
+      "Damage"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 43,
+       "min": 26,
+       "unscalable": false,
+       "value": 36
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_incursion_vaal_beacon_secondary_encounter_chance_+%",
+       "matchers": [
+        {
+         "string": "#% increased chance Vaal Beacons summon additional Monsters"
+        },
+        {
+         "string": "#% increased chance Vaal Beacons summon additional Monsters in Map"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced chance Vaal Beacons summon additional Monsters"
+        }
+       ],
+       "ref": "#% increased chance Vaal Beacons summon additional Monsters in Map",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_632698321"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased chance Vaal Beacons summon additional Monsters in Map"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: Boots\nRarity: Rare\nDoom Crest\nHunting Shoes\n--------\nEvasion Rating: 65\nEnergy Shield: 22\n--------\nRequires: Level 24, 137 Dexterity\n--------\nItem Level: 71\n--------\n{ Implicit Modifier — Speed, Damage }\n+33(30-38)% increased Life Recovery from Flasks\n--------\n{ Prefix Modifier \"Name74\" (Tier: 7) — Mana }\nAllies in your Presence have 12(12-18)% to all Elemental Resistances\n{ Prefix Modifier \"Name55\" (Tier: 3) — Defences }\n15(3-20)% increased Reservation Efficiency of Remnant Skills\n{ Suffix Modifier \"Name3\" (Tier: 8) — Life }\n24(24-27)% chance for an extra packs of Monsters around Vaal Beacons in Map\n{ Suffix Modifier \"Name97\" (Tier: 9) — Attack, Damage }\n36(26-43)% increased chance Vaal Beacons summon additional Monsters in Map",
+  "requires": {
+   "dex": 137,
+   "int": 0,
+   "level": 24,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 38,
+       "min": 30,
+       "value": 33
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Speed",
+         "Damage"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 38,
+          "min": 30,
+          "unscalable": false,
+          "value": 33
+         },
+         "stat": {
+          "better": 1,
+          "id": "flask_life_to_recover_+%",
+          "matchers": [
+           {
+            "string": "#% increased Life Recovery from Flasks"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Life Recovery from Flasks"
+           }
+          ],
+          "ref": "#% increased Life Recovery from Flasks",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_821241191"
+            ],
+            "explicit": [
+             "explicit.stat_821241191"
+            ],
+            "fractured": [
+             "fractured.stat_821241191"
+            ],
+            "implicit": [
+             "implicit.stat_821241191"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Life Recovery from Flasks"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 38,
+        "min": 30,
+        "unscalable": false,
+        "value": 33
+       },
+       "stat": {
+        "better": 1,
+        "id": "flask_life_to_recover_+%",
+        "matchers": [
+         {
+          "string": "#% increased Life Recovery from Flasks"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Life Recovery from Flasks"
+         }
+        ],
+        "ref": "#% increased Life Recovery from Flasks",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_821241191"
+          ],
+          "explicit": [
+           "explicit.stat_821241191"
+          ],
+          "fractured": [
+           "fractured.stat_821241191"
+          ],
+          "implicit": [
+           "implicit.stat_821241191"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Life Recovery from Flasks"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "flask_life_to_recover_+%",
+     "matchers": [
+      {
+       "string": "#% increased Life Recovery from Flasks"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Life Recovery from Flasks"
+      }
+     ],
+     "ref": "#% increased Life Recovery from Flasks",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_821241191"
+       ],
+       "explicit": [
+        "explicit.stat_821241191"
+       ],
+       "fractured": [
+        "fractured.stat_821241191"
+       ],
+       "implicit": [
+        "implicit.stat_821241191"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 18,
+       "min": 12,
+       "value": 12
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name74",
+        "tags": [
+         "Mana"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 18,
+          "min": 12,
+          "unscalable": false,
+          "value": 12
+         },
+         "stat": {
+          "better": 1,
+          "id": "allies_in_presence_resist_all_elements_%",
+          "matchers": [
+           {
+            "string": "Allies in your Presence have #% to all Elemental Resistances"
+           }
+          ],
+          "ref": "Allies in your Presence have #% to all Elemental Resistances",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3850614073"
+            ],
+            "explicit": [
+             "explicit.stat_3850614073"
+            ],
+            "fractured": [
+             "fractured.stat_3850614073"
+            ],
+            "rune": [
+             "rune.stat_3850614073"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Allies in your Presence have #% to all Elemental Resistances"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 18,
+        "min": 12,
+        "unscalable": false,
+        "value": 12
+       },
+       "stat": {
+        "better": 1,
+        "id": "allies_in_presence_resist_all_elements_%",
+        "matchers": [
+         {
+          "string": "Allies in your Presence have #% to all Elemental Resistances"
+         }
+        ],
+        "ref": "Allies in your Presence have #% to all Elemental Resistances",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3850614073"
+          ],
+          "explicit": [
+           "explicit.stat_3850614073"
+          ],
+          "fractured": [
+           "fractured.stat_3850614073"
+          ],
+          "rune": [
+           "rune.stat_3850614073"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Allies in your Presence have #% to all Elemental Resistances"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "allies_in_presence_resist_all_elements_%",
+     "matchers": [
+      {
+       "string": "Allies in your Presence have #% to all Elemental Resistances"
+      }
+     ],
+     "ref": "Allies in your Presence have #% to all Elemental Resistances",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3850614073"
+       ],
+       "explicit": [
+        "explicit.stat_3850614073"
+       ],
+       "fractured": [
+        "fractured.stat_3850614073"
+       ],
+       "rune": [
+        "rune.stat_3850614073"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 20,
+       "min": 3,
+       "value": 15
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name55",
+        "tags": [
+         "Defences"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 20,
+          "min": 3,
+          "unscalable": false,
+          "value": 15
+         },
+         "stat": {
+          "better": 1,
+          "id": "reservation_efficiency_+%_of_remnant_skills",
+          "matchers": [
+           {
+            "string": "#% increased Reservation Efficiency of Remnant Skills"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Reservation Efficiency of Remnant Skills"
+           }
+          ],
+          "ref": "#% increased Reservation Efficiency of Remnant Skills",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1350127730"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Reservation Efficiency of Remnant Skills"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 20,
+        "min": 3,
+        "unscalable": false,
+        "value": 15
+       },
+       "stat": {
+        "better": 1,
+        "id": "reservation_efficiency_+%_of_remnant_skills",
+        "matchers": [
+         {
+          "string": "#% increased Reservation Efficiency of Remnant Skills"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Reservation Efficiency of Remnant Skills"
+         }
+        ],
+        "ref": "#% increased Reservation Efficiency of Remnant Skills",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1350127730"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Reservation Efficiency of Remnant Skills"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "reservation_efficiency_+%_of_remnant_skills",
+     "matchers": [
+      {
+       "string": "#% increased Reservation Efficiency of Remnant Skills"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Reservation Efficiency of Remnant Skills"
+      }
+     ],
+     "ref": "#% increased Reservation Efficiency of Remnant Skills",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1350127730"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 27,
+       "min": 24,
+       "value": 24
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name3",
+        "tags": [
+         "Life"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 27,
+          "min": 24,
+          "unscalable": false,
+          "value": 24
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_incursion_vaal_beacon_extra_packs_chance_%",
+          "matchers": [
+           {
+            "string": "#% chance for an extra packs of Monsters around Vaal Beacons in Map"
+           }
+          ],
+          "ref": "#% chance for an extra packs of Monsters around Vaal Beacons in Map",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1359775981"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% chance for an extra packs of Monsters around Vaal Beacons in Map"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 27,
+        "min": 24,
+        "unscalable": false,
+        "value": 24
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_incursion_vaal_beacon_extra_packs_chance_%",
+        "matchers": [
+         {
+          "string": "#% chance for an extra packs of Monsters around Vaal Beacons in Map"
+         }
+        ],
+        "ref": "#% chance for an extra packs of Monsters around Vaal Beacons in Map",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1359775981"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% chance for an extra packs of Monsters around Vaal Beacons in Map"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_incursion_vaal_beacon_extra_packs_chance_%",
+     "matchers": [
+      {
+       "string": "#% chance for an extra packs of Monsters around Vaal Beacons in Map"
+      }
+     ],
+     "ref": "#% chance for an extra packs of Monsters around Vaal Beacons in Map",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1359775981"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 43,
+       "min": 26,
+       "value": 36
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name97",
+        "tags": [
+         "Attack",
+         "Damage"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 43,
+          "min": 26,
+          "unscalable": false,
+          "value": 36
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_incursion_vaal_beacon_secondary_encounter_chance_+%",
+          "matchers": [
+           {
+            "string": "#% increased chance Vaal Beacons summon additional Monsters"
+           },
+           {
+            "string": "#% increased chance Vaal Beacons summon additional Monsters in Map"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced chance Vaal Beacons summon additional Monsters"
+           }
+          ],
+          "ref": "#% increased chance Vaal Beacons summon additional Monsters in Map",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_632698321"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased chance Vaal Beacons summon additional Monsters in Map"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 43,
+        "min": 26,
+        "unscalable": false,
+        "value": 36
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_incursion_vaal_beacon_secondary_encounter_chance_+%",
+        "matchers": [
+         {
+          "string": "#% increased chance Vaal Beacons summon additional Monsters"
+         },
+         {
+          "string": "#% increased chance Vaal Beacons summon additional Monsters in Map"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced chance Vaal Beacons summon additional Monsters"
+         }
+        ],
+        "ref": "#% increased chance Vaal Beacons summon additional Monsters in Map",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_632698321"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased chance Vaal Beacons summon additional Monsters in Map"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_incursion_vaal_beacon_secondary_encounter_chance_+%",
+     "matchers": [
+      {
+       "string": "#% increased chance Vaal Beacons summon additional Monsters"
+      },
+      {
+       "string": "#% increased chance Vaal Beacons summon additional Monsters in Map"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced chance Vaal Beacons summon additional Monsters"
+      }
+     ],
+     "ref": "#% increased chance Vaal Beacons summon additional Monsters in Map",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_632698321"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

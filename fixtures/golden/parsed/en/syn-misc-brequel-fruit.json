@@ -1,0 +1,39 @@
+{
+ "ok": {
+  "category": "BrequelFruit",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "BrequelFruit"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQnJlYWNoL0JyZWFjaEZydWl0NSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/417941663a/BreachFruit5.png",
+   "name": "Ornate Wombgift",
+   "namespace": "ITEM",
+   "refName": "Ornate Wombgift",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "BrequelFruit"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQnJlYWNoL0JyZWFjaEZydWl0NSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/417941663a/BreachFruit5.png",
+    "name": "Ornate Wombgift",
+    "namespace": "ITEM",
+    "refName": "Ornate Wombgift",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Ornate Wombgift",
+  "newMods": [],
+  "rawText": "Item Class: BrequelFruit\nRarity: Currency\nOrnate Wombgift\n--------\nStack Size: 1/10\n--------\nArea Level: 77\nNumber of Trials: 2\n--------\nUse it somewhere.",
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

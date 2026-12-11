@@ -1,0 +1,949 @@
+{
+ "ok": {
+  "armourAR": 94,
+  "armourBLOCK": 27,
+  "armourEV": 85,
+  "basePercentile": 0,
+  "baseType": "Runeforged Stone Targe",
+  "category": "Shield",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ar": [
+     94,
+     94
+    ],
+    "ev": [
+     85,
+     85
+    ]
+   },
+   "craftable": {
+    "category": "Shield"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1NoaWVsZDA1IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/8eead9d3b1/Shield05.png",
+   "name": "Runeforged Stone Targe",
+   "namespace": "ITEM",
+   "refName": "Runeforged Stone Targe",
+   "tags": [
+    "str_dex_armour",
+    "str_dex_shield",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ar": [
+      94,
+      94
+     ],
+     "ev": [
+      85,
+      85
+     ]
+    },
+    "craftable": {
+     "category": "Shield"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1NoaWVsZDA1IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/8eead9d3b1/Shield05.png",
+    "name": "Runeforged Stone Targe",
+    "namespace": "ITEM",
+    "refName": "Runeforged Stone Targe",
+    "tags": [
+     "str_dex_armour",
+     "str_dex_shield",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 79,
+  "name": "Doom Grip",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attribute",
+      "Damage"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 39,
+       "min": 21,
+       "unscalable": false,
+       "value": 27
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_accuracy_rating",
+       "matchers": [
+        {
+         "string": "# to Accuracy Rating"
+        }
+       ],
+       "ref": "# to Accuracy Rating",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_691932474",
+          "crafted.stat_803737631"
+         ],
+         "desecrated": [
+          "desecrated.stat_691932474",
+          "desecrated.stat_803737631"
+         ],
+         "enchant": [
+          "enchant.stat_803737631"
+         ],
+         "explicit": [
+          "explicit.stat_691932474",
+          "explicit.stat_803737631"
+         ],
+         "fractured": [
+          "fractured.stat_691932474",
+          "fractured.stat_803737631"
+         ],
+         "implicit": [
+          "implicit.stat_803737631"
+         ],
+         "rune": [
+          "rune.stat_691932474",
+          "rune.stat_803737631"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to Accuracy Rating"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name75",
+     "tags": [
+      "Defences",
+      "Mana"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 39,
+       "min": 23,
+       "unscalable": false,
+       "value": 36
+      },
+      "stat": {
+       "better": 1,
+       "id": "armour_break_and_sundered_armour_duration_+%",
+       "matchers": [
+        {
+         "string": "#% increased Armour Break Duration"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Armour Break Duration"
+        }
+       ],
+       "ref": "#% increased Armour Break Duration",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2637470878"
+         ],
+         "explicit": [
+          "explicit.stat_2637470878"
+         ],
+         "fractured": [
+          "fractured.stat_2637470878"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Armour Break Duration"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name22",
+     "tags": [
+      "Defences",
+      "Attribute"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 10,
+       "min": 4,
+       "unscalable": false,
+       "value": 8
+      },
+      "stat": {
+       "better": 1,
+       "id": "%_of_physical_hit_damage_you_deal_causes_additional_blood_loss",
+       "matchers": [
+        {
+         "string": "#% of Physical damage dealt by your Hits causes Blood Loss"
+        }
+       ],
+       "ref": "#% of Physical damage dealt by your Hits causes Blood Loss",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_70760090"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% of Physical damage dealt by your Hits causes Blood Loss"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name28",
+     "tags": [
+      "Resistance",
+      "Attack"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 13,
+       "min": 11,
+       "unscalable": false,
+       "value": 11
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_armour_%_applies_to_chaos_damage",
+       "matchers": [
+        {
+         "string": "#% of Armour also applies to Chaos Damage"
+        }
+       ],
+       "ref": "#% of Armour also applies to Chaos Damage",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3972229254"
+         ],
+         "explicit": [
+          "explicit.stat_3972229254"
+         ],
+         "rune": [
+          "rune.stat_3972229254"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% of Armour also applies to Chaos Damage"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name26",
+     "tags": [
+      "Resistance",
+      "Attack"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 37,
+       "min": 14,
+       "unscalable": false,
+       "value": 17
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_338620903"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 10,
+  "rarity": "Rare",
+  "rawText": "Item Class: Shield\nRarity: Rare\nDoom Grip\nRuneforged Stone Targe\n--------\nQuality: +10% (augmented)\nArmour: 94\nEvasion Rating: 85\nBlock chance: 27%\n--------\nRequires: Level 21, 79 Intelligence\n--------\nItem Level: 79\n--------\n{ Implicit Modifier — Attribute, Damage }\n27(21-39) to Accuracy Rating\n--------\n{ Prefix Modifier \"Name75\" (Tier: 6) — Defences, Mana }\n36(23-39)% increased Armour Break Duration\n{ Prefix Modifier \"Name22\" (Tier: 4) — Defences, Attribute }\n8(4-10)% of Physical damage dealt by your Hits causes Blood Loss\n{ Suffix Modifier \"Name28\" (Tier: 7) — Resistance, Attack }\n11(11-13)% of Armour also applies to Chaos Damage\n{ Suffix Modifier \"Name26\" (Tier: 6) — Resistance, Attack }\nNotable Passive Skills in Radius also grant Gain 17(14-37)% of Damage as Extra Fire Damage\n--------\nCorrupted",
+  "requires": {
+   "dex": 0,
+   "int": 79,
+   "level": 21,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 39,
+       "min": 21,
+       "value": 27
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute",
+         "Damage"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 39,
+          "min": 21,
+          "unscalable": false,
+          "value": 27
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_accuracy_rating",
+          "matchers": [
+           {
+            "string": "# to Accuracy Rating"
+           }
+          ],
+          "ref": "# to Accuracy Rating",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_691932474",
+             "crafted.stat_803737631"
+            ],
+            "desecrated": [
+             "desecrated.stat_691932474",
+             "desecrated.stat_803737631"
+            ],
+            "enchant": [
+             "enchant.stat_803737631"
+            ],
+            "explicit": [
+             "explicit.stat_691932474",
+             "explicit.stat_803737631"
+            ],
+            "fractured": [
+             "fractured.stat_691932474",
+             "fractured.stat_803737631"
+            ],
+            "implicit": [
+             "implicit.stat_803737631"
+            ],
+            "rune": [
+             "rune.stat_691932474",
+             "rune.stat_803737631"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Accuracy Rating"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 39,
+        "min": 21,
+        "unscalable": false,
+        "value": 27
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_accuracy_rating",
+        "matchers": [
+         {
+          "string": "# to Accuracy Rating"
+         }
+        ],
+        "ref": "# to Accuracy Rating",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_691932474",
+           "crafted.stat_803737631"
+          ],
+          "desecrated": [
+           "desecrated.stat_691932474",
+           "desecrated.stat_803737631"
+          ],
+          "enchant": [
+           "enchant.stat_803737631"
+          ],
+          "explicit": [
+           "explicit.stat_691932474",
+           "explicit.stat_803737631"
+          ],
+          "fractured": [
+           "fractured.stat_691932474",
+           "fractured.stat_803737631"
+          ],
+          "implicit": [
+           "implicit.stat_803737631"
+          ],
+          "rune": [
+           "rune.stat_691932474",
+           "rune.stat_803737631"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to Accuracy Rating"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_accuracy_rating",
+     "matchers": [
+      {
+       "string": "# to Accuracy Rating"
+      }
+     ],
+     "ref": "# to Accuracy Rating",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_691932474",
+        "crafted.stat_803737631"
+       ],
+       "desecrated": [
+        "desecrated.stat_691932474",
+        "desecrated.stat_803737631"
+       ],
+       "enchant": [
+        "enchant.stat_803737631"
+       ],
+       "explicit": [
+        "explicit.stat_691932474",
+        "explicit.stat_803737631"
+       ],
+       "fractured": [
+        "fractured.stat_691932474",
+        "fractured.stat_803737631"
+       ],
+       "implicit": [
+        "implicit.stat_803737631"
+       ],
+       "rune": [
+        "rune.stat_691932474",
+        "rune.stat_803737631"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 39,
+       "min": 23,
+       "value": 36
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name75",
+        "tags": [
+         "Defences",
+         "Mana"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 39,
+          "min": 23,
+          "unscalable": false,
+          "value": 36
+         },
+         "stat": {
+          "better": 1,
+          "id": "armour_break_and_sundered_armour_duration_+%",
+          "matchers": [
+           {
+            "string": "#% increased Armour Break Duration"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Armour Break Duration"
+           }
+          ],
+          "ref": "#% increased Armour Break Duration",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2637470878"
+            ],
+            "explicit": [
+             "explicit.stat_2637470878"
+            ],
+            "fractured": [
+             "fractured.stat_2637470878"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Armour Break Duration"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 39,
+        "min": 23,
+        "unscalable": false,
+        "value": 36
+       },
+       "stat": {
+        "better": 1,
+        "id": "armour_break_and_sundered_armour_duration_+%",
+        "matchers": [
+         {
+          "string": "#% increased Armour Break Duration"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Armour Break Duration"
+         }
+        ],
+        "ref": "#% increased Armour Break Duration",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2637470878"
+          ],
+          "explicit": [
+           "explicit.stat_2637470878"
+          ],
+          "fractured": [
+           "fractured.stat_2637470878"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Armour Break Duration"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "armour_break_and_sundered_armour_duration_+%",
+     "matchers": [
+      {
+       "string": "#% increased Armour Break Duration"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Armour Break Duration"
+      }
+     ],
+     "ref": "#% increased Armour Break Duration",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2637470878"
+       ],
+       "explicit": [
+        "explicit.stat_2637470878"
+       ],
+       "fractured": [
+        "fractured.stat_2637470878"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 10,
+       "min": 4,
+       "value": 8
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name22",
+        "tags": [
+         "Defences",
+         "Attribute"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 10,
+          "min": 4,
+          "unscalable": false,
+          "value": 8
+         },
+         "stat": {
+          "better": 1,
+          "id": "%_of_physical_hit_damage_you_deal_causes_additional_blood_loss",
+          "matchers": [
+           {
+            "string": "#% of Physical damage dealt by your Hits causes Blood Loss"
+           }
+          ],
+          "ref": "#% of Physical damage dealt by your Hits causes Blood Loss",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_70760090"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% of Physical damage dealt by your Hits causes Blood Loss"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 10,
+        "min": 4,
+        "unscalable": false,
+        "value": 8
+       },
+       "stat": {
+        "better": 1,
+        "id": "%_of_physical_hit_damage_you_deal_causes_additional_blood_loss",
+        "matchers": [
+         {
+          "string": "#% of Physical damage dealt by your Hits causes Blood Loss"
+         }
+        ],
+        "ref": "#% of Physical damage dealt by your Hits causes Blood Loss",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_70760090"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% of Physical damage dealt by your Hits causes Blood Loss"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "%_of_physical_hit_damage_you_deal_causes_additional_blood_loss",
+     "matchers": [
+      {
+       "string": "#% of Physical damage dealt by your Hits causes Blood Loss"
+      }
+     ],
+     "ref": "#% of Physical damage dealt by your Hits causes Blood Loss",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_70760090"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 13,
+       "min": 11,
+       "value": 11
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name28",
+        "tags": [
+         "Resistance",
+         "Attack"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 13,
+          "min": 11,
+          "unscalable": false,
+          "value": 11
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_armour_%_applies_to_chaos_damage",
+          "matchers": [
+           {
+            "string": "#% of Armour also applies to Chaos Damage"
+           }
+          ],
+          "ref": "#% of Armour also applies to Chaos Damage",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3972229254"
+            ],
+            "explicit": [
+             "explicit.stat_3972229254"
+            ],
+            "rune": [
+             "rune.stat_3972229254"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% of Armour also applies to Chaos Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 13,
+        "min": 11,
+        "unscalable": false,
+        "value": 11
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_armour_%_applies_to_chaos_damage",
+        "matchers": [
+         {
+          "string": "#% of Armour also applies to Chaos Damage"
+         }
+        ],
+        "ref": "#% of Armour also applies to Chaos Damage",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3972229254"
+          ],
+          "explicit": [
+           "explicit.stat_3972229254"
+          ],
+          "rune": [
+           "rune.stat_3972229254"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% of Armour also applies to Chaos Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_armour_%_applies_to_chaos_damage",
+     "matchers": [
+      {
+       "string": "#% of Armour also applies to Chaos Damage"
+      }
+     ],
+     "ref": "#% of Armour also applies to Chaos Damage",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3972229254"
+       ],
+       "explicit": [
+        "explicit.stat_3972229254"
+       ],
+       "rune": [
+        "rune.stat_3972229254"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 37,
+       "min": 14,
+       "value": 17
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name26",
+        "tags": [
+         "Resistance",
+         "Attack"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 37,
+          "min": 14,
+          "unscalable": false,
+          "value": 17
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_338620903"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 37,
+        "min": 14,
+        "unscalable": false,
+        "value": 17
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_338620903"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_338620903"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

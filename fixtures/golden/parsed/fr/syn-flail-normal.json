@@ -1,0 +1,64 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null,
+    null
+   ],
+   "current": 3,
+   "empty": 3,
+   "normal": 1
+  },
+  "category": "Flail",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Flail"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9GbGFpbHMvRmxhaWwwNiIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d85e80af50/Flail06.png",
+   "name": "Fléau d'armes élancé",
+   "namespace": "ITEM",
+   "refName": "Slender Flail",
+   "tags": [
+    "maraketh_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Flail"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9GbGFpbHMvRmxhaWwwNiIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d85e80af50/Flail06.png",
+    "name": "Fléau d'armes élancé",
+    "namespace": "ITEM",
+    "refName": "Slender Flail",
+    "tags": [
+     "maraketh_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 3,
+  "name": "Fléau d'armes élancé",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "Classe d'objet: Flail\nRareté: Normal\nFléau d'armes élancé\n--------\nDégâts Physiques: 35-63 (augmented)\nChances de Touche critique: 5.91%\nAttaques par seconde: 1.39\n--------\nPrérequis : Niveau 64, 25 Force\n--------\nChâsses: S S S\n--------\nNiveau de l'objet: 3\n--------\nCorrompu",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 64,
+   "str": 25
+  },
+  "statsByType": [],
+  "unknownModifiers": [],
+  "weaponAS": 1.39,
+  "weaponCRIT": 5.91,
+  "weaponPHYSICAL": 49
+ }
+}

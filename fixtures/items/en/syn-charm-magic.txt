@@ -1,0 +1,15 @@
+Item Class: Charm
+Rarity: Magic
+Pulsing Stone Charm of Warmth
+--------
+Quality: +8% (augmented)
+--------
+Item Level: 84
+--------
+{ Implicit Modifier — Attribute, Life }
+25(25-40)% chance for Spell Skills to fire 2 additional Projectiles
+--------
+{ Prefix Modifier "Name61" (Tier: 1) — Resistance, Attribute }
+Notable Passive Skills in Radius also grant 16(12-18)% increased Critical Damage Bonus for Attack Damage
+{ Suffix Modifier "Name58" (Tier: 7) — Attack, Speed }
+Expeditions in Map have 10(8-28) Remnants

@@ -1,0 +1,19 @@
+Item Class: Helmet
+Rarity: Unique
+Deidbell
+Runemastered Elite Greathelm
+--------
+Armour: 209 (augmented)
+--------
+Item Level: 12
+--------
+{ Unique Modifier — Resistance, Attribute }
+Your maximum Energy Shield is equal to 17(10-32)% of your Strength
+{ Unique Modifier — Speed, Life }
+Hits with this Weapon inflict +25(20-41) Gruelling Madness
+{ Unique Modifier — Caster, Attack }
+Notable Passive Skills in Radius also grant 42.9(19.5-43.2)% increased Magnitude of Poison you inflict
+{ Unique Modifier — Attribute, Mana }
+11(10-21) extra packs of Monsters around Vaal Beacons in Map
+--------
+Foil Unique

@@ -1,0 +1,16 @@
+Item Class: Amulet
+Rarity: Magic
+Pulsing Penumbra Amulet of Warmth
+--------
+Quality: +5% (augmented)
+--------
+Requires: Level 20
+--------
+Item Level: 59
+--------
+{ Prefix Modifier "Name68" (Tier: 7) — Damage, Caster }
+Attacks with this Weapon have Added Cold Damage equal to +28(28-30)% to 11(5-27)% of maximum Mana
+{ Suffix Modifier "Name62" (Tier: 9) — Attack, Speed }
+18(17-25)% increased Cast Speed per 20 Spirit
+--------
+Corrupted

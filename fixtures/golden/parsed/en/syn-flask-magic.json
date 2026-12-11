@@ -1,0 +1,562 @@
+{
+ "ok": {
+  "category": "Flask",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Flask"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQmFzZXR5cGVzL0ZsYXNrTWFuYTAyIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiIsImxldmVsIjoxfV0/7c487e3724/FlaskMana02.png",
+   "name": "Medium Mana Flask",
+   "namespace": "ITEM",
+   "refName": "Medium Mana Flask",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Flask"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQmFzZXR5cGVzL0ZsYXNrTWFuYTAyIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiIsImxldmVsIjoxfV0/7c487e3724/FlaskMana02.png",
+    "name": "Medium Mana Flask",
+    "namespace": "ITEM",
+    "refName": "Medium Mana Flask",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 55,
+  "name": "Medium Mana Flask",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Defences",
+      "Attack"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 7,
+       "min": 4,
+       "unscalable": false,
+       "value": 7
+      },
+      "stat": {
+       "better": 1,
+       "id": "accuracy_rating_+%",
+       "matchers": [
+        {
+         "string": "#% increased Accuracy Rating"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Accuracy Rating"
+        }
+       ],
+       "ref": "#% increased Accuracy Rating",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_624954515"
+         ],
+         "explicit": [
+          "explicit.stat_624954515"
+         ],
+         "fractured": [
+          "fractured.stat_624954515"
+         ],
+         "implicit": [
+          "implicit.stat_624954515"
+         ],
+         "rune": [
+          "rune.stat_624954515"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Accuracy Rating"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name88",
+     "tags": [
+      "Attribute",
+      "Elemental"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 30,
+       "min": 30,
+       "unscalable": false,
+       "value": 30
+      },
+      "stat": {
+       "better": 1,
+       "id": "body_armour_evasion_rating_+%",
+       "matchers": [
+        {
+         "string": "#% increased Evasion Rating from Equipped Body Armour"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Evasion Rating from Equipped Body Armour"
+        }
+       ],
+       "ref": "#% increased Evasion Rating from Equipped Body Armour",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3509362078"
+         ],
+         "explicit": [
+          "explicit.stat_3509362078"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Evasion Rating from Equipped Body Armour"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name34",
+     "tags": [
+      "Life",
+      "Damage"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 34,
+       "min": 12,
+       "unscalable": false,
+       "value": 30
+      },
+      "stat": {
+       "better": 1,
+       "id": "non_skill_physical_damage_%_to_convert_to_fire_with_bear_skills",
+       "matchers": [
+        {
+         "string": "Bear Skills Convert #% of Physical Damage to Fire Damage"
+        }
+       ],
+       "ref": "Bear Skills Convert #% of Physical Damage to Fire Damage",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_4287372938"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Bear Skills Convert #% of Physical Damage to Fire Damage"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 10,
+  "rarity": "Magic",
+  "rawText": "Item Class: Flask\nRarity: Magic\nPulsing Medium Mana Flask of Warmth\n--------\nQuality: +10% (augmented)\n--------\nItem Level: 55\n--------\n{ Implicit Modifier — Defences, Attack }\n7(4-7)% increased Accuracy Rating\n--------\n{ Prefix Modifier \"Name88\" (Tier: 3) — Attribute, Elemental }\n30(30-30)% increased Evasion Rating from Equipped Body Armour\n{ Suffix Modifier \"Name34\" (Tier: 6) — Life, Damage }\nBear Skills Convert 30(12-34)% of Physical Damage to Fire Damage",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 7,
+       "min": 4,
+       "value": 7
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Defences",
+         "Attack"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 7,
+          "min": 4,
+          "unscalable": false,
+          "value": 7
+         },
+         "stat": {
+          "better": 1,
+          "id": "accuracy_rating_+%",
+          "matchers": [
+           {
+            "string": "#% increased Accuracy Rating"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Accuracy Rating"
+           }
+          ],
+          "ref": "#% increased Accuracy Rating",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_624954515"
+            ],
+            "explicit": [
+             "explicit.stat_624954515"
+            ],
+            "fractured": [
+             "fractured.stat_624954515"
+            ],
+            "implicit": [
+             "implicit.stat_624954515"
+            ],
+            "rune": [
+             "rune.stat_624954515"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Accuracy Rating"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 7,
+        "min": 4,
+        "unscalable": false,
+        "value": 7
+       },
+       "stat": {
+        "better": 1,
+        "id": "accuracy_rating_+%",
+        "matchers": [
+         {
+          "string": "#% increased Accuracy Rating"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Accuracy Rating"
+         }
+        ],
+        "ref": "#% increased Accuracy Rating",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_624954515"
+          ],
+          "explicit": [
+           "explicit.stat_624954515"
+          ],
+          "fractured": [
+           "fractured.stat_624954515"
+          ],
+          "implicit": [
+           "implicit.stat_624954515"
+          ],
+          "rune": [
+           "rune.stat_624954515"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Accuracy Rating"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "accuracy_rating_+%",
+     "matchers": [
+      {
+       "string": "#% increased Accuracy Rating"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Accuracy Rating"
+      }
+     ],
+     "ref": "#% increased Accuracy Rating",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_624954515"
+       ],
+       "explicit": [
+        "explicit.stat_624954515"
+       ],
+       "fractured": [
+        "fractured.stat_624954515"
+       ],
+       "implicit": [
+        "implicit.stat_624954515"
+       ],
+       "rune": [
+        "rune.stat_624954515"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 30,
+       "min": 30,
+       "value": 30
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name88",
+        "tags": [
+         "Attribute",
+         "Elemental"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 30,
+          "min": 30,
+          "unscalable": false,
+          "value": 30
+         },
+         "stat": {
+          "better": 1,
+          "id": "body_armour_evasion_rating_+%",
+          "matchers": [
+           {
+            "string": "#% increased Evasion Rating from Equipped Body Armour"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Evasion Rating from Equipped Body Armour"
+           }
+          ],
+          "ref": "#% increased Evasion Rating from Equipped Body Armour",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3509362078"
+            ],
+            "explicit": [
+             "explicit.stat_3509362078"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Evasion Rating from Equipped Body Armour"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 30,
+        "min": 30,
+        "unscalable": false,
+        "value": 30
+       },
+       "stat": {
+        "better": 1,
+        "id": "body_armour_evasion_rating_+%",
+        "matchers": [
+         {
+          "string": "#% increased Evasion Rating from Equipped Body Armour"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Evasion Rating from Equipped Body Armour"
+         }
+        ],
+        "ref": "#% increased Evasion Rating from Equipped Body Armour",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3509362078"
+          ],
+          "explicit": [
+           "explicit.stat_3509362078"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Evasion Rating from Equipped Body Armour"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "body_armour_evasion_rating_+%",
+     "matchers": [
+      {
+       "string": "#% increased Evasion Rating from Equipped Body Armour"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Evasion Rating from Equipped Body Armour"
+      }
+     ],
+     "ref": "#% increased Evasion Rating from Equipped Body Armour",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3509362078"
+       ],
+       "explicit": [
+        "explicit.stat_3509362078"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 34,
+       "min": 12,
+       "value": 30
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name34",
+        "tags": [
+         "Life",
+         "Damage"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 34,
+          "min": 12,
+          "unscalable": false,
+          "value": 30
+         },
+         "stat": {
+          "better": 1,
+          "id": "non_skill_physical_damage_%_to_convert_to_fire_with_bear_skills",
+          "matchers": [
+           {
+            "string": "Bear Skills Convert #% of Physical Damage to Fire Damage"
+           }
+          ],
+          "ref": "Bear Skills Convert #% of Physical Damage to Fire Damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_4287372938"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Bear Skills Convert #% of Physical Damage to Fire Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 34,
+        "min": 12,
+        "unscalable": false,
+        "value": 30
+       },
+       "stat": {
+        "better": 1,
+        "id": "non_skill_physical_damage_%_to_convert_to_fire_with_bear_skills",
+        "matchers": [
+         {
+          "string": "Bear Skills Convert #% of Physical Damage to Fire Damage"
+         }
+        ],
+        "ref": "Bear Skills Convert #% of Physical Damage to Fire Damage",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_4287372938"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Bear Skills Convert #% of Physical Damage to Fire Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "non_skill_physical_damage_%_to_convert_to_fire_with_bear_skills",
+     "matchers": [
+      {
+       "string": "Bear Skills Convert #% of Physical Damage to Fire Damage"
+      }
+     ],
+     "ref": "Bear Skills Convert #% of Physical Damage to Fire Damage",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_4287372938"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

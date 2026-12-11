@@ -1,0 +1,716 @@
+{
+ "ok": {
+  "category": "Amulet",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Amulet"
+   },
+   "h": 1,
+   "icon": "%NOT_FOUND%",
+   "name": "현실 합치 사슬",
+   "namespace": "ITEM",
+   "refName": "Veridical Chain",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Amulet"
+    },
+    "h": 1,
+    "icon": "%NOT_FOUND%",
+    "name": "현실 합치 사슬",
+    "namespace": "ITEM",
+    "refName": "Veridical Chain",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 51,
+  "name": "현실 합치 사슬",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attribute",
+      "Defences"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 21,
+       "min": 19,
+       "unscalable": false,
+       "value": 21
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_maximum_cold_damage_resistance_%",
+       "matchers": [
+        {
+         "string": "냉기 저항 최대치 #%"
+        }
+       ],
+       "ref": "#% to Maximum Cold Resistance",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3676141501"
+         ],
+         "desecrated": [
+          "desecrated.stat_3676141501"
+         ],
+         "enchant": [
+          "enchant.stat_3676141501"
+         ],
+         "explicit": [
+          "explicit.stat_3676141501"
+         ],
+         "fractured": [
+          "fractured.stat_3676141501"
+         ],
+         "implicit": [
+          "implicit.stat_3676141501"
+         ],
+         "rune": [
+          "rune.stat_3676141501"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "냉기 저항 최대치 #%"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name74",
+     "tags": [
+      "Speed",
+      "Attribute"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 19,
+       "min": 11,
+       "unscalable": false,
+       "value": 16
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_breach_%_chance_for_1_additional_breach",
+       "matchers": [
+        {
+         "string": "지도에 #% 확률로 추가 균열 1개 등장"
+        },
+        {
+         "string": "균열이 등장하는 지도에 #%의 확률로 균열 1개 추가 등장"
+        },
+        {
+         "string": "균열이 등장하는 지역에 #%의 확률로 균열 1개 추가 등장"
+        },
+        {
+         "string": "지도에 추가 균열 1개 등장",
+         "value": 100
+        },
+        {
+         "string": "균열이 등장하는 지도에 균열 1개 추가 등장",
+         "value": 100
+        },
+        {
+         "string": "균열이 등장하는 지역에 균열 1개 추가 등장",
+         "value": 100
+        }
+       ],
+       "ref": "Map has #% chance to contain an additional Breach",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3049505189"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "지도에 #% 확률로 추가 균열 1개 등장"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name82",
+     "tags": [
+      "Caster",
+      "Speed"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 22,
+       "min": 13,
+       "unscalable": false,
+       "value": 19
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_physical_damage_reduction_rating_+%",
+       "matchers": [
+        {
+         "string": "방어도 #% 증가"
+        },
+        {
+         "negate": true,
+         "string": "방어도 #% 감소"
+        }
+       ],
+       "ref": "#% increased Armour",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_1062208444",
+          "crafted.stat_2866361420"
+         ],
+         "desecrated": [
+          "desecrated.stat_1062208444",
+          "desecrated.stat_2866361420"
+         ],
+         "enchant": [
+          "enchant.stat_1062208444",
+          "enchant.stat_2866361420"
+         ],
+         "explicit": [
+          "explicit.stat_1062208444",
+          "explicit.stat_2866361420"
+         ],
+         "fractured": [
+          "fractured.stat_1062208444",
+          "fractured.stat_2866361420"
+         ],
+         "sanctum": [
+          "sanctum.stat_1737465970"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "방어도 #% 증가"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 20,
+  "rarity": "Magic",
+  "rawText": "아이템 종류: Amulet\n아이템 희귀도: 마법\nPulsing 현실 합치 사슬 of Warmth\n--------\n퀄리티: +20% (augmented)\n--------\n요구 사항: 레벨 62\n--------\n아이템 레벨: 51\n--------\n{ 고정 속성 부여 — Attribute, Defences }\n냉기 저항 최대치 21(19-21)%\n--------\n{ 접두어 속성 부여 \"Name74\" (등급: 8) — Speed, Attribute }\n지도에 16(11-19)% 확률로 추가 균열 1개 등장\n{ 접미어 속성 부여 \"Name82\" (등급: 7) — Caster, Speed }\n방어도 +19(13-22)% 증가",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 62,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 21,
+       "min": 19,
+       "value": 21
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute",
+         "Defences"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 21,
+          "min": 19,
+          "unscalable": false,
+          "value": 21
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_maximum_cold_damage_resistance_%",
+          "matchers": [
+           {
+            "string": "냉기 저항 최대치 #%"
+           }
+          ],
+          "ref": "#% to Maximum Cold Resistance",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3676141501"
+            ],
+            "desecrated": [
+             "desecrated.stat_3676141501"
+            ],
+            "enchant": [
+             "enchant.stat_3676141501"
+            ],
+            "explicit": [
+             "explicit.stat_3676141501"
+            ],
+            "fractured": [
+             "fractured.stat_3676141501"
+            ],
+            "implicit": [
+             "implicit.stat_3676141501"
+            ],
+            "rune": [
+             "rune.stat_3676141501"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "냉기 저항 최대치 #%"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 21,
+        "min": 19,
+        "unscalable": false,
+        "value": 21
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_maximum_cold_damage_resistance_%",
+        "matchers": [
+         {
+          "string": "냉기 저항 최대치 #%"
+         }
+        ],
+        "ref": "#% to Maximum Cold Resistance",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3676141501"
+          ],
+          "desecrated": [
+           "desecrated.stat_3676141501"
+          ],
+          "enchant": [
+           "enchant.stat_3676141501"
+          ],
+          "explicit": [
+           "explicit.stat_3676141501"
+          ],
+          "fractured": [
+           "fractured.stat_3676141501"
+          ],
+          "implicit": [
+           "implicit.stat_3676141501"
+          ],
+          "rune": [
+           "rune.stat_3676141501"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "냉기 저항 최대치 #%"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_maximum_cold_damage_resistance_%",
+     "matchers": [
+      {
+       "string": "냉기 저항 최대치 #%"
+      }
+     ],
+     "ref": "#% to Maximum Cold Resistance",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3676141501"
+       ],
+       "desecrated": [
+        "desecrated.stat_3676141501"
+       ],
+       "enchant": [
+        "enchant.stat_3676141501"
+       ],
+       "explicit": [
+        "explicit.stat_3676141501"
+       ],
+       "fractured": [
+        "fractured.stat_3676141501"
+       ],
+       "implicit": [
+        "implicit.stat_3676141501"
+       ],
+       "rune": [
+        "rune.stat_3676141501"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 19,
+       "min": 11,
+       "value": 16
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name74",
+        "tags": [
+         "Speed",
+         "Attribute"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 19,
+          "min": 11,
+          "unscalable": false,
+          "value": 16
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_breach_%_chance_for_1_additional_breach",
+          "matchers": [
+           {
+            "string": "지도에 #% 확률로 추가 균열 1개 등장"
+           },
+           {
+            "string": "균열이 등장하는 지도에 #%의 확률로 균열 1개 추가 등장"
+           },
+           {
+            "string": "균열이 등장하는 지역에 #%의 확률로 균열 1개 추가 등장"
+           },
+           {
+            "string": "지도에 추가 균열 1개 등장",
+            "value": 100
+           },
+           {
+            "string": "균열이 등장하는 지도에 균열 1개 추가 등장",
+            "value": 100
+           },
+           {
+            "string": "균열이 등장하는 지역에 균열 1개 추가 등장",
+            "value": 100
+           }
+          ],
+          "ref": "Map has #% chance to contain an additional Breach",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3049505189"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "지도에 #% 확률로 추가 균열 1개 등장"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 19,
+        "min": 11,
+        "unscalable": false,
+        "value": 16
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_breach_%_chance_for_1_additional_breach",
+        "matchers": [
+         {
+          "string": "지도에 #% 확률로 추가 균열 1개 등장"
+         },
+         {
+          "string": "균열이 등장하는 지도에 #%의 확률로 균열 1개 추가 등장"
+         },
+         {
+          "string": "균열이 등장하는 지역에 #%의 확률로 균열 1개 추가 등장"
+         },
+         {
+          "string": "지도에 추가 균열 1개 등장",
+          "value": 100
+         },
+         {
+          "string": "균열이 등장하는 지도에 균열 1개 추가 등장",
+          "value": 100
+         },
+         {
+          "string": "균열이 등장하는 지역에 균열 1개 추가 등장",
+          "value": 100
+         }
+        ],
+        "ref": "Map has #% chance to contain an additional Breach",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3049505189"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "지도에 #% 확률로 추가 균열 1개 등장"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_breach_%_chance_for_1_additional_breach",
+     "matchers": [
+      {
+       "string": "지도에 #% 확률로 추가 균열 1개 등장"
+      },
+      {
+       "string": "균열이 등장하는 지도에 #%의 확률로 균열 1개 추가 등장"
+      },
+      {
+       "string": "균열이 등장하는 지역에 #%의 확률로 균열 1개 추가 등장"
+      },
+      {
+       "string": "지도에 추가 균열 1개 등장",
+       "value": 100
+      },
+      {
+       "string": "균열이 등장하는 지도에 균열 1개 추가 등장",
+       "value": 100
+      },
+      {
+       "string": "균열이 등장하는 지역에 균열 1개 추가 등장",
+       "value": 100
+      }
+     ],
+     "ref": "Map has #% chance to contain an additional Breach",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3049505189"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 22,
+       "min": 13,
+       "value": 19
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name82",
+        "tags": [
+         "Caster",
+         "Speed"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 22,
+          "min": 13,
+          "unscalable": false,
+          "value": 19
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_physical_damage_reduction_rating_+%",
+          "matchers": [
+           {
+            "string": "방어도 #% 증가"
+           },
+           {
+            "negate": true,
+            "string": "방어도 #% 감소"
+           }
+          ],
+          "ref": "#% increased Armour",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_1062208444",
+             "crafted.stat_2866361420"
+            ],
+            "desecrated": [
+             "desecrated.stat_1062208444",
+             "desecrated.stat_2866361420"
+            ],
+            "enchant": [
+             "enchant.stat_1062208444",
+             "enchant.stat_2866361420"
+            ],
+            "explicit": [
+             "explicit.stat_1062208444",
+             "explicit.stat_2866361420"
+            ],
+            "fractured": [
+             "fractured.stat_1062208444",
+             "fractured.stat_2866361420"
+            ],
+            "sanctum": [
+             "sanctum.stat_1737465970"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "방어도 #% 증가"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 22,
+        "min": 13,
+        "unscalable": false,
+        "value": 19
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_physical_damage_reduction_rating_+%",
+        "matchers": [
+         {
+          "string": "방어도 #% 증가"
+         },
+         {
+          "negate": true,
+          "string": "방어도 #% 감소"
+         }
+        ],
+        "ref": "#% increased Armour",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_1062208444",
+           "crafted.stat_2866361420"
+          ],
+          "desecrated": [
+           "desecrated.stat_1062208444",
+           "desecrated.stat_2866361420"
+          ],
+          "enchant": [
+           "enchant.stat_1062208444",
+           "enchant.stat_2866361420"
+          ],
+          "explicit": [
+           "explicit.stat_1062208444",
+           "explicit.stat_2866361420"
+          ],
+          "fractured": [
+           "fractured.stat_1062208444",
+           "fractured.stat_2866361420"
+          ],
+          "sanctum": [
+           "sanctum.stat_1737465970"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "방어도 #% 증가"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_physical_damage_reduction_rating_+%",
+     "matchers": [
+      {
+       "string": "방어도 #% 증가"
+      },
+      {
+       "negate": true,
+       "string": "방어도 #% 감소"
+      }
+     ],
+     "ref": "#% increased Armour",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_1062208444",
+        "crafted.stat_2866361420"
+       ],
+       "desecrated": [
+        "desecrated.stat_1062208444",
+        "desecrated.stat_2866361420"
+       ],
+       "enchant": [
+        "enchant.stat_1062208444",
+        "enchant.stat_2866361420"
+       ],
+       "explicit": [
+        "explicit.stat_1062208444",
+        "explicit.stat_2866361420"
+       ],
+       "fractured": [
+        "fractured.stat_1062208444",
+        "fractured.stat_2866361420"
+       ],
+       "sanctum": [
+        "sanctum.stat_1737465970"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

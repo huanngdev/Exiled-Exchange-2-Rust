@@ -1,0 +1,417 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "category": "One Hand Mace",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "One Hand Mace"
+   },
+   "h": 3,
+   "icon": "%NOT_FOUND%",
+   "name": "符煉磨難棍棒",
+   "namespace": "ITEM",
+   "refName": "Runemastered Torment Club",
+   "tags": [
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "One Hand Mace"
+    },
+    "h": 3,
+    "icon": "%NOT_FOUND%",
+    "name": "符煉磨難棍棒",
+    "namespace": "ITEM",
+    "refName": "Runemastered Torment Club",
+    "tags": [
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 1,
+  "name": "符煉磨難棍棒",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name54",
+     "tags": [
+      "Attribute",
+      "Defences"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 24,
+       "min": 10,
+       "unscalable": false,
+       "value": 10
+      },
+      "stat": {
+       "better": 1,
+       "id": "allies_in_presence_cast_speed_+%",
+       "matchers": [
+        {
+         "string": "處於你存在範圍中的友方增加#%施法速度"
+        },
+        {
+         "negate": true,
+         "string": "處於你存在範圍中的友方減少#%施法速度"
+        }
+       ],
+       "ref": "Allies in your Presence have #% increased Cast Speed",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_289128254"
+         ],
+         "enchant": [
+          "enchant.stat_289128254"
+         ],
+         "explicit": [
+          "explicit.stat_289128254"
+         ],
+         "fractured": [
+          "fractured.stat_289128254"
+         ],
+         "rune": [
+          "rune.stat_289128254"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "處於你存在範圍中的友方增加#%施法速度"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name91",
+     "tags": [
+      "Attribute",
+      "Attack"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 17,
+       "min": 12,
+       "unscalable": false,
+       "value": 16
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_incursion_vaal_beacon_pack_size_+%",
+       "matchers": [
+        {
+         "string": "增加#%地圖內瓦爾烽塔周遭的怪物群大小"
+        }
+       ],
+       "ref": "#% increased Pack Size for Monsters around Vaal Beacons in Map",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_890040946"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "增加#%地圖內瓦爾烽塔周遭的怪物群大小"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 2,
+  "rarity": "Magic",
+  "rawText": "物品種類: One Hand Mace\n稀有度: 魔法\nReaver's 符煉磨難棍棒 of Stunning\n--------\n品質: +2% (augmented)\n物理傷害: 30到132\n暴擊率: 9.52%\n每秒攻擊次數: 1.80\n--------\n需求: 等級 46, 77 敏捷\n--------\n物品等級: 1\n--------\n{ 前綴 \"Name54\" (階層：2) — Attribute, Defences }\n處於你存在範圍中的友方增加10(10-24)%施法速度\n{ 後綴 \"Name91\" (階層：4) — Attribute, Attack }\n增加16(12-17)%地圖內瓦爾烽塔周遭的怪物群大小",
+  "requires": {
+   "dex": 77,
+   "int": 0,
+   "level": 46,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 24,
+       "min": 10,
+       "value": 10
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name54",
+        "tags": [
+         "Attribute",
+         "Defences"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 24,
+          "min": 10,
+          "unscalable": false,
+          "value": 10
+         },
+         "stat": {
+          "better": 1,
+          "id": "allies_in_presence_cast_speed_+%",
+          "matchers": [
+           {
+            "string": "處於你存在範圍中的友方增加#%施法速度"
+           },
+           {
+            "negate": true,
+            "string": "處於你存在範圍中的友方減少#%施法速度"
+           }
+          ],
+          "ref": "Allies in your Presence have #% increased Cast Speed",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_289128254"
+            ],
+            "enchant": [
+             "enchant.stat_289128254"
+            ],
+            "explicit": [
+             "explicit.stat_289128254"
+            ],
+            "fractured": [
+             "fractured.stat_289128254"
+            ],
+            "rune": [
+             "rune.stat_289128254"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "處於你存在範圍中的友方增加#%施法速度"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 24,
+        "min": 10,
+        "unscalable": false,
+        "value": 10
+       },
+       "stat": {
+        "better": 1,
+        "id": "allies_in_presence_cast_speed_+%",
+        "matchers": [
+         {
+          "string": "處於你存在範圍中的友方增加#%施法速度"
+         },
+         {
+          "negate": true,
+          "string": "處於你存在範圍中的友方減少#%施法速度"
+         }
+        ],
+        "ref": "Allies in your Presence have #% increased Cast Speed",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_289128254"
+          ],
+          "enchant": [
+           "enchant.stat_289128254"
+          ],
+          "explicit": [
+           "explicit.stat_289128254"
+          ],
+          "fractured": [
+           "fractured.stat_289128254"
+          ],
+          "rune": [
+           "rune.stat_289128254"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "處於你存在範圍中的友方增加#%施法速度"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "allies_in_presence_cast_speed_+%",
+     "matchers": [
+      {
+       "string": "處於你存在範圍中的友方增加#%施法速度"
+      },
+      {
+       "negate": true,
+       "string": "處於你存在範圍中的友方減少#%施法速度"
+      }
+     ],
+     "ref": "Allies in your Presence have #% increased Cast Speed",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_289128254"
+       ],
+       "enchant": [
+        "enchant.stat_289128254"
+       ],
+       "explicit": [
+        "explicit.stat_289128254"
+       ],
+       "fractured": [
+        "fractured.stat_289128254"
+       ],
+       "rune": [
+        "rune.stat_289128254"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 17,
+       "min": 12,
+       "value": 16
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name91",
+        "tags": [
+         "Attribute",
+         "Attack"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 17,
+          "min": 12,
+          "unscalable": false,
+          "value": 16
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_incursion_vaal_beacon_pack_size_+%",
+          "matchers": [
+           {
+            "string": "增加#%地圖內瓦爾烽塔周遭的怪物群大小"
+           }
+          ],
+          "ref": "#% increased Pack Size for Monsters around Vaal Beacons in Map",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_890040946"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "增加#%地圖內瓦爾烽塔周遭的怪物群大小"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 17,
+        "min": 12,
+        "unscalable": false,
+        "value": 16
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_incursion_vaal_beacon_pack_size_+%",
+        "matchers": [
+         {
+          "string": "增加#%地圖內瓦爾烽塔周遭的怪物群大小"
+         }
+        ],
+        "ref": "#% increased Pack Size for Monsters around Vaal Beacons in Map",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_890040946"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "增加#%地圖內瓦爾烽塔周遭的怪物群大小"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_incursion_vaal_beacon_pack_size_+%",
+     "matchers": [
+      {
+       "string": "增加#%地圖內瓦爾烽塔周遭的怪物群大小"
+      }
+     ],
+     "ref": "#% increased Pack Size for Monsters around Vaal Beacons in Map",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_890040946"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.8,
+  "weaponCRIT": 9.52,
+  "weaponPHYSICAL": 81
+ }
+}

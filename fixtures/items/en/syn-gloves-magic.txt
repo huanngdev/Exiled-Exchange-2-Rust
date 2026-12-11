@@ -1,0 +1,18 @@
+Item Class: Gloves
+Rarity: Magic
+Pulsing Runemastered Spiral Wraps of Nourishment
+--------
+Evasion Rating: 38
+Energy Shield: 12
+--------
+Requires: Level 23, 39 Strength
+--------
+Item Level: 50
+--------
+{ Implicit Modifier — Caster, Life }
+12(8-27)% increased Magnitude of Shock you inflict
+--------
+{ Prefix Modifier "Name81" (Tier: 6) — Speed, Life }
+Recover +31(27-34)% of your maximum Life when an Enemy dies in your Presence
+{ Suffix Modifier "Name64" (Tier: 5) — Resistance, Attack }
+35(28-44)% increased Damage with Warcries

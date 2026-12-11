@@ -1,0 +1,68 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null,
+    null
+   ],
+   "current": 3,
+   "empty": 3,
+   "normal": 1
+  },
+  "category": "Spear",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Spear"
+   },
+   "h": 4,
+   "icon": "%NOT_FOUND%",
+   "name": "Lança de Guerra Runiforjada",
+   "namespace": "ITEM",
+   "refName": "Runeforged War Spear",
+   "tags": [
+    "maraketh_basetype",
+    "runeforged"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Spear"
+    },
+    "h": 4,
+    "icon": "%NOT_FOUND%",
+    "name": "Lança de Guerra Runiforjada",
+    "namespace": "ITEM",
+    "refName": "Runeforged War Spear",
+    "tags": [
+     "maraketh_basetype",
+     "runeforged"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 66,
+  "name": "Lança de Guerra Runiforjada",
+  "newMods": [],
+  "quality": 13,
+  "rarity": "Normal",
+  "rawText": "Classe do Item: Spear\nRaridade: Normal\nLança de Guerra Runiforjada\n--------\nQualidade: +13% (augmented)\nDano Físico: 6-76 (augmented)\nDano Elemental: 15-55 (fire), 5-16 (cold)\nChance de Golpe Crítico: 7.60%\nAtaques por Segundo: 1.67\n--------\nRequer: Nível 17, 102 Inteligência\n--------\nEncaixes: S S S\n--------\nNível do Item: 66",
+  "requires": {
+   "dex": 0,
+   "int": 102,
+   "level": 17,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": [],
+  "weaponAS": 1.67,
+  "weaponCRIT": 7.6,
+  "weaponELEMENTAL": 45.5,
+  "weaponPHYSICAL": 41
+ }
+}

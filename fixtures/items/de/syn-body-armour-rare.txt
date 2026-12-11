@@ -1,0 +1,20 @@
+Gegenstandsklasse: Body Armour
+Seltenheit: Selten
+Doom Grip
+Pelzmantel
+--------
+Qualität: +10% (augmented)
+Rüstung: 59 (augmented)
+Energieschild: 24
+--------
+Erfordert: Stufe 65, 91 Intelligenz
+--------
+Gegenstandsstufe: 23
+--------
+{ Impliziter Modifikator — Attribute, Mana }
+21(17-21)% erhöhte Magnitude von Entzünden
+--------
+{ Präfix-Modifikator "Name13" (Level: 4) — Life, Speed }
+Erhaltet 27(20-45) Mana, wenn Ihr blockt
+{ Suffix-Modifikator "Name51" (Level: 7) — Life }
+7(7-7) zu maximaler Anzahl beschworener Ballistentotems

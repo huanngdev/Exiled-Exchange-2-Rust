@@ -1,0 +1,11 @@
+Classe do Item: Spear
+Raridade: Único
+INCOMPLETO
+Lança de Ponta de Ferro
+--------
+Nível do Item: 11
+--------
+{ Modificador Único — Mana }
+16(9-26)% à resistência a dano de fogo máxima
+{ Modificador Único — Life, Defences }
+Jogadores têm ++8(6-31)% de velocidade de habilidade e de movimento a cada vez que usaram uma habilidade recentemente

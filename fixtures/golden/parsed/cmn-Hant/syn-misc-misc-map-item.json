@@ -1,0 +1,47 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "MiscMapItem"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2FuY3R1bS9CYWxiYWxhQ29pbjEiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/4fe253f6e7/BalbalaCoin1.png",
+   "name": "力量的測試代幣",
+   "namespace": "ITEM",
+   "refName": "Test of Strength Barya",
+   "tags": [
+    "not_for_sale"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "MiscMapItem"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2FuY3R1bS9CYWxiYWxhQ29pbjEiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/4fe253f6e7/BalbalaCoin1.png",
+    "name": "力量的測試代幣",
+    "namespace": "ITEM",
+    "refName": "Test of Strength Barya",
+    "tags": [
+     "not_for_sale"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "力量的測試代幣",
+  "newMods": [],
+  "rawText": "物品種類: MiscMapItem\n稀有度: 通貨\n力量的測試代幣\n--------\n堆疊數量: 5/10\n--------\n區域等級: 61\n試煉數量: 3\n--------\nUse it somewhere.",
+  "stackSize": {
+   "max": 10,
+   "value": 5
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

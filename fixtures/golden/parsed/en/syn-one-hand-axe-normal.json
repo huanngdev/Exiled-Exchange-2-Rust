@@ -1,0 +1,55 @@
+{
+ "ok": {
+  "category": "One Hand Axe",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "One Hand Axe"
+   },
+   "h": 3,
+   "icon": "%NOT_FOUND%",
+   "name": "Hook Axe",
+   "namespace": "ITEM",
+   "refName": "Hook Axe",
+   "tags": [
+    "ezomyte_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "One Hand Axe"
+    },
+    "h": 3,
+    "icon": "%NOT_FOUND%",
+    "name": "Hook Axe",
+    "namespace": "ITEM",
+    "refName": "Hook Axe",
+    "tags": [
+     "ezomyte_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 59,
+  "name": "Hook Axe",
+  "newMods": [],
+  "quality": 1,
+  "rarity": "Normal",
+  "rawText": "Item Class: One Hand Axe\nRarity: Normal\nHook Axe\n--------\nQuality: +1% (augmented)\nPhysical Damage: 39-53\nCritical Hit Chance: 6.67%\nAttacks per Second: 1.91\n--------\nRequires: Level 54, 17 Intelligence\n--------\nItem Level: 59",
+  "requires": {
+   "dex": 0,
+   "int": 17,
+   "level": 54,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": [],
+  "weaponAS": 1.91,
+  "weaponCRIT": 6.67,
+  "weaponPHYSICAL": 46
+ }
+}

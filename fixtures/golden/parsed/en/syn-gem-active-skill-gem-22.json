@@ -1,0 +1,53 @@
+{
+ "ok": {
+  "category": "Gem",
+  "gemLevel": 13,
+  "gemSockets": {
+   "number": 2,
+   "white": 0
+  },
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Active Skill Gem"
+   },
+   "gem": {
+    "awakened": false,
+    "transfigured": false
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvRXhwbG9zaXZlR3JlbmFkZU1lcmNHZW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/73e6e3cd9f/ExplosiveGrenadeMercGem.png",
+   "name": "Explosive Grenade",
+   "namespace": "GEM",
+   "refName": "Explosive Grenade",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Active Skill Gem"
+    },
+    "gem": {
+     "awakened": false,
+     "transfigured": false
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvRXhwbG9zaXZlR3JlbmFkZU1lcmNHZW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/73e6e3cd9f/ExplosiveGrenadeMercGem.png",
+    "name": "Explosive Grenade",
+    "namespace": "GEM",
+    "refName": "Explosive Grenade",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Explosive Grenade",
+  "newMods": [],
+  "quality": 8,
+  "rawText": "Item Class: Skill Gems\nRarity: Gem\nExplosive Grenade\n--------\nSpell, AoE, Fire\nLevel: 13 (Max)\nQuality: +8% (augmented)\n--------\nRequires: Level 78, 114 Intelligence\n--------\nDeals fire damage.\n--------\nSockets: G G",
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

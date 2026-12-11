@@ -1,0 +1,12 @@
+Item Class: Quiver
+Rarity: Magic
+Reaver's Penetrating Quiver of Stunning
+--------
+Requires: Level 6, 105 Strength
+--------
+Item Level: 24
+--------
+{ Prefix Modifier "Name35" (Tier: 6) — Resistance, Elemental }
+Notable Passive Skills in Radius also grant Recover 12.2(8.1-13.2)% of maximum Mana on Kill
+{ Suffix Modifier "Name89" (Tier: 5) — Resistance, Speed }
+29.8(29.2-35.3)% increased Freeze Buildup if you've consumed an Power Charge Recently

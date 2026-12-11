@@ -1,0 +1,509 @@
+{
+ "ok": {
+  "category": "Belt",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Belt"
+   },
+   "h": 1,
+   "icon": "%NOT_FOUND%",
+   "name": "符煉重革腰帶",
+   "namespace": "ITEM",
+   "refName": "Runemastered Heavy Belt",
+   "tags": [
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Belt"
+    },
+    "h": 1,
+    "icon": "%NOT_FOUND%",
+    "name": "符煉重革腰帶",
+    "namespace": "ITEM",
+    "refName": "Runemastered Heavy Belt",
+    "tags": [
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 24,
+  "name": "符煉重革腰帶",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Mana",
+      "Caster"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 32,
+       "min": 20,
+       "unscalable": false,
+       "value": 27
+      },
+      "stat": {
+       "better": 1,
+       "id": "fire_and_cold_damage_resistance_%",
+       "matchers": [
+        {
+         "string": "#%火焰與冰冷抗性"
+        }
+       ],
+       "ref": "#% to Fire and Cold Resistances",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2915988346"
+         ],
+         "implicit": [
+          "implicit.stat_2915988346"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#%火焰與冰冷抗性"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name11",
+     "tags": [
+      "Resistance",
+      "Mana"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 15,
+       "min": 5,
+       "unscalable": false,
+       "value": 9
+      },
+      "stat": {
+       "better": 1,
+       "dp": true,
+       "id": "local_flask_gain_X_charges_every_minute",
+       "matchers": [
+        {
+         "string": "每秒獲得#充能"
+        }
+       ],
+       "ref": "Gains # Charges per Second",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1873752457"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "每秒獲得#充能"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name15",
+     "tags": [
+      "Defences",
+      "Attack"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 34,
+       "min": 25,
+       "unscalable": false,
+       "value": 32
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "範圍內核心天賦也會賦予 增加#%戰吼冷卻時間恢復率"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Warcry Cooldown Recovery Rate",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2056107438"
+         ],
+         "explicit": [
+          "explicit.stat_2056107438"
+         ],
+         "fractured": [
+          "fractured.stat_2056107438"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "範圍內核心天賦也會賦予 增加#%戰吼冷卻時間恢復率"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "物品種類: Belt\n稀有度: 魔法\nPulsing 符煉重革腰帶 of Warmth\n--------\n護符欄位: 3\n--------\n物品等級: 24\n--------\n{ 固定詞綴 — Mana, Caster }\n27(20-32)%火焰與冰冷抗性\n--------\n{ 前綴 \"Name11\" (階層：9) — Resistance, Mana }\n每秒獲得+9(5-15)充能\n{ 後綴 \"Name15\" (階層：3) — Defences, Attack }\n範圍內核心天賦也會賦予 增加32(25-34)%戰吼冷卻時間恢復率",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 32,
+       "min": 20,
+       "value": 27
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Mana",
+         "Caster"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 32,
+          "min": 20,
+          "unscalable": false,
+          "value": 27
+         },
+         "stat": {
+          "better": 1,
+          "id": "fire_and_cold_damage_resistance_%",
+          "matchers": [
+           {
+            "string": "#%火焰與冰冷抗性"
+           }
+          ],
+          "ref": "#% to Fire and Cold Resistances",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2915988346"
+            ],
+            "implicit": [
+             "implicit.stat_2915988346"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#%火焰與冰冷抗性"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 32,
+        "min": 20,
+        "unscalable": false,
+        "value": 27
+       },
+       "stat": {
+        "better": 1,
+        "id": "fire_and_cold_damage_resistance_%",
+        "matchers": [
+         {
+          "string": "#%火焰與冰冷抗性"
+         }
+        ],
+        "ref": "#% to Fire and Cold Resistances",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2915988346"
+          ],
+          "implicit": [
+           "implicit.stat_2915988346"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#%火焰與冰冷抗性"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "fire_and_cold_damage_resistance_%",
+     "matchers": [
+      {
+       "string": "#%火焰與冰冷抗性"
+      }
+     ],
+     "ref": "#% to Fire and Cold Resistances",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2915988346"
+       ],
+       "implicit": [
+        "implicit.stat_2915988346"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 15,
+       "min": 5,
+       "value": 9
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name11",
+        "tags": [
+         "Resistance",
+         "Mana"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 15,
+          "min": 5,
+          "unscalable": false,
+          "value": 9
+         },
+         "stat": {
+          "better": 1,
+          "dp": true,
+          "id": "local_flask_gain_X_charges_every_minute",
+          "matchers": [
+           {
+            "string": "每秒獲得#充能"
+           }
+          ],
+          "ref": "Gains # Charges per Second",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1873752457"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "每秒獲得#充能"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 15,
+        "min": 5,
+        "unscalable": false,
+        "value": 9
+       },
+       "stat": {
+        "better": 1,
+        "dp": true,
+        "id": "local_flask_gain_X_charges_every_minute",
+        "matchers": [
+         {
+          "string": "每秒獲得#充能"
+         }
+        ],
+        "ref": "Gains # Charges per Second",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1873752457"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "每秒獲得#充能"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "dp": true,
+     "id": "local_flask_gain_X_charges_every_minute",
+     "matchers": [
+      {
+       "string": "每秒獲得#充能"
+      }
+     ],
+     "ref": "Gains # Charges per Second",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1873752457"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 34,
+       "min": 25,
+       "value": 32
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name15",
+        "tags": [
+         "Defences",
+         "Attack"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 34,
+          "min": 25,
+          "unscalable": false,
+          "value": 32
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "範圍內核心天賦也會賦予 增加#%戰吼冷卻時間恢復率"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Warcry Cooldown Recovery Rate",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2056107438"
+            ],
+            "explicit": [
+             "explicit.stat_2056107438"
+            ],
+            "fractured": [
+             "fractured.stat_2056107438"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "範圍內核心天賦也會賦予 增加#%戰吼冷卻時間恢復率"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 34,
+        "min": 25,
+        "unscalable": false,
+        "value": 32
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "範圍內核心天賦也會賦予 增加#%戰吼冷卻時間恢復率"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Warcry Cooldown Recovery Rate",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2056107438"
+          ],
+          "explicit": [
+           "explicit.stat_2056107438"
+          ],
+          "fractured": [
+           "fractured.stat_2056107438"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "範圍內核心天賦也會賦予 增加#%戰吼冷卻時間恢復率"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "範圍內核心天賦也會賦予 增加#%戰吼冷卻時間恢復率"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Warcry Cooldown Recovery Rate",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2056107438"
+       ],
+       "explicit": [
+        "explicit.stat_2056107438"
+       ],
+       "fractured": [
+        "fractured.stat_2056107438"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

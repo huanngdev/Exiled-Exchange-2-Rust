@@ -1,0 +1,20 @@
+Clase de objeto: Jewel
+Rareza: Raro
+Doom Loop
+Rubí
+--------
+Calidad: +15% (augmented)
+--------
+Nivel de objeto: 57
+--------
+{ Mod. implícito — Defences, Damage }
+15(10-15) a la barrera rúnica máxima
+--------
+{ Mod. de prefijo "Name2" (Grado: 4) — Resistance, Attribute }
+El área contiene 4(3-4) grupos adicionales de bestias
+{ Mod. de prefijo "Name5" (Grado: 3) — Speed, Elemental }
+Las habilidades de granadas tienen ++26(23-26) usos del enfriamiento
+{ Mod. de sufijo "Name50" (Grado: 8) — Defences, Speed }
+Las habilidades pasivas notables dentro del radio también otorgan Ganas 37.9(29.8-49.3) de furia al impactar cuerpo a cuerpo
+{ fracturado Mod. de sufijo "Name33" (Grado: 9) — Caster, Speed }
+Las habilidades pasivas notables dentro del radio también otorgan 41(25-45)% a la resistencia al rayo máxima

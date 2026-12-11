@@ -1,0 +1,23 @@
+Gegenstandsklasse: Buckler
+Seltenheit: Selten
+Doom Crest
+Ring-Faustschild
+--------
+Ausweichwert: 79
+Blockchance: 34%
+--------
+Erfordert: Stufe 44, 114 Intelligenz
+--------
+Gegenstandsstufe: 33
+--------
+{ Impliziter Modifikator — Resistance, Caster }
+22(21-35)% erhöhte Angriffsgeschwindigkeit
+--------
+{ Präfix-Modifikator "Name75" (Level: 8) — Damage, Resistance }
+14(5-24) zur Stufe aller Zauber-Fertigkeiten
+{ Präfix-Modifikator "Name89" (Level: 2) — Damage, Attribute }
+Gewährt auch 18.7(12.7-35.7) Wache
+{ Suffix-Modifikator "Name3" (Level: 7) — Damage, Mana }
+Zerbrecht Rüstung bei kritischem Zaubertreffer in Höhe von +18(15-20)% des verursachten physischen Schadens
+{ Suffix-Modifikator "Name9" (Level: 3) — Elemental, Resistance }
+Kleine Passive Fertigkeiten im Radius gewähren auch Kreaturen haben 19(6-24)% erhöhtes maximales Leben

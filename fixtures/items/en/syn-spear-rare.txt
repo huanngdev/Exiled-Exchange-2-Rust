@@ -1,0 +1,29 @@
+Item Class: Spear
+Rarity: Rare
+Doom Storm
+Hardwood Spear
+--------
+Physical Damage: 31-64 (augmented)
+Elemental Damage: 7-51 (fire), 5-13 (cold)
+Critical Hit Chance: 9.01%
+Attacks per Second: 1.19
+--------
+Requires: Level 34, 113 Dexterity
+--------
+Sockets: S S S
+--------
+Item Level: 28
+--------
+{ Implicit Modifier — Resistance }
+Adds 23(18-32) to 15(15-16) Fire damage to Attacks
+--------
+{ Prefix Modifier "Name50" (Tier: 9) — Mana, Life }
+8(5-11)% increased Energy Shield from Equipped Focus
+{ Suffix Modifier "Name15" (Tier: 3) — Speed, Mana }
+Minions Revive 23(18-26)% faster
+{ Suffix Modifier "Name30" (Tier: 1) — Damage, Resistance }
+Gain +29(28-29)% of Damage as Extra Cold Damage while you are missing Runic Ward
+{ Suffix Modifier "Name60" (Tier: 4) — Caster, Defences }
+Area contains 41(24-42) additional packs of Ezomyte Monsters
+{ Desecrated Prefix Modifier "Name33" (Tier: 4) — Life, Mana }
+Small Passive Skills in Radius also grant Herald Skills deal 15.6(10.5-28.5)% increased Damage

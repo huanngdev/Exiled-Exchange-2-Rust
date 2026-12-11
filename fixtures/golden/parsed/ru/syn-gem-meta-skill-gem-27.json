@@ -1,0 +1,53 @@
+{
+ "ok": {
+  "category": "Gem",
+  "gemLevel": 8,
+  "gemSockets": {
+   "number": 3,
+   "white": 0
+  },
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "MetaSkillGem"
+   },
+   "gem": {
+    "awakened": false,
+    "transfigured": false
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvQ2FzdE9uRG9kZ2VSb2xsU2tpbGxHZW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/5e1e33136a/CastOnDodgeRollSkillGem.png",
+   "name": "Сотворение чар при кувырке",
+   "namespace": "GEM",
+   "refName": "Cast on Dodge",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "MetaSkillGem"
+    },
+    "gem": {
+     "awakened": false,
+     "transfigured": false
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvQ2FzdE9uRG9kZ2VSb2xsU2tpbGxHZW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/5e1e33136a/CastOnDodgeRollSkillGem.png",
+    "name": "Сотворение чар при кувырке",
+    "namespace": "GEM",
+    "refName": "Cast on Dodge",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Сотворение чар при кувырке",
+  "newMods": [],
+  "quality": 2,
+  "rawText": "Класс предмета: Skill Gems\nРедкость: Камень\nСотворение чар при кувырке\n--------\nSpell, AoE, Fire\nУровень: 8 (Max)\nКачество: +2% (augmented)\n--------\nТребуется: Уровень 9, 29 Интеллект\n--------\nDeals fire damage.\n--------\nГнезда: G G G",
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

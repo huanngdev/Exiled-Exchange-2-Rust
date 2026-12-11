@@ -1,0 +1,703 @@
+{
+ "ok": {
+  "baseType": "Путевой камень (Ур. 4)",
+  "category": "Map",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Map"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FbmRnYW1lTWFwcy9FbmRnYW1lTWFwNCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d73d7cd359/EndgameMap4.png",
+   "map": {
+    "tier": 4
+   },
+   "name": "Путевой камень (Ур. 4)",
+   "namespace": "ITEM",
+   "refName": "Waystone (Tier 4)",
+   "tags": [
+    "high_level_map",
+    "map_key_low"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Map"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FbmRnYW1lTWFwcy9FbmRnYW1lTWFwNCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d73d7cd359/EndgameMap4.png",
+    "map": {
+     "tier": 4
+    },
+    "name": "Путевой камень (Ур. 4)",
+    "namespace": "ITEM",
+    "refName": "Waystone (Tier 4)",
+    "tags": [
+     "high_level_map",
+     "map_key_low"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 82,
+  "mapDropChance": 93,
+  "mapItemRarity": 18,
+  "mapMagicMonsters": 55,
+  "mapPackSize": 39,
+  "mapRareMonsters": 48,
+  "mapRevives": 3,
+  "mapTier": 4,
+  "name": "Desolate Route",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name89",
+     "tags": [],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 35,
+       "min": 11,
+       "unscalable": false,
+       "value": 33
+      },
+      "stat": {
+       "better": 1,
+       "id": "ignite_chance_+%",
+       "matchers": [
+        {
+         "string": "#% увеличение силы Горючести"
+        },
+        {
+         "negate": true,
+         "string": "#% уменьшение силы Горючести"
+        }
+       ],
+       "ref": "#% increased Flammability Magnitude",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2968503605"
+         ],
+         "enchant": [
+          "enchant.stat_2968503605"
+         ],
+         "explicit": [
+          "explicit.stat_2968503605"
+         ],
+         "fractured": [
+          "fractured.stat_2968503605"
+         ],
+         "implicit": [
+          "implicit.stat_2968503605"
+         ],
+         "rune": [
+          "rune.stat_2968503605"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% увеличение силы Горючести"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name68",
+     "tags": [],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 44,
+       "min": 21,
+       "unscalable": false,
+       "value": 29
+      },
+      "stat": {
+       "better": 1,
+       "id": "armour_+%_final_vs_hits_per_1%_current_energy_shield",
+       "matchers": [
+        {
+         "string": "Защищает от ударов, как если бы у вас было на #% больше брони за каждые 1% текущего энергетического щита"
+        }
+       ],
+       "ref": "Defend against Hits as though you had #% more Armour per 1% current Energy Shield",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_679087890"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Защищает от ударов, как если бы у вас было на #% больше брони за каждые 1% текущего энергетического щита"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name66",
+     "tags": [],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 28,
+       "min": 13,
+       "unscalable": false,
+       "value": 19
+      },
+      "stat": {
+       "better": 1,
+       "id": "life_regeneration_rate_per_minute_%_if_used_life_flask_in_past_10_seconds",
+       "matchers": [
+        {
+         "string": "Регенерирует #% здоровья в секунду, если за последние 10 секунд вы использовали флакон здоровья"
+        }
+       ],
+       "ref": "Regenerate #% of maximum Life per Second if you've used a Life Flask in the past 10 seconds",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3161573445"
+         ],
+         "explicit": [
+          "explicit.stat_3161573445"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Регенерирует #% здоровья в секунду, если за последние 10 секунд вы использовали флакон здоровья"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name71",
+     "tags": [],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 25,
+       "min": 12,
+       "unscalable": false,
+       "value": 18
+      },
+      "stat": {
+       "better": 1,
+       "id": "projectile_damage_+%_per_pierced_enemy",
+       "matchers": [
+        {
+         "string": "Снаряды  наносят увеличенный на #% урон от ударов за каждое совершенное ими пронзание"
+        }
+       ],
+       "ref": "Projectiles deal #% increased Damage with Hits for each time they have Pierced",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_883169830"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Снаряды  наносят увеличенный на #% урон от ударов за каждое совершенное ими пронзание"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Класс предмета: Waystones\nРедкость: Редкий\nDesolate Route\nПутевой камень (Ур. 4)\n--------\nДоступно возрождений: 3 (augmented)\nРазмер групп монстров: +39% (augmented)\nВолшебные монстры: +55% (augmented)\nРедкие монстры: +48% (augmented)\nШанс выпадения путевого камня: +93% (augmented)\nРедкость предметов: +18% (augmented)\n--------\nУровень предмета: 82\n--------\n{ Префикс \"Name89\" (Уровень: 1) }\n33(11-35)% увеличение силы Горючести\n{ Префикс \"Name68\" (Уровень: 6) }\nЗащищает от ударов, как если бы у вас было на 29(21-44)% больше брони за каждые 1% текущего энергетического щита\n{ Суффикс \"Name66\" (Уровень: 6) }\nРегенерирует 19(13-28)% здоровья в секунду, если за последние 10 секунд вы использовали флакон здоровья\n{ Суффикс \"Name71\" (Уровень: 4) }\nСнаряды  наносят увеличенный на 18(12-25)% урон от ударов за каждое совершенное ими пронзание",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 35,
+       "min": 11,
+       "value": 33
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name89",
+        "tags": [],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 35,
+          "min": 11,
+          "unscalable": false,
+          "value": 33
+         },
+         "stat": {
+          "better": 1,
+          "id": "ignite_chance_+%",
+          "matchers": [
+           {
+            "string": "#% увеличение силы Горючести"
+           },
+           {
+            "negate": true,
+            "string": "#% уменьшение силы Горючести"
+           }
+          ],
+          "ref": "#% increased Flammability Magnitude",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2968503605"
+            ],
+            "enchant": [
+             "enchant.stat_2968503605"
+            ],
+            "explicit": [
+             "explicit.stat_2968503605"
+            ],
+            "fractured": [
+             "fractured.stat_2968503605"
+            ],
+            "implicit": [
+             "implicit.stat_2968503605"
+            ],
+            "rune": [
+             "rune.stat_2968503605"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% увеличение силы Горючести"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 35,
+        "min": 11,
+        "unscalable": false,
+        "value": 33
+       },
+       "stat": {
+        "better": 1,
+        "id": "ignite_chance_+%",
+        "matchers": [
+         {
+          "string": "#% увеличение силы Горючести"
+         },
+         {
+          "negate": true,
+          "string": "#% уменьшение силы Горючести"
+         }
+        ],
+        "ref": "#% increased Flammability Magnitude",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2968503605"
+          ],
+          "enchant": [
+           "enchant.stat_2968503605"
+          ],
+          "explicit": [
+           "explicit.stat_2968503605"
+          ],
+          "fractured": [
+           "fractured.stat_2968503605"
+          ],
+          "implicit": [
+           "implicit.stat_2968503605"
+          ],
+          "rune": [
+           "rune.stat_2968503605"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% увеличение силы Горючести"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "ignite_chance_+%",
+     "matchers": [
+      {
+       "string": "#% увеличение силы Горючести"
+      },
+      {
+       "negate": true,
+       "string": "#% уменьшение силы Горючести"
+      }
+     ],
+     "ref": "#% increased Flammability Magnitude",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2968503605"
+       ],
+       "enchant": [
+        "enchant.stat_2968503605"
+       ],
+       "explicit": [
+        "explicit.stat_2968503605"
+       ],
+       "fractured": [
+        "fractured.stat_2968503605"
+       ],
+       "implicit": [
+        "implicit.stat_2968503605"
+       ],
+       "rune": [
+        "rune.stat_2968503605"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 44,
+       "min": 21,
+       "value": 29
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name68",
+        "tags": [],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 44,
+          "min": 21,
+          "unscalable": false,
+          "value": 29
+         },
+         "stat": {
+          "better": 1,
+          "id": "armour_+%_final_vs_hits_per_1%_current_energy_shield",
+          "matchers": [
+           {
+            "string": "Защищает от ударов, как если бы у вас было на #% больше брони за каждые 1% текущего энергетического щита"
+           }
+          ],
+          "ref": "Defend against Hits as though you had #% more Armour per 1% current Energy Shield",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_679087890"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Защищает от ударов, как если бы у вас было на #% больше брони за каждые 1% текущего энергетического щита"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 44,
+        "min": 21,
+        "unscalable": false,
+        "value": 29
+       },
+       "stat": {
+        "better": 1,
+        "id": "armour_+%_final_vs_hits_per_1%_current_energy_shield",
+        "matchers": [
+         {
+          "string": "Защищает от ударов, как если бы у вас было на #% больше брони за каждые 1% текущего энергетического щита"
+         }
+        ],
+        "ref": "Defend against Hits as though you had #% more Armour per 1% current Energy Shield",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_679087890"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Защищает от ударов, как если бы у вас было на #% больше брони за каждые 1% текущего энергетического щита"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "armour_+%_final_vs_hits_per_1%_current_energy_shield",
+     "matchers": [
+      {
+       "string": "Защищает от ударов, как если бы у вас было на #% больше брони за каждые 1% текущего энергетического щита"
+      }
+     ],
+     "ref": "Defend against Hits as though you had #% more Armour per 1% current Energy Shield",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_679087890"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 28,
+       "min": 13,
+       "value": 19
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name66",
+        "tags": [],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 28,
+          "min": 13,
+          "unscalable": false,
+          "value": 19
+         },
+         "stat": {
+          "better": 1,
+          "id": "life_regeneration_rate_per_minute_%_if_used_life_flask_in_past_10_seconds",
+          "matchers": [
+           {
+            "string": "Регенерирует #% здоровья в секунду, если за последние 10 секунд вы использовали флакон здоровья"
+           }
+          ],
+          "ref": "Regenerate #% of maximum Life per Second if you've used a Life Flask in the past 10 seconds",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3161573445"
+            ],
+            "explicit": [
+             "explicit.stat_3161573445"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Регенерирует #% здоровья в секунду, если за последние 10 секунд вы использовали флакон здоровья"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 28,
+        "min": 13,
+        "unscalable": false,
+        "value": 19
+       },
+       "stat": {
+        "better": 1,
+        "id": "life_regeneration_rate_per_minute_%_if_used_life_flask_in_past_10_seconds",
+        "matchers": [
+         {
+          "string": "Регенерирует #% здоровья в секунду, если за последние 10 секунд вы использовали флакон здоровья"
+         }
+        ],
+        "ref": "Regenerate #% of maximum Life per Second if you've used a Life Flask in the past 10 seconds",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3161573445"
+          ],
+          "explicit": [
+           "explicit.stat_3161573445"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Регенерирует #% здоровья в секунду, если за последние 10 секунд вы использовали флакон здоровья"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "life_regeneration_rate_per_minute_%_if_used_life_flask_in_past_10_seconds",
+     "matchers": [
+      {
+       "string": "Регенерирует #% здоровья в секунду, если за последние 10 секунд вы использовали флакон здоровья"
+      }
+     ],
+     "ref": "Regenerate #% of maximum Life per Second if you've used a Life Flask in the past 10 seconds",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3161573445"
+       ],
+       "explicit": [
+        "explicit.stat_3161573445"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 25,
+       "min": 12,
+       "value": 18
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name71",
+        "tags": [],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 25,
+          "min": 12,
+          "unscalable": false,
+          "value": 18
+         },
+         "stat": {
+          "better": 1,
+          "id": "projectile_damage_+%_per_pierced_enemy",
+          "matchers": [
+           {
+            "string": "Снаряды  наносят увеличенный на #% урон от ударов за каждое совершенное ими пронзание"
+           }
+          ],
+          "ref": "Projectiles deal #% increased Damage with Hits for each time they have Pierced",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_883169830"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Снаряды  наносят увеличенный на #% урон от ударов за каждое совершенное ими пронзание"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 25,
+        "min": 12,
+        "unscalable": false,
+        "value": 18
+       },
+       "stat": {
+        "better": 1,
+        "id": "projectile_damage_+%_per_pierced_enemy",
+        "matchers": [
+         {
+          "string": "Снаряды  наносят увеличенный на #% урон от ударов за каждое совершенное ими пронзание"
+         }
+        ],
+        "ref": "Projectiles deal #% increased Damage with Hits for each time they have Pierced",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_883169830"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Снаряды  наносят увеличенный на #% урон от ударов за каждое совершенное ими пронзание"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "projectile_damage_+%_per_pierced_enemy",
+     "matchers": [
+      {
+       "string": "Снаряды  наносят увеличенный на #% урон от ударов за каждое совершенное ими пронзание"
+      }
+     ],
+     "ref": "Projectiles deal #% increased Damage with Hits for each time they have Pierced",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_883169830"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

@@ -1,0 +1,941 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "baseType": "Slender Flail",
+  "category": "Flail",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Flail"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9GbGFpbHMvRmxhaWwwNiIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d85e80af50/Flail06.png",
+   "name": "Slender Flail",
+   "namespace": "ITEM",
+   "refName": "Slender Flail",
+   "tags": [
+    "maraketh_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Flail"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9GbGFpbHMvRmxhaWwwNiIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d85e80af50/Flail06.png",
+    "name": "Slender Flail",
+    "namespace": "ITEM",
+    "refName": "Slender Flail",
+    "tags": [
+     "maraketh_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 68,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Damage",
+      "Mana"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 47,
+       "min": 22,
+       "unscalable": false,
+       "value": 43
+      },
+      "stat": {
+       "better": 1,
+       "id": "chance_to_fire_1_additional_projectile_%_with_rollover_with_bow_attacks",
+       "matchers": [
+        {
+         "string": "#% Surpassing chance to fire an additional Arrow"
+        }
+       ],
+       "ref": "#% Surpassing chance to fire an additional Arrow",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2463230181"
+         ],
+         "explicit": [
+          "explicit.stat_2463230181"
+         ],
+         "fractured": [
+          "fractured.stat_2463230181"
+         ],
+         "implicit": [
+          "implicit.stat_2463230181"
+         ],
+         "rune": [
+          "rune.stat_2463230181"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% Surpassing chance to fire an additional Arrow"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name90",
+     "tags": [
+      "Caster",
+      "Damage"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 21,
+       "min": 5,
+       "unscalable": false,
+       "value": 13
+      },
+      "stat": {
+       "better": 1,
+       "id": "consume_nearby_corpse_every_3_seconds_to_recover_%_maximum_life",
+       "matchers": [
+        {
+         "string": "Every 3 seconds, Consume a nearby Corpse to Recover #% of maximum Life"
+        },
+        {
+         "negate": true,
+         "string": "Every 3 seconds, Consume a nearby Corpse to Lose #% of maximum Life"
+        }
+       ],
+       "ref": "Every 3 seconds, Consume a nearby Corpse to Recover #% of maximum Life",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3764198549"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Every 3 seconds, Consume a nearby Corpse to Recover #% of maximum Life"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name2",
+     "tags": [
+      "Attribute",
+      "Attack"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 46,
+       "min": 22,
+       "unscalable": false,
+       "value": 42
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant #% increased Fire Damage"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Fire Damage",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_139889694"
+         ],
+         "desecrated": [
+          "desecrated.stat_139889694"
+         ],
+         "explicit": [
+          "explicit.stat_139889694"
+         ],
+         "fractured": [
+          "fractured.stat_139889694"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant #% increased Fire Damage"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name65",
+     "tags": [
+      "Attack",
+      "Resistance"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 40,
+       "min": 24,
+       "unscalable": false,
+       "value": 35
+      },
+      "stat": {
+       "better": 1,
+       "id": "attack_and_cast_speed_+%_on_placing_totem",
+       "matchers": [
+        {
+         "string": "#% increased Attack and Cast Speed if you've summoned a Totem Recently"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Attack and Cast Speed if you've summoned a Totem Recently"
+        }
+       ],
+       "ref": "#% increased Attack and Cast Speed if you've summoned a Totem Recently",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3910614548"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Attack and Cast Speed if you've summoned a Totem Recently"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name57",
+     "tags": [
+      "Resistance",
+      "Attack"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 23,
+       "min": 9,
+       "unscalable": false,
+       "value": 22
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_base_evasion_rating",
+       "matchers": [
+        {
+         "string": "# to Evasion Rating"
+        }
+       ],
+       "ref": "# to Evasion Rating",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2144192055",
+          "desecrated.stat_53045048"
+         ],
+         "explicit": [
+          "explicit.stat_2144192055",
+          "explicit.stat_53045048"
+         ],
+         "fractured": [
+          "fractured.stat_2144192055",
+          "fractured.stat_53045048"
+         ],
+         "rune": [
+          "rune.stat_53045048"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to Evasion Rating"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 6,
+  "rarity": "Rare",
+  "rawText": "Item Class: Flail\nRarity: Rare\nDoom Storm\nSlender Flail\n--------\nQuality: +6% (augmented)\nPhysical Damage: 29-130 (augmented)\nElemental Damage: 21-35 (fire), 5-13 (cold)\nCritical Hit Chance: 6.98%\nAttacks per Second: 1.06\n--------\nRequires: Level 8, 109 Strength\n--------\nItem Level: 68\n--------\n{ Implicit Modifier — Damage, Mana }\n43(22-47)% Surpassing chance to fire an additional Arrow\n--------\n{ Prefix Modifier \"Name90\" (Tier: 5) — Caster, Damage }\nEvery 3 seconds, Consume a nearby Corpse to Recover 13(5-21)% of maximum Life\n{ Suffix Modifier \"Name2\" (Tier: 4) — Attribute, Attack }\nSmall Passive Skills in Radius also grant 42(22-46)% increased Fire Damage\n{ Suffix Modifier \"Name65\" (Tier: 2) — Attack, Resistance }\n+35(24-40)% increased Attack and Cast Speed if you've summoned a Totem Recently\n{ Suffix Modifier \"Name57\" (Tier: 6) — Resistance, Attack }\n22(9-23) to Evasion Rating",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 8,
+   "str": 109
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 47,
+       "min": 22,
+       "value": 43
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Damage",
+         "Mana"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 47,
+          "min": 22,
+          "unscalable": false,
+          "value": 43
+         },
+         "stat": {
+          "better": 1,
+          "id": "chance_to_fire_1_additional_projectile_%_with_rollover_with_bow_attacks",
+          "matchers": [
+           {
+            "string": "#% Surpassing chance to fire an additional Arrow"
+           }
+          ],
+          "ref": "#% Surpassing chance to fire an additional Arrow",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2463230181"
+            ],
+            "explicit": [
+             "explicit.stat_2463230181"
+            ],
+            "fractured": [
+             "fractured.stat_2463230181"
+            ],
+            "implicit": [
+             "implicit.stat_2463230181"
+            ],
+            "rune": [
+             "rune.stat_2463230181"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% Surpassing chance to fire an additional Arrow"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 47,
+        "min": 22,
+        "unscalable": false,
+        "value": 43
+       },
+       "stat": {
+        "better": 1,
+        "id": "chance_to_fire_1_additional_projectile_%_with_rollover_with_bow_attacks",
+        "matchers": [
+         {
+          "string": "#% Surpassing chance to fire an additional Arrow"
+         }
+        ],
+        "ref": "#% Surpassing chance to fire an additional Arrow",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2463230181"
+          ],
+          "explicit": [
+           "explicit.stat_2463230181"
+          ],
+          "fractured": [
+           "fractured.stat_2463230181"
+          ],
+          "implicit": [
+           "implicit.stat_2463230181"
+          ],
+          "rune": [
+           "rune.stat_2463230181"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% Surpassing chance to fire an additional Arrow"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "chance_to_fire_1_additional_projectile_%_with_rollover_with_bow_attacks",
+     "matchers": [
+      {
+       "string": "#% Surpassing chance to fire an additional Arrow"
+      }
+     ],
+     "ref": "#% Surpassing chance to fire an additional Arrow",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2463230181"
+       ],
+       "explicit": [
+        "explicit.stat_2463230181"
+       ],
+       "fractured": [
+        "fractured.stat_2463230181"
+       ],
+       "implicit": [
+        "implicit.stat_2463230181"
+       ],
+       "rune": [
+        "rune.stat_2463230181"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 21,
+       "min": 5,
+       "value": 13
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name90",
+        "tags": [
+         "Caster",
+         "Damage"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 21,
+          "min": 5,
+          "unscalable": false,
+          "value": 13
+         },
+         "stat": {
+          "better": 1,
+          "id": "consume_nearby_corpse_every_3_seconds_to_recover_%_maximum_life",
+          "matchers": [
+           {
+            "string": "Every 3 seconds, Consume a nearby Corpse to Recover #% of maximum Life"
+           },
+           {
+            "negate": true,
+            "string": "Every 3 seconds, Consume a nearby Corpse to Lose #% of maximum Life"
+           }
+          ],
+          "ref": "Every 3 seconds, Consume a nearby Corpse to Recover #% of maximum Life",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3764198549"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Every 3 seconds, Consume a nearby Corpse to Recover #% of maximum Life"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 21,
+        "min": 5,
+        "unscalable": false,
+        "value": 13
+       },
+       "stat": {
+        "better": 1,
+        "id": "consume_nearby_corpse_every_3_seconds_to_recover_%_maximum_life",
+        "matchers": [
+         {
+          "string": "Every 3 seconds, Consume a nearby Corpse to Recover #% of maximum Life"
+         },
+         {
+          "negate": true,
+          "string": "Every 3 seconds, Consume a nearby Corpse to Lose #% of maximum Life"
+         }
+        ],
+        "ref": "Every 3 seconds, Consume a nearby Corpse to Recover #% of maximum Life",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3764198549"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Every 3 seconds, Consume a nearby Corpse to Recover #% of maximum Life"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "consume_nearby_corpse_every_3_seconds_to_recover_%_maximum_life",
+     "matchers": [
+      {
+       "string": "Every 3 seconds, Consume a nearby Corpse to Recover #% of maximum Life"
+      },
+      {
+       "negate": true,
+       "string": "Every 3 seconds, Consume a nearby Corpse to Lose #% of maximum Life"
+      }
+     ],
+     "ref": "Every 3 seconds, Consume a nearby Corpse to Recover #% of maximum Life",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3764198549"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 46,
+       "min": 22,
+       "value": 42
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name2",
+        "tags": [
+         "Attribute",
+         "Attack"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 46,
+          "min": 22,
+          "unscalable": false,
+          "value": 42
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant #% increased Fire Damage"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Fire Damage",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_139889694"
+            ],
+            "desecrated": [
+             "desecrated.stat_139889694"
+            ],
+            "explicit": [
+             "explicit.stat_139889694"
+            ],
+            "fractured": [
+             "fractured.stat_139889694"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant #% increased Fire Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 46,
+        "min": 22,
+        "unscalable": false,
+        "value": 42
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant #% increased Fire Damage"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Fire Damage",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_139889694"
+          ],
+          "desecrated": [
+           "desecrated.stat_139889694"
+          ],
+          "explicit": [
+           "explicit.stat_139889694"
+          ],
+          "fractured": [
+           "fractured.stat_139889694"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant #% increased Fire Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant #% increased Fire Damage"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Fire Damage",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_139889694"
+       ],
+       "desecrated": [
+        "desecrated.stat_139889694"
+       ],
+       "explicit": [
+        "explicit.stat_139889694"
+       ],
+       "fractured": [
+        "fractured.stat_139889694"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 40,
+       "min": 24,
+       "value": 35
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name65",
+        "tags": [
+         "Attack",
+         "Resistance"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 40,
+          "min": 24,
+          "unscalable": false,
+          "value": 35
+         },
+         "stat": {
+          "better": 1,
+          "id": "attack_and_cast_speed_+%_on_placing_totem",
+          "matchers": [
+           {
+            "string": "#% increased Attack and Cast Speed if you've summoned a Totem Recently"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Attack and Cast Speed if you've summoned a Totem Recently"
+           }
+          ],
+          "ref": "#% increased Attack and Cast Speed if you've summoned a Totem Recently",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3910614548"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Attack and Cast Speed if you've summoned a Totem Recently"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 40,
+        "min": 24,
+        "unscalable": false,
+        "value": 35
+       },
+       "stat": {
+        "better": 1,
+        "id": "attack_and_cast_speed_+%_on_placing_totem",
+        "matchers": [
+         {
+          "string": "#% increased Attack and Cast Speed if you've summoned a Totem Recently"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Attack and Cast Speed if you've summoned a Totem Recently"
+         }
+        ],
+        "ref": "#% increased Attack and Cast Speed if you've summoned a Totem Recently",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3910614548"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Attack and Cast Speed if you've summoned a Totem Recently"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "attack_and_cast_speed_+%_on_placing_totem",
+     "matchers": [
+      {
+       "string": "#% increased Attack and Cast Speed if you've summoned a Totem Recently"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Attack and Cast Speed if you've summoned a Totem Recently"
+      }
+     ],
+     "ref": "#% increased Attack and Cast Speed if you've summoned a Totem Recently",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3910614548"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 23,
+       "min": 9,
+       "value": 22
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name57",
+        "tags": [
+         "Resistance",
+         "Attack"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 23,
+          "min": 9,
+          "unscalable": false,
+          "value": 22
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_base_evasion_rating",
+          "matchers": [
+           {
+            "string": "# to Evasion Rating"
+           }
+          ],
+          "ref": "# to Evasion Rating",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2144192055",
+             "desecrated.stat_53045048"
+            ],
+            "explicit": [
+             "explicit.stat_2144192055",
+             "explicit.stat_53045048"
+            ],
+            "fractured": [
+             "fractured.stat_2144192055",
+             "fractured.stat_53045048"
+            ],
+            "rune": [
+             "rune.stat_53045048"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Evasion Rating"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 23,
+        "min": 9,
+        "unscalable": false,
+        "value": 22
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_base_evasion_rating",
+        "matchers": [
+         {
+          "string": "# to Evasion Rating"
+         }
+        ],
+        "ref": "# to Evasion Rating",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2144192055",
+           "desecrated.stat_53045048"
+          ],
+          "explicit": [
+           "explicit.stat_2144192055",
+           "explicit.stat_53045048"
+          ],
+          "fractured": [
+           "fractured.stat_2144192055",
+           "fractured.stat_53045048"
+          ],
+          "rune": [
+           "rune.stat_53045048"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to Evasion Rating"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_base_evasion_rating",
+     "matchers": [
+      {
+       "string": "# to Evasion Rating"
+      }
+     ],
+     "ref": "# to Evasion Rating",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2144192055",
+        "desecrated.stat_53045048"
+       ],
+       "explicit": [
+        "explicit.stat_2144192055",
+        "explicit.stat_53045048"
+       ],
+       "fractured": [
+        "fractured.stat_2144192055",
+        "fractured.stat_53045048"
+       ],
+       "rune": [
+        "rune.stat_53045048"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.06,
+  "weaponCRIT": 6.98,
+  "weaponELEMENTAL": 37,
+  "weaponPHYSICAL": 79.5
+ }
+}

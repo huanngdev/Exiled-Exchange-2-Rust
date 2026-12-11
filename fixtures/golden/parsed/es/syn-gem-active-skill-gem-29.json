@@ -1,0 +1,53 @@
+{
+ "ok": {
+  "category": "Gem",
+  "gemLevel": 2,
+  "gemSockets": {
+   "number": 2,
+   "white": 0
+  },
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Active Skill Gem"
+   },
+   "gem": {
+    "awakened": false,
+    "transfigured": false
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTGlnaHRuaW5nU3RyaWtlU2tpbGxHZW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/6308f8d347/LightningStrikeSkillGem.png",
+   "name": "Rayo atronador",
+   "namespace": "GEM",
+   "refName": "Falling Thunder",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Active Skill Gem"
+    },
+    "gem": {
+     "awakened": false,
+     "transfigured": false
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTGlnaHRuaW5nU3RyaWtlU2tpbGxHZW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/6308f8d347/LightningStrikeSkillGem.png",
+    "name": "Rayo atronador",
+    "namespace": "GEM",
+    "refName": "Falling Thunder",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Rayo atronador",
+  "newMods": [],
+  "quality": 1,
+  "rawText": "Clase de objeto: Skill Gems\nRareza: Gema\nRayo atronador\n--------\nSpell, AoE, Fire\nNivel: 2\nCalidad: +1% (augmented)\n--------\nRequiere: Nivel 78, 19 Inteligencia\n--------\nDeals fire damage.\n--------\nEngarces: G G",
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

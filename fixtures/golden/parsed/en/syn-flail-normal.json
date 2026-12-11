@@ -1,0 +1,52 @@
+{
+ "ok": {
+  "category": "Flail",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Flail"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9GbGFpbHMvRmxhaWwxMyIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/edb5ade502/Flail13.png",
+   "name": "Abyssal Flail",
+   "namespace": "ITEM",
+   "refName": "Abyssal Flail",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Flail"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9GbGFpbHMvRmxhaWwxMyIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/edb5ade502/Flail13.png",
+    "name": "Abyssal Flail",
+    "namespace": "ITEM",
+    "refName": "Abyssal Flail",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 41,
+  "name": "Abyssal Flail",
+  "newMods": [],
+  "quality": 17,
+  "rarity": "Normal",
+  "rawText": "Item Class: Flail\nRarity: Normal\nAbyssal Flail\n--------\nQuality: +17% (augmented)\nPhysical Damage: 5-102\nElemental Damage: 19-52 (fire), 4-19 (cold)\nCritical Hit Chance: 8.86%\nAttacks per Second: 1.04\n--------\nRequires: Level 75, 21 Strength\n--------\nItem Level: 41",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 75,
+   "str": 21
+  },
+  "statsByType": [],
+  "unknownModifiers": [],
+  "weaponAS": 1.04,
+  "weaponCRIT": 8.86,
+  "weaponELEMENTAL": 47,
+  "weaponPHYSICAL": 53.5
+ }
+}

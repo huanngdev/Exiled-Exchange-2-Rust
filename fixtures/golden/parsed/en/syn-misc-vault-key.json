@@ -1,0 +1,49 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "VaultKey"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9Ud2lsaWdodE9yZGVyUmVsaXF1YXJ5S2V5QXptZXJpIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/cf47ea370f/TwilightOrderReliquaryKeyAzmeri.png",
+   "name": "Azmeri Reliquary Key",
+   "namespace": "ITEM",
+   "refName": "Azmeri Reliquary Key",
+   "tags": [
+    "fake_currency"
+   ],
+   "tradeTag": "azmeri-reliquary-key",
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "VaultKey"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9Ud2lsaWdodE9yZGVyUmVsaXF1YXJ5S2V5QXptZXJpIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/cf47ea370f/TwilightOrderReliquaryKeyAzmeri.png",
+    "name": "Azmeri Reliquary Key",
+    "namespace": "ITEM",
+    "refName": "Azmeri Reliquary Key",
+    "tags": [
+     "fake_currency"
+    ],
+    "tradeTag": "azmeri-reliquary-key",
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Azmeri Reliquary Key",
+  "newMods": [],
+  "rawText": "Item Class: VaultKey\nRarity: Currency\nAzmeri Reliquary Key\n--------\nStack Size: 1/10\n--------\nArea Level: 68\nNumber of Trials: 1\n--------\nUse it somewhere.",
+  "stackSize": {
+   "max": 10,
+   "value": 1
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

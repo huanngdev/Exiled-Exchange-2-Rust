@@ -1,0 +1,51 @@
+{
+ "ok": {
+  "category": "Spear",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Spear"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzLzFIU3BlYXIxMiIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/6a35a6cbad/1HSpear12.png",
+   "name": "Lance de frappe",
+   "namespace": "ITEM",
+   "refName": "Striking Spear",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Spear"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3BlYXJzLzFIU3BlYXIxMiIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/6a35a6cbad/1HSpear12.png",
+    "name": "Lance de frappe",
+    "namespace": "ITEM",
+    "refName": "Striking Spear",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 21,
+  "name": "Lance de frappe",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "Classe d'objet: Spear\nRareté: Normal\nLance de frappe\n--------\nDégâts Physiques: 24-45\nDégâts Élémentaires: 27-51 (fire), 9-10 (cold)\nChances de Touche critique: 7.73%\nAttaques par seconde: 1.04\n--------\nPrérequis : Niveau 15, 99 Force\n--------\nNiveau de l'objet: 21",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 15,
+   "str": 99
+  },
+  "statsByType": [],
+  "unknownModifiers": [],
+  "weaponAS": 1.04,
+  "weaponCRIT": 7.73,
+  "weaponELEMENTAL": 48.5,
+  "weaponPHYSICAL": 34.5
+ }
+}

@@ -1,0 +1,603 @@
+{
+ "ok": {
+  "armourES": 26,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": null,
+  "category": "Focus",
+  "influences": [],
+  "info": {
+   "armour": {
+    "es": [
+     26,
+     26
+    ]
+   },
+   "craftable": {
+    "category": "Focus"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9Gb2NpL0Jhc2V0eXBlcy9Gb2N1czA1IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/0e885caa36/Focus05.png",
+   "name": "調性のフォーカス",
+   "namespace": "ITEM",
+   "refName": "Tonal Focus",
+   "tags": [
+    "int_armour",
+    "maraketh_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "es": [
+      26,
+      26
+     ]
+    },
+    "craftable": {
+     "category": "Focus"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9Gb2NpL0Jhc2V0eXBlcy9Gb2N1czA1IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/0e885caa36/Focus05.png",
+    "name": "調性のフォーカス",
+    "namespace": "ITEM",
+    "refName": "Tonal Focus",
+    "tags": [
+     "int_armour",
+     "maraketh_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 38,
+  "name": "調性のフォーカス",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Elemental",
+      "Resistance"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 29,
+       "min": 20,
+       "unscalable": false,
+       "value": 23
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_maximum_cold_damage_resistance_%",
+       "matchers": [
+        {
+         "string": "冷気耐性の最大値 #%"
+        }
+       ],
+       "ref": "#% to Maximum Cold Resistance",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3676141501"
+         ],
+         "desecrated": [
+          "desecrated.stat_3676141501"
+         ],
+         "enchant": [
+          "enchant.stat_3676141501"
+         ],
+         "explicit": [
+          "explicit.stat_3676141501"
+         ],
+         "fractured": [
+          "fractured.stat_3676141501"
+         ],
+         "implicit": [
+          "implicit.stat_3676141501"
+         ],
+         "rune": [
+          "rune.stat_3676141501"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "冷気耐性の最大値 #%"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name1",
+     "tags": [
+      "Caster",
+      "Defences"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 51.8,
+       "min": 26.2,
+       "unscalable": false,
+       "value": 29.8
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_unique_flask_take_chaos_damage_equal_to_current_mana_%_when_flask_effect_ends",
+       "matchers": [
+        {
+         "string": "効果終了時に現在のマナの#%を混沌ダメージとしてプレイヤーに与える"
+        }
+       ],
+       "ref": "Deals #% of current Mana as Chaos Damage to you when Effect ends",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3311259821"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "効果終了時に現在のマナの#%を混沌ダメージとしてプレイヤーに与える"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name86",
+     "tags": [
+      "Caster",
+      "Resistance"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 3,
+       "min": 3,
+       "unscalable": false,
+       "value": 3
+      },
+      "stat": {
+       "better": 1,
+       "id": "abyssal_wasting_effect_+%",
+       "matchers": [
+        {
+         "string": "プレイヤーが付与するアビスの消耗の強度が#%増加する"
+        },
+        {
+         "negate": true,
+         "string": "プレイヤーが付与するアビスの消耗の強度が#%減少する"
+        }
+       ],
+       "ref": "#% increased Magnitude of Abyssal Wasting you inflict",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_4043376133"
+         ],
+         "explicit": [
+          "explicit.stat_4043376133"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "プレイヤーが付与するアビスの消耗の強度が#%増加する"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "アイテムクラス: Focus\nレアリティ: マジック\nPulsing 調性のフォーカス of Nourishment\n--------\nエナジーシールド: 26\n--------\n装備条件：レベル 76, 35 器用さ\n--------\nアイテムレベル: 38\n--------\n{ 暗黙モッド — Elemental, Resistance }\n冷気耐性の最大値 +23(20-29)%\n--------\n{ プレフィックスモッド \"Name1\" (ティア: 6) — Caster, Defences }\n効果終了時に現在のマナの29.8(26.2-51.8)%を混沌ダメージとしてプレイヤーに与える\n{ サフィックスモッド \"Name86\" (ティア: 6) — Caster, Resistance }\nプレイヤーが付与するアビスの消耗の強度が+3(3-3)%増加する",
+  "requires": {
+   "dex": 35,
+   "int": 0,
+   "level": 76,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 29,
+       "min": 20,
+       "value": 23
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Elemental",
+         "Resistance"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 29,
+          "min": 20,
+          "unscalable": false,
+          "value": 23
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_maximum_cold_damage_resistance_%",
+          "matchers": [
+           {
+            "string": "冷気耐性の最大値 #%"
+           }
+          ],
+          "ref": "#% to Maximum Cold Resistance",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3676141501"
+            ],
+            "desecrated": [
+             "desecrated.stat_3676141501"
+            ],
+            "enchant": [
+             "enchant.stat_3676141501"
+            ],
+            "explicit": [
+             "explicit.stat_3676141501"
+            ],
+            "fractured": [
+             "fractured.stat_3676141501"
+            ],
+            "implicit": [
+             "implicit.stat_3676141501"
+            ],
+            "rune": [
+             "rune.stat_3676141501"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "冷気耐性の最大値 #%"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 29,
+        "min": 20,
+        "unscalable": false,
+        "value": 23
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_maximum_cold_damage_resistance_%",
+        "matchers": [
+         {
+          "string": "冷気耐性の最大値 #%"
+         }
+        ],
+        "ref": "#% to Maximum Cold Resistance",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3676141501"
+          ],
+          "desecrated": [
+           "desecrated.stat_3676141501"
+          ],
+          "enchant": [
+           "enchant.stat_3676141501"
+          ],
+          "explicit": [
+           "explicit.stat_3676141501"
+          ],
+          "fractured": [
+           "fractured.stat_3676141501"
+          ],
+          "implicit": [
+           "implicit.stat_3676141501"
+          ],
+          "rune": [
+           "rune.stat_3676141501"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "冷気耐性の最大値 #%"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_maximum_cold_damage_resistance_%",
+     "matchers": [
+      {
+       "string": "冷気耐性の最大値 #%"
+      }
+     ],
+     "ref": "#% to Maximum Cold Resistance",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3676141501"
+       ],
+       "desecrated": [
+        "desecrated.stat_3676141501"
+       ],
+       "enchant": [
+        "enchant.stat_3676141501"
+       ],
+       "explicit": [
+        "explicit.stat_3676141501"
+       ],
+       "fractured": [
+        "fractured.stat_3676141501"
+       ],
+       "implicit": [
+        "implicit.stat_3676141501"
+       ],
+       "rune": [
+        "rune.stat_3676141501"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 51.8,
+       "min": 26.2,
+       "value": 29.8
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name1",
+        "tags": [
+         "Caster",
+         "Defences"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 51.8,
+          "min": 26.2,
+          "unscalable": false,
+          "value": 29.8
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_unique_flask_take_chaos_damage_equal_to_current_mana_%_when_flask_effect_ends",
+          "matchers": [
+           {
+            "string": "効果終了時に現在のマナの#%を混沌ダメージとしてプレイヤーに与える"
+           }
+          ],
+          "ref": "Deals #% of current Mana as Chaos Damage to you when Effect ends",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3311259821"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "効果終了時に現在のマナの#%を混沌ダメージとしてプレイヤーに与える"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 51.8,
+        "min": 26.2,
+        "unscalable": false,
+        "value": 29.8
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_unique_flask_take_chaos_damage_equal_to_current_mana_%_when_flask_effect_ends",
+        "matchers": [
+         {
+          "string": "効果終了時に現在のマナの#%を混沌ダメージとしてプレイヤーに与える"
+         }
+        ],
+        "ref": "Deals #% of current Mana as Chaos Damage to you when Effect ends",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3311259821"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "効果終了時に現在のマナの#%を混沌ダメージとしてプレイヤーに与える"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_unique_flask_take_chaos_damage_equal_to_current_mana_%_when_flask_effect_ends",
+     "matchers": [
+      {
+       "string": "効果終了時に現在のマナの#%を混沌ダメージとしてプレイヤーに与える"
+      }
+     ],
+     "ref": "Deals #% of current Mana as Chaos Damage to you when Effect ends",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3311259821"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 3,
+       "min": 3,
+       "value": 3
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name86",
+        "tags": [
+         "Caster",
+         "Resistance"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 3,
+          "min": 3,
+          "unscalable": false,
+          "value": 3
+         },
+         "stat": {
+          "better": 1,
+          "id": "abyssal_wasting_effect_+%",
+          "matchers": [
+           {
+            "string": "プレイヤーが付与するアビスの消耗の強度が#%増加する"
+           },
+           {
+            "negate": true,
+            "string": "プレイヤーが付与するアビスの消耗の強度が#%減少する"
+           }
+          ],
+          "ref": "#% increased Magnitude of Abyssal Wasting you inflict",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_4043376133"
+            ],
+            "explicit": [
+             "explicit.stat_4043376133"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "プレイヤーが付与するアビスの消耗の強度が#%増加する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 3,
+        "min": 3,
+        "unscalable": false,
+        "value": 3
+       },
+       "stat": {
+        "better": 1,
+        "id": "abyssal_wasting_effect_+%",
+        "matchers": [
+         {
+          "string": "プレイヤーが付与するアビスの消耗の強度が#%増加する"
+         },
+         {
+          "negate": true,
+          "string": "プレイヤーが付与するアビスの消耗の強度が#%減少する"
+         }
+        ],
+        "ref": "#% increased Magnitude of Abyssal Wasting you inflict",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_4043376133"
+          ],
+          "explicit": [
+           "explicit.stat_4043376133"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "プレイヤーが付与するアビスの消耗の強度が#%増加する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "abyssal_wasting_effect_+%",
+     "matchers": [
+      {
+       "string": "プレイヤーが付与するアビスの消耗の強度が#%増加する"
+      },
+      {
+       "negate": true,
+       "string": "プレイヤーが付与するアビスの消耗の強度が#%減少する"
+      }
+     ],
+     "ref": "#% increased Magnitude of Abyssal Wasting you inflict",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_4043376133"
+       ],
+       "explicit": [
+        "explicit.stat_4043376133"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

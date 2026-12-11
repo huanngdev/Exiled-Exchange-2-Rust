@@ -1,0 +1,22 @@
+Item Class: Staff
+Rarity: Rare
+Doom Storm
+Pyrophyte Staff
+--------
+Requires: Level 1, 30 Intelligence
+--------
+Item Level: 2
+--------
+{ Implicit Modifier — Elemental, Defences }
+Warcries Empower +29(28-43) additional Attacks
+--------
+{ Prefix Modifier "Name98" (Tier: 7) — Elemental, Attack }
+11(10-12)% of Leech is Instant
+{ Suffix Modifier "Name44" (Tier: 6) — Defences, Attack }
+Possessed by Spirit Of The Owl for +41(19-42) seconds on use
+{ Suffix Modifier "Name41" (Tier: 4) — Speed, Life }
+20(19-24)% increased Attack Speed with Spears
+{ Suffix Modifier "Name43" (Tier: 8) — Elemental, Speed }
+34(29-35)% increased chance to Shock
+{ Desecrated Prefix Modifier "Name16" (Tier: 1) — Damage, Attack }
+Revived Monsters from Ritual Altars in Area have +20(9-27)% increased chance to be Magic

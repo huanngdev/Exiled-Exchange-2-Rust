@@ -1,0 +1,22 @@
+Item Class: Ring
+Rarity: Rare
+Doom Loop
+Pearl Ring
+--------
+Quality: +10% (augmented)
+--------
+Requires: Level 64
+--------
+Item Level: 44
+--------
+{ Implicit Modifier — Damage, Speed }
++15(15-15)% increased Melee Strike Range with this weapon
+--------
+{ Prefix Modifier "Name38" (Tier: 8) — Elemental }
+32(28-43)% increased Physical Damage
+{ Prefix Modifier "Name68" (Tier: 4) — Damage, Caster }
+Notable Passive Skills in Radius also grant +12(8-20)% increased Attack Speed with Spears
+{ Prefix Modifier "Name22" (Tier: 4) — Resistance, Attack }
+Notable Passive Skills in Radius also grant +32(25-34)% to Maximum Chaos Resistance
+{ Suffix Modifier "Name62" (Tier: 5) — Resistance, Speed }
++16(16-17)% chance for Remnants you pick up to count as picking up an additional Remnant

@@ -1,0 +1,15 @@
+Item Class: Ring
+Rarity: Magic
+Pulsing Topaz Ring of Warmth
+--------
+Requires: Level 63
+--------
+Item Level: 55
+--------
+{ Implicit Modifier — Life, Defences }
+Every 34(19-44) seconds, gain a Verisium Infusion
+--------
+{ Prefix Modifier "Name87" (Tier: 7) — Attack, Speed }
+18(18-19)% increased Spell Damage per 100 maximum Mana
+{ Suffix Modifier "Name77" (Tier: 4) — Mana, Attack }
+30(25-31)% increased maximum Energy Shield

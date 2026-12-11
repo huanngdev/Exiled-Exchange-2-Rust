@@ -1,0 +1,611 @@
+{
+ "ok": {
+  "armourAR": 50,
+  "armourBLOCK": 21,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": 0,
+  "category": "Shield",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ar": [
+     50,
+     50
+    ]
+   },
+   "craftable": {
+    "category": "Shield"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1Rvd2VyMDMiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a0b185297f/Tower03.png",
+   "name": "ルーンフォージの補強のタワーシールド",
+   "namespace": "ITEM",
+   "refName": "Runeforged Braced Tower Shield",
+   "tags": [
+    "str_armour",
+    "str_shield",
+    "ezomyte_basetype",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ar": [
+      50,
+      50
+     ]
+    },
+    "craftable": {
+     "category": "Shield"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1Rvd2VyMDMiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a0b185297f/Tower03.png",
+    "name": "ルーンフォージの補強のタワーシールド",
+    "namespace": "ITEM",
+    "refName": "Runeforged Braced Tower Shield",
+    "tags": [
+     "str_armour",
+     "str_shield",
+     "ezomyte_basetype",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 59,
+  "name": "ルーンフォージの補強のタワーシールド",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Speed",
+      "Attack"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 36,
+       "min": 19,
+       "unscalable": false,
+       "value": 19
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_chance_to_pierce_%",
+       "matchers": [
+        {
+         "string": "#%の確率で敵を貫通する"
+        }
+       ],
+       "ref": "#% chance to Pierce an Enemy",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2321178454"
+         ],
+         "enchant": [
+          "enchant.stat_2321178454"
+         ],
+         "explicit": [
+          "explicit.stat_2321178454"
+         ],
+         "fractured": [
+          "fractured.stat_2321178454"
+         ],
+         "implicit": [
+          "implicit.stat_2321178454"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#%の確率で敵を貫通する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name34",
+     "tags": [
+      "Life",
+      "Speed"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 39,
+       "min": 21,
+       "unscalable": false,
+       "value": 26
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_unique_flask_gain_%_of_current_ward_as_guard_when_flask_effect_ends",
+       "matchers": [
+        {
+         "string": "効果が終了した時に現在のルーンワードの#%と同量のガードを#秒間獲得する"
+        },
+        {
+         "string": "効果が終了した時に現在のルーンワードの値と同量のガードを#秒間獲得する",
+         "value": 100
+        }
+       ],
+       "ref": "Gain Guard equal to Current Runic Ward for # seconds when Effect ends",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3069759106"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "効果が終了した時に現在のルーンワードの#%と同量のガードを#秒間獲得する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name48",
+     "tags": [
+      "Caster"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 30,
+       "min": 6,
+       "unscalable": false,
+       "value": 22
+      },
+      "stat": {
+       "better": 1,
+       "id": "spear_attack_speed_+%",
+       "matchers": [
+        {
+         "string": "スピアのアタックスピードが#%増加する"
+        },
+        {
+         "negate": true,
+         "string": "スピアのアタックスピードが#%減少する"
+        }
+       ],
+       "ref": "#% increased Attack Speed with Spears",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1165163804"
+         ],
+         "explicit": [
+          "explicit.stat_1165163804"
+         ],
+         "fractured": [
+          "fractured.stat_1165163804"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "スピアのアタックスピードが#%増加する"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 2,
+  "rarity": "Magic",
+  "rawText": "アイテムクラス: Shield\nレアリティ: マジック\nPulsing ルーンフォージの補強のタワーシールド of Nourishment\n--------\n品質: +2% (augmented)\nアーマー: 50 (augmented)\nブロック率: 21%\n--------\n装備条件：レベル 67, 78 知性\n--------\nアイテムレベル: 59\n--------\n{ 暗黙モッド — Speed, Attack }\n19(19-36)%の確率で敵を貫通する\n--------\n{ プレフィックスモッド \"Name34\" (ティア: 2) — Life, Speed }\n効果が終了した時に現在のルーンワードの20(16-37)%と同量のガードを32(26-41)秒間獲得する\n{ サフィックスモッド \"Name48\" (ティア: 3) — Caster }\nスピアのアタックスピードが22(6-30)%増加する",
+  "requires": {
+   "dex": 0,
+   "int": 78,
+   "level": 67,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 36,
+       "min": 19,
+       "value": 19
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Speed",
+         "Attack"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 36,
+          "min": 19,
+          "unscalable": false,
+          "value": 19
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_chance_to_pierce_%",
+          "matchers": [
+           {
+            "string": "#%の確率で敵を貫通する"
+           }
+          ],
+          "ref": "#% chance to Pierce an Enemy",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2321178454"
+            ],
+            "enchant": [
+             "enchant.stat_2321178454"
+            ],
+            "explicit": [
+             "explicit.stat_2321178454"
+            ],
+            "fractured": [
+             "fractured.stat_2321178454"
+            ],
+            "implicit": [
+             "implicit.stat_2321178454"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#%の確率で敵を貫通する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 36,
+        "min": 19,
+        "unscalable": false,
+        "value": 19
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_chance_to_pierce_%",
+        "matchers": [
+         {
+          "string": "#%の確率で敵を貫通する"
+         }
+        ],
+        "ref": "#% chance to Pierce an Enemy",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2321178454"
+          ],
+          "enchant": [
+           "enchant.stat_2321178454"
+          ],
+          "explicit": [
+           "explicit.stat_2321178454"
+          ],
+          "fractured": [
+           "fractured.stat_2321178454"
+          ],
+          "implicit": [
+           "implicit.stat_2321178454"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#%の確率で敵を貫通する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_chance_to_pierce_%",
+     "matchers": [
+      {
+       "string": "#%の確率で敵を貫通する"
+      }
+     ],
+     "ref": "#% chance to Pierce an Enemy",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2321178454"
+       ],
+       "enchant": [
+        "enchant.stat_2321178454"
+       ],
+       "explicit": [
+        "explicit.stat_2321178454"
+       ],
+       "fractured": [
+        "fractured.stat_2321178454"
+       ],
+       "implicit": [
+        "implicit.stat_2321178454"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 39,
+       "min": 21,
+       "value": 26
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name34",
+        "tags": [
+         "Life",
+         "Speed"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 39,
+          "min": 21,
+          "unscalable": false,
+          "value": 26
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_unique_flask_gain_%_of_current_ward_as_guard_when_flask_effect_ends",
+          "matchers": [
+           {
+            "string": "効果が終了した時に現在のルーンワードの#%と同量のガードを#秒間獲得する"
+           },
+           {
+            "string": "効果が終了した時に現在のルーンワードの値と同量のガードを#秒間獲得する",
+            "value": 100
+           }
+          ],
+          "ref": "Gain Guard equal to Current Runic Ward for # seconds when Effect ends",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3069759106"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "効果が終了した時に現在のルーンワードの#%と同量のガードを#秒間獲得する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 39,
+        "min": 21,
+        "unscalable": false,
+        "value": 26
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_unique_flask_gain_%_of_current_ward_as_guard_when_flask_effect_ends",
+        "matchers": [
+         {
+          "string": "効果が終了した時に現在のルーンワードの#%と同量のガードを#秒間獲得する"
+         },
+         {
+          "string": "効果が終了した時に現在のルーンワードの値と同量のガードを#秒間獲得する",
+          "value": 100
+         }
+        ],
+        "ref": "Gain Guard equal to Current Runic Ward for # seconds when Effect ends",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3069759106"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "効果が終了した時に現在のルーンワードの#%と同量のガードを#秒間獲得する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_unique_flask_gain_%_of_current_ward_as_guard_when_flask_effect_ends",
+     "matchers": [
+      {
+       "string": "効果が終了した時に現在のルーンワードの#%と同量のガードを#秒間獲得する"
+      },
+      {
+       "string": "効果が終了した時に現在のルーンワードの値と同量のガードを#秒間獲得する",
+       "value": 100
+      }
+     ],
+     "ref": "Gain Guard equal to Current Runic Ward for # seconds when Effect ends",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3069759106"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 30,
+       "min": 6,
+       "value": 22
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name48",
+        "tags": [
+         "Caster"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 30,
+          "min": 6,
+          "unscalable": false,
+          "value": 22
+         },
+         "stat": {
+          "better": 1,
+          "id": "spear_attack_speed_+%",
+          "matchers": [
+           {
+            "string": "スピアのアタックスピードが#%増加する"
+           },
+           {
+            "negate": true,
+            "string": "スピアのアタックスピードが#%減少する"
+           }
+          ],
+          "ref": "#% increased Attack Speed with Spears",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1165163804"
+            ],
+            "explicit": [
+             "explicit.stat_1165163804"
+            ],
+            "fractured": [
+             "fractured.stat_1165163804"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "スピアのアタックスピードが#%増加する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 30,
+        "min": 6,
+        "unscalable": false,
+        "value": 22
+       },
+       "stat": {
+        "better": 1,
+        "id": "spear_attack_speed_+%",
+        "matchers": [
+         {
+          "string": "スピアのアタックスピードが#%増加する"
+         },
+         {
+          "negate": true,
+          "string": "スピアのアタックスピードが#%減少する"
+         }
+        ],
+        "ref": "#% increased Attack Speed with Spears",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1165163804"
+          ],
+          "explicit": [
+           "explicit.stat_1165163804"
+          ],
+          "fractured": [
+           "fractured.stat_1165163804"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "スピアのアタックスピードが#%増加する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "spear_attack_speed_+%",
+     "matchers": [
+      {
+       "string": "スピアのアタックスピードが#%増加する"
+      },
+      {
+       "negate": true,
+       "string": "スピアのアタックスピードが#%減少する"
+      }
+     ],
+     "ref": "#% increased Attack Speed with Spears",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1165163804"
+       ],
+       "explicit": [
+        "explicit.stat_1165163804"
+       ],
+       "fractured": [
+        "fractured.stat_1165163804"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

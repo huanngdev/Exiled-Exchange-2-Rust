@@ -1,0 +1,595 @@
+{
+ "ok": {
+  "category": "Ring",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Ring"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1RvcGF6UmluZyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/83315d9397/TopazRing.png",
+   "name": "Topaz Ring",
+   "namespace": "ITEM",
+   "refName": "Topaz Ring",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Ring"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1RvcGF6UmluZyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/83315d9397/TopazRing.png",
+    "name": "Topaz Ring",
+    "namespace": "ITEM",
+    "refName": "Topaz Ring",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 55,
+  "name": "Topaz Ring",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Life",
+      "Defences"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 44,
+       "min": 19,
+       "unscalable": false,
+       "value": 34
+      },
+      "stat": {
+       "better": 1,
+       "id": "gain_1_verisium_infusion_every_X_seconds",
+       "matchers": [
+        {
+         "string": "Every # seconds, gain a Verisium Infusion"
+        },
+        {
+         "string": "Every second, gain a Verisium Infusion",
+         "value": 1
+        }
+       ],
+       "ref": "Every second, gain a Verisium Infusion",
+       "trade": {
+        "ids": {
+         "implicit": [
+          "implicit.stat_3326854490"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Every # seconds, gain a Verisium Infusion"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name87",
+     "tags": [
+      "Attack",
+      "Speed"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 19,
+       "min": 18,
+       "unscalable": false,
+       "value": 18
+      },
+      "stat": {
+       "better": 1,
+       "id": "spell_damage_+%_per_100_maximum_mana",
+       "matchers": [
+        {
+         "string": "#% increased Spell Damage per 100 maximum Mana"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Spell Damage per 100 maximum Mana"
+        }
+       ],
+       "ref": "#% increased Spell Damage per 100 maximum Mana",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1850249186"
+         ],
+         "explicit": [
+          "explicit.stat_1850249186"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Spell Damage per 100 maximum Mana"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name77",
+     "tags": [
+      "Mana",
+      "Attack"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 31,
+       "min": 25,
+       "unscalable": false,
+       "value": 30
+      },
+      "stat": {
+       "better": 1,
+       "id": "maximum_energy_shield_+%",
+       "matchers": [
+        {
+         "string": "#% increased maximum Energy Shield"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced maximum Energy Shield"
+        }
+       ],
+       "ref": "#% increased maximum Energy Shield",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_2482852589"
+         ],
+         "desecrated": [
+          "desecrated.stat_2482852589"
+         ],
+         "enchant": [
+          "enchant.stat_2482852589"
+         ],
+         "explicit": [
+          "explicit.stat_2482852589"
+         ],
+         "fractured": [
+          "fractured.stat_2482852589"
+         ],
+         "sanctum": [
+          "sanctum.stat_1707887759"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased maximum Energy Shield"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Item Class: Ring\nRarity: Magic\nPulsing Topaz Ring of Warmth\n--------\nRequires: Level 63\n--------\nItem Level: 55\n--------\n{ Implicit Modifier — Life, Defences }\nEvery 34(19-44) seconds, gain a Verisium Infusion\n--------\n{ Prefix Modifier \"Name87\" (Tier: 7) — Attack, Speed }\n18(18-19)% increased Spell Damage per 100 maximum Mana\n{ Suffix Modifier \"Name77\" (Tier: 4) — Mana, Attack }\n30(25-31)% increased maximum Energy Shield",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 63,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 44,
+       "min": 19,
+       "value": 34
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Life",
+         "Defences"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 44,
+          "min": 19,
+          "unscalable": false,
+          "value": 34
+         },
+         "stat": {
+          "better": 1,
+          "id": "gain_1_verisium_infusion_every_X_seconds",
+          "matchers": [
+           {
+            "string": "Every # seconds, gain a Verisium Infusion"
+           },
+           {
+            "string": "Every second, gain a Verisium Infusion",
+            "value": 1
+           }
+          ],
+          "ref": "Every second, gain a Verisium Infusion",
+          "trade": {
+           "ids": {
+            "implicit": [
+             "implicit.stat_3326854490"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Every # seconds, gain a Verisium Infusion"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 44,
+        "min": 19,
+        "unscalable": false,
+        "value": 34
+       },
+       "stat": {
+        "better": 1,
+        "id": "gain_1_verisium_infusion_every_X_seconds",
+        "matchers": [
+         {
+          "string": "Every # seconds, gain a Verisium Infusion"
+         },
+         {
+          "string": "Every second, gain a Verisium Infusion",
+          "value": 1
+         }
+        ],
+        "ref": "Every second, gain a Verisium Infusion",
+        "trade": {
+         "ids": {
+          "implicit": [
+           "implicit.stat_3326854490"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Every # seconds, gain a Verisium Infusion"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "gain_1_verisium_infusion_every_X_seconds",
+     "matchers": [
+      {
+       "string": "Every # seconds, gain a Verisium Infusion"
+      },
+      {
+       "string": "Every second, gain a Verisium Infusion",
+       "value": 1
+      }
+     ],
+     "ref": "Every second, gain a Verisium Infusion",
+     "trade": {
+      "ids": {
+       "implicit": [
+        "implicit.stat_3326854490"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 19,
+       "min": 18,
+       "value": 18
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name87",
+        "tags": [
+         "Attack",
+         "Speed"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 19,
+          "min": 18,
+          "unscalable": false,
+          "value": 18
+         },
+         "stat": {
+          "better": 1,
+          "id": "spell_damage_+%_per_100_maximum_mana",
+          "matchers": [
+           {
+            "string": "#% increased Spell Damage per 100 maximum Mana"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Spell Damage per 100 maximum Mana"
+           }
+          ],
+          "ref": "#% increased Spell Damage per 100 maximum Mana",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1850249186"
+            ],
+            "explicit": [
+             "explicit.stat_1850249186"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Spell Damage per 100 maximum Mana"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 19,
+        "min": 18,
+        "unscalable": false,
+        "value": 18
+       },
+       "stat": {
+        "better": 1,
+        "id": "spell_damage_+%_per_100_maximum_mana",
+        "matchers": [
+         {
+          "string": "#% increased Spell Damage per 100 maximum Mana"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Spell Damage per 100 maximum Mana"
+         }
+        ],
+        "ref": "#% increased Spell Damage per 100 maximum Mana",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1850249186"
+          ],
+          "explicit": [
+           "explicit.stat_1850249186"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Spell Damage per 100 maximum Mana"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "spell_damage_+%_per_100_maximum_mana",
+     "matchers": [
+      {
+       "string": "#% increased Spell Damage per 100 maximum Mana"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Spell Damage per 100 maximum Mana"
+      }
+     ],
+     "ref": "#% increased Spell Damage per 100 maximum Mana",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1850249186"
+       ],
+       "explicit": [
+        "explicit.stat_1850249186"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 31,
+       "min": 25,
+       "value": 30
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name77",
+        "tags": [
+         "Mana",
+         "Attack"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 31,
+          "min": 25,
+          "unscalable": false,
+          "value": 30
+         },
+         "stat": {
+          "better": 1,
+          "id": "maximum_energy_shield_+%",
+          "matchers": [
+           {
+            "string": "#% increased maximum Energy Shield"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced maximum Energy Shield"
+           }
+          ],
+          "ref": "#% increased maximum Energy Shield",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_2482852589"
+            ],
+            "desecrated": [
+             "desecrated.stat_2482852589"
+            ],
+            "enchant": [
+             "enchant.stat_2482852589"
+            ],
+            "explicit": [
+             "explicit.stat_2482852589"
+            ],
+            "fractured": [
+             "fractured.stat_2482852589"
+            ],
+            "sanctum": [
+             "sanctum.stat_1707887759"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased maximum Energy Shield"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 31,
+        "min": 25,
+        "unscalable": false,
+        "value": 30
+       },
+       "stat": {
+        "better": 1,
+        "id": "maximum_energy_shield_+%",
+        "matchers": [
+         {
+          "string": "#% increased maximum Energy Shield"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced maximum Energy Shield"
+         }
+        ],
+        "ref": "#% increased maximum Energy Shield",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_2482852589"
+          ],
+          "desecrated": [
+           "desecrated.stat_2482852589"
+          ],
+          "enchant": [
+           "enchant.stat_2482852589"
+          ],
+          "explicit": [
+           "explicit.stat_2482852589"
+          ],
+          "fractured": [
+           "fractured.stat_2482852589"
+          ],
+          "sanctum": [
+           "sanctum.stat_1707887759"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased maximum Energy Shield"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "maximum_energy_shield_+%",
+     "matchers": [
+      {
+       "string": "#% increased maximum Energy Shield"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced maximum Energy Shield"
+      }
+     ],
+     "ref": "#% increased maximum Energy Shield",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_2482852589"
+       ],
+       "desecrated": [
+        "desecrated.stat_2482852589"
+       ],
+       "enchant": [
+        "enchant.stat_2482852589"
+       ],
+       "explicit": [
+        "explicit.stat_2482852589"
+       ],
+       "fractured": [
+        "fractured.stat_2482852589"
+       ],
+       "sanctum": [
+        "sanctum.stat_1707887759"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

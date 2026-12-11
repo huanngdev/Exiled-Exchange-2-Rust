@@ -1,0 +1,25 @@
+Item Class: Two Hand Mace
+Rarity: Rare
+Doom Storm
+Runemastered Aberrant Sledge
+--------
+Physical Damage: 6-46 (augmented)
+Elemental Damage: 12-36 (fire), 5-19 (cold)
+Critical Hit Chance: 8.06%
+Attacks per Second: 1.36
+--------
+Requires: Level 72, 50 Dexterity
+--------
+Item Level: 10
+--------
+{ Implicit Modifier — Caster, Elemental }
+34(20-43)% increased Magnitude of Bleeding you inflict
+--------
+{ Prefix Modifier "Name94" (Tier: 3) — Attack, Elemental }
+Adds +32(30-32) to +33(30-44) Lightning damage to Attacks
+{ Prefix Modifier "Name77" (Tier: 9) — Mana, Attribute }
+Allocates 16(10-25) Sinister Jewel sockets
+{ Suffix Modifier "Name22" (Tier: 2) — Life, Damage }
++11(8-14) to Level of all Fire Spell Skills
+{ Suffix Modifier "Name40" (Tier: 9) — Attack, Attribute }
+3.9(3.6-21.3) to Level of all Cold Spell Skills

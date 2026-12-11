@@ -1,0 +1,10 @@
+Clase de objeto: TowerAugment
+Rareza: Objetos monetarios
+Tablilla de fisura
+--------
+Tamaño de la pila: 1/10
+--------
+Nivel del área: 73
+Número de pruebas: 4
+--------
+Use it somewhere.

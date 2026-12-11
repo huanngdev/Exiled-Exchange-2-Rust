@@ -1,0 +1,671 @@
+{
+ "ok": {
+  "baseType": "Waystone (Tier 4)",
+  "category": "Map",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Map"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FbmRnYW1lTWFwcy9FbmRnYW1lTWFwNCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d73d7cd359/EndgameMap4.png",
+   "map": {
+    "tier": 4
+   },
+   "name": "Waystone (Tier 4)",
+   "namespace": "ITEM",
+   "refName": "Waystone (Tier 4)",
+   "tags": [
+    "high_level_map",
+    "map_key_low"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Map"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FbmRnYW1lTWFwcy9FbmRnYW1lTWFwNCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/d73d7cd359/EndgameMap4.png",
+    "map": {
+     "tier": 4
+    },
+    "name": "Waystone (Tier 4)",
+    "namespace": "ITEM",
+    "refName": "Waystone (Tier 4)",
+    "tags": [
+     "high_level_map",
+     "map_key_low"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 71,
+  "mapDropChance": 106,
+  "mapItemRarity": 23,
+  "mapMagicMonsters": 49,
+  "mapPackSize": 20,
+  "mapRareMonsters": 41,
+  "mapRevives": 4,
+  "mapTier": 4,
+  "name": "Desolate Route",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name94",
+     "tags": [],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 17,
+       "min": 6,
+       "unscalable": false,
+       "value": 8
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_flask_recovery_amount_%_to_recover_instantly",
+       "matchers": [
+        {
+         "string": "#% of Recovery applied Instantly"
+        }
+       ],
+       "ref": "#% of Recovery applied Instantly",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2503377690"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% of Recovery applied Instantly"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name33",
+     "tags": [],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 9,
+       "min": 8,
+       "unscalable": false,
+       "value": 8
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1834658952"
+         ],
+         "explicit": [
+          "explicit.stat_1834658952"
+         ],
+         "fractured": [
+          "fractured.stat_1834658952"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name52",
+     "tags": [],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 16,
+       "min": 6,
+       "unscalable": false,
+       "value": 10
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_charges_added_+%",
+       "matchers": [
+        {
+         "string": "#% increased Charges gained"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Charges gained"
+        }
+       ],
+       "ref": "#% increased Charges gained",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3196823591"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Charges gained"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name38",
+     "tags": [],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 9,
+       "min": 5,
+       "unscalable": false,
+       "value": 7
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant #% increased Damage with Hits against Rare and Unique Enemies"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Damage with Hits against Rare and Unique Enemies",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_147764878"
+         ],
+         "explicit": [
+          "explicit.stat_147764878"
+         ],
+         "fractured": [
+          "fractured.stat_147764878"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant #% increased Damage with Hits against Rare and Unique Enemies"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: Waystones\nRarity: Rare\nDesolate Route\nWaystone (Tier 4)\n--------\nRevives Available: 4 (augmented)\nPack Size: +20% (augmented)\nMagic Monsters: +49% (augmented)\nRare Monsters: +41% (augmented)\nWaystone Drop Chance: +106% (augmented)\nItem Rarity: +23% (augmented)\n--------\nItem Level: 71\n--------\n{ Prefix Modifier \"Name94\" (Tier: 4) }\n8(6-17)% of Recovery applied Instantly\n{ Prefix Modifier \"Name33\" (Tier: 1) }\nSmall Passive Skills in Radius also grant 8(8-9)% increased Damage against Enemies with Fully Broken Armour\n{ Suffix Modifier \"Name52\" (Tier: 6) }\n10(6-16)% increased Charges gained\n{ Suffix Modifier \"Name38\" (Tier: 2) }\nSmall Passive Skills in Radius also grant 7(5-9)% increased Damage with Hits against Rare and Unique Enemies",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 17,
+       "min": 6,
+       "value": 8
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name94",
+        "tags": [],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 17,
+          "min": 6,
+          "unscalable": false,
+          "value": 8
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_flask_recovery_amount_%_to_recover_instantly",
+          "matchers": [
+           {
+            "string": "#% of Recovery applied Instantly"
+           }
+          ],
+          "ref": "#% of Recovery applied Instantly",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2503377690"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% of Recovery applied Instantly"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 17,
+        "min": 6,
+        "unscalable": false,
+        "value": 8
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_flask_recovery_amount_%_to_recover_instantly",
+        "matchers": [
+         {
+          "string": "#% of Recovery applied Instantly"
+         }
+        ],
+        "ref": "#% of Recovery applied Instantly",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2503377690"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% of Recovery applied Instantly"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_flask_recovery_amount_%_to_recover_instantly",
+     "matchers": [
+      {
+       "string": "#% of Recovery applied Instantly"
+      }
+     ],
+     "ref": "#% of Recovery applied Instantly",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2503377690"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 9,
+       "min": 8,
+       "value": 8
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name33",
+        "tags": [],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 9,
+          "min": 8,
+          "unscalable": false,
+          "value": 8
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1834658952"
+            ],
+            "explicit": [
+             "explicit.stat_1834658952"
+            ],
+            "fractured": [
+             "fractured.stat_1834658952"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 9,
+        "min": 8,
+        "unscalable": false,
+        "value": 8
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1834658952"
+          ],
+          "explicit": [
+           "explicit.stat_1834658952"
+          ],
+          "fractured": [
+           "fractured.stat_1834658952"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1834658952"
+       ],
+       "explicit": [
+        "explicit.stat_1834658952"
+       ],
+       "fractured": [
+        "fractured.stat_1834658952"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 16,
+       "min": 6,
+       "value": 10
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name52",
+        "tags": [],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 16,
+          "min": 6,
+          "unscalable": false,
+          "value": 10
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_charges_added_+%",
+          "matchers": [
+           {
+            "string": "#% increased Charges gained"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Charges gained"
+           }
+          ],
+          "ref": "#% increased Charges gained",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3196823591"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Charges gained"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 16,
+        "min": 6,
+        "unscalable": false,
+        "value": 10
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_charges_added_+%",
+        "matchers": [
+         {
+          "string": "#% increased Charges gained"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Charges gained"
+         }
+        ],
+        "ref": "#% increased Charges gained",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3196823591"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Charges gained"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_charges_added_+%",
+     "matchers": [
+      {
+       "string": "#% increased Charges gained"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Charges gained"
+      }
+     ],
+     "ref": "#% increased Charges gained",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3196823591"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 9,
+       "min": 5,
+       "value": 7
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name38",
+        "tags": [],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 9,
+          "min": 5,
+          "unscalable": false,
+          "value": 7
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant #% increased Damage with Hits against Rare and Unique Enemies"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Damage with Hits against Rare and Unique Enemies",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_147764878"
+            ],
+            "explicit": [
+             "explicit.stat_147764878"
+            ],
+            "fractured": [
+             "fractured.stat_147764878"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant #% increased Damage with Hits against Rare and Unique Enemies"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 9,
+        "min": 5,
+        "unscalable": false,
+        "value": 7
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant #% increased Damage with Hits against Rare and Unique Enemies"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Damage with Hits against Rare and Unique Enemies",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_147764878"
+          ],
+          "explicit": [
+           "explicit.stat_147764878"
+          ],
+          "fractured": [
+           "fractured.stat_147764878"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant #% increased Damage with Hits against Rare and Unique Enemies"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant #% increased Damage with Hits against Rare and Unique Enemies"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Damage with Hits against Rare and Unique Enemies",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_147764878"
+       ],
+       "explicit": [
+        "explicit.stat_147764878"
+       ],
+       "fractured": [
+        "fractured.stat_147764878"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

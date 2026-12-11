@@ -1,0 +1,11 @@
+Item Class: Buckler
+Rarity: Normal
+Superior Ornate Buckler
+--------
+Quality: +18% (augmented)
+Evasion Rating: 148
+Block chance: 21%
+--------
+Requires: Level 72, 84 Strength
+--------
+Item Level: 35

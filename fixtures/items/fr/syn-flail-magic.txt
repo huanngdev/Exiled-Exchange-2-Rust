@@ -1,0 +1,21 @@
+Classe d'objet: Flail
+Rareté: Magique
+Reaver's Fléau d'armes élancé of Stunning
+--------
+Qualité: +20% (augmented)
+Dégâts Physiques: 29-75
+Chances de Touche critique: 8.42%
+Attaques par seconde: 1.77
+--------
+Prérequis : Niveau 71, 127 Intelligence
+--------
+Châsses: S S
+--------
+Niveau de l'objet: 54
+--------
+{ Préfixe : « "Name75" (Palier : 3) — Damage, Speed }
+Les Talents Mineurs dans le Rayon octroient également +34(14-36)% de Réduction de la Durée de l'Électrocution sur vous
+{ Suffixe : « "Name80" (Palier : 3) — Mana, Caster }
+La Zone contient 19(13-36) Groupes de Monstres pestiférés supplémentaires
+--------
+Corrompu

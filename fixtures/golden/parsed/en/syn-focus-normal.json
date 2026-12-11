@@ -1,0 +1,67 @@
+{
+ "ok": {
+  "armourES": 68,
+  "basePercentile": null,
+  "category": "Focus",
+  "influences": [],
+  "info": {
+   "armour": {
+    "es": [
+     68,
+     68
+    ]
+   },
+   "craftable": {
+    "category": "Focus"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9Gb2NpL0Jhc2V0eXBlcy9Gb2N1czA4IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/64fc1e2b9f/Focus08.png",
+   "name": "Runeforged Sacred Focus",
+   "namespace": "ITEM",
+   "refName": "Runeforged Sacred Focus",
+   "tags": [
+    "int_armour",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "es": [
+      68,
+      68
+     ]
+    },
+    "craftable": {
+     "category": "Focus"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9Gb2NpL0Jhc2V0eXBlcy9Gb2N1czA4IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/64fc1e2b9f/Focus08.png",
+    "name": "Runeforged Sacred Focus",
+    "namespace": "ITEM",
+    "refName": "Runeforged Sacred Focus",
+    "tags": [
+     "int_armour",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 56,
+  "name": "Runeforged Sacred Focus",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "Item Class: Focus\nRarity: Normal\nRuneforged Sacred Focus\n--------\nEnergy Shield: 68\n--------\nRequires: Level 4, 13 Strength\n--------\nItem Level: 56",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 4,
+   "str": 13
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

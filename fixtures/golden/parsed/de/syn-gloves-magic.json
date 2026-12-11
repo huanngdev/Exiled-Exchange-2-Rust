@@ -1,0 +1,659 @@
+{
+ "ok": {
+  "armourEV": 10,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": null,
+  "category": "Gloves",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ev": [
+     10,
+     10
+    ]
+   },
+   "craftable": {
+    "category": "Gloves"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvQmFzZXR5cGVzL0dsb3Zlc0RleDAxIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/c025f87824/GlovesDex01.png",
+   "name": "Runengeschmiedete Wildleder-Armschienen",
+   "namespace": "ITEM",
+   "refName": "Runeforged Suede Bracers",
+   "tags": [
+    "dex_armour",
+    "ezomyte_basetype",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ev": [
+      10,
+      10
+     ]
+    },
+    "craftable": {
+     "category": "Gloves"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvQmFzZXR5cGVzL0dsb3Zlc0RleDAxIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/c025f87824/GlovesDex01.png",
+    "name": "Runengeschmiedete Wildleder-Armschienen",
+    "namespace": "ITEM",
+    "refName": "Runeforged Suede Bracers",
+    "tags": [
+     "dex_armour",
+     "ezomyte_basetype",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 31,
+  "name": "Runengeschmiedete Wildleder-Armschienen",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attack",
+      "Damage"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 18,
+       "min": 5,
+       "unscalable": false,
+       "value": 15
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_bleeding_effect_+%",
+       "matchers": [
+        {
+         "string": "#% erhöhte Magnitude von Bluten, das Ihr verursacht"
+        },
+        {
+         "negate": true,
+         "string": "#% verringerte Magnitude von Bluten, das Ihr verursacht"
+        }
+       ],
+       "ref": "#% increased Magnitude of Bleeding you inflict",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3166958180"
+         ],
+         "explicit": [
+          "explicit.stat_3166958180"
+         ],
+         "fractured": [
+          "fractured.stat_3166958180"
+         ],
+         "implicit": [
+          "implicit.stat_3166958180"
+         ],
+         "rune": [
+          "rune.stat_3166958180"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% erhöhte Magnitude von Bluten, das Ihr verursacht"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name84",
+     "tags": [
+      "Attribute"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 32,
+       "min": 25,
+       "unscalable": false,
+       "value": 30
+      },
+      "stat": {
+       "better": 1,
+       "id": "lightning_damage_+%",
+       "matchers": [
+        {
+         "string": "#% erhöhter Blitzschaden"
+        },
+        {
+         "negate": true,
+         "string": "#% verringerter Blitzschaden"
+        }
+       ],
+       "ref": "#% increased Lightning Damage",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_2231156303"
+         ],
+         "desecrated": [
+          "desecrated.stat_2231156303"
+         ],
+         "explicit": [
+          "explicit.stat_2231156303"
+         ],
+         "fractured": [
+          "fractured.stat_2231156303"
+         ],
+         "implicit": [
+          "implicit.stat_2231156303"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% erhöhter Blitzschaden"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name41",
+     "tags": [
+      "Mana",
+      "Defences"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 31.9,
+       "min": 6.5,
+       "unscalable": false,
+       "value": 8.5
+      },
+      "stat": {
+       "better": 1,
+       "id": "ice_crystal_maximum_life_+%",
+       "matchers": [
+        {
+         "string": "#% erhöhtes Eiskristall-Leben"
+        },
+        {
+         "negate": true,
+         "string": "#% verringertes Eiskristall-Leben"
+        }
+       ],
+       "ref": "#% increased Ice Crystal Life",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3274422940"
+         ],
+         "explicit": [
+          "explicit.stat_3274422940"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% erhöhtes Eiskristall-Leben"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Gegenstandsklasse: Gloves\nSeltenheit: Magisch\nPulsing Runengeschmiedete Wildleder-Armschienen of Nourishment\n--------\nAusweichwert: 10\n--------\nErfordert: Stufe 15, 28 Geschick \n--------\nGegenstandsstufe: 31\n--------\n{ Impliziter Modifikator — Attack, Damage }\n15(5-18)% erhöhte Magnitude von Bluten, das Ihr verursacht\n--------\n{ Präfix-Modifikator \"Name84\" (Level: 6) — Attribute }\n30(25-32)% erhöhter Blitzschaden\n{ Suffix-Modifikator \"Name41\" (Level: 8) — Mana, Defences }\n+8.5(6.5-31.9)% erhöhtes Eiskristall-Leben",
+  "requires": {
+   "dex": 28,
+   "int": 0,
+   "level": 15,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 18,
+       "min": 5,
+       "value": 15
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attack",
+         "Damage"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 18,
+          "min": 5,
+          "unscalable": false,
+          "value": 15
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_bleeding_effect_+%",
+          "matchers": [
+           {
+            "string": "#% erhöhte Magnitude von Bluten, das Ihr verursacht"
+           },
+           {
+            "negate": true,
+            "string": "#% verringerte Magnitude von Bluten, das Ihr verursacht"
+           }
+          ],
+          "ref": "#% increased Magnitude of Bleeding you inflict",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3166958180"
+            ],
+            "explicit": [
+             "explicit.stat_3166958180"
+            ],
+            "fractured": [
+             "fractured.stat_3166958180"
+            ],
+            "implicit": [
+             "implicit.stat_3166958180"
+            ],
+            "rune": [
+             "rune.stat_3166958180"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% erhöhte Magnitude von Bluten, das Ihr verursacht"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 18,
+        "min": 5,
+        "unscalable": false,
+        "value": 15
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_bleeding_effect_+%",
+        "matchers": [
+         {
+          "string": "#% erhöhte Magnitude von Bluten, das Ihr verursacht"
+         },
+         {
+          "negate": true,
+          "string": "#% verringerte Magnitude von Bluten, das Ihr verursacht"
+         }
+        ],
+        "ref": "#% increased Magnitude of Bleeding you inflict",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3166958180"
+          ],
+          "explicit": [
+           "explicit.stat_3166958180"
+          ],
+          "fractured": [
+           "fractured.stat_3166958180"
+          ],
+          "implicit": [
+           "implicit.stat_3166958180"
+          ],
+          "rune": [
+           "rune.stat_3166958180"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% erhöhte Magnitude von Bluten, das Ihr verursacht"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_bleeding_effect_+%",
+     "matchers": [
+      {
+       "string": "#% erhöhte Magnitude von Bluten, das Ihr verursacht"
+      },
+      {
+       "negate": true,
+       "string": "#% verringerte Magnitude von Bluten, das Ihr verursacht"
+      }
+     ],
+     "ref": "#% increased Magnitude of Bleeding you inflict",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3166958180"
+       ],
+       "explicit": [
+        "explicit.stat_3166958180"
+       ],
+       "fractured": [
+        "fractured.stat_3166958180"
+       ],
+       "implicit": [
+        "implicit.stat_3166958180"
+       ],
+       "rune": [
+        "rune.stat_3166958180"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 32,
+       "min": 25,
+       "value": 30
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name84",
+        "tags": [
+         "Attribute"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 32,
+          "min": 25,
+          "unscalable": false,
+          "value": 30
+         },
+         "stat": {
+          "better": 1,
+          "id": "lightning_damage_+%",
+          "matchers": [
+           {
+            "string": "#% erhöhter Blitzschaden"
+           },
+           {
+            "negate": true,
+            "string": "#% verringerter Blitzschaden"
+           }
+          ],
+          "ref": "#% increased Lightning Damage",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_2231156303"
+            ],
+            "desecrated": [
+             "desecrated.stat_2231156303"
+            ],
+            "explicit": [
+             "explicit.stat_2231156303"
+            ],
+            "fractured": [
+             "fractured.stat_2231156303"
+            ],
+            "implicit": [
+             "implicit.stat_2231156303"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% erhöhter Blitzschaden"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 32,
+        "min": 25,
+        "unscalable": false,
+        "value": 30
+       },
+       "stat": {
+        "better": 1,
+        "id": "lightning_damage_+%",
+        "matchers": [
+         {
+          "string": "#% erhöhter Blitzschaden"
+         },
+         {
+          "negate": true,
+          "string": "#% verringerter Blitzschaden"
+         }
+        ],
+        "ref": "#% increased Lightning Damage",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_2231156303"
+          ],
+          "desecrated": [
+           "desecrated.stat_2231156303"
+          ],
+          "explicit": [
+           "explicit.stat_2231156303"
+          ],
+          "fractured": [
+           "fractured.stat_2231156303"
+          ],
+          "implicit": [
+           "implicit.stat_2231156303"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% erhöhter Blitzschaden"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "lightning_damage_+%",
+     "matchers": [
+      {
+       "string": "#% erhöhter Blitzschaden"
+      },
+      {
+       "negate": true,
+       "string": "#% verringerter Blitzschaden"
+      }
+     ],
+     "ref": "#% increased Lightning Damage",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_2231156303"
+       ],
+       "desecrated": [
+        "desecrated.stat_2231156303"
+       ],
+       "explicit": [
+        "explicit.stat_2231156303"
+       ],
+       "fractured": [
+        "fractured.stat_2231156303"
+       ],
+       "implicit": [
+        "implicit.stat_2231156303"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 31.9,
+       "min": 6.5,
+       "value": 8.5
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name41",
+        "tags": [
+         "Mana",
+         "Defences"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 31.9,
+          "min": 6.5,
+          "unscalable": false,
+          "value": 8.5
+         },
+         "stat": {
+          "better": 1,
+          "id": "ice_crystal_maximum_life_+%",
+          "matchers": [
+           {
+            "string": "#% erhöhtes Eiskristall-Leben"
+           },
+           {
+            "negate": true,
+            "string": "#% verringertes Eiskristall-Leben"
+           }
+          ],
+          "ref": "#% increased Ice Crystal Life",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3274422940"
+            ],
+            "explicit": [
+             "explicit.stat_3274422940"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% erhöhtes Eiskristall-Leben"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 31.9,
+        "min": 6.5,
+        "unscalable": false,
+        "value": 8.5
+       },
+       "stat": {
+        "better": 1,
+        "id": "ice_crystal_maximum_life_+%",
+        "matchers": [
+         {
+          "string": "#% erhöhtes Eiskristall-Leben"
+         },
+         {
+          "negate": true,
+          "string": "#% verringertes Eiskristall-Leben"
+         }
+        ],
+        "ref": "#% increased Ice Crystal Life",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3274422940"
+          ],
+          "explicit": [
+           "explicit.stat_3274422940"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% erhöhtes Eiskristall-Leben"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "ice_crystal_maximum_life_+%",
+     "matchers": [
+      {
+       "string": "#% erhöhtes Eiskristall-Leben"
+      },
+      {
+       "negate": true,
+       "string": "#% verringertes Eiskristall-Leben"
+      }
+     ],
+     "ref": "#% increased Ice Crystal Life",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3274422940"
+       ],
+       "explicit": [
+        "explicit.stat_3274422940"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

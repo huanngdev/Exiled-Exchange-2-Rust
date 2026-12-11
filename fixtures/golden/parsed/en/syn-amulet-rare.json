@@ -1,0 +1,969 @@
+{
+ "ok": {
+  "baseType": "Solar Amulet",
+  "category": "Amulet",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Amulet"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9CYXNldHlwZXMvU29sYXJBbXVsZXQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/f23b75f540/SolarAmulet.png",
+   "name": "Solar Amulet",
+   "namespace": "ITEM",
+   "refName": "Solar Amulet",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Amulet"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9CYXNldHlwZXMvU29sYXJBbXVsZXQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/f23b75f540/SolarAmulet.png",
+    "name": "Solar Amulet",
+    "namespace": "ITEM",
+    "refName": "Solar Amulet",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 40,
+  "name": "Doom Loop",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Damage",
+      "Mana"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 25,
+       "min": 8,
+       "unscalable": false,
+       "value": 18
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_life_gain_per_target",
+       "matchers": [
+        {
+         "string": "Gain # Life per Enemy Hit with Attacks"
+        },
+        {
+         "negate": true,
+         "string": "Lose # Life per Enemy Hit with Attacks"
+        }
+       ],
+       "ref": "Gain # Life per Enemy Hit with Attacks",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2797971005"
+         ],
+         "explicit": [
+          "explicit.stat_2797971005"
+         ],
+         "fractured": [
+          "fractured.stat_2797971005"
+         ],
+         "implicit": [
+          "implicit.stat_2797971005"
+         ],
+         "rune": [
+          "rune.stat_2797971005"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Gain # Life per Enemy Hit with Attacks"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name60",
+     "tags": [
+      "Attack",
+      "Attribute"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 18.6,
+       "min": 10.7,
+       "unscalable": false,
+       "value": 11.5
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant #% increased Totem Damage"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Totem Damage",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2108821127"
+         ],
+         "explicit": [
+          "explicit.stat_2108821127"
+         ],
+         "fractured": [
+          "fractured.stat_2108821127"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant #% increased Totem Damage"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name69",
+     "tags": [
+      "Attribute",
+      "Damage"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 38,
+       "min": 25,
+       "unscalable": false,
+       "value": 27
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_historic_abyss_jewel_conquered_small_passives_grant_mana_regen_rate_+%",
+       "matchers": [
+        {
+         "string": "Conquered Small Passive Skills also grant #% increased Mana Regeneration rate"
+        },
+        {
+         "negate": true,
+         "string": "Conquered Small Passive Skills also grant #% reduced Mana Regeneration rate"
+        }
+       ],
+       "ref": "Conquered Small Passive Skills also grant #% increased Mana Regeneration rate",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1818915622"
+         ],
+         "explicit": [
+          "explicit.stat_1818915622"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Conquered Small Passive Skills also grant #% increased Mana Regeneration rate"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name4",
+     "tags": [
+      "Defences",
+      "Mana"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 41,
+       "min": 20,
+       "unscalable": false,
+       "value": 27
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant #% increased Thorns damage"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Thorns damage",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1320662475"
+         ],
+         "explicit": [
+          "explicit.stat_1320662475"
+         ],
+         "fractured": [
+          "fractured.stat_1320662475"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant #% increased Thorns damage"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name71",
+     "tags": [
+      "Mana",
+      "Damage"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 49,
+       "min": 25,
+       "unscalable": false,
+       "value": 40
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_maximum_life",
+       "matchers": [
+        {
+         "string": "# to maximum Life"
+        }
+       ],
+       "ref": "# to maximum Life",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3299347043"
+         ],
+         "desecrated": [
+          "desecrated.stat_3299347043"
+         ],
+         "enchant": [
+          "enchant.stat_3299347043"
+         ],
+         "explicit": [
+          "explicit.stat_3299347043"
+         ],
+         "fractured": [
+          "fractured.stat_3299347043"
+         ],
+         "implicit": [
+          "implicit.stat_3299347043"
+         ],
+         "rune": [
+          "rune.stat_3299347043"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to maximum Life"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 12,
+  "rarity": "Rare",
+  "rawText": "Item Class: Amulet\nRarity: Rare\nDoom Loop\nSolar Amulet\n--------\nQuality: +12% (augmented)\n--------\nRequires: Level 11\n--------\nItem Level: 40\n--------\n{ Implicit Modifier — Damage, Mana }\nGain 18(8-25) Life per Enemy Hit with Attacks\n--------\n{ Prefix Modifier \"Name60\" (Tier: 9) — Attack, Attribute }\nSmall Passive Skills in Radius also grant 11.5(10.7-18.6)% increased Totem Damage\n{ Suffix Modifier \"Name69\" (Tier: 6) — Attribute, Damage }\nConquered Small Passive Skills also grant 27(25-38)% increased Mana Regeneration rate\n{ Suffix Modifier \"Name4\" (Tier: 3) — Defences, Mana }\nSmall Passive Skills in Radius also grant +27(20-41)% increased Thorns damage\n{ Suffix Modifier \"Name71\" (Tier: 7) — Mana, Damage }\n+40(25-49) to maximum Life",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 11,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 25,
+       "min": 8,
+       "value": 18
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Damage",
+         "Mana"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 25,
+          "min": 8,
+          "unscalable": false,
+          "value": 18
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_life_gain_per_target",
+          "matchers": [
+           {
+            "string": "Gain # Life per Enemy Hit with Attacks"
+           },
+           {
+            "negate": true,
+            "string": "Lose # Life per Enemy Hit with Attacks"
+           }
+          ],
+          "ref": "Gain # Life per Enemy Hit with Attacks",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2797971005"
+            ],
+            "explicit": [
+             "explicit.stat_2797971005"
+            ],
+            "fractured": [
+             "fractured.stat_2797971005"
+            ],
+            "implicit": [
+             "implicit.stat_2797971005"
+            ],
+            "rune": [
+             "rune.stat_2797971005"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Gain # Life per Enemy Hit with Attacks"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 25,
+        "min": 8,
+        "unscalable": false,
+        "value": 18
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_life_gain_per_target",
+        "matchers": [
+         {
+          "string": "Gain # Life per Enemy Hit with Attacks"
+         },
+         {
+          "negate": true,
+          "string": "Lose # Life per Enemy Hit with Attacks"
+         }
+        ],
+        "ref": "Gain # Life per Enemy Hit with Attacks",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2797971005"
+          ],
+          "explicit": [
+           "explicit.stat_2797971005"
+          ],
+          "fractured": [
+           "fractured.stat_2797971005"
+          ],
+          "implicit": [
+           "implicit.stat_2797971005"
+          ],
+          "rune": [
+           "rune.stat_2797971005"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Gain # Life per Enemy Hit with Attacks"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_life_gain_per_target",
+     "matchers": [
+      {
+       "string": "Gain # Life per Enemy Hit with Attacks"
+      },
+      {
+       "negate": true,
+       "string": "Lose # Life per Enemy Hit with Attacks"
+      }
+     ],
+     "ref": "Gain # Life per Enemy Hit with Attacks",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2797971005"
+       ],
+       "explicit": [
+        "explicit.stat_2797971005"
+       ],
+       "fractured": [
+        "fractured.stat_2797971005"
+       ],
+       "implicit": [
+        "implicit.stat_2797971005"
+       ],
+       "rune": [
+        "rune.stat_2797971005"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 18.6,
+       "min": 10.7,
+       "value": 11.5
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name60",
+        "tags": [
+         "Attack",
+         "Attribute"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 18.6,
+          "min": 10.7,
+          "unscalable": false,
+          "value": 11.5
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant #% increased Totem Damage"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Totem Damage",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2108821127"
+            ],
+            "explicit": [
+             "explicit.stat_2108821127"
+            ],
+            "fractured": [
+             "fractured.stat_2108821127"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant #% increased Totem Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 18.6,
+        "min": 10.7,
+        "unscalable": false,
+        "value": 11.5
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant #% increased Totem Damage"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Totem Damage",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2108821127"
+          ],
+          "explicit": [
+           "explicit.stat_2108821127"
+          ],
+          "fractured": [
+           "fractured.stat_2108821127"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant #% increased Totem Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant #% increased Totem Damage"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Totem Damage",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2108821127"
+       ],
+       "explicit": [
+        "explicit.stat_2108821127"
+       ],
+       "fractured": [
+        "fractured.stat_2108821127"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 38,
+       "min": 25,
+       "value": 27
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name69",
+        "tags": [
+         "Attribute",
+         "Damage"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 38,
+          "min": 25,
+          "unscalable": false,
+          "value": 27
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_historic_abyss_jewel_conquered_small_passives_grant_mana_regen_rate_+%",
+          "matchers": [
+           {
+            "string": "Conquered Small Passive Skills also grant #% increased Mana Regeneration rate"
+           },
+           {
+            "negate": true,
+            "string": "Conquered Small Passive Skills also grant #% reduced Mana Regeneration rate"
+           }
+          ],
+          "ref": "Conquered Small Passive Skills also grant #% increased Mana Regeneration rate",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1818915622"
+            ],
+            "explicit": [
+             "explicit.stat_1818915622"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Conquered Small Passive Skills also grant #% increased Mana Regeneration rate"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 38,
+        "min": 25,
+        "unscalable": false,
+        "value": 27
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_historic_abyss_jewel_conquered_small_passives_grant_mana_regen_rate_+%",
+        "matchers": [
+         {
+          "string": "Conquered Small Passive Skills also grant #% increased Mana Regeneration rate"
+         },
+         {
+          "negate": true,
+          "string": "Conquered Small Passive Skills also grant #% reduced Mana Regeneration rate"
+         }
+        ],
+        "ref": "Conquered Small Passive Skills also grant #% increased Mana Regeneration rate",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1818915622"
+          ],
+          "explicit": [
+           "explicit.stat_1818915622"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Conquered Small Passive Skills also grant #% increased Mana Regeneration rate"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_historic_abyss_jewel_conquered_small_passives_grant_mana_regen_rate_+%",
+     "matchers": [
+      {
+       "string": "Conquered Small Passive Skills also grant #% increased Mana Regeneration rate"
+      },
+      {
+       "negate": true,
+       "string": "Conquered Small Passive Skills also grant #% reduced Mana Regeneration rate"
+      }
+     ],
+     "ref": "Conquered Small Passive Skills also grant #% increased Mana Regeneration rate",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1818915622"
+       ],
+       "explicit": [
+        "explicit.stat_1818915622"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 41,
+       "min": 20,
+       "value": 27
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name4",
+        "tags": [
+         "Defences",
+         "Mana"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 41,
+          "min": 20,
+          "unscalable": false,
+          "value": 27
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant #% increased Thorns damage"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Thorns damage",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1320662475"
+            ],
+            "explicit": [
+             "explicit.stat_1320662475"
+            ],
+            "fractured": [
+             "fractured.stat_1320662475"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant #% increased Thorns damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 41,
+        "min": 20,
+        "unscalable": false,
+        "value": 27
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant #% increased Thorns damage"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Thorns damage",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1320662475"
+          ],
+          "explicit": [
+           "explicit.stat_1320662475"
+          ],
+          "fractured": [
+           "fractured.stat_1320662475"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant #% increased Thorns damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant #% increased Thorns damage"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Thorns damage",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1320662475"
+       ],
+       "explicit": [
+        "explicit.stat_1320662475"
+       ],
+       "fractured": [
+        "fractured.stat_1320662475"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 49,
+       "min": 25,
+       "value": 40
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name71",
+        "tags": [
+         "Mana",
+         "Damage"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 49,
+          "min": 25,
+          "unscalable": false,
+          "value": 40
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_maximum_life",
+          "matchers": [
+           {
+            "string": "# to maximum Life"
+           }
+          ],
+          "ref": "# to maximum Life",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3299347043"
+            ],
+            "desecrated": [
+             "desecrated.stat_3299347043"
+            ],
+            "enchant": [
+             "enchant.stat_3299347043"
+            ],
+            "explicit": [
+             "explicit.stat_3299347043"
+            ],
+            "fractured": [
+             "fractured.stat_3299347043"
+            ],
+            "implicit": [
+             "implicit.stat_3299347043"
+            ],
+            "rune": [
+             "rune.stat_3299347043"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to maximum Life"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 49,
+        "min": 25,
+        "unscalable": false,
+        "value": 40
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_maximum_life",
+        "matchers": [
+         {
+          "string": "# to maximum Life"
+         }
+        ],
+        "ref": "# to maximum Life",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3299347043"
+          ],
+          "desecrated": [
+           "desecrated.stat_3299347043"
+          ],
+          "enchant": [
+           "enchant.stat_3299347043"
+          ],
+          "explicit": [
+           "explicit.stat_3299347043"
+          ],
+          "fractured": [
+           "fractured.stat_3299347043"
+          ],
+          "implicit": [
+           "implicit.stat_3299347043"
+          ],
+          "rune": [
+           "rune.stat_3299347043"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to maximum Life"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_maximum_life",
+     "matchers": [
+      {
+       "string": "# to maximum Life"
+      }
+     ],
+     "ref": "# to maximum Life",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3299347043"
+       ],
+       "desecrated": [
+        "desecrated.stat_3299347043"
+       ],
+       "enchant": [
+        "enchant.stat_3299347043"
+       ],
+       "explicit": [
+        "explicit.stat_3299347043"
+       ],
+       "fractured": [
+        "fractured.stat_3299347043"
+       ],
+       "implicit": [
+        "implicit.stat_3299347043"
+       ],
+       "rune": [
+        "rune.stat_3299347043"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

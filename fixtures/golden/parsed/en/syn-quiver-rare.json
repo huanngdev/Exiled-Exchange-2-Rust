@@ -1,0 +1,1032 @@
+{
+ "ok": {
+  "baseType": "Volant Quiver",
+  "category": "Quiver",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Quiver"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9CYXNldHlwZXMvUXVpdmVyVm9sYW50IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2577f2fea8/QuiverVolant.png",
+   "name": "Volant Quiver",
+   "namespace": "ITEM",
+   "refName": "Volant Quiver",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Quiver"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9CYXNldHlwZXMvUXVpdmVyVm9sYW50IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2577f2fea8/QuiverVolant.png",
+    "name": "Volant Quiver",
+    "namespace": "ITEM",
+    "refName": "Volant Quiver",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 63,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Elemental",
+      "Speed"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 25,
+       "min": 17,
+       "unscalable": false,
+       "value": 17
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_item_additional_skill_slots",
+       "matchers": [
+        {
+         "string": "Grants # additional Skill Slots"
+        },
+        {
+         "string": "Grants 1 additional Skill Slot",
+         "value": 1
+        }
+       ],
+       "ref": "Grants 1 additional Skill Slot",
+       "trade": {
+        "ids": {
+         "implicit": [
+          "implicit.stat_958696139"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Grants # additional Skill Slots"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name38",
+     "tags": [
+      "Attribute",
+      "Life"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 34,
+       "min": 30,
+       "unscalable": false,
+       "value": 30
+      },
+      "stat": {
+       "better": 1,
+       "id": "accuracy_rating_+%_vs_abyssal_wasting_afflicted",
+       "matchers": [
+        {
+         "string": "#% increased Accuracy Rating against Enemies affected by Abyssal Wasting"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Accuracy Rating against Enemies affected by Abyssal Wasting"
+        }
+       ],
+       "ref": "#% increased Accuracy Rating against Enemies affected by Abyssal Wasting",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_4255854327"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Accuracy Rating against Enemies affected by Abyssal Wasting"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name95",
+     "tags": [
+      "Attack",
+      "Caster"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 24.5,
+       "min": 14.5,
+       "unscalable": false,
+       "value": 20.7
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Quarterstaves"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Quarterstaves",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_111835965"
+         ],
+         "explicit": [
+          "explicit.stat_111835965"
+         ],
+         "fractured": [
+          "fractured.stat_111835965"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Quarterstaves"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name24",
+     "tags": [
+      "Mana",
+      "Life"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 35,
+       "min": 15,
+       "unscalable": false,
+       "value": 26
+      },
+      "stat": {
+       "better": 1,
+       "id": "endurance_charge_duration_+%",
+       "matchers": [
+        {
+         "string": "#% increased Endurance Charge Duration"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Endurance Charge Duration"
+        }
+       ],
+       "ref": "#% increased Endurance Charge Duration",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1170174456"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Endurance Charge Duration"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name24",
+     "tags": [
+      "Caster",
+      "Resistance"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 40,
+       "min": 21,
+       "unscalable": false,
+       "value": 39
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_base_evasion_rating",
+       "matchers": [
+        {
+         "string": "# to Evasion Rating"
+        }
+       ],
+       "ref": "# to Evasion Rating",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2144192055",
+          "desecrated.stat_53045048"
+         ],
+         "explicit": [
+          "explicit.stat_2144192055",
+          "explicit.stat_53045048"
+         ],
+         "fractured": [
+          "fractured.stat_2144192055",
+          "fractured.stat_53045048"
+         ],
+         "rune": [
+          "rune.stat_53045048"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to Evasion Rating"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name61",
+     "tags": [
+      "Life",
+      "Defences"
+     ],
+     "tier": 2,
+     "type": "desecrated"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 19,
+       "min": 19,
+       "unscalable": false,
+       "value": 19
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "# to Maximum Power Charges"
+        }
+       ],
+       "ref": "# to Maximum Power Charges",
+       "trade": {
+        "ids": {
+         "enchant": [
+          "enchant.stat_227523295"
+         ],
+         "explicit": [
+          "explicit.stat_227523295"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to Maximum Power Charges"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: Quiver\nRarity: Rare\nDoom Storm\nVolant Quiver\n--------\nRequires: Level 69, 90 Strength\n--------\nSockets: S S\n--------\nItem Level: 63\n--------\n{ Implicit Modifier — Elemental, Speed }\nGrants 17(17-25) additional Skill Slots\n--------\n{ Prefix Modifier \"Name38\" (Tier: 8) — Attribute, Life }\n30(30-34)% increased Accuracy Rating against Enemies affected by Abyssal Wasting\n{ Prefix Modifier \"Name95\" (Tier: 9) — Attack, Caster }\nNotable Passive Skills in Radius also grant 20.7(14.5-24.5)% increased Attack Speed with Quarterstaves\n{ Prefix Modifier \"Name24\" (Tier: 9) — Mana, Life }\n26(15-35)% increased Endurance Charge Duration\n{ Suffix Modifier \"Name24\" (Tier: 9) — Caster, Resistance }\n39(21-40) to Evasion Rating\n{ Desecrated Prefix Modifier \"Name61\" (Tier: 2) — Life, Defences }\n+19(19-19) to Maximum Power Charges",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 69,
+   "str": 90
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 25,
+       "min": 17,
+       "value": 17
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Elemental",
+         "Speed"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 25,
+          "min": 17,
+          "unscalable": false,
+          "value": 17
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_item_additional_skill_slots",
+          "matchers": [
+           {
+            "string": "Grants # additional Skill Slots"
+           },
+           {
+            "string": "Grants 1 additional Skill Slot",
+            "value": 1
+           }
+          ],
+          "ref": "Grants 1 additional Skill Slot",
+          "trade": {
+           "ids": {
+            "implicit": [
+             "implicit.stat_958696139"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Grants # additional Skill Slots"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 25,
+        "min": 17,
+        "unscalable": false,
+        "value": 17
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_item_additional_skill_slots",
+        "matchers": [
+         {
+          "string": "Grants # additional Skill Slots"
+         },
+         {
+          "string": "Grants 1 additional Skill Slot",
+          "value": 1
+         }
+        ],
+        "ref": "Grants 1 additional Skill Slot",
+        "trade": {
+         "ids": {
+          "implicit": [
+           "implicit.stat_958696139"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Grants # additional Skill Slots"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_item_additional_skill_slots",
+     "matchers": [
+      {
+       "string": "Grants # additional Skill Slots"
+      },
+      {
+       "string": "Grants 1 additional Skill Slot",
+       "value": 1
+      }
+     ],
+     "ref": "Grants 1 additional Skill Slot",
+     "trade": {
+      "ids": {
+       "implicit": [
+        "implicit.stat_958696139"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 34,
+       "min": 30,
+       "value": 30
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name38",
+        "tags": [
+         "Attribute",
+         "Life"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 34,
+          "min": 30,
+          "unscalable": false,
+          "value": 30
+         },
+         "stat": {
+          "better": 1,
+          "id": "accuracy_rating_+%_vs_abyssal_wasting_afflicted",
+          "matchers": [
+           {
+            "string": "#% increased Accuracy Rating against Enemies affected by Abyssal Wasting"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Accuracy Rating against Enemies affected by Abyssal Wasting"
+           }
+          ],
+          "ref": "#% increased Accuracy Rating against Enemies affected by Abyssal Wasting",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_4255854327"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Accuracy Rating against Enemies affected by Abyssal Wasting"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 34,
+        "min": 30,
+        "unscalable": false,
+        "value": 30
+       },
+       "stat": {
+        "better": 1,
+        "id": "accuracy_rating_+%_vs_abyssal_wasting_afflicted",
+        "matchers": [
+         {
+          "string": "#% increased Accuracy Rating against Enemies affected by Abyssal Wasting"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Accuracy Rating against Enemies affected by Abyssal Wasting"
+         }
+        ],
+        "ref": "#% increased Accuracy Rating against Enemies affected by Abyssal Wasting",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_4255854327"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Accuracy Rating against Enemies affected by Abyssal Wasting"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "accuracy_rating_+%_vs_abyssal_wasting_afflicted",
+     "matchers": [
+      {
+       "string": "#% increased Accuracy Rating against Enemies affected by Abyssal Wasting"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Accuracy Rating against Enemies affected by Abyssal Wasting"
+      }
+     ],
+     "ref": "#% increased Accuracy Rating against Enemies affected by Abyssal Wasting",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_4255854327"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 24.5,
+       "min": 14.5,
+       "value": 20.7
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name95",
+        "tags": [
+         "Attack",
+         "Caster"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 24.5,
+          "min": 14.5,
+          "unscalable": false,
+          "value": 20.7
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Quarterstaves"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Quarterstaves",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_111835965"
+            ],
+            "explicit": [
+             "explicit.stat_111835965"
+            ],
+            "fractured": [
+             "fractured.stat_111835965"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Quarterstaves"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 24.5,
+        "min": 14.5,
+        "unscalable": false,
+        "value": 20.7
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Quarterstaves"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Quarterstaves",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_111835965"
+          ],
+          "explicit": [
+           "explicit.stat_111835965"
+          ],
+          "fractured": [
+           "fractured.stat_111835965"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Quarterstaves"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Quarterstaves"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Quarterstaves",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_111835965"
+       ],
+       "explicit": [
+        "explicit.stat_111835965"
+       ],
+       "fractured": [
+        "fractured.stat_111835965"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 35,
+       "min": 15,
+       "value": 26
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name24",
+        "tags": [
+         "Mana",
+         "Life"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 35,
+          "min": 15,
+          "unscalable": false,
+          "value": 26
+         },
+         "stat": {
+          "better": 1,
+          "id": "endurance_charge_duration_+%",
+          "matchers": [
+           {
+            "string": "#% increased Endurance Charge Duration"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Endurance Charge Duration"
+           }
+          ],
+          "ref": "#% increased Endurance Charge Duration",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1170174456"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Endurance Charge Duration"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 35,
+        "min": 15,
+        "unscalable": false,
+        "value": 26
+       },
+       "stat": {
+        "better": 1,
+        "id": "endurance_charge_duration_+%",
+        "matchers": [
+         {
+          "string": "#% increased Endurance Charge Duration"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Endurance Charge Duration"
+         }
+        ],
+        "ref": "#% increased Endurance Charge Duration",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1170174456"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Endurance Charge Duration"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "endurance_charge_duration_+%",
+     "matchers": [
+      {
+       "string": "#% increased Endurance Charge Duration"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Endurance Charge Duration"
+      }
+     ],
+     "ref": "#% increased Endurance Charge Duration",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1170174456"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 40,
+       "min": 21,
+       "value": 39
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name24",
+        "tags": [
+         "Caster",
+         "Resistance"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 40,
+          "min": 21,
+          "unscalable": false,
+          "value": 39
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_base_evasion_rating",
+          "matchers": [
+           {
+            "string": "# to Evasion Rating"
+           }
+          ],
+          "ref": "# to Evasion Rating",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2144192055",
+             "desecrated.stat_53045048"
+            ],
+            "explicit": [
+             "explicit.stat_2144192055",
+             "explicit.stat_53045048"
+            ],
+            "fractured": [
+             "fractured.stat_2144192055",
+             "fractured.stat_53045048"
+            ],
+            "rune": [
+             "rune.stat_53045048"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Evasion Rating"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 40,
+        "min": 21,
+        "unscalable": false,
+        "value": 39
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_base_evasion_rating",
+        "matchers": [
+         {
+          "string": "# to Evasion Rating"
+         }
+        ],
+        "ref": "# to Evasion Rating",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2144192055",
+           "desecrated.stat_53045048"
+          ],
+          "explicit": [
+           "explicit.stat_2144192055",
+           "explicit.stat_53045048"
+          ],
+          "fractured": [
+           "fractured.stat_2144192055",
+           "fractured.stat_53045048"
+          ],
+          "rune": [
+           "rune.stat_53045048"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to Evasion Rating"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_base_evasion_rating",
+     "matchers": [
+      {
+       "string": "# to Evasion Rating"
+      }
+     ],
+     "ref": "# to Evasion Rating",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2144192055",
+        "desecrated.stat_53045048"
+       ],
+       "explicit": [
+        "explicit.stat_2144192055",
+        "explicit.stat_53045048"
+       ],
+       "fractured": [
+        "fractured.stat_2144192055",
+        "fractured.stat_53045048"
+       ],
+       "rune": [
+        "rune.stat_53045048"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 19,
+       "min": 19,
+       "value": 19
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name61",
+        "tags": [
+         "Life",
+         "Defences"
+        ],
+        "tier": 2,
+        "type": "desecrated"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 19,
+          "min": 19,
+          "unscalable": false,
+          "value": 19
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "# to Maximum Power Charges"
+           }
+          ],
+          "ref": "# to Maximum Power Charges",
+          "trade": {
+           "ids": {
+            "enchant": [
+             "enchant.stat_227523295"
+            ],
+            "explicit": [
+             "explicit.stat_227523295"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Maximum Power Charges"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 19,
+        "min": 19,
+        "unscalable": false,
+        "value": 19
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "# to Maximum Power Charges"
+         }
+        ],
+        "ref": "# to Maximum Power Charges",
+        "trade": {
+         "ids": {
+          "enchant": [
+           "enchant.stat_227523295"
+          ],
+          "explicit": [
+           "explicit.stat_227523295"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to Maximum Power Charges"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "# to Maximum Power Charges"
+      }
+     ],
+     "ref": "# to Maximum Power Charges",
+     "trade": {
+      "ids": {
+       "enchant": [
+        "enchant.stat_227523295"
+       ],
+       "explicit": [
+        "explicit.stat_227523295"
+       ]
+      }
+     }
+    },
+    "type": "desecrated"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

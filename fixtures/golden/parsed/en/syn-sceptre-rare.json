@@ -1,0 +1,710 @@
+{
+ "ok": {
+  "baseType": "Shrine Sceptre",
+  "category": "Sceptre",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Sceptre"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9CYXNldHlwZXMvU2NlcHRyZTA2YSIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/a6a4d69a6b/Sceptre06a.png",
+   "name": "Shrine Sceptre",
+   "namespace": "ITEM",
+   "refName": "Shrine Sceptre",
+   "tags": [
+    "fire_implicit_skill"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Sceptre"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9CYXNldHlwZXMvU2NlcHRyZTA2YSIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/a6a4d69a6b/Sceptre06a.png",
+    "name": "Shrine Sceptre",
+    "namespace": "ITEM",
+    "refName": "Shrine Sceptre",
+    "tags": [
+     "fire_implicit_skill"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 32,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Mana",
+      "Speed"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 31,
+       "min": 10,
+       "unscalable": false,
+       "value": 20
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_expedition_chest_double_drops_chance_%",
+       "matchers": [
+        {
+         "string": "Excavated Chests have a #% chance to contain twice as many Items"
+        }
+       ],
+       "ref": "Excavated Chests have a #% chance to contain twice as many Items",
+       "trade": {
+        "ids": {
+         "implicit": [
+          "implicit.stat_3239978999"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Excavated Chests have a #% chance to contain twice as many Items"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name66",
+     "tags": [
+      "Attribute",
+      "Caster"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 43,
+       "min": 27,
+       "unscalable": false,
+       "value": 31
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant Minions have #% to Chaos Resistance"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant Minions have #% to Chaos Resistance",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1756380435"
+         ],
+         "explicit": [
+          "explicit.stat_1756380435"
+         ],
+         "fractured": [
+          "fractured.stat_1756380435"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant Minions have #% to Chaos Resistance"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name54",
+     "tags": [
+      "Caster",
+      "Defences"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 26,
+       "min": 21,
+       "unscalable": false,
+       "value": 25
+      },
+      "stat": {
+       "better": 1,
+       "dp": true,
+       "id": "allies_in_presence_life_regeneration_rate_per_minute",
+       "matchers": [
+        {
+         "string": "Allies in your Presence Regenerate # Life per second"
+        }
+       ],
+       "ref": "Allies in your Presence Regenerate # Life per second",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_4010677958"
+         ],
+         "explicit": [
+          "explicit.stat_4010677958"
+         ],
+         "fractured": [
+          "fractured.stat_4010677958"
+         ],
+         "rune": [
+          "rune.stat_4010677958"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Allies in your Presence Regenerate # Life per second"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name15",
+     "tags": [
+      "Defences",
+      "Resistance"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 27,
+       "min": 11,
+       "unscalable": false,
+       "value": 19
+      },
+      "stat": {
+       "better": 1,
+       "id": "additional_maximum_all_resistances_%",
+       "matchers": [
+        {
+         "string": "#% to all maximum Resistances"
+        }
+       ],
+       "ref": "#% to all maximum Resistances",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_569299859"
+         ],
+         "explicit": [
+          "explicit.stat_569299859"
+         ],
+         "implicit": [
+          "implicit.stat_569299859"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% to all maximum Resistances"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 9,
+  "rarity": "Rare",
+  "rawText": "Item Class: Sceptre\nRarity: Rare\nDoom Storm\nShrine Sceptre\n--------\nQuality: +9% (augmented)\nSpirit: 79\n--------\nRequires: Level 3, 105 Dexterity\n--------\nItem Level: 32\n--------\n{ Implicit Modifier — Mana, Speed }\nExcavated Chests have a 20(10-31)% chance to contain twice as many Items\n--------\n{ Prefix Modifier \"Name66\" (Tier: 7) — Attribute, Caster }\nSmall Passive Skills in Radius also grant Minions have +31(27-43)% to Chaos Resistance\n{ Suffix Modifier \"Name54\" (Tier: 9) — Caster, Defences }\nAllies in your Presence Regenerate 25(21-26) Life per second\n{ Suffix Modifier \"Name15\" (Tier: 6) — Defences, Resistance }\n19(11-27)% to all maximum Resistances\n--------\nCorrupted",
+  "requires": {
+   "dex": 105,
+   "int": 0,
+   "level": 3,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 31,
+       "min": 10,
+       "value": 20
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Mana",
+         "Speed"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 31,
+          "min": 10,
+          "unscalable": false,
+          "value": 20
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_expedition_chest_double_drops_chance_%",
+          "matchers": [
+           {
+            "string": "Excavated Chests have a #% chance to contain twice as many Items"
+           }
+          ],
+          "ref": "Excavated Chests have a #% chance to contain twice as many Items",
+          "trade": {
+           "ids": {
+            "implicit": [
+             "implicit.stat_3239978999"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Excavated Chests have a #% chance to contain twice as many Items"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 31,
+        "min": 10,
+        "unscalable": false,
+        "value": 20
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_expedition_chest_double_drops_chance_%",
+        "matchers": [
+         {
+          "string": "Excavated Chests have a #% chance to contain twice as many Items"
+         }
+        ],
+        "ref": "Excavated Chests have a #% chance to contain twice as many Items",
+        "trade": {
+         "ids": {
+          "implicit": [
+           "implicit.stat_3239978999"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Excavated Chests have a #% chance to contain twice as many Items"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_expedition_chest_double_drops_chance_%",
+     "matchers": [
+      {
+       "string": "Excavated Chests have a #% chance to contain twice as many Items"
+      }
+     ],
+     "ref": "Excavated Chests have a #% chance to contain twice as many Items",
+     "trade": {
+      "ids": {
+       "implicit": [
+        "implicit.stat_3239978999"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 43,
+       "min": 27,
+       "value": 31
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name66",
+        "tags": [
+         "Attribute",
+         "Caster"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 43,
+          "min": 27,
+          "unscalable": false,
+          "value": 31
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant Minions have #% to Chaos Resistance"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant Minions have #% to Chaos Resistance",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1756380435"
+            ],
+            "explicit": [
+             "explicit.stat_1756380435"
+            ],
+            "fractured": [
+             "fractured.stat_1756380435"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant Minions have #% to Chaos Resistance"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 43,
+        "min": 27,
+        "unscalable": false,
+        "value": 31
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant Minions have #% to Chaos Resistance"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant Minions have #% to Chaos Resistance",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1756380435"
+          ],
+          "explicit": [
+           "explicit.stat_1756380435"
+          ],
+          "fractured": [
+           "fractured.stat_1756380435"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant Minions have #% to Chaos Resistance"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant Minions have #% to Chaos Resistance"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant Minions have #% to Chaos Resistance",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1756380435"
+       ],
+       "explicit": [
+        "explicit.stat_1756380435"
+       ],
+       "fractured": [
+        "fractured.stat_1756380435"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 21,
+       "value": 25
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name54",
+        "tags": [
+         "Caster",
+         "Defences"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 26,
+          "min": 21,
+          "unscalable": false,
+          "value": 25
+         },
+         "stat": {
+          "better": 1,
+          "dp": true,
+          "id": "allies_in_presence_life_regeneration_rate_per_minute",
+          "matchers": [
+           {
+            "string": "Allies in your Presence Regenerate # Life per second"
+           }
+          ],
+          "ref": "Allies in your Presence Regenerate # Life per second",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_4010677958"
+            ],
+            "explicit": [
+             "explicit.stat_4010677958"
+            ],
+            "fractured": [
+             "fractured.stat_4010677958"
+            ],
+            "rune": [
+             "rune.stat_4010677958"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Allies in your Presence Regenerate # Life per second"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 26,
+        "min": 21,
+        "unscalable": false,
+        "value": 25
+       },
+       "stat": {
+        "better": 1,
+        "dp": true,
+        "id": "allies_in_presence_life_regeneration_rate_per_minute",
+        "matchers": [
+         {
+          "string": "Allies in your Presence Regenerate # Life per second"
+         }
+        ],
+        "ref": "Allies in your Presence Regenerate # Life per second",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_4010677958"
+          ],
+          "explicit": [
+           "explicit.stat_4010677958"
+          ],
+          "fractured": [
+           "fractured.stat_4010677958"
+          ],
+          "rune": [
+           "rune.stat_4010677958"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Allies in your Presence Regenerate # Life per second"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "dp": true,
+     "id": "allies_in_presence_life_regeneration_rate_per_minute",
+     "matchers": [
+      {
+       "string": "Allies in your Presence Regenerate # Life per second"
+      }
+     ],
+     "ref": "Allies in your Presence Regenerate # Life per second",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_4010677958"
+       ],
+       "explicit": [
+        "explicit.stat_4010677958"
+       ],
+       "fractured": [
+        "fractured.stat_4010677958"
+       ],
+       "rune": [
+        "rune.stat_4010677958"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 27,
+       "min": 11,
+       "value": 19
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name15",
+        "tags": [
+         "Defences",
+         "Resistance"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 27,
+          "min": 11,
+          "unscalable": false,
+          "value": 19
+         },
+         "stat": {
+          "better": 1,
+          "id": "additional_maximum_all_resistances_%",
+          "matchers": [
+           {
+            "string": "#% to all maximum Resistances"
+           }
+          ],
+          "ref": "#% to all maximum Resistances",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_569299859"
+            ],
+            "explicit": [
+             "explicit.stat_569299859"
+            ],
+            "implicit": [
+             "implicit.stat_569299859"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% to all maximum Resistances"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 27,
+        "min": 11,
+        "unscalable": false,
+        "value": 19
+       },
+       "stat": {
+        "better": 1,
+        "id": "additional_maximum_all_resistances_%",
+        "matchers": [
+         {
+          "string": "#% to all maximum Resistances"
+         }
+        ],
+        "ref": "#% to all maximum Resistances",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_569299859"
+          ],
+          "explicit": [
+           "explicit.stat_569299859"
+          ],
+          "implicit": [
+           "implicit.stat_569299859"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% to all maximum Resistances"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "additional_maximum_all_resistances_%",
+     "matchers": [
+      {
+       "string": "#% to all maximum Resistances"
+      }
+     ],
+     "ref": "#% to all maximum Resistances",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_569299859"
+       ],
+       "explicit": [
+        "explicit.stat_569299859"
+       ],
+       "implicit": [
+        "implicit.stat_569299859"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponSPIRIT": 79
+ }
+}

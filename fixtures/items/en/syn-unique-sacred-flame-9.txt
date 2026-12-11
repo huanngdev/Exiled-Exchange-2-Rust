@@ -1,0 +1,13 @@
+Item Class: Sceptre
+Rarity: Unique
+Sacred Flame
+Shrine Sceptre
+--------
+Item Level: 45
+--------
+{ Unique Modifier — Caster, Attack }
+9.2(7.2-9.3)% more Damage
+{ Unique Modifier — Attribute, Elemental }
+Notable Passive Skills in Radius also grant 12.4(10.2-19.5)% increased Magnitude of Bleeding you inflict
+{ Unique Modifier — Speed, Elemental }
+34(18-36)% increased Poison Duration

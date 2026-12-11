@@ -1,0 +1,19 @@
+Classe d'objet: Crossbow
+Rareté: Magique
+Reaver's Arbalète de fortune of Stunning
+--------
+Dégâts Physiques: 7-52 (augmented)
+Chances de Touche critique: 7.00%
+Attaques par seconde: 1.13
+Temps de rechargement: 0.73
+--------
+Prérequis : Niveau 34, 87 Force
+--------
+Châsses: S S
+--------
+Niveau de l'objet: 15
+--------
+{ Préfixe : « "Name43" (Palier : 9) — Resistance, Mana }
+Les Épines ont 20(17-29) à 10(6-12) Dégâts de Feu tous les 100 de Vie maximale
+{ Suffixe : « "Name29" (Palier : 7) — Defences, Elemental }
+26(24-28)% d'Augmentation du Seuil d'Altération élémentaire

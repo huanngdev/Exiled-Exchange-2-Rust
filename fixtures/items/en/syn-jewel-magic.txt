@@ -1,0 +1,19 @@
+Item Class: Jewel
+Rarity: Magic
+Pulsing Time-Lost Diamond of Warmth
+--------
+Quality: +2% (augmented)
+--------
+Item Level: 74
+--------
+{ Implicit Modifier — Life, Attack }
+31(12-35)% increased maximum Mana
+--------
+{ Prefix Modifier "Name17" (Tier: 3) — Mana, Attribute }
+22(18-40)% increased Mana Regeneration Rate
+{ Suffix Modifier "Name72" (Tier: 7) — Attack, Caster }
+Notable Passive Skills in Radius also grant Gain 16(4-22)% of Damage as Extra Fire Damage
+--------
+Note: ~b/o 40 exalted
+--------
+Corrupted

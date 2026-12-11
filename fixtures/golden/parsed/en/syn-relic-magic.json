@@ -1,0 +1,407 @@
+{
+ "ok": {
+  "category": "Relic",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Relic"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL1JlbGljQmFzZTJ4MSIsInciOjIsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/043d51c088/RelicBase2x1.png",
+   "name": "Seal Relic",
+   "namespace": "ITEM",
+   "refName": "Seal Relic",
+   "tags": [
+    "small_sanctum_relic"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Relic"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL1JlbGljQmFzZTJ4MSIsInciOjIsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/043d51c088/RelicBase2x1.png",
+    "name": "Seal Relic",
+    "namespace": "ITEM",
+    "refName": "Seal Relic",
+    "tags": [
+     "small_sanctum_relic"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 28,
+  "name": "Seal Relic",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Caster",
+      "Life"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 25,
+       "min": 8,
+       "unscalable": false,
+       "value": 20
+      },
+      "stat": {
+       "better": 1,
+       "id": "charm_charges_gained_+%",
+       "matchers": [
+        {
+         "string": "#% increased Charm Charges gained"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Charm Charges gained"
+        }
+       ],
+       "ref": "#% increased Charm Charges gained",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3585532255"
+         ],
+         "explicit": [
+          "explicit.stat_3585532255"
+         ],
+         "fractured": [
+          "fractured.stat_3585532255"
+         ],
+         "implicit": [
+          "implicit.stat_3585532255"
+         ],
+         "rune": [
+          "rune.stat_3585532255"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Charm Charges gained"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name65",
+     "tags": [
+      "Defences",
+      "Life"
+     ],
+     "tier": 7,
+     "type": "sanctum"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 25,
+       "min": 13,
+       "unscalable": false,
+       "value": 15
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Leeches #% of maximum Life when you Cast a Spell"
+        }
+       ],
+       "ref": "Leeches #% of maximum Life when you Cast a Spell",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_335699483"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Leeches #% of maximum Life when you Cast a Spell"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name36",
+     "tags": [
+      "Attribute",
+      "Resistance"
+     ],
+     "tier": 6,
+     "type": "sanctum"
+    },
+    "stats": []
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Item Class: Relic\nRarity: Magic\nPulsing Seal Relic of Warmth\n--------\nItem Level: 28\n--------\n{ Implicit Modifier — Caster, Life }\n20(8-25)% increased Charm Charges gained\n--------\n{ Prefix Modifier \"Name65\" (Tier: 7) — Defences, Life }\nLeeches 15(13-25)% of maximum Life when you Cast a Spell\n{ Suffix Modifier \"Name36\" (Tier: 6) — Attribute, Resistance }\nGain Finality for 17.8(13.7-22.3) seconds per Combo expended when using Skills",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 25,
+       "min": 8,
+       "value": 20
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Caster",
+         "Life"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 25,
+          "min": 8,
+          "unscalable": false,
+          "value": 20
+         },
+         "stat": {
+          "better": 1,
+          "id": "charm_charges_gained_+%",
+          "matchers": [
+           {
+            "string": "#% increased Charm Charges gained"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Charm Charges gained"
+           }
+          ],
+          "ref": "#% increased Charm Charges gained",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3585532255"
+            ],
+            "explicit": [
+             "explicit.stat_3585532255"
+            ],
+            "fractured": [
+             "fractured.stat_3585532255"
+            ],
+            "implicit": [
+             "implicit.stat_3585532255"
+            ],
+            "rune": [
+             "rune.stat_3585532255"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Charm Charges gained"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 25,
+        "min": 8,
+        "unscalable": false,
+        "value": 20
+       },
+       "stat": {
+        "better": 1,
+        "id": "charm_charges_gained_+%",
+        "matchers": [
+         {
+          "string": "#% increased Charm Charges gained"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Charm Charges gained"
+         }
+        ],
+        "ref": "#% increased Charm Charges gained",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3585532255"
+          ],
+          "explicit": [
+           "explicit.stat_3585532255"
+          ],
+          "fractured": [
+           "fractured.stat_3585532255"
+          ],
+          "implicit": [
+           "implicit.stat_3585532255"
+          ],
+          "rune": [
+           "rune.stat_3585532255"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Charm Charges gained"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "charm_charges_gained_+%",
+     "matchers": [
+      {
+       "string": "#% increased Charm Charges gained"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Charm Charges gained"
+      }
+     ],
+     "ref": "#% increased Charm Charges gained",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3585532255"
+       ],
+       "explicit": [
+        "explicit.stat_3585532255"
+       ],
+       "fractured": [
+        "fractured.stat_3585532255"
+       ],
+       "implicit": [
+        "implicit.stat_3585532255"
+       ],
+       "rune": [
+        "rune.stat_3585532255"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 25,
+       "min": 13,
+       "value": 15
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name65",
+        "tags": [
+         "Defences",
+         "Life"
+        ],
+        "tier": 7,
+        "type": "sanctum"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 25,
+          "min": 13,
+          "unscalable": false,
+          "value": 15
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Leeches #% of maximum Life when you Cast a Spell"
+           }
+          ],
+          "ref": "Leeches #% of maximum Life when you Cast a Spell",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_335699483"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Leeches #% of maximum Life when you Cast a Spell"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 25,
+        "min": 13,
+        "unscalable": false,
+        "value": 15
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Leeches #% of maximum Life when you Cast a Spell"
+         }
+        ],
+        "ref": "Leeches #% of maximum Life when you Cast a Spell",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_335699483"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Leeches #% of maximum Life when you Cast a Spell"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Leeches #% of maximum Life when you Cast a Spell"
+      }
+     ],
+     "ref": "Leeches #% of maximum Life when you Cast a Spell",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_335699483"
+       ]
+      }
+     }
+    },
+    "type": "sanctum"
+   }
+  ],
+  "unknownModifiers": [
+   {
+    "text": "Gain Finality for 17.8(13.7-22.3) seconds per Combo expended when using Skills",
+    "type": "sanctum"
+   }
+  ]
+ }
+}

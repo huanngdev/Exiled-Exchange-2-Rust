@@ -1,0 +1,606 @@
+{
+ "ok": {
+  "armourAR": 89,
+  "armourBLOCK": 32,
+  "armourES": 26,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": 0,
+  "category": "Shield",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ar": [
+     89,
+     89
+    ],
+    "es": [
+     26,
+     26
+    ]
+   },
+   "craftable": {
+    "category": "Shield"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL0NyZXN0MDMiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/298c037c8b/Crest03.png",
+   "name": "Escudo-brasão da Revelação",
+   "namespace": "ITEM",
+   "refName": "Descry Crest Shield",
+   "tags": [
+    "str_int_armour",
+    "str_int_shield"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ar": [
+      89,
+      89
+     ],
+     "es": [
+      26,
+      26
+     ]
+    },
+    "craftable": {
+     "category": "Shield"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL0NyZXN0MDMiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/298c037c8b/Crest03.png",
+    "name": "Escudo-brasão da Revelação",
+    "namespace": "ITEM",
+    "refName": "Descry Crest Shield",
+    "tags": [
+     "str_int_armour",
+     "str_int_shield"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 32,
+  "name": "Escudo-brasão da Revelação",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attack",
+      "Damage"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 45,
+       "min": 26,
+       "unscalable": false,
+       "value": 39
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_charm_slots",
+       "matchers": [
+        {
+         "string": "Tem # espaços de patuá"
+        },
+        {
+         "string": "Tem # espaço de patuá",
+         "value": 1
+        }
+       ],
+       "ref": "Has # Charm Slot",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1416292992"
+         ],
+         "implicit": [
+          "implicit.stat_1416292992"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Tem # espaços de patuá"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name53",
+     "tags": [
+      "Elemental",
+      "Mana"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 34,
+       "min": 11,
+       "unscalable": false,
+       "value": 29
+      },
+      "stat": {
+       "better": 1,
+       "id": "unique_prism_guardian_spirit_+_per_X_maximum_life",
+       "matchers": [
+        {
+         "string": "ㅤ+1 de espírito máximo por # de vida máxima"
+        }
+       ],
+       "ref": "+1 to Maximum Spirit per # Maximum Life",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1345486764"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "ㅤ+1 de espírito máximo por # de vida máxima"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name44",
+     "tags": [
+      "Speed",
+      "Damage"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 42,
+       "min": 24,
+       "unscalable": false,
+       "value": 29
+      },
+      "stat": {
+       "better": 1,
+       "id": "arcane_surge_effect_on_self_+%",
+       "matchers": [
+        {
+         "string": "Efeito de Fúria Arcana em você aumentado em #%"
+        },
+        {
+         "negate": true,
+         "string": "Efeito de Fúria Arcana em você reduzido em #%"
+        }
+       ],
+       "ref": "#% increased effect of Arcane Surge on you",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2103650854"
+         ],
+         "explicit": [
+          "explicit.stat_2103650854"
+         ],
+         "fractured": [
+          "fractured.stat_2103650854"
+         ],
+         "implicit": [
+          "implicit.stat_2103650854"
+         ],
+         "rune": [
+          "rune.stat_2103650854"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Efeito de Fúria Arcana em você aumentado em #%"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 12,
+  "rarity": "Magic",
+  "rawText": "Classe do Item: Shield\nRaridade: Mágico\nPulsing Escudo-brasão da Revelação of Nourishment\n--------\nQualidade: +12% (augmented)\nArmadura: 89\nEscudo de Energia: 26\nChance de Bloqueio: 32%\n--------\nRequer: Nível 27, 66 Destreza\n--------\nNível do Item: 32\n--------\n{ Modificador Implícito — Attack, Damage }\nTem +39(26-45) espaços de patuá\n--------\n{ Modificador de Prefixo \"Name53\" (Nível: 7) — Elemental, Mana }\nㅤ+1 de espírito máximo por 29(11-34) de vida máxima\n{ Modificador de Sufixo \"Name44\" (Nível: 2) — Speed, Damage }\nEfeito de Fúria Arcana em você aumentado em 29(24-42)%",
+  "requires": {
+   "dex": 66,
+   "int": 0,
+   "level": 27,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 45,
+       "min": 26,
+       "value": 39
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attack",
+         "Damage"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 45,
+          "min": 26,
+          "unscalable": false,
+          "value": 39
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_charm_slots",
+          "matchers": [
+           {
+            "string": "Tem # espaços de patuá"
+           },
+           {
+            "string": "Tem # espaço de patuá",
+            "value": 1
+           }
+          ],
+          "ref": "Has # Charm Slot",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1416292992"
+            ],
+            "implicit": [
+             "implicit.stat_1416292992"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Tem # espaços de patuá"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 45,
+        "min": 26,
+        "unscalable": false,
+        "value": 39
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_charm_slots",
+        "matchers": [
+         {
+          "string": "Tem # espaços de patuá"
+         },
+         {
+          "string": "Tem # espaço de patuá",
+          "value": 1
+         }
+        ],
+        "ref": "Has # Charm Slot",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1416292992"
+          ],
+          "implicit": [
+           "implicit.stat_1416292992"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Tem # espaços de patuá"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_charm_slots",
+     "matchers": [
+      {
+       "string": "Tem # espaços de patuá"
+      },
+      {
+       "string": "Tem # espaço de patuá",
+       "value": 1
+      }
+     ],
+     "ref": "Has # Charm Slot",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1416292992"
+       ],
+       "implicit": [
+        "implicit.stat_1416292992"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 34,
+       "min": 11,
+       "value": 29
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name53",
+        "tags": [
+         "Elemental",
+         "Mana"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 34,
+          "min": 11,
+          "unscalable": false,
+          "value": 29
+         },
+         "stat": {
+          "better": 1,
+          "id": "unique_prism_guardian_spirit_+_per_X_maximum_life",
+          "matchers": [
+           {
+            "string": "ㅤ+1 de espírito máximo por # de vida máxima"
+           }
+          ],
+          "ref": "+1 to Maximum Spirit per # Maximum Life",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1345486764"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "ㅤ+1 de espírito máximo por # de vida máxima"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 34,
+        "min": 11,
+        "unscalable": false,
+        "value": 29
+       },
+       "stat": {
+        "better": 1,
+        "id": "unique_prism_guardian_spirit_+_per_X_maximum_life",
+        "matchers": [
+         {
+          "string": "ㅤ+1 de espírito máximo por # de vida máxima"
+         }
+        ],
+        "ref": "+1 to Maximum Spirit per # Maximum Life",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1345486764"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "ㅤ+1 de espírito máximo por # de vida máxima"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "unique_prism_guardian_spirit_+_per_X_maximum_life",
+     "matchers": [
+      {
+       "string": "ㅤ+1 de espírito máximo por # de vida máxima"
+      }
+     ],
+     "ref": "+1 to Maximum Spirit per # Maximum Life",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1345486764"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 42,
+       "min": 24,
+       "value": 29
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name44",
+        "tags": [
+         "Speed",
+         "Damage"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 42,
+          "min": 24,
+          "unscalable": false,
+          "value": 29
+         },
+         "stat": {
+          "better": 1,
+          "id": "arcane_surge_effect_on_self_+%",
+          "matchers": [
+           {
+            "string": "Efeito de Fúria Arcana em você aumentado em #%"
+           },
+           {
+            "negate": true,
+            "string": "Efeito de Fúria Arcana em você reduzido em #%"
+           }
+          ],
+          "ref": "#% increased effect of Arcane Surge on you",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2103650854"
+            ],
+            "explicit": [
+             "explicit.stat_2103650854"
+            ],
+            "fractured": [
+             "fractured.stat_2103650854"
+            ],
+            "implicit": [
+             "implicit.stat_2103650854"
+            ],
+            "rune": [
+             "rune.stat_2103650854"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Efeito de Fúria Arcana em você aumentado em #%"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 42,
+        "min": 24,
+        "unscalable": false,
+        "value": 29
+       },
+       "stat": {
+        "better": 1,
+        "id": "arcane_surge_effect_on_self_+%",
+        "matchers": [
+         {
+          "string": "Efeito de Fúria Arcana em você aumentado em #%"
+         },
+         {
+          "negate": true,
+          "string": "Efeito de Fúria Arcana em você reduzido em #%"
+         }
+        ],
+        "ref": "#% increased effect of Arcane Surge on you",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2103650854"
+          ],
+          "explicit": [
+           "explicit.stat_2103650854"
+          ],
+          "fractured": [
+           "fractured.stat_2103650854"
+          ],
+          "implicit": [
+           "implicit.stat_2103650854"
+          ],
+          "rune": [
+           "rune.stat_2103650854"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Efeito de Fúria Arcana em você aumentado em #%"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "arcane_surge_effect_on_self_+%",
+     "matchers": [
+      {
+       "string": "Efeito de Fúria Arcana em você aumentado em #%"
+      },
+      {
+       "negate": true,
+       "string": "Efeito de Fúria Arcana em você reduzido em #%"
+      }
+     ],
+     "ref": "#% increased effect of Arcane Surge on you",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2103650854"
+       ],
+       "explicit": [
+        "explicit.stat_2103650854"
+       ],
+       "fractured": [
+        "fractured.stat_2103650854"
+       ],
+       "implicit": [
+        "implicit.stat_2103650854"
+       ],
+       "rune": [
+        "rune.stat_2103650854"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

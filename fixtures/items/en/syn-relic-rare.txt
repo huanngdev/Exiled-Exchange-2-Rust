@@ -1,0 +1,16 @@
+Item Class: Relic
+Rarity: Rare
+Doom Loop
+Vase Relic
+--------
+Item Level: 2
+--------
+{ Implicit Modifier — Life, Caster }
+15(14-20)% to all Maximum Elemental Resistances
+--------
+{ Prefix Modifier "Name57" (Tier: 9) — Caster, Attack }
+Small Passive Skills in Radius also grant Banner Skills have 19(3-26)% increased Area of Effect
+{ Suffix Modifier "Name41" (Tier: 8) — Elemental, Resistance }
+Enemies in your Presence count as having 26(14-29)% more Power
+{ Suffix Modifier "Name36" (Tier: 7) — Speed, Attribute }
+Small Passive Skills in Radius also grant 28(28-31)% increased Weapon Swap Speed

@@ -1,0 +1,16 @@
+Item Class: Belt
+Rarity: Magic
+Pulsing Invoking Belt of Warmth
+--------
+Quality: +6% (augmented)
+Charm Slots: 3
+--------
+Item Level: 52
+--------
+{ Implicit Modifier — Attribute, Resistance }
+Skills which create Fissures have a 23.1(13.6-30.2)% chance to create an additional Fissure
+--------
+{ Prefix Modifier "Name67" (Tier: 4) — Resistance, Damage }
+Conquered Small Passive Skills also grant 7.7(6.5-9.7)% increased Stun Threshold
+{ Suffix Modifier "Name1" (Tier: 8) — Defences }
+Small Passive Skills in Radius also grant 24(13-37)% increased Damage while Shapeshifted

@@ -1,0 +1,13 @@
+Item Class: Flail
+Rarity: Normal
+Abyssal Flail
+--------
+Quality: +17% (augmented)
+Physical Damage: 5-102
+Elemental Damage: 19-52 (fire), 4-19 (cold)
+Critical Hit Chance: 8.86%
+Attacks per Second: 1.04
+--------
+Requires: Level 75, 21 Strength
+--------
+Item Level: 41

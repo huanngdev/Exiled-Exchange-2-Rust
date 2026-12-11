@@ -1,0 +1,27 @@
+Classe d'objet: Flail
+Rareté: Rare
+Doom Storm
+Fléau d'armes protecteur
+--------
+Qualité: +19% (augmented)
+Dégâts Physiques: 16-47 (augmented)
+Chances de Touche critique: 7.88%
+Attaques par seconde: 1.55
+--------
+Prérequis : Niveau 5, 32 Force
+--------
+Niveau de l'objet: 8
+--------
+{ Modificateur Implicite — Mana, Speed }
++21(9-33)% de la Récupération des Flacons s'applique instantanément
+--------
+{ Préfixe : « "Name19" (Palier : 1) — Speed, Defences }
+4(4-17)% d'Augmentation du Bouclier d'énergie
+{ Suffixe : « "Name37" (Palier : 9) — Life, Damage }
+22(21-31)% à la Résistance au Feu et au Froid par Objet équipé doté d'un Modificateur de Résistance à la Foudre
+{ Suffixe : « "Name1" (Palier : 2) — Attack, Elemental }
++21(20-22)% de chances d'Empoisonner au Toucher
+{ Suffixe : « "Name76" (Palier : 2) — Elemental, Attribute }
+19(11-34)% d'Augmentation de la Distance de Repoussement
+{ Profané Préfixe : « "Name44" (Palier : 1) — Life, Elemental }
+25(17-41)% d'Augmentation de l'Or trouvé dans la Carte

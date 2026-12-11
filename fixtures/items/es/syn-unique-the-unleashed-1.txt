@@ -1,0 +1,14 @@
+Clase de objeto: Body Armour
+Rareza: Único
+El desatado
+Vestimenta reverenciada perfeccionada con runas
+--------
+Armadura: 232 (augmented)
+Escudo de energía: 64
+--------
+Nivel de objeto: 4
+--------
+{ Mod. único — Caster, Defences }
++13(6-31)% de probabilidad de evitar los proyectiles
+{ Mod. único — Attack, Caster }
+Se considera que tienes la vida baja si tienes el 43(30-43)% de tu vida máxima o menos

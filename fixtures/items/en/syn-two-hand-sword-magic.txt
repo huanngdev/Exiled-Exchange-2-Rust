@@ -1,0 +1,16 @@
+Item Class: Two Hand Sword
+Rarity: Magic
+Reaver's Blessed Claymore of Stunning
+--------
+Physical Damage: 30-79 (augmented)
+Critical Hit Chance: 6.54%
+Attacks per Second: 1.94
+--------
+Requires: Level 33, 146 Strength
+--------
+Item Level: 50
+--------
+{ Prefix Modifier "Name36" (Tier: 1) — Resistance, Attribute }
+14.5(9.2-33.6)% increased Maximum Life per Socket filled
+{ Suffix Modifier "Name38" (Tier: 4) — Mana }
++28(18-32) to Level of all Mark Skills

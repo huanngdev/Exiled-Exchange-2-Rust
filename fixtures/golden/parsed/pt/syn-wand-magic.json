@@ -1,0 +1,377 @@
+{
+ "ok": {
+  "category": "Wand",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Wand"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9CYXNldHlwZXMvV2FuZDAxIiwidyI6MSwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/8b127e7050/Wand01.png",
+   "name": "Varinha Definhada",
+   "namespace": "ITEM",
+   "refName": "Withered Wand",
+   "tags": [
+    "no_fire_spell_mods",
+    "no_cold_spell_mods",
+    "no_lightning_spell_mods",
+    "no_physical_spell_mods",
+    "chaos_implicit_skill"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Wand"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9CYXNldHlwZXMvV2FuZDAxIiwidyI6MSwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/8b127e7050/Wand01.png",
+    "name": "Varinha Definhada",
+    "namespace": "ITEM",
+    "refName": "Withered Wand",
+    "tags": [
+     "no_fire_spell_mods",
+     "no_cold_spell_mods",
+     "no_lightning_spell_mods",
+     "no_physical_spell_mods",
+     "chaos_implicit_skill"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 62,
+  "name": "Varinha Definhada",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name1",
+     "tags": [
+      "Resistance",
+      "Life"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 29.3,
+       "min": 5.8,
+       "unscalable": false,
+       "value": 8.1
+      },
+      "stat": {
+       "better": 1,
+       "id": "chance_to_not_consume_infusion_%",
+       "matchers": [
+        {
+         "string": "Habilidades têm #% de chance de não remover Infusões Elementais, mas ainda contam como se as consumissem"
+        }
+       ],
+       "ref": "Skills have #% chance to not remove Elemental Infusions but still count as consuming them",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3024873336"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Habilidades têm #% de chance de não remover Infusões Elementais, mas ainda contam como se as consumissem"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name71",
+     "tags": [
+      "Defences",
+      "Mana"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 28,
+       "min": 11,
+       "unscalable": false,
+       "value": 26
+      },
+      "stat": {
+       "better": 1,
+       "id": "projectile_damage_+%_vs_enemies_within_2m_distance",
+       "matchers": [
+        {
+         "string": "Projéteis causam dano com ataques aumentado em #% contra inimigos a até 2 m"
+        },
+        {
+         "negate": true,
+         "string": "Projéteis causam dano com ataques reduzido em #% contra inimigos a até 2 m"
+        }
+       ],
+       "ref": "Projectiles deal #% increased Damage with Hits against Enemies within 2m",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2468595624"
+         ],
+         "explicit": [
+          "explicit.stat_2468595624"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Projéteis causam dano com ataques aumentado em #% contra inimigos a até 2 m"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Classe do Item: Wand\nRaridade: Mágico\nReaver's Varinha Definhada of Stunning\n--------\nRequer: Nível 17, 50 Inteligência\n--------\nNível do Item: 62\n--------\n{ Modificador de Prefixo \"Name1\" (Nível: 3) — Resistance, Life }\nHabilidades têm 8.1(5.8-29.3)% de chance de não remover Infusões Elementais, mas ainda contam como se as consumissem\n{ Modificador de Sufixo \"Name71\" (Nível: 2) — Defences, Mana }\nProjéteis causam dano com ataques aumentado em +26(11-28)% contra inimigos a até 2 m\n--------\nCorrompido",
+  "requires": {
+   "dex": 0,
+   "int": 50,
+   "level": 17,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 29.3,
+       "min": 5.8,
+       "value": 8.1
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name1",
+        "tags": [
+         "Resistance",
+         "Life"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 29.3,
+          "min": 5.8,
+          "unscalable": false,
+          "value": 8.1
+         },
+         "stat": {
+          "better": 1,
+          "id": "chance_to_not_consume_infusion_%",
+          "matchers": [
+           {
+            "string": "Habilidades têm #% de chance de não remover Infusões Elementais, mas ainda contam como se as consumissem"
+           }
+          ],
+          "ref": "Skills have #% chance to not remove Elemental Infusions but still count as consuming them",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3024873336"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Habilidades têm #% de chance de não remover Infusões Elementais, mas ainda contam como se as consumissem"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 29.3,
+        "min": 5.8,
+        "unscalable": false,
+        "value": 8.1
+       },
+       "stat": {
+        "better": 1,
+        "id": "chance_to_not_consume_infusion_%",
+        "matchers": [
+         {
+          "string": "Habilidades têm #% de chance de não remover Infusões Elementais, mas ainda contam como se as consumissem"
+         }
+        ],
+        "ref": "Skills have #% chance to not remove Elemental Infusions but still count as consuming them",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3024873336"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Habilidades têm #% de chance de não remover Infusões Elementais, mas ainda contam como se as consumissem"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "chance_to_not_consume_infusion_%",
+     "matchers": [
+      {
+       "string": "Habilidades têm #% de chance de não remover Infusões Elementais, mas ainda contam como se as consumissem"
+      }
+     ],
+     "ref": "Skills have #% chance to not remove Elemental Infusions but still count as consuming them",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3024873336"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 28,
+       "min": 11,
+       "value": 26
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name71",
+        "tags": [
+         "Defences",
+         "Mana"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 28,
+          "min": 11,
+          "unscalable": false,
+          "value": 26
+         },
+         "stat": {
+          "better": 1,
+          "id": "projectile_damage_+%_vs_enemies_within_2m_distance",
+          "matchers": [
+           {
+            "string": "Projéteis causam dano com ataques aumentado em #% contra inimigos a até 2 m"
+           },
+           {
+            "negate": true,
+            "string": "Projéteis causam dano com ataques reduzido em #% contra inimigos a até 2 m"
+           }
+          ],
+          "ref": "Projectiles deal #% increased Damage with Hits against Enemies within 2m",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2468595624"
+            ],
+            "explicit": [
+             "explicit.stat_2468595624"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Projéteis causam dano com ataques aumentado em #% contra inimigos a até 2 m"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 28,
+        "min": 11,
+        "unscalable": false,
+        "value": 26
+       },
+       "stat": {
+        "better": 1,
+        "id": "projectile_damage_+%_vs_enemies_within_2m_distance",
+        "matchers": [
+         {
+          "string": "Projéteis causam dano com ataques aumentado em #% contra inimigos a até 2 m"
+         },
+         {
+          "negate": true,
+          "string": "Projéteis causam dano com ataques reduzido em #% contra inimigos a até 2 m"
+         }
+        ],
+        "ref": "Projectiles deal #% increased Damage with Hits against Enemies within 2m",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2468595624"
+          ],
+          "explicit": [
+           "explicit.stat_2468595624"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Projéteis causam dano com ataques aumentado em #% contra inimigos a até 2 m"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "projectile_damage_+%_vs_enemies_within_2m_distance",
+     "matchers": [
+      {
+       "string": "Projéteis causam dano com ataques aumentado em #% contra inimigos a até 2 m"
+      },
+      {
+       "negate": true,
+       "string": "Projéteis causam dano com ataques reduzido em #% contra inimigos a até 2 m"
+      }
+     ],
+     "ref": "Projectiles deal #% increased Damage with Hits against Enemies within 2m",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2468595624"
+       ],
+       "explicit": [
+        "explicit.stat_2468595624"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

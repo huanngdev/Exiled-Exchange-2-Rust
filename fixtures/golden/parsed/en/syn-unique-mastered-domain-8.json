@@ -1,0 +1,368 @@
+{
+ "ok": {
+  "baseType": "Irradiated Tablet",
+  "category": "TowerAugment",
+  "influences": [],
+  "info": {
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRNYXN0ZXJlZERvbWFpbiIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b9d8f1bd46/PrecursorTabletMasteredDomain.png",
+   "name": "Mastered Domain",
+   "namespace": "UNIQUE",
+   "refName": "Mastered Domain",
+   "tags": [
+    "tower_augment_generic",
+    "tower_augment"
+   ],
+   "unique": {
+    "base": "Irradiated Tablet",
+    "fixedStats": [
+     "Adds Irradiated to a Map \n# use remaining"
+    ]
+   },
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRNYXN0ZXJlZERvbWFpbiIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b9d8f1bd46/PrecursorTabletMasteredDomain.png",
+    "name": "Mastered Domain",
+    "namespace": "UNIQUE",
+    "refName": "Mastered Domain",
+    "tags": [
+     "tower_augment_generic",
+     "tower_augment"
+    ],
+    "unique": {
+     "base": "Irradiated Tablet",
+     "fixedStats": [
+      "Adds Irradiated to a Map \n# use remaining"
+     ]
+    },
+    "w": 1
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 36,
+  "name": "Mastered Domain",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Resistance",
+      "Attribute"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 24,
+       "min": 14,
+       "unscalable": false,
+       "value": 24
+      },
+      "stat": {
+       "better": 1,
+       "id": "charm_recover_X_life_when_used",
+       "matchers": [
+        {
+         "string": "Recover # Life when Used"
+        }
+       ],
+       "ref": "Recover # Life when Used",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2365392475"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Recover # Life when Used"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Attribute",
+      "Attack"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 33.5,
+       "min": 16,
+       "unscalable": false,
+       "value": 23
+      },
+      "stat": {
+       "better": 1,
+       "id": "thorns_minimum_base_physical_damage",
+       "matchers": [
+        {
+         "string": "# to # Physical Thorns damage"
+        }
+       ],
+       "ref": "# to # Physical Thorns damage",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_2881298780"
+         ],
+         "desecrated": [
+          "desecrated.stat_2881298780"
+         ],
+         "explicit": [
+          "explicit.stat_2881298780"
+         ],
+         "fractured": [
+          "fractured.stat_2881298780"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to # Physical Thorns damage"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Item Class: TowerAugment\nRarity: Unique\nMastered Domain\nIrradiated Tablet\n--------\nItem Level: 36\n--------\n{ Unique Modifier — Resistance, Attribute }\nRecover 24(14-24) Life when Used\n{ Unique Modifier — Attribute, Attack }\n+19(19-37) to 27(13-30) Physical Thorns damage\n--------\nCorrupted",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 24,
+       "min": 14,
+       "value": 24
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Resistance",
+         "Attribute"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 24,
+          "min": 14,
+          "unscalable": false,
+          "value": 24
+         },
+         "stat": {
+          "better": 1,
+          "id": "charm_recover_X_life_when_used",
+          "matchers": [
+           {
+            "string": "Recover # Life when Used"
+           }
+          ],
+          "ref": "Recover # Life when Used",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2365392475"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Recover # Life when Used"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 24,
+        "min": 14,
+        "unscalable": false,
+        "value": 24
+       },
+       "stat": {
+        "better": 1,
+        "id": "charm_recover_X_life_when_used",
+        "matchers": [
+         {
+          "string": "Recover # Life when Used"
+         }
+        ],
+        "ref": "Recover # Life when Used",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2365392475"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Recover # Life when Used"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "charm_recover_X_life_when_used",
+     "matchers": [
+      {
+       "string": "Recover # Life when Used"
+      }
+     ],
+     "ref": "Recover # Life when Used",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2365392475"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 33.5,
+       "min": 16,
+       "value": 23
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute",
+         "Attack"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 33.5,
+          "min": 16,
+          "unscalable": false,
+          "value": 23
+         },
+         "stat": {
+          "better": 1,
+          "id": "thorns_minimum_base_physical_damage",
+          "matchers": [
+           {
+            "string": "# to # Physical Thorns damage"
+           }
+          ],
+          "ref": "# to # Physical Thorns damage",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_2881298780"
+            ],
+            "desecrated": [
+             "desecrated.stat_2881298780"
+            ],
+            "explicit": [
+             "explicit.stat_2881298780"
+            ],
+            "fractured": [
+             "fractured.stat_2881298780"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to # Physical Thorns damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 33.5,
+        "min": 16,
+        "unscalable": false,
+        "value": 23
+       },
+       "stat": {
+        "better": 1,
+        "id": "thorns_minimum_base_physical_damage",
+        "matchers": [
+         {
+          "string": "# to # Physical Thorns damage"
+         }
+        ],
+        "ref": "# to # Physical Thorns damage",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_2881298780"
+          ],
+          "desecrated": [
+           "desecrated.stat_2881298780"
+          ],
+          "explicit": [
+           "explicit.stat_2881298780"
+          ],
+          "fractured": [
+           "fractured.stat_2881298780"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to # Physical Thorns damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "thorns_minimum_base_physical_damage",
+     "matchers": [
+      {
+       "string": "# to # Physical Thorns damage"
+      }
+     ],
+     "ref": "# to # Physical Thorns damage",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_2881298780"
+       ],
+       "desecrated": [
+        "desecrated.stat_2881298780"
+       ],
+       "explicit": [
+        "explicit.stat_2881298780"
+       ],
+       "fractured": [
+        "fractured.stat_2881298780"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

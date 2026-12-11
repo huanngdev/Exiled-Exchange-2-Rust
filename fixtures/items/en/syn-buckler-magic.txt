@@ -1,0 +1,18 @@
+Item Class: Buckler
+Rarity: Magic
+Pulsing Edged Buckler of Nourishment
+--------
+Evasion Rating: 92
+Block chance: 21%
+--------
+Requires: Level 6, 15 Intelligence
+--------
+Item Level: 74
+--------
+{ Implicit Modifier — Caster, Defences }
+20(19-21)% increased Magnitude of Bleeding you inflict
+--------
+{ Prefix Modifier "Name10" (Tier: 1) — Mana, Attack }
+Notable Passive Skills in Radius also grant 42(27-43)% increased Freeze Buildup with Quarterstaves
+{ Suffix Modifier "Name35" (Tier: 1) — Attack, Resistance }
+Monsters gain +23.9(21.7-24.5)% of maximum Life as Extra maximum Energy Shield

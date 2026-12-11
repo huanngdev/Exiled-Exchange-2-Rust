@@ -1,0 +1,9 @@
+Item Class: Focus
+Rarity: Normal
+Runeforged Sacred Focus
+--------
+Energy Shield: 68
+--------
+Requires: Level 4, 13 Strength
+--------
+Item Level: 56

@@ -1,0 +1,410 @@
+[
+ {
+  "rawText": "{ Crafted Prefix Modifier \"Gentian\" (Tier: 6) — Mana }\n+90(90-104) to maximum Mana\n",
+  "type": "crafted",
+  "name": "Gentian",
+  "tier": 6,
+  "tags": [
+   "Mana"
+  ],
+  "generation": "prefix"
+ },
+ {
+  "rawText": "{ Desecrated Suffix Modifier \"of Amanamu\" (Tier: 1) — Elemental, Fire, Chaos, Resistance }\n+17(13-17)% to Fire and Chaos Resistances\n",
+  "type": "desecrated",
+  "name": "of Amanamu",
+  "tier": 1,
+  "tags": [
+   "Elemental",
+   "Fire",
+   "Chaos",
+   "Resistance"
+  ],
+  "generation": "suffix"
+ },
+ {
+  "rawText": "{ Suffix Modifier \"of the Sorcerer\" (Tier: 1) — Caster, Gem }\n+3 to Level of all Spell Skills\n",
+  "type": "explicit",
+  "name": "of the Sorcerer",
+  "tier": 1,
+  "tags": [
+   "Caster",
+   "Gem"
+  ],
+  "generation": "suffix"
+ },
+ {
+  "rawText": "{ Fractured Suffix Modifier \"of the Ice\" (Tier: 2) — Elemental, Cold, Resistance }\n+37(36-40)% to Cold Resistance\n",
+  "type": "fractured",
+  "name": "of the Ice",
+  "tier": 2,
+  "tags": [
+   "Elemental",
+   "Cold",
+   "Resistance"
+  ],
+  "generation": "suffix"
+ },
+ {
+  "rawText": "{ Prefix Modifier \"Incanter's\" (Tier: 1) — Damage, Caster }\n29(27-30)% increased Spell Damage\n",
+  "type": "explicit",
+  "name": "Incanter's",
+  "tier": 1,
+  "tags": [
+   "Damage",
+   "Caster"
+  ],
+  "generation": "prefix"
+ },
+ {
+  "rawText": "{ Prefix Modifier \"Gentian\" (Tier: 6) — Mana }\n+90(90-104) to maximum Mana\n",
+  "type": "explicit",
+  "name": "Gentian",
+  "tier": 6,
+  "tags": [
+   "Mana"
+  ],
+  "generation": "prefix"
+ },
+ {
+  "rawText": "{ Prefix Modifier \"Lady's\" (Tier: 5) }\n+30(30-33) to Spirit\n",
+  "type": "explicit",
+  "name": "Lady's",
+  "tier": 5,
+  "tags": [],
+  "generation": "prefix"
+ },
+ {
+  "rawText": "{ Implicit Modifier }\n18(12-20)% increased Rarity of Items found\n",
+  "type": "implicit",
+  "tags": []
+ },
+ {
+  "rawText": "{ Suffix Modifier \"of the Apt\" (Tier: 4) }\n20% reduced Attribute Requirements\n",
+  "type": "explicit",
+  "name": "of the Apt",
+  "tier": 4,
+  "tags": [],
+  "generation": "suffix"
+ },
+ {
+  "rawText": "{ Suffix Modifier \"of the Hearth\" (Tier: 1) — Mana }\n22(18-22)% increased Mana Regeneration Rate\n15% increased Light Radius\n",
+  "type": "explicit",
+  "name": "of the Hearth",
+  "tier": 1,
+  "tags": [
+   "Mana"
+  ],
+  "generation": "suffix"
+ },
+ {
+  "rawText": "{ Prefix Modifier \"Frostbound\" (Tier: 1) — Damage, Elemental, Cold }\nGain 28(28-30)% of Damage as Extra Cold Damage\n",
+  "type": "explicit",
+  "name": "Frostbound",
+  "tier": 1,
+  "tags": [
+   "Damage",
+   "Elemental",
+   "Cold"
+  ],
+  "generation": "prefix"
+ },
+ {
+  "rawText": "{ Prefix Modifier \"Malignant\" (Tier: 4) — Damage, Chaos }\n71(65-74)% increased Chaos Damage\n",
+  "type": "explicit",
+  "name": "Malignant",
+  "tier": 4,
+  "tags": [
+   "Damage",
+   "Chaos"
+  ],
+  "generation": "prefix"
+ },
+ {
+  "rawText": "{ Suffix Modifier \"of the Essence\" (Tier: 1) }\nHits against you have 44(40-50)% reduced Critical Damage Bonus\n",
+  "type": "explicit",
+  "name": "of the Essence",
+  "tier": 1,
+  "tags": [],
+  "generation": "suffix"
+ },
+ {
+  "rawText": "{ Suffix Modifier \"of Allaying\" (Tier: 3) — Physical, Ailment }\n48(50-46)% reduced Duration of Bleeding on You\n",
+  "type": "explicit",
+  "name": "of Allaying",
+  "tier": 3,
+  "tags": [
+   "Physical",
+   "Ailment"
+  ],
+  "generation": "suffix"
+ },
+ {
+  "rawText": "{ Suffix Modifier \"of the Titan\" (Tier: 1) — Attribute }\n+32(31-33) to Strength\n",
+  "type": "explicit",
+  "name": "of the Titan",
+  "tier": 1,
+  "tags": [
+   "Attribute"
+  ],
+  "generation": "suffix"
+ },
+ {
+  "rawText": "{ Prefix Modifier \"Unmoving\" (Tier: 2) — Defences }\n+256(226-256) to Armour (desecrated)\n",
+  "type": "desecrated",
+  "name": "Unmoving",
+  "tier": 2,
+  "tags": [
+   "Defences"
+  ],
+  "generation": "prefix"
+ },
+ {
+  "rawText": "{ Prefix Modifier \"Hardened\" (Tier: 1) — Defences }\n+70(70-86) to Armour\n41(39-42)% increased Armour\n",
+  "type": "explicit",
+  "name": "Hardened",
+  "tier": 1,
+  "tags": [
+   "Defences"
+  ],
+  "generation": "prefix"
+ },
+ {
+  "rawText": "{ Prefix Modifier \"Impenetrable\" (Tier: 1) — Defences }\n103(101-110)% increased Armour\n",
+  "type": "explicit",
+  "name": "Impenetrable",
+  "tier": 1,
+  "tags": [
+   "Defences"
+  ],
+  "generation": "prefix"
+ },
+ {
+  "rawText": "{ Suffix Modifier \"of Bursting\" (Tier: 1) — Attack }\nLoads 2 additional bolts\n",
+  "type": "explicit",
+  "name": "of Bursting",
+  "tier": 1,
+  "tags": [
+   "Attack"
+  ],
+  "generation": "suffix"
+ },
+ {
+  "rawText": "{ Suffix Modifier \"of the Sniper\" (Tier: 1) }\n+7 to Level of all Projectile Skills\n",
+  "type": "explicit",
+  "name": "of the Sniper",
+  "tier": 1,
+  "tags": [],
+  "generation": "suffix"
+ },
+ {
+  "rawText": "{ Suffix Modifier \"of Infamy\" — Attack, Speed }\n25(23-25)% increased Attack Speed (fractured)\n",
+  "type": "fractured",
+  "name": "of Infamy",
+  "tags": [
+   "Attack",
+   "Speed"
+  ],
+  "generation": "suffix"
+ },
+ {
+  "rawText": "{ Prefix Modifier \"Flaring\" (Tier: 1) — Damage, Physical, Attack }\nAdds 54(37-55) to 94(63-94) Physical Damage (desecrated)\n",
+  "type": "desecrated",
+  "name": "Flaring",
+  "tier": 1,
+  "tags": [
+   "Damage",
+   "Physical",
+   "Attack"
+  ],
+  "generation": "prefix"
+ },
+ {
+  "rawText": "{ Prefix Modifier \"Dictator's\" (Tier: 1) — Damage, Physical, Attack }\n78(75-79)% increased Physical Damage\n+175(175-200) to Accuracy Rating\n",
+  "type": "explicit",
+  "name": "Dictator's",
+  "tier": 1,
+  "tags": [
+   "Damage",
+   "Physical",
+   "Attack"
+  ],
+  "generation": "prefix"
+ },
+ {
+  "rawText": "{ Prefix Modifier \"Merciless\" (Tier: 1) — Damage, Physical, Attack }\n173(170-179)% increased Physical Damage\n",
+  "type": "explicit",
+  "name": "Merciless",
+  "tier": 1,
+  "tags": [
+   "Damage",
+   "Physical",
+   "Attack"
+  ],
+  "generation": "prefix"
+ },
+ {
+  "rawText": "{ Implicit Modifier — Elemental, Fire, Cold, Lightning, Resistance }\n+8(7-10)% to all Elemental Resistances\n",
+  "type": "implicit",
+  "tags": [
+   "Elemental",
+   "Fire",
+   "Cold",
+   "Lightning",
+   "Resistance"
+  ]
+ },
+ {
+  "rawText": "{ Suffix Modifier \"of the Penguin\" (Tier: 7) — Elemental, Cold, Resistance }\n+15(11-15)% to Cold Resistance\n",
+  "type": "explicit",
+  "name": "of the Penguin",
+  "tier": 7,
+  "tags": [
+   "Elemental",
+   "Cold",
+   "Resistance"
+  ],
+  "generation": "suffix"
+ },
+ {
+  "rawText": "{ Suffix Modifier \"of Warmth\" (Tier: 3) — Mana }\n8(8-12)% increased Mana Regeneration Rate\n5% increased Light Radius\n",
+  "type": "explicit",
+  "name": "of Warmth",
+  "tier": 3,
+  "tags": [
+   "Mana"
+  ],
+  "generation": "suffix"
+ },
+ {
+  "rawText": "{ Suffix Modifier \"of the Wrestler\" (Tier: 7) — Attribute }\n+12(9-12) to Strength\n",
+  "type": "explicit",
+  "name": "of the Wrestler",
+  "tier": 7,
+  "tags": [
+   "Attribute"
+  ],
+  "generation": "suffix"
+ },
+ {
+  "rawText": "{ Prefix Modifier \"Vaporous\" (Tier: 3) — Defences }\n+143(124-151) to Evasion Rating\n",
+  "type": "explicit",
+  "name": "Vaporous",
+  "tier": 3,
+  "tags": [
+   "Defences"
+  ],
+  "generation": "prefix"
+ },
+ {
+  "rawText": "{ Unique Modifier — Mana }\n40% increased Mana Regeneration Rate\n",
+  "type": "explicit",
+  "tags": [
+   "Mana"
+  ]
+ },
+ {
+  "rawText": "{ Unique Modifier — Elemental, Lightning, Resistance }\n+5% to Maximum Lightning Resistance\n",
+  "type": "explicit",
+  "tags": [
+   "Elemental",
+   "Lightning",
+   "Resistance"
+  ]
+ },
+ {
+  "rawText": "{ Unique Modifier — Elemental, Lightning, Resistance }\n+26(20-30)% to Lightning Resistance\n",
+  "type": "explicit",
+  "tags": [
+   "Elemental",
+   "Lightning",
+   "Resistance"
+  ]
+ },
+ {
+  "rawText": "{ Unique Modifier — Mana }\n40% increased Mana Regeneration Rate while stationary\n",
+  "type": "explicit",
+  "tags": [
+   "Mana"
+  ]
+ },
+ {
+  "rawText": "{ Unique Modifier — Defences }\n56(50-70)% increased Energy Shield\n",
+  "type": "explicit",
+  "tags": [
+   "Defences"
+  ]
+ },
+ {
+  "rawText": "{ Suffix Modifier \"of Radiance\" (Tier: 1) — Attack }\n+57(41-60) to Accuracy Rating\n15% increased Light Radius\n",
+  "type": "explicit",
+  "name": "of Radiance",
+  "tier": 1,
+  "tags": [
+   "Attack"
+  ],
+  "generation": "suffix"
+ },
+ {
+  "rawText": "{ Prefix Modifier \"Icy\" (Tier: 8) — Damage, Elemental, Cold, Attack }\nAdds 9(6-9) to 13(10-15) Cold Damage\n",
+  "type": "explicit",
+  "name": "Icy",
+  "tier": 8,
+  "tags": [
+   "Damage",
+   "Elemental",
+   "Cold",
+   "Attack"
+  ],
+  "generation": "prefix"
+ },
+ {
+  "rawText": "{ Prefix Modifier \"Scorching\" (Tier: 5) — Damage, Elemental, Fire, Attack }\nAdds 27(20-30) to 36(31-46) Fire Damage\n",
+  "type": "explicit",
+  "name": "Scorching",
+  "tier": 5,
+  "tags": [
+   "Damage",
+   "Elemental",
+   "Fire",
+   "Attack"
+  ],
+  "generation": "prefix"
+ },
+ {
+  "rawText": "{ Prefix Modifier \"Shocking\" (Tier: 4) — Damage, Elemental, Lightning, Attack }\nAdds 5(1-5) to 82(62-89) Lightning Damage\n",
+  "type": "explicit",
+  "name": "Shocking",
+  "tier": 4,
+  "tags": [
+   "Damage",
+   "Elemental",
+   "Lightning",
+   "Attack"
+  ],
+  "generation": "prefix"
+ },
+ {
+  "rawText": "{ Suffix Modifier \"of the Brute\" (Tier: 8) — Attribute }\n+8(5-8) to Strength\n",
+  "type": "explicit",
+  "name": "of the Brute",
+  "tier": 8,
+  "tags": [
+   "Attribute"
+  ],
+  "generation": "suffix"
+ },
+ {
+  "rawText": "{ Prefix Modifier \"Crackling\" (Tier: 7) — Damage, Elemental, Lightning, Attack }\nAdds 1(1-4) to 50(46-66) Lightning Damage\n",
+  "type": "explicit",
+  "name": "Crackling",
+  "tier": 7,
+  "tags": [
+   "Damage",
+   "Elemental",
+   "Lightning",
+   "Attack"
+  ],
+  "generation": "prefix"
+ }
+]

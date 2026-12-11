@@ -1,0 +1,396 @@
+{
+ "ok": {
+  "category": "Warstaff",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Warstaff"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9XYXJTdGF2ZXMvV2Fyc3RhZmYwNCIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/4329b881c1/Warstaff04.png",
+   "name": "Arcing Quarterstaff",
+   "namespace": "ITEM",
+   "refName": "Arcing Quarterstaff",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Warstaff"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9XYXJTdGF2ZXMvV2Fyc3RhZmYwNCIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/4329b881c1/Warstaff04.png",
+    "name": "Arcing Quarterstaff",
+    "namespace": "ITEM",
+    "refName": "Arcing Quarterstaff",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 45,
+  "name": "Arcing Quarterstaff",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name33",
+     "tags": [
+      "Speed",
+      "Mana"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 34,
+       "min": 23,
+       "unscalable": false,
+       "value": 23
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_2969557004"
+         ],
+         "desecrated": [
+          "desecrated.stat_2969557004"
+         ],
+         "explicit": [
+          "explicit.stat_2969557004"
+         ],
+         "fractured": [
+          "fractured.stat_2969557004"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name30",
+     "tags": [
+      "Elemental",
+      "Caster"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 29,
+       "min": 9,
+       "unscalable": false,
+       "value": 20
+      },
+      "stat": {
+       "better": 1,
+       "id": "spells_cost_life_instead_of_mana_%",
+       "matchers": [
+        {
+         "string": "#% of Spell Mana Cost Converted to Life Cost"
+        }
+       ],
+       "ref": "#% of Spell Mana Cost Converted to Life Cost",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3544050945"
+         ],
+         "explicit": [
+          "explicit.stat_3544050945"
+         ],
+         "implicit": [
+          "implicit.stat_3544050945"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% of Spell Mana Cost Converted to Life Cost"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Item Class: Warstaff\nRarity: Magic\nReaver's Arcing Quarterstaff of Stunning\n--------\nPhysical Damage: 13-79\nCritical Hit Chance: 6.51%\nAttacks per Second: 1.49\n--------\nRequires: Level 31, 90 Dexterity\n--------\nItem Level: 45\n--------\n{ Prefix Modifier \"Name33\" (Tier: 3) — Speed, Mana }\nNotable Passive Skills in Radius also grant Gain 23(23-34) Rage on Melee Hit\n{ Suffix Modifier \"Name30\" (Tier: 9) — Elemental, Caster }\n20(9-29)% of Spell Mana Cost Converted to Life Cost\n--------\nCorrupted",
+  "requires": {
+   "dex": 90,
+   "int": 0,
+   "level": 31,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 34,
+       "min": 23,
+       "value": 23
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name33",
+        "tags": [
+         "Speed",
+         "Mana"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 34,
+          "min": 23,
+          "unscalable": false,
+          "value": 23
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_2969557004"
+            ],
+            "desecrated": [
+             "desecrated.stat_2969557004"
+            ],
+            "explicit": [
+             "explicit.stat_2969557004"
+            ],
+            "fractured": [
+             "fractured.stat_2969557004"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 34,
+        "min": 23,
+        "unscalable": false,
+        "value": 23
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_2969557004"
+          ],
+          "desecrated": [
+           "desecrated.stat_2969557004"
+          ],
+          "explicit": [
+           "explicit.stat_2969557004"
+          ],
+          "fractured": [
+           "fractured.stat_2969557004"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_2969557004"
+       ],
+       "desecrated": [
+        "desecrated.stat_2969557004"
+       ],
+       "explicit": [
+        "explicit.stat_2969557004"
+       ],
+       "fractured": [
+        "fractured.stat_2969557004"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 29,
+       "min": 9,
+       "value": 20
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name30",
+        "tags": [
+         "Elemental",
+         "Caster"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 29,
+          "min": 9,
+          "unscalable": false,
+          "value": 20
+         },
+         "stat": {
+          "better": 1,
+          "id": "spells_cost_life_instead_of_mana_%",
+          "matchers": [
+           {
+            "string": "#% of Spell Mana Cost Converted to Life Cost"
+           }
+          ],
+          "ref": "#% of Spell Mana Cost Converted to Life Cost",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3544050945"
+            ],
+            "explicit": [
+             "explicit.stat_3544050945"
+            ],
+            "implicit": [
+             "implicit.stat_3544050945"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% of Spell Mana Cost Converted to Life Cost"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 29,
+        "min": 9,
+        "unscalable": false,
+        "value": 20
+       },
+       "stat": {
+        "better": 1,
+        "id": "spells_cost_life_instead_of_mana_%",
+        "matchers": [
+         {
+          "string": "#% of Spell Mana Cost Converted to Life Cost"
+         }
+        ],
+        "ref": "#% of Spell Mana Cost Converted to Life Cost",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3544050945"
+          ],
+          "explicit": [
+           "explicit.stat_3544050945"
+          ],
+          "implicit": [
+           "implicit.stat_3544050945"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% of Spell Mana Cost Converted to Life Cost"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "spells_cost_life_instead_of_mana_%",
+     "matchers": [
+      {
+       "string": "#% of Spell Mana Cost Converted to Life Cost"
+      }
+     ],
+     "ref": "#% of Spell Mana Cost Converted to Life Cost",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3544050945"
+       ],
+       "explicit": [
+        "explicit.stat_3544050945"
+       ],
+       "implicit": [
+        "implicit.stat_3544050945"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.49,
+  "weaponCRIT": 6.51,
+  "weaponPHYSICAL": 46
+ }
+}

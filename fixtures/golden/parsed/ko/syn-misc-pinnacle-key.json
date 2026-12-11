@@ -1,0 +1,45 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "PinnacleKey"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9QaW5uYWNsZUtleTMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/32e6544250/PinnacleKey3.png",
+   "name": "풍화된 위기 조각",
+   "namespace": "ITEM",
+   "refName": "Weathered Crisis Fragment",
+   "tags": [],
+   "tradeTag": "weathered-crisis-fragment",
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "PinnacleKey"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9QaW5uYWNsZUtleTMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/32e6544250/PinnacleKey3.png",
+    "name": "풍화된 위기 조각",
+    "namespace": "ITEM",
+    "refName": "Weathered Crisis Fragment",
+    "tags": [],
+    "tradeTag": "weathered-crisis-fragment",
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "풍화된 위기 조각",
+  "newMods": [],
+  "rawText": "아이템 종류: PinnacleKey\n아이템 희귀도: 화폐\n풍화된 위기 조각\n--------\n중첩 개수: 3/10\n--------\n지역 레벨: 73\n시련 수: 4\n--------\nUse it somewhere.",
+  "stackSize": {
+   "max": 10,
+   "value": 3
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

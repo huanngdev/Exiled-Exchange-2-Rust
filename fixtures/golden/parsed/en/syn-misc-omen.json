@@ -1,0 +1,45 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Omen"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvT21lbnMvVm9vZG9vT21lbnMxWWVsbG93Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/22d9b6478d/VoodooOmens1Yellow.png",
+   "name": "Omen of Greater Exaltation",
+   "namespace": "ITEM",
+   "refName": "Omen of Greater Exaltation",
+   "tags": [],
+   "tradeTag": "omen-of-greater-exaltation",
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Omen"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvT21lbnMvVm9vZG9vT21lbnMxWWVsbG93Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/22d9b6478d/VoodooOmens1Yellow.png",
+    "name": "Omen of Greater Exaltation",
+    "namespace": "ITEM",
+    "refName": "Omen of Greater Exaltation",
+    "tags": [],
+    "tradeTag": "omen-of-greater-exaltation",
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Omen of Greater Exaltation",
+  "newMods": [],
+  "rawText": "Item Class: Omen\nRarity: Currency\nOmen of Greater Exaltation\n--------\nStack Size: 5/10\n--------\nArea Level: 65\nNumber of Trials: 1\n--------\nUse it somewhere.",
+  "stackSize": {
+   "max": 10,
+   "value": 5
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

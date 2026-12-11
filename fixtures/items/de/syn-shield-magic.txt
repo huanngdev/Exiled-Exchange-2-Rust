@@ -1,0 +1,19 @@
+Gegenstandsklasse: Shield
+Seltenheit: Magisch
+Pulsing Runengeschmiedete Polierte Tartsche of Nourishment
+--------
+Rüstung: 79
+Ausweichwert: 72
+Blockchance: 32%
+--------
+Erfordert: Stufe 48, 80 Stärke
+--------
+Gegenstandsstufe: 67
+--------
+{ Impliziter Modifikator — Mana, Speed }
+Gebiet enthält 27(27-29)% erhöhte Anzahl von Markierungen für Monster
+--------
+{ Präfix-Modifikator "Name86" (Level: 7) — Life, Resistance }
+Erleidet 14(6-29)% des physischen Schadens von Treffern als Blitzschaden
+{ Suffix-Modifikator "Name40" (Level: 2) — Defences, Life }
+Verbündete in Eurer Präsenz verursachen +15(4-28) bis 28(27-28) zusätzlichen Feuer-Angriffsschaden

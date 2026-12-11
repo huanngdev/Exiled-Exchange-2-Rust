@@ -1,0 +1,1107 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    {
+     "baseItem": {
+      "augment": [
+       {
+        "categories": [
+         "Bow",
+         "Claw",
+         "Crossbow",
+         "Dagger",
+         "Flail",
+         "One Hand Axe",
+         "One Hand Mace",
+         "One Hand Sword",
+         "Spear",
+         "Talisman",
+         "Two Hand Axe",
+         "Two Hand Mace",
+         "Two Hand Sword",
+         "Warstaff"
+        ],
+        "socketBound": false,
+        "string": "#% increased Physical Damage",
+        "tradeId": [
+         "rune.stat_1509134228"
+        ],
+        "values": [
+         18
+        ]
+       },
+       {
+        "categories": [
+         "Wand",
+         "Staff"
+        ],
+        "socketBound": false,
+        "string": "#% increased Spell Damage",
+        "tradeId": [
+         "rune.stat_2974417149"
+        ],
+        "values": [
+         30
+        ]
+       },
+       {
+        "categories": [
+         "Helmet",
+         "Body Armour",
+         "Boots",
+         "Gloves",
+         "Buckler",
+         "Focus",
+         "Shield"
+        ],
+        "socketBound": false,
+        "string": "#% increased Armour, Evasion and Energy Shield",
+        "tradeId": [
+         "rune.stat_3523867985"
+        ],
+        "values": [
+         18
+        ]
+       }
+      ],
+      "craftable": {
+       "category": "SoulCore"
+      },
+      "h": 1,
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUnVuZXMvRW5oYW5jZVJ1bmVUaWVyMiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5fdc6a72ed/EnhanceRuneTier2.png",
+      "name": "Greater Iron Rune",
+      "namespace": "ITEM",
+      "refName": "Greater Iron Rune",
+      "tags": [
+       "rune",
+       "rune_greater"
+      ],
+      "tradeTag": "greater-iron-rune",
+      "w": 1
+     },
+     "displayString": "18% increased Physical Damage",
+     "existing": true,
+     "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUnVuZXMvRW5oYW5jZVJ1bmVUaWVyMiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5fdc6a72ed/EnhanceRuneTier2.png",
+     "name": "Greater Iron Rune",
+     "refName": "Greater Iron Rune",
+     "stats": [
+      {
+       "categories": [
+        "Bow",
+        "Claw",
+        "Crossbow",
+        "Dagger",
+        "Flail",
+        "One Hand Axe",
+        "One Hand Mace",
+        "One Hand Sword",
+        "Spear",
+        "Talisman",
+        "Two Hand Axe",
+        "Two Hand Mace",
+        "Two Hand Sword",
+        "Warstaff"
+       ],
+       "socketBound": false,
+       "string": "#% increased Physical Damage",
+       "tradeId": [
+        "rune.stat_1509134228"
+       ],
+       "values": [
+        18
+       ]
+      }
+     ]
+    },
+    {
+     "baseItem": {
+      "augment": [
+       {
+        "categories": [
+         "Bow",
+         "Claw",
+         "Crossbow",
+         "Dagger",
+         "Flail",
+         "One Hand Axe",
+         "One Hand Mace",
+         "One Hand Sword",
+         "Spear",
+         "Talisman",
+         "Two Hand Axe",
+         "Two Hand Mace",
+         "Two Hand Sword",
+         "Warstaff"
+        ],
+        "socketBound": false,
+        "string": "#% increased Attack Speed",
+        "tradeId": [
+         "rune.stat_210067635",
+         "rune.stat_681332047"
+        ],
+        "values": [
+         5
+        ]
+       },
+       {
+        "categories": [
+         "Boots"
+        ],
+        "socketBound": false,
+        "string": "#% increased Slowing Potency of Debuffs on You",
+        "tradeId": [
+         "rune.stat_924253255"
+        ],
+        "values": [
+         -15
+        ]
+       }
+      ],
+      "craftable": {
+       "category": "SoulCore"
+      },
+      "h": 1,
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bENvcmVzL0dyZWF0ZXJTb3VsQ29yZVNwZWVkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/d4967ad0f1/GreaterSoulCoreSpeed.png",
+      "name": "Soul Core of Quipolatl",
+      "namespace": "ITEM",
+      "refName": "Soul Core of Quipolatl",
+      "tags": [
+       "soul_core",
+       "soul_core_tier2"
+      ],
+      "tradeTag": "soul-core-of-quipolatl",
+      "w": 1
+     },
+     "displayString": "5% increased Attack Speed",
+     "existing": true,
+     "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bENvcmVzL0dyZWF0ZXJTb3VsQ29yZVNwZWVkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/d4967ad0f1/GreaterSoulCoreSpeed.png",
+     "name": "Soul Core of Quipolatl",
+     "refName": "Soul Core of Quipolatl",
+     "stats": [
+      {
+       "categories": [
+        "Bow",
+        "Claw",
+        "Crossbow",
+        "Dagger",
+        "Flail",
+        "One Hand Axe",
+        "One Hand Mace",
+        "One Hand Sword",
+        "Spear",
+        "Talisman",
+        "Two Hand Axe",
+        "Two Hand Mace",
+        "Two Hand Sword",
+        "Warstaff"
+       ],
+       "socketBound": false,
+       "string": "#% increased Attack Speed",
+       "tradeId": [
+        "rune.stat_210067635",
+        "rune.stat_681332047"
+       ],
+       "values": [
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "baseItem": {
+      "augment": [
+       {
+        "categories": [
+         "Bow",
+         "Claw",
+         "Crossbow",
+         "Dagger",
+         "Flail",
+         "One Hand Axe",
+         "One Hand Mace",
+         "One Hand Sword",
+         "Spear",
+         "Talisman",
+         "Two Hand Axe",
+         "Two Hand Mace",
+         "Two Hand Sword",
+         "Warstaff"
+        ],
+        "socketBound": false,
+        "string": "#% increased Attack Speed",
+        "tradeId": [
+         "rune.stat_210067635",
+         "rune.stat_681332047"
+        ],
+        "values": [
+         5
+        ]
+       },
+       {
+        "categories": [
+         "Boots"
+        ],
+        "socketBound": false,
+        "string": "#% increased Slowing Potency of Debuffs on You",
+        "tradeId": [
+         "rune.stat_924253255"
+        ],
+        "values": [
+         -15
+        ]
+       }
+      ],
+      "craftable": {
+       "category": "SoulCore"
+      },
+      "h": 1,
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bENvcmVzL0dyZWF0ZXJTb3VsQ29yZVNwZWVkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/d4967ad0f1/GreaterSoulCoreSpeed.png",
+      "name": "Soul Core of Quipolatl",
+      "namespace": "ITEM",
+      "refName": "Soul Core of Quipolatl",
+      "tags": [
+       "soul_core",
+       "soul_core_tier2"
+      ],
+      "tradeTag": "soul-core-of-quipolatl",
+      "w": 1
+     },
+     "displayString": "5% increased Attack Speed",
+     "existing": true,
+     "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bENvcmVzL0dyZWF0ZXJTb3VsQ29yZVNwZWVkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/d4967ad0f1/GreaterSoulCoreSpeed.png",
+     "name": "Soul Core of Quipolatl",
+     "refName": "Soul Core of Quipolatl",
+     "stats": [
+      {
+       "categories": [
+        "Bow",
+        "Claw",
+        "Crossbow",
+        "Dagger",
+        "Flail",
+        "One Hand Axe",
+        "One Hand Mace",
+        "One Hand Sword",
+        "Spear",
+        "Talisman",
+        "Two Hand Axe",
+        "Two Hand Mace",
+        "Two Hand Sword",
+        "Warstaff"
+       ],
+       "socketBound": false,
+       "string": "#% increased Attack Speed",
+       "tradeId": [
+        "rune.stat_210067635",
+        "rune.stat_681332047"
+       ],
+       "values": [
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "baseItem": {
+      "augment": [
+       {
+        "categories": [
+         "Bow",
+         "Claw",
+         "Crossbow",
+         "Dagger",
+         "Flail",
+         "One Hand Axe",
+         "One Hand Mace",
+         "One Hand Sword",
+         "Spear",
+         "Talisman",
+         "Two Hand Axe",
+         "Two Hand Mace",
+         "Two Hand Sword",
+         "Warstaff"
+        ],
+        "socketBound": false,
+        "string": "#% increased Attack Speed",
+        "tradeId": [
+         "rune.stat_210067635",
+         "rune.stat_681332047"
+        ],
+        "values": [
+         5
+        ]
+       },
+       {
+        "categories": [
+         "Boots"
+        ],
+        "socketBound": false,
+        "string": "#% increased Slowing Potency of Debuffs on You",
+        "tradeId": [
+         "rune.stat_924253255"
+        ],
+        "values": [
+         -15
+        ]
+       }
+      ],
+      "craftable": {
+       "category": "SoulCore"
+      },
+      "h": 1,
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bENvcmVzL0dyZWF0ZXJTb3VsQ29yZVNwZWVkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/d4967ad0f1/GreaterSoulCoreSpeed.png",
+      "name": "Soul Core of Quipolatl",
+      "namespace": "ITEM",
+      "refName": "Soul Core of Quipolatl",
+      "tags": [
+       "soul_core",
+       "soul_core_tier2"
+      ],
+      "tradeTag": "soul-core-of-quipolatl",
+      "w": 1
+     },
+     "displayString": "5% increased Attack Speed",
+     "existing": true,
+     "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bENvcmVzL0dyZWF0ZXJTb3VsQ29yZVNwZWVkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/d4967ad0f1/GreaterSoulCoreSpeed.png",
+     "name": "Soul Core of Quipolatl",
+     "refName": "Soul Core of Quipolatl",
+     "stats": [
+      {
+       "categories": [
+        "Bow",
+        "Claw",
+        "Crossbow",
+        "Dagger",
+        "Flail",
+        "One Hand Axe",
+        "One Hand Mace",
+        "One Hand Sword",
+        "Spear",
+        "Talisman",
+        "Two Hand Axe",
+        "Two Hand Mace",
+        "Two Hand Sword",
+        "Warstaff"
+       ],
+       "socketBound": false,
+       "string": "#% increased Attack Speed",
+       "tradeId": [
+        "rune.stat_210067635",
+        "rune.stat_681332047"
+       ],
+       "values": [
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "baseItem": {
+      "augment": [
+       {
+        "categories": [
+         "Bow",
+         "Claw",
+         "Crossbow",
+         "Dagger",
+         "Flail",
+         "One Hand Axe",
+         "One Hand Mace",
+         "One Hand Sword",
+         "Spear",
+         "Talisman",
+         "Two Hand Axe",
+         "Two Hand Mace",
+         "Two Hand Sword",
+         "Warstaff"
+        ],
+        "socketBound": false,
+        "string": "#% increased Attack Speed",
+        "tradeId": [
+         "rune.stat_210067635",
+         "rune.stat_681332047"
+        ],
+        "values": [
+         5
+        ]
+       },
+       {
+        "categories": [
+         "Boots"
+        ],
+        "socketBound": false,
+        "string": "#% increased Slowing Potency of Debuffs on You",
+        "tradeId": [
+         "rune.stat_924253255"
+        ],
+        "values": [
+         -15
+        ]
+       }
+      ],
+      "craftable": {
+       "category": "SoulCore"
+      },
+      "h": 1,
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bENvcmVzL0dyZWF0ZXJTb3VsQ29yZVNwZWVkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/d4967ad0f1/GreaterSoulCoreSpeed.png",
+      "name": "Soul Core of Quipolatl",
+      "namespace": "ITEM",
+      "refName": "Soul Core of Quipolatl",
+      "tags": [
+       "soul_core",
+       "soul_core_tier2"
+      ],
+      "tradeTag": "soul-core-of-quipolatl",
+      "w": 1
+     },
+     "displayString": "5% increased Attack Speed",
+     "existing": true,
+     "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU291bENvcmVzL0dyZWF0ZXJTb3VsQ29yZVNwZWVkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/d4967ad0f1/GreaterSoulCoreSpeed.png",
+     "name": "Soul Core of Quipolatl",
+     "refName": "Soul Core of Quipolatl",
+     "stats": [
+      {
+       "categories": [
+        "Bow",
+        "Claw",
+        "Crossbow",
+        "Dagger",
+        "Flail",
+        "One Hand Axe",
+        "One Hand Mace",
+        "One Hand Sword",
+        "Spear",
+        "Talisman",
+        "Two Hand Axe",
+        "Two Hand Mace",
+        "Two Hand Sword",
+        "Warstaff"
+       ],
+       "socketBound": false,
+       "string": "#% increased Attack Speed",
+       "tradeId": [
+        "rune.stat_210067635",
+        "rune.stat_681332047"
+       ],
+       "values": [
+        5
+       ]
+      }
+     ]
+    }
+   ],
+   "current": 2,
+   "empty": 0,
+   "normal": 2
+  },
+  "baseType": "Rider Bow",
+  "category": "Bow",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Bow"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0Jhc2V0eXBlcy9Cb3cwNSIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/8861b7f497/Bow05.png",
+   "name": "Rider Bow",
+   "namespace": "ITEM",
+   "refName": "Rider Bow",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Bow"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0Jhc2V0eXBlcy9Cb3cwNSIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/8861b7f497/Bow05.png",
+    "name": "Rider Bow",
+    "namespace": "ITEM",
+    "refName": "Rider Bow",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 80,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [],
+     "type": "rune"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 18,
+       "min": 18,
+       "unscalable": false,
+       "value": 18
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_physical_damage_+%",
+       "matchers": [
+        {
+         "string": "#% increased Physical Damage"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Physical Damage"
+        },
+        {
+         "string": "No Physical Damage",
+         "value": -100
+        }
+       ],
+       "ref": "#% increased Physical Damage",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_1509134228"
+         ],
+         "desecrated": [
+          "desecrated.stat_1509134228"
+         ],
+         "enchant": [
+          "enchant.stat_1509134228"
+         ],
+         "explicit": [
+          "explicit.stat_1509134228"
+         ],
+         "fractured": [
+          "fractured.stat_1509134228"
+         ],
+         "rune": [
+          "rune.stat_1509134228"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Physical Damage"
+      }
+     },
+     {
+      "roll": {
+       "dp": false,
+       "max": 20,
+       "min": 20,
+       "unscalable": false,
+       "value": 20
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_attack_speed_+%",
+       "matchers": [
+        {
+         "string": "#% increased Attack Speed"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Attack Speed"
+        }
+       ],
+       "ref": "#% increased Attack Speed",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_210067635",
+          "crafted.stat_681332047"
+         ],
+         "desecrated": [
+          "desecrated.stat_210067635",
+          "desecrated.stat_681332047"
+         ],
+         "enchant": [
+          "enchant.stat_210067635"
+         ],
+         "explicit": [
+          "explicit.stat_210067635",
+          "explicit.stat_681332047"
+         ],
+         "fractured": [
+          "fractured.stat_210067635",
+          "fractured.stat_681332047"
+         ],
+         "implicit": [
+          "implicit.stat_681332047"
+         ],
+         "rune": [
+          "rune.stat_210067635",
+          "rune.stat_681332047"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Attack Speed"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 20,
+  "rarity": "Rare",
+  "rawText": "Item Class: Bows\nRarity: Rare\nDoom Storm\nRider Bow\n--------\nQuality: +20% (augmented)\nPhysical Damage: 36-61\nCritical Hit Chance: 5.00%\nAttacks per Second: 1.20\n--------\nSockets: S S\n--------\nItem Level: 80\n--------\n18% increased Physical Damage (rune)\n20% increased Attack Speed (rune)",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 18,
+       "min": 18,
+       "value": 18
+      },
+      "modifier": {
+       "info": {
+        "tags": [],
+        "type": "rune"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 18,
+          "min": 18,
+          "unscalable": false,
+          "value": 18
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_physical_damage_+%",
+          "matchers": [
+           {
+            "string": "#% increased Physical Damage"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Physical Damage"
+           },
+           {
+            "string": "No Physical Damage",
+            "value": -100
+           }
+          ],
+          "ref": "#% increased Physical Damage",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_1509134228"
+            ],
+            "desecrated": [
+             "desecrated.stat_1509134228"
+            ],
+            "enchant": [
+             "enchant.stat_1509134228"
+            ],
+            "explicit": [
+             "explicit.stat_1509134228"
+            ],
+            "fractured": [
+             "fractured.stat_1509134228"
+            ],
+            "rune": [
+             "rune.stat_1509134228"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Physical Damage"
+         }
+        },
+        {
+         "roll": {
+          "dp": false,
+          "max": 20,
+          "min": 20,
+          "unscalable": false,
+          "value": 20
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_attack_speed_+%",
+          "matchers": [
+           {
+            "string": "#% increased Attack Speed"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Attack Speed"
+           }
+          ],
+          "ref": "#% increased Attack Speed",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_210067635",
+             "crafted.stat_681332047"
+            ],
+            "desecrated": [
+             "desecrated.stat_210067635",
+             "desecrated.stat_681332047"
+            ],
+            "enchant": [
+             "enchant.stat_210067635"
+            ],
+            "explicit": [
+             "explicit.stat_210067635",
+             "explicit.stat_681332047"
+            ],
+            "fractured": [
+             "fractured.stat_210067635",
+             "fractured.stat_681332047"
+            ],
+            "implicit": [
+             "implicit.stat_681332047"
+            ],
+            "rune": [
+             "rune.stat_210067635",
+             "rune.stat_681332047"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Attack Speed"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 18,
+        "min": 18,
+        "unscalable": false,
+        "value": 18
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_physical_damage_+%",
+        "matchers": [
+         {
+          "string": "#% increased Physical Damage"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Physical Damage"
+         },
+         {
+          "string": "No Physical Damage",
+          "value": -100
+         }
+        ],
+        "ref": "#% increased Physical Damage",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_1509134228"
+          ],
+          "desecrated": [
+           "desecrated.stat_1509134228"
+          ],
+          "enchant": [
+           "enchant.stat_1509134228"
+          ],
+          "explicit": [
+           "explicit.stat_1509134228"
+          ],
+          "fractured": [
+           "fractured.stat_1509134228"
+          ],
+          "rune": [
+           "rune.stat_1509134228"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Physical Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_physical_damage_+%",
+     "matchers": [
+      {
+       "string": "#% increased Physical Damage"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Physical Damage"
+      },
+      {
+       "string": "No Physical Damage",
+       "value": -100
+      }
+     ],
+     "ref": "#% increased Physical Damage",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_1509134228"
+       ],
+       "desecrated": [
+        "desecrated.stat_1509134228"
+       ],
+       "enchant": [
+        "enchant.stat_1509134228"
+       ],
+       "explicit": [
+        "explicit.stat_1509134228"
+       ],
+       "fractured": [
+        "fractured.stat_1509134228"
+       ],
+       "rune": [
+        "rune.stat_1509134228"
+       ]
+      }
+     }
+    },
+    "type": "rune"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 20,
+       "min": 20,
+       "value": 20
+      },
+      "modifier": {
+       "info": {
+        "tags": [],
+        "type": "rune"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 18,
+          "min": 18,
+          "unscalable": false,
+          "value": 18
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_physical_damage_+%",
+          "matchers": [
+           {
+            "string": "#% increased Physical Damage"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Physical Damage"
+           },
+           {
+            "string": "No Physical Damage",
+            "value": -100
+           }
+          ],
+          "ref": "#% increased Physical Damage",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_1509134228"
+            ],
+            "desecrated": [
+             "desecrated.stat_1509134228"
+            ],
+            "enchant": [
+             "enchant.stat_1509134228"
+            ],
+            "explicit": [
+             "explicit.stat_1509134228"
+            ],
+            "fractured": [
+             "fractured.stat_1509134228"
+            ],
+            "rune": [
+             "rune.stat_1509134228"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Physical Damage"
+         }
+        },
+        {
+         "roll": {
+          "dp": false,
+          "max": 20,
+          "min": 20,
+          "unscalable": false,
+          "value": 20
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_attack_speed_+%",
+          "matchers": [
+           {
+            "string": "#% increased Attack Speed"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Attack Speed"
+           }
+          ],
+          "ref": "#% increased Attack Speed",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_210067635",
+             "crafted.stat_681332047"
+            ],
+            "desecrated": [
+             "desecrated.stat_210067635",
+             "desecrated.stat_681332047"
+            ],
+            "enchant": [
+             "enchant.stat_210067635"
+            ],
+            "explicit": [
+             "explicit.stat_210067635",
+             "explicit.stat_681332047"
+            ],
+            "fractured": [
+             "fractured.stat_210067635",
+             "fractured.stat_681332047"
+            ],
+            "implicit": [
+             "implicit.stat_681332047"
+            ],
+            "rune": [
+             "rune.stat_210067635",
+             "rune.stat_681332047"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Attack Speed"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 20,
+        "min": 20,
+        "unscalable": false,
+        "value": 20
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_attack_speed_+%",
+        "matchers": [
+         {
+          "string": "#% increased Attack Speed"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Attack Speed"
+         }
+        ],
+        "ref": "#% increased Attack Speed",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_210067635",
+           "crafted.stat_681332047"
+          ],
+          "desecrated": [
+           "desecrated.stat_210067635",
+           "desecrated.stat_681332047"
+          ],
+          "enchant": [
+           "enchant.stat_210067635"
+          ],
+          "explicit": [
+           "explicit.stat_210067635",
+           "explicit.stat_681332047"
+          ],
+          "fractured": [
+           "fractured.stat_210067635",
+           "fractured.stat_681332047"
+          ],
+          "implicit": [
+           "implicit.stat_681332047"
+          ],
+          "rune": [
+           "rune.stat_210067635",
+           "rune.stat_681332047"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Attack Speed"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_attack_speed_+%",
+     "matchers": [
+      {
+       "string": "#% increased Attack Speed"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Attack Speed"
+      }
+     ],
+     "ref": "#% increased Attack Speed",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_210067635",
+        "crafted.stat_681332047"
+       ],
+       "desecrated": [
+        "desecrated.stat_210067635",
+        "desecrated.stat_681332047"
+       ],
+       "enchant": [
+        "enchant.stat_210067635"
+       ],
+       "explicit": [
+        "explicit.stat_210067635",
+        "explicit.stat_681332047"
+       ],
+       "fractured": [
+        "fractured.stat_210067635",
+        "fractured.stat_681332047"
+       ],
+       "implicit": [
+        "implicit.stat_681332047"
+       ],
+       "rune": [
+        "rune.stat_210067635",
+        "rune.stat_681332047"
+       ]
+      }
+     }
+    },
+    "type": "rune"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.2,
+  "weaponCRIT": 5,
+  "weaponPHYSICAL": 48.5
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "ok": {
+  "areaLevel": 80,
+  "category": "MiscMapItem",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "MiscMapItem"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VbHRpbWF0dW1UcmlhbEl0ZW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/ca16daf7d4/UltimatumTrialItem.png",
+   "name": "アルティメイタムの刻印",
+   "namespace": "ITEM",
+   "refName": "Inscribed Ultimatum",
+   "tags": [
+    "ultimatum_trial"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "MiscMapItem"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VbHRpbWF0dW1UcmlhbEl0ZW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/ca16daf7d4/UltimatumTrialItem.png",
+    "name": "アルティメイタムの刻印",
+    "namespace": "ITEM",
+    "refName": "Inscribed Ultimatum",
+    "tags": [
+     "ultimatum_trial"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "アルティメイタムの刻印",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "アイテムクラス: Miscellaneous Map Items\nレアリティ: ノーマル\nアルティメイタムの刻印\n--------\nエリアレベル: 80\n試練数: 2\n勝利\n--------\nText.",
+  "statsByType": [],
+  "trials": {
+   "numberOfTrials": 2,
+   "ultimatumHint": "Victorious"
+  },
+  "unknownModifiers": []
+ }
+}

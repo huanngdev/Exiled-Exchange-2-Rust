@@ -1,0 +1,9 @@
+Classe do Item: Helmet
+Raridade: Normal
+Capuz da Dissimulação Runimor
+--------
+Evasão: 129
+--------
+Requer: Nível 41, 107 Destreza
+--------
+Nível do Item: 6

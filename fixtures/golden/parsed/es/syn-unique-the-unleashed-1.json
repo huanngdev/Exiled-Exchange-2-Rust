@@ -1,0 +1,372 @@
+{
+ "ok": {
+  "baseType": "Vestimenta reverenciada perfeccionada con runas",
+  "category": "Body Armour",
+  "influences": [],
+  "info": {
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0VuZHVyZmFlZHlyIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/b03dc32cda/Endurfaedyr.png",
+   "name": "El desatado",
+   "namespace": "UNIQUE",
+   "refName": "The Unleashed",
+   "tags": [
+    "str_int_armour",
+    "runeforged"
+   ],
+   "unique": {
+    "base": "Runemastered Revered Vestments"
+   },
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0VuZHVyZmFlZHlyIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/b03dc32cda/Endurfaedyr.png",
+    "name": "El desatado",
+    "namespace": "UNIQUE",
+    "refName": "The Unleashed",
+    "tags": [
+     "str_int_armour",
+     "runeforged"
+    ],
+    "unique": {
+     "base": "Runemastered Revered Vestments"
+    },
+    "w": 2
+   },
+   {
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0VuZHVyZmFlZHlyIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/b03dc32cda/Endurfaedyr.png",
+    "name": "El desatado",
+    "namespace": "UNIQUE",
+    "refName": "The Unleashed",
+    "tags": [
+     "str_int_armour",
+     "runeforged"
+    ],
+    "unique": {
+     "base": "Runemastered Revered Vestments"
+    },
+    "w": 2
+   },
+   {
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0VuZHVyZmFlZHlyIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/b03dc32cda/Endurfaedyr.png",
+    "name": "El desatado",
+    "namespace": "UNIQUE",
+    "refName": "The Unleashed",
+    "tags": [
+     "str_int_armour",
+     "runeforged"
+    ],
+    "unique": {
+     "base": "Runemastered Revered Vestments"
+    },
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 4,
+  "name": "El desatado",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Caster",
+      "Defences"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 31,
+       "min": 6,
+       "unscalable": false,
+       "value": 13
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_avoid_projectiles_%_chance",
+       "matchers": [
+        {
+         "string": "#% de probabilidad de evitar los proyectiles"
+        },
+        {
+         "string": "Evitas los proyectiles",
+         "value": 100
+        }
+       ],
+       "ref": "#% chance to avoid Projectiles",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3452269808"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% de probabilidad de evitar los proyectiles"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Attack",
+      "Caster"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 43,
+       "min": 30,
+       "unscalable": false,
+       "value": 43
+      },
+      "stat": {
+       "better": 1,
+       "id": "low_life_threshold_%_override",
+       "matchers": [
+        {
+         "string": "Se considera que tienes la vida baja si tienes el #% de tu vida máxima o menos"
+        }
+       ],
+       "ref": "You are considered on Low Life while at #% of maximum Life or below instead",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_356835700"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Se considera que tienes la vida baja si tienes el #% de tu vida máxima o menos"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Clase de objeto: Body Armour\nRareza: Único\nEl desatado\nVestimenta reverenciada perfeccionada con runas\n--------\nArmadura: 232 (augmented)\nEscudo de energía: 64\n--------\nNivel de objeto: 4\n--------\n{ Mod. único — Caster, Defences }\n+13(6-31)% de probabilidad de evitar los proyectiles\n{ Mod. único — Attack, Caster }\nSe considera que tienes la vida baja si tienes el 43(30-43)% de tu vida máxima o menos",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 31,
+       "min": 6,
+       "value": 13
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Caster",
+         "Defences"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 31,
+          "min": 6,
+          "unscalable": false,
+          "value": 13
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_avoid_projectiles_%_chance",
+          "matchers": [
+           {
+            "string": "#% de probabilidad de evitar los proyectiles"
+           },
+           {
+            "string": "Evitas los proyectiles",
+            "value": 100
+           }
+          ],
+          "ref": "#% chance to avoid Projectiles",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3452269808"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% de probabilidad de evitar los proyectiles"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 31,
+        "min": 6,
+        "unscalable": false,
+        "value": 13
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_avoid_projectiles_%_chance",
+        "matchers": [
+         {
+          "string": "#% de probabilidad de evitar los proyectiles"
+         },
+         {
+          "string": "Evitas los proyectiles",
+          "value": 100
+         }
+        ],
+        "ref": "#% chance to avoid Projectiles",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3452269808"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% de probabilidad de evitar los proyectiles"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_avoid_projectiles_%_chance",
+     "matchers": [
+      {
+       "string": "#% de probabilidad de evitar los proyectiles"
+      },
+      {
+       "string": "Evitas los proyectiles",
+       "value": 100
+      }
+     ],
+     "ref": "#% chance to avoid Projectiles",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3452269808"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 43,
+       "min": 30,
+       "value": 43
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attack",
+         "Caster"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 43,
+          "min": 30,
+          "unscalable": false,
+          "value": 43
+         },
+         "stat": {
+          "better": 1,
+          "id": "low_life_threshold_%_override",
+          "matchers": [
+           {
+            "string": "Se considera que tienes la vida baja si tienes el #% de tu vida máxima o menos"
+           }
+          ],
+          "ref": "You are considered on Low Life while at #% of maximum Life or below instead",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_356835700"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Se considera que tienes la vida baja si tienes el #% de tu vida máxima o menos"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 43,
+        "min": 30,
+        "unscalable": false,
+        "value": 43
+       },
+       "stat": {
+        "better": 1,
+        "id": "low_life_threshold_%_override",
+        "matchers": [
+         {
+          "string": "Se considera que tienes la vida baja si tienes el #% de tu vida máxima o menos"
+         }
+        ],
+        "ref": "You are considered on Low Life while at #% of maximum Life or below instead",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_356835700"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Se considera que tienes la vida baja si tienes el #% de tu vida máxima o menos"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "low_life_threshold_%_override",
+     "matchers": [
+      {
+       "string": "Se considera que tienes la vida baja si tienes el #% de tu vida máxima o menos"
+      }
+     ],
+     "ref": "You are considered on Low Life while at #% of maximum Life or below instead",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_356835700"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

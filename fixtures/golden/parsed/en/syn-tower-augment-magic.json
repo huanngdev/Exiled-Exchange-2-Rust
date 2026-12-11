@@ -1,0 +1,633 @@
+{
+ "ok": {
+  "category": "TowerAugment",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "TowerAugment"
+   },
+   "h": 1,
+   "icon": "%NOT_FOUND%",
+   "name": "Expedition Tablet",
+   "namespace": "ITEM",
+   "refName": "Expedition Tablet",
+   "tags": [
+    "tower_augment_expedition",
+    "tower_augment"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "TowerAugment"
+    },
+    "h": 1,
+    "icon": "%NOT_FOUND%",
+    "name": "Expedition Tablet",
+    "namespace": "ITEM",
+    "refName": "Expedition Tablet",
+    "tags": [
+     "tower_augment_expedition",
+     "tower_augment"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 36,
+  "name": "Expedition Tablet",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Caster"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 22,
+       "min": 19,
+       "unscalable": false,
+       "value": 19
+      },
+      "stat": {
+       "better": 1,
+       "id": "additional_dexterity",
+       "matchers": [
+        {
+         "string": "# to Dexterity"
+        }
+       ],
+       "ref": "# to Dexterity",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3261801346"
+         ],
+         "desecrated": [
+          "desecrated.stat_3261801346"
+         ],
+         "enchant": [
+          "enchant.stat_3261801346"
+         ],
+         "explicit": [
+          "explicit.stat_3261801346"
+         ],
+         "fractured": [
+          "fractured.stat_3261801346"
+         ],
+         "implicit": [
+          "implicit.stat_3261801346"
+         ],
+         "rune": [
+          "rune.stat_3261801346"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to Dexterity"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name22",
+     "tags": [
+      "Defences",
+      "Damage"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 6,
+       "min": 4,
+       "unscalable": false,
+       "value": 5
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_ritual_rare_monsters_+%",
+       "matchers": [
+        {
+         "string": "Revived Monsters from Ritual Altars have #% increased chance to be Rare"
+        },
+        {
+         "string": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare"
+        },
+        {
+         "string": "Revived Monsters from Ritual Altars in Area have #% increased chance to be Rare"
+        },
+        {
+         "negate": true,
+         "string": "Revived Monsters from Ritual Altars have #% reduced chance to be Rare"
+        },
+        {
+         "negate": true,
+         "string": "Revived Monsters from Ritual Altars in Map have #% reduced chance to be Rare"
+        },
+        {
+         "negate": true,
+         "string": "Revived Monsters from Ritual Altars in Area have #% reduced chance to be Rare"
+        }
+       ],
+       "ref": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3979184174"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name32",
+     "tags": [
+      "Caster",
+      "Resistance"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 44,
+       "min": 30,
+       "unscalable": false,
+       "value": 35
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_charges_added_+%",
+       "matchers": [
+        {
+         "string": "#% increased Charges gained"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Charges gained"
+        }
+       ],
+       "ref": "#% increased Charges gained",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3196823591"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Charges gained"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Item Class: TowerAugment\nRarity: Magic\nPulsing Expedition Tablet of Warmth\n--------\nItem Level: 36\n--------\n{ Implicit Modifier — Caster }\n19(19-22) to Dexterity\n--------\n{ Prefix Modifier \"Name22\" (Tier: 8) — Defences, Damage }\nRevived Monsters from Ritual Altars in Map have 5(4-6)% increased chance to be Rare\n{ Suffix Modifier \"Name32\" (Tier: 4) — Caster, Resistance }\n+35(30-44)% increased Charges gained",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 22,
+       "min": 19,
+       "value": 19
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Caster"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 22,
+          "min": 19,
+          "unscalable": false,
+          "value": 19
+         },
+         "stat": {
+          "better": 1,
+          "id": "additional_dexterity",
+          "matchers": [
+           {
+            "string": "# to Dexterity"
+           }
+          ],
+          "ref": "# to Dexterity",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3261801346"
+            ],
+            "desecrated": [
+             "desecrated.stat_3261801346"
+            ],
+            "enchant": [
+             "enchant.stat_3261801346"
+            ],
+            "explicit": [
+             "explicit.stat_3261801346"
+            ],
+            "fractured": [
+             "fractured.stat_3261801346"
+            ],
+            "implicit": [
+             "implicit.stat_3261801346"
+            ],
+            "rune": [
+             "rune.stat_3261801346"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Dexterity"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 22,
+        "min": 19,
+        "unscalable": false,
+        "value": 19
+       },
+       "stat": {
+        "better": 1,
+        "id": "additional_dexterity",
+        "matchers": [
+         {
+          "string": "# to Dexterity"
+         }
+        ],
+        "ref": "# to Dexterity",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3261801346"
+          ],
+          "desecrated": [
+           "desecrated.stat_3261801346"
+          ],
+          "enchant": [
+           "enchant.stat_3261801346"
+          ],
+          "explicit": [
+           "explicit.stat_3261801346"
+          ],
+          "fractured": [
+           "fractured.stat_3261801346"
+          ],
+          "implicit": [
+           "implicit.stat_3261801346"
+          ],
+          "rune": [
+           "rune.stat_3261801346"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to Dexterity"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "additional_dexterity",
+     "matchers": [
+      {
+       "string": "# to Dexterity"
+      }
+     ],
+     "ref": "# to Dexterity",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3261801346"
+       ],
+       "desecrated": [
+        "desecrated.stat_3261801346"
+       ],
+       "enchant": [
+        "enchant.stat_3261801346"
+       ],
+       "explicit": [
+        "explicit.stat_3261801346"
+       ],
+       "fractured": [
+        "fractured.stat_3261801346"
+       ],
+       "implicit": [
+        "implicit.stat_3261801346"
+       ],
+       "rune": [
+        "rune.stat_3261801346"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 6,
+       "min": 4,
+       "value": 5
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name22",
+        "tags": [
+         "Defences",
+         "Damage"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 6,
+          "min": 4,
+          "unscalable": false,
+          "value": 5
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_ritual_rare_monsters_+%",
+          "matchers": [
+           {
+            "string": "Revived Monsters from Ritual Altars have #% increased chance to be Rare"
+           },
+           {
+            "string": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare"
+           },
+           {
+            "string": "Revived Monsters from Ritual Altars in Area have #% increased chance to be Rare"
+           },
+           {
+            "negate": true,
+            "string": "Revived Monsters from Ritual Altars have #% reduced chance to be Rare"
+           },
+           {
+            "negate": true,
+            "string": "Revived Monsters from Ritual Altars in Map have #% reduced chance to be Rare"
+           },
+           {
+            "negate": true,
+            "string": "Revived Monsters from Ritual Altars in Area have #% reduced chance to be Rare"
+           }
+          ],
+          "ref": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3979184174"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 6,
+        "min": 4,
+        "unscalable": false,
+        "value": 5
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_ritual_rare_monsters_+%",
+        "matchers": [
+         {
+          "string": "Revived Monsters from Ritual Altars have #% increased chance to be Rare"
+         },
+         {
+          "string": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare"
+         },
+         {
+          "string": "Revived Monsters from Ritual Altars in Area have #% increased chance to be Rare"
+         },
+         {
+          "negate": true,
+          "string": "Revived Monsters from Ritual Altars have #% reduced chance to be Rare"
+         },
+         {
+          "negate": true,
+          "string": "Revived Monsters from Ritual Altars in Map have #% reduced chance to be Rare"
+         },
+         {
+          "negate": true,
+          "string": "Revived Monsters from Ritual Altars in Area have #% reduced chance to be Rare"
+         }
+        ],
+        "ref": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3979184174"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_ritual_rare_monsters_+%",
+     "matchers": [
+      {
+       "string": "Revived Monsters from Ritual Altars have #% increased chance to be Rare"
+      },
+      {
+       "string": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare"
+      },
+      {
+       "string": "Revived Monsters from Ritual Altars in Area have #% increased chance to be Rare"
+      },
+      {
+       "negate": true,
+       "string": "Revived Monsters from Ritual Altars have #% reduced chance to be Rare"
+      },
+      {
+       "negate": true,
+       "string": "Revived Monsters from Ritual Altars in Map have #% reduced chance to be Rare"
+      },
+      {
+       "negate": true,
+       "string": "Revived Monsters from Ritual Altars in Area have #% reduced chance to be Rare"
+      }
+     ],
+     "ref": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3979184174"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 44,
+       "min": 30,
+       "value": 35
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name32",
+        "tags": [
+         "Caster",
+         "Resistance"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 44,
+          "min": 30,
+          "unscalable": false,
+          "value": 35
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_charges_added_+%",
+          "matchers": [
+           {
+            "string": "#% increased Charges gained"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Charges gained"
+           }
+          ],
+          "ref": "#% increased Charges gained",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3196823591"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Charges gained"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 44,
+        "min": 30,
+        "unscalable": false,
+        "value": 35
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_charges_added_+%",
+        "matchers": [
+         {
+          "string": "#% increased Charges gained"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Charges gained"
+         }
+        ],
+        "ref": "#% increased Charges gained",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3196823591"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Charges gained"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_charges_added_+%",
+     "matchers": [
+      {
+       "string": "#% increased Charges gained"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Charges gained"
+      }
+     ],
+     "ref": "#% increased Charges gained",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3196823591"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

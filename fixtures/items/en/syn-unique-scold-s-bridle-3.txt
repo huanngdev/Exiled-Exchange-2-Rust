@@ -1,0 +1,13 @@
+Item Class: Helmet
+Rarity: Unique
+Scold's Bridle
+Jade Tiara
+--------
+Energy Shield: 73
+--------
+Item Level: 79
+--------
+{ Unique Modifier — Attack, Speed }
+You lose 34(25-48)% of maximum Energy Shield per second
+{ Unique Modifier — Caster }
+Maximum Quality is 32(25-44)%

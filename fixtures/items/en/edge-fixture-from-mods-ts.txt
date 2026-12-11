@@ -1,0 +1,17 @@
+Item Class: Bows
+Rarity: Rare
+Doom Storm
+Rider Bow
+--------
+Item Level: 80
+--------
+{ Prefix Modifier "Crackling" (Tier: 7) — Damage, Elemental, Lightning, Attack }
+Adds 1(1-4) to 50(46-66) Lightning Damage
+{ Suffix Modifier "of the Brute" (Tier: 8) — Attribute }
++8(5-8) to Strength
+{ Fractured Prefix Modifier "Electrocuting" (Tier: 2) — Damage, Elemental, Lightning, Attack }
+Adds 10(1-16) to 273(239-300) Lightning Damage
+{ Desecrated Suffix Modifier "of Siphoning" (Tier: 3) — Mana }
+Gain 21(21-27) Mana per enemy killed
+{ Master Crafted Prefix Modifier "Overpowering" (Tier: 2) — Damage, Elemental, Attack }
+109(100-119)% increased Elemental Damage with Attacks

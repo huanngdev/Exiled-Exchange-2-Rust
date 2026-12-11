@@ -1,0 +1,26 @@
+Item Class: Crossbow
+Rarity: Rare
+Doom Storm
+Runeforged Makeshift Crossbow
+--------
+Physical Damage: 9-75 (augmented)
+Elemental Damage: 18-38 (fire), 3-19 (cold)
+Critical Hit Chance: 7.37%
+Attacks per Second: 1.57
+Reload Time: 0.65
+--------
+Requires: Level 3, 53 Intelligence
+--------
+Item Level: 42
+--------
+{ Implicit Modifier — Speed, Life }
+37(28-53)% increased Charm Charges used
+--------
+{ Prefix Modifier "Name79" (Tier: 6) — Resistance, Mana }
+15.1(14.3-18.7) to Level of all Fire Spell Skills
+{ Suffix Modifier "Name35" (Tier: 8) — Caster, Damage }
+Notable Passive Skills in Radius also grant +25(4-28)% increased Charm Charges gained
+{ Suffix Modifier "Name73" (Tier: 4) — Speed, Life }
+Small Passive Skills in Radius also grant 26(23-36)% increased Warcry Speed
+{ Suffix Modifier "Name92" (Tier: 3) — Elemental, Resistance }
++27(10-27)% increased Attack Speed while on Full Mana

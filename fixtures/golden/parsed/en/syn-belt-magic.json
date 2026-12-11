@@ -1,0 +1,540 @@
+{
+ "ok": {
+  "category": "Belt",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Belt"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvQmFzZXR5cGVzL0ludm9raW5nQmVsdCIsInciOjIsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/a7bacaf6d5/InvokingBelt.png",
+   "name": "Invoking Belt",
+   "namespace": "ITEM",
+   "refName": "Invoking Belt",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Belt"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvQmFzZXR5cGVzL0ludm9raW5nQmVsdCIsInciOjIsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/a7bacaf6d5/InvokingBelt.png",
+    "name": "Invoking Belt",
+    "namespace": "ITEM",
+    "refName": "Invoking Belt",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 52,
+  "name": "Invoking Belt",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attribute",
+      "Resistance"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 30.2,
+       "min": 13.6,
+       "unscalable": false,
+       "value": 23.1
+      },
+      "stat": {
+       "better": 1,
+       "id": "skill_additional_fissure_chance_%",
+       "matchers": [
+        {
+         "string": "Skills which create Fissures have a #% chance to create an additional Fissure"
+        }
+       ],
+       "ref": "Skills which create Fissures have a #% chance to create an additional Fissure",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2544540062"
+         ],
+         "explicit": [
+          "explicit.stat_2544540062"
+         ],
+         "implicit": [
+          "implicit.stat_2544540062"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Skills which create Fissures have a #% chance to create an additional Fissure"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name67",
+     "tags": [
+      "Resistance",
+      "Damage"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 9.7,
+       "min": 6.5,
+       "unscalable": false,
+       "value": 7.7
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_historic_abyss_jewel_conquered_small_passives_grant_stun_threshold_+%",
+       "matchers": [
+        {
+         "string": "Conquered Small Passive Skills also grant #% increased Stun Threshold"
+        },
+        {
+         "negate": true,
+         "string": "Conquered Small Passive Skills also grant #% reduced Stun Threshold"
+        }
+       ],
+       "ref": "Conquered Small Passive Skills also grant #% increased Stun Threshold",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2475870935"
+         ],
+         "explicit": [
+          "explicit.stat_2475870935"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Conquered Small Passive Skills also grant #% increased Stun Threshold"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name1",
+     "tags": [
+      "Defences"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 37,
+       "min": 13,
+       "unscalable": false,
+       "value": 24
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant #% increased Damage while Shapeshifted"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Damage while Shapeshifted",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_266564538"
+         ],
+         "explicit": [
+          "explicit.stat_266564538"
+         ],
+         "fractured": [
+          "fractured.stat_266564538"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant #% increased Damage while Shapeshifted"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 6,
+  "rarity": "Magic",
+  "rawText": "Item Class: Belt\nRarity: Magic\nPulsing Invoking Belt of Warmth\n--------\nQuality: +6% (augmented)\nCharm Slots: 3\n--------\nItem Level: 52\n--------\n{ Implicit Modifier — Attribute, Resistance }\nSkills which create Fissures have a 23.1(13.6-30.2)% chance to create an additional Fissure\n--------\n{ Prefix Modifier \"Name67\" (Tier: 4) — Resistance, Damage }\nConquered Small Passive Skills also grant 7.7(6.5-9.7)% increased Stun Threshold\n{ Suffix Modifier \"Name1\" (Tier: 8) — Defences }\nSmall Passive Skills in Radius also grant 24(13-37)% increased Damage while Shapeshifted",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 30.2,
+       "min": 13.6,
+       "value": 23.1
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute",
+         "Resistance"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 30.2,
+          "min": 13.6,
+          "unscalable": false,
+          "value": 23.1
+         },
+         "stat": {
+          "better": 1,
+          "id": "skill_additional_fissure_chance_%",
+          "matchers": [
+           {
+            "string": "Skills which create Fissures have a #% chance to create an additional Fissure"
+           }
+          ],
+          "ref": "Skills which create Fissures have a #% chance to create an additional Fissure",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2544540062"
+            ],
+            "explicit": [
+             "explicit.stat_2544540062"
+            ],
+            "implicit": [
+             "implicit.stat_2544540062"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Skills which create Fissures have a #% chance to create an additional Fissure"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 30.2,
+        "min": 13.6,
+        "unscalable": false,
+        "value": 23.1
+       },
+       "stat": {
+        "better": 1,
+        "id": "skill_additional_fissure_chance_%",
+        "matchers": [
+         {
+          "string": "Skills which create Fissures have a #% chance to create an additional Fissure"
+         }
+        ],
+        "ref": "Skills which create Fissures have a #% chance to create an additional Fissure",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2544540062"
+          ],
+          "explicit": [
+           "explicit.stat_2544540062"
+          ],
+          "implicit": [
+           "implicit.stat_2544540062"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Skills which create Fissures have a #% chance to create an additional Fissure"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "skill_additional_fissure_chance_%",
+     "matchers": [
+      {
+       "string": "Skills which create Fissures have a #% chance to create an additional Fissure"
+      }
+     ],
+     "ref": "Skills which create Fissures have a #% chance to create an additional Fissure",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2544540062"
+       ],
+       "explicit": [
+        "explicit.stat_2544540062"
+       ],
+       "implicit": [
+        "implicit.stat_2544540062"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 9.7,
+       "min": 6.5,
+       "value": 7.7
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name67",
+        "tags": [
+         "Resistance",
+         "Damage"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 9.7,
+          "min": 6.5,
+          "unscalable": false,
+          "value": 7.7
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_historic_abyss_jewel_conquered_small_passives_grant_stun_threshold_+%",
+          "matchers": [
+           {
+            "string": "Conquered Small Passive Skills also grant #% increased Stun Threshold"
+           },
+           {
+            "negate": true,
+            "string": "Conquered Small Passive Skills also grant #% reduced Stun Threshold"
+           }
+          ],
+          "ref": "Conquered Small Passive Skills also grant #% increased Stun Threshold",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2475870935"
+            ],
+            "explicit": [
+             "explicit.stat_2475870935"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Conquered Small Passive Skills also grant #% increased Stun Threshold"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 9.7,
+        "min": 6.5,
+        "unscalable": false,
+        "value": 7.7
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_historic_abyss_jewel_conquered_small_passives_grant_stun_threshold_+%",
+        "matchers": [
+         {
+          "string": "Conquered Small Passive Skills also grant #% increased Stun Threshold"
+         },
+         {
+          "negate": true,
+          "string": "Conquered Small Passive Skills also grant #% reduced Stun Threshold"
+         }
+        ],
+        "ref": "Conquered Small Passive Skills also grant #% increased Stun Threshold",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2475870935"
+          ],
+          "explicit": [
+           "explicit.stat_2475870935"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Conquered Small Passive Skills also grant #% increased Stun Threshold"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_historic_abyss_jewel_conquered_small_passives_grant_stun_threshold_+%",
+     "matchers": [
+      {
+       "string": "Conquered Small Passive Skills also grant #% increased Stun Threshold"
+      },
+      {
+       "negate": true,
+       "string": "Conquered Small Passive Skills also grant #% reduced Stun Threshold"
+      }
+     ],
+     "ref": "Conquered Small Passive Skills also grant #% increased Stun Threshold",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2475870935"
+       ],
+       "explicit": [
+        "explicit.stat_2475870935"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 37,
+       "min": 13,
+       "value": 24
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name1",
+        "tags": [
+         "Defences"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 37,
+          "min": 13,
+          "unscalable": false,
+          "value": 24
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant #% increased Damage while Shapeshifted"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Damage while Shapeshifted",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_266564538"
+            ],
+            "explicit": [
+             "explicit.stat_266564538"
+            ],
+            "fractured": [
+             "fractured.stat_266564538"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant #% increased Damage while Shapeshifted"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 37,
+        "min": 13,
+        "unscalable": false,
+        "value": 24
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant #% increased Damage while Shapeshifted"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Damage while Shapeshifted",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_266564538"
+          ],
+          "explicit": [
+           "explicit.stat_266564538"
+          ],
+          "fractured": [
+           "fractured.stat_266564538"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant #% increased Damage while Shapeshifted"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant #% increased Damage while Shapeshifted"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Damage while Shapeshifted",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_266564538"
+       ],
+       "explicit": [
+        "explicit.stat_266564538"
+       ],
+       "fractured": [
+        "fractured.stat_266564538"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

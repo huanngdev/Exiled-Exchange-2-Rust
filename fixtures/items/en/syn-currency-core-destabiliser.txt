@@ -1,0 +1,7 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Core Destabiliser
+--------
+Stack Size: 4,6/40
+--------
+Something happens when used.

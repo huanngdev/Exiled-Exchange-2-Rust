@@ -1,0 +1,9 @@
+Item Class: Gloves
+Rarity: Normal
+Superior Elegant Mitts
+--------
+Armour: 130
+--------
+Requires: Level 23, 146 Dexterity
+--------
+Item Level: 53

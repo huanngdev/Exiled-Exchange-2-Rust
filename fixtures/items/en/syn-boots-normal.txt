@@ -1,0 +1,9 @@
+Item Class: Boots
+Rarity: Normal
+Superior Rawhide Boots
+--------
+Evasion Rating: 15
+--------
+Requires: Level 12, 26 Intelligence
+--------
+Item Level: 46

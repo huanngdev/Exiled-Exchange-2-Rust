@@ -1,0 +1,555 @@
+{
+ "ok": {
+  "armourAR": 79,
+  "armourBLOCK": 32,
+  "armourEV": 72,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": null,
+  "category": "Shield",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ar": [
+     79,
+     79
+    ],
+    "ev": [
+     72,
+     72
+    ]
+   },
+   "craftable": {
+    "category": "Shield"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1NoaWVsZDA0IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/b38b1a21b7/Shield04.png",
+   "name": "Runengeschmiedete Polierte Tartsche",
+   "namespace": "ITEM",
+   "refName": "Runeforged Polished Targe",
+   "tags": [
+    "str_dex_armour",
+    "str_dex_shield",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ar": [
+      79,
+      79
+     ],
+     "ev": [
+      72,
+      72
+     ]
+    },
+    "craftable": {
+     "category": "Shield"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9TaGllbGRzL1NoaWVsZDA0IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/b38b1a21b7/Shield04.png",
+    "name": "Runengeschmiedete Polierte Tartsche",
+    "namespace": "ITEM",
+    "refName": "Runeforged Polished Targe",
+    "tags": [
+     "str_dex_armour",
+     "str_dex_shield",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 67,
+  "name": "Runengeschmiedete Polierte Tartsche",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Mana",
+      "Speed"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 29,
+       "min": 27,
+       "unscalable": false,
+       "value": 27
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_expedition_number_of_monster_markers_+%",
+       "matchers": [
+        {
+         "string": "Gebiet enthält #% erhöhte Anzahl von Markierungen für Monster"
+        },
+        {
+         "negate": true,
+         "string": "Gebiet enthält #% verringerte Anzahl von Markierungen für Monster"
+        }
+       ],
+       "ref": "Area contains #% increased number of Monster Markers",
+       "trade": {
+        "ids": {
+         "implicit": [
+          "implicit.stat_1915989164"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Gebiet enthält #% erhöhte Anzahl von Markierungen für Monster"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name86",
+     "tags": [
+      "Life",
+      "Resistance"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 29,
+       "min": 6,
+       "unscalable": false,
+       "value": 14
+      },
+      "stat": {
+       "better": 1,
+       "id": "physical_damage_taken_%_as_lightning",
+       "matchers": [
+        {
+         "string": "Erleidet #% des physischen Schadens von Treffern als Blitzschaden"
+        }
+       ],
+       "ref": "#% of Physical damage from Hits taken as Lightning damage",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_425242359"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Erleidet #% des physischen Schadens von Treffern als Blitzschaden"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name40",
+     "tags": [
+      "Defences",
+      "Life"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 28,
+       "min": 15.5,
+       "unscalable": false,
+       "value": 21.5
+      },
+      "stat": {
+       "better": 1,
+       "id": "allies_in_presence_attack_minimum_added_fire_damage",
+       "matchers": [
+        {
+         "string": "Verbündete in Eurer Präsenz verursachen # bis # zusätzlichen Feuer-Angriffsschaden"
+        }
+       ],
+       "ref": "Allies in your Presence deal # to # added Attack Fire Damage",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_849987426"
+         ],
+         "explicit": [
+          "explicit.stat_849987426"
+         ],
+         "fractured": [
+          "fractured.stat_849987426"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Verbündete in Eurer Präsenz verursachen # bis # zusätzlichen Feuer-Angriffsschaden"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Gegenstandsklasse: Shield\nSeltenheit: Magisch\nPulsing Runengeschmiedete Polierte Tartsche of Nourishment\n--------\nRüstung: 79\nAusweichwert: 72\nBlockchance: 32%\n--------\nErfordert: Stufe 48, 80 Stärke\n--------\nGegenstandsstufe: 67\n--------\n{ Impliziter Modifikator — Mana, Speed }\nGebiet enthält 27(27-29)% erhöhte Anzahl von Markierungen für Monster\n--------\n{ Präfix-Modifikator \"Name86\" (Level: 7) — Life, Resistance }\nErleidet 14(6-29)% des physischen Schadens von Treffern als Blitzschaden\n{ Suffix-Modifikator \"Name40\" (Level: 2) — Defences, Life }\nVerbündete in Eurer Präsenz verursachen +15(4-28) bis 28(27-28) zusätzlichen Feuer-Angriffsschaden",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 48,
+   "str": 80
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 29,
+       "min": 27,
+       "value": 27
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Mana",
+         "Speed"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 29,
+          "min": 27,
+          "unscalable": false,
+          "value": 27
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_expedition_number_of_monster_markers_+%",
+          "matchers": [
+           {
+            "string": "Gebiet enthält #% erhöhte Anzahl von Markierungen für Monster"
+           },
+           {
+            "negate": true,
+            "string": "Gebiet enthält #% verringerte Anzahl von Markierungen für Monster"
+           }
+          ],
+          "ref": "Area contains #% increased number of Monster Markers",
+          "trade": {
+           "ids": {
+            "implicit": [
+             "implicit.stat_1915989164"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Gebiet enthält #% erhöhte Anzahl von Markierungen für Monster"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 29,
+        "min": 27,
+        "unscalable": false,
+        "value": 27
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_expedition_number_of_monster_markers_+%",
+        "matchers": [
+         {
+          "string": "Gebiet enthält #% erhöhte Anzahl von Markierungen für Monster"
+         },
+         {
+          "negate": true,
+          "string": "Gebiet enthält #% verringerte Anzahl von Markierungen für Monster"
+         }
+        ],
+        "ref": "Area contains #% increased number of Monster Markers",
+        "trade": {
+         "ids": {
+          "implicit": [
+           "implicit.stat_1915989164"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Gebiet enthält #% erhöhte Anzahl von Markierungen für Monster"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_expedition_number_of_monster_markers_+%",
+     "matchers": [
+      {
+       "string": "Gebiet enthält #% erhöhte Anzahl von Markierungen für Monster"
+      },
+      {
+       "negate": true,
+       "string": "Gebiet enthält #% verringerte Anzahl von Markierungen für Monster"
+      }
+     ],
+     "ref": "Area contains #% increased number of Monster Markers",
+     "trade": {
+      "ids": {
+       "implicit": [
+        "implicit.stat_1915989164"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 29,
+       "min": 6,
+       "value": 14
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name86",
+        "tags": [
+         "Life",
+         "Resistance"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 29,
+          "min": 6,
+          "unscalable": false,
+          "value": 14
+         },
+         "stat": {
+          "better": 1,
+          "id": "physical_damage_taken_%_as_lightning",
+          "matchers": [
+           {
+            "string": "Erleidet #% des physischen Schadens von Treffern als Blitzschaden"
+           }
+          ],
+          "ref": "#% of Physical damage from Hits taken as Lightning damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_425242359"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Erleidet #% des physischen Schadens von Treffern als Blitzschaden"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 29,
+        "min": 6,
+        "unscalable": false,
+        "value": 14
+       },
+       "stat": {
+        "better": 1,
+        "id": "physical_damage_taken_%_as_lightning",
+        "matchers": [
+         {
+          "string": "Erleidet #% des physischen Schadens von Treffern als Blitzschaden"
+         }
+        ],
+        "ref": "#% of Physical damage from Hits taken as Lightning damage",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_425242359"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Erleidet #% des physischen Schadens von Treffern als Blitzschaden"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "physical_damage_taken_%_as_lightning",
+     "matchers": [
+      {
+       "string": "Erleidet #% des physischen Schadens von Treffern als Blitzschaden"
+      }
+     ],
+     "ref": "#% of Physical damage from Hits taken as Lightning damage",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_425242359"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 28,
+       "min": 15.5,
+       "value": 21.5
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name40",
+        "tags": [
+         "Defences",
+         "Life"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 28,
+          "min": 15.5,
+          "unscalable": false,
+          "value": 21.5
+         },
+         "stat": {
+          "better": 1,
+          "id": "allies_in_presence_attack_minimum_added_fire_damage",
+          "matchers": [
+           {
+            "string": "Verbündete in Eurer Präsenz verursachen # bis # zusätzlichen Feuer-Angriffsschaden"
+           }
+          ],
+          "ref": "Allies in your Presence deal # to # added Attack Fire Damage",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_849987426"
+            ],
+            "explicit": [
+             "explicit.stat_849987426"
+            ],
+            "fractured": [
+             "fractured.stat_849987426"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Verbündete in Eurer Präsenz verursachen # bis # zusätzlichen Feuer-Angriffsschaden"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 28,
+        "min": 15.5,
+        "unscalable": false,
+        "value": 21.5
+       },
+       "stat": {
+        "better": 1,
+        "id": "allies_in_presence_attack_minimum_added_fire_damage",
+        "matchers": [
+         {
+          "string": "Verbündete in Eurer Präsenz verursachen # bis # zusätzlichen Feuer-Angriffsschaden"
+         }
+        ],
+        "ref": "Allies in your Presence deal # to # added Attack Fire Damage",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_849987426"
+          ],
+          "explicit": [
+           "explicit.stat_849987426"
+          ],
+          "fractured": [
+           "fractured.stat_849987426"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Verbündete in Eurer Präsenz verursachen # bis # zusätzlichen Feuer-Angriffsschaden"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "allies_in_presence_attack_minimum_added_fire_damage",
+     "matchers": [
+      {
+       "string": "Verbündete in Eurer Präsenz verursachen # bis # zusätzlichen Feuer-Angriffsschaden"
+      }
+     ],
+     "ref": "Allies in your Presence deal # to # added Attack Fire Damage",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_849987426"
+       ],
+       "explicit": [
+        "explicit.stat_849987426"
+       ],
+       "fractured": [
+        "fractured.stat_849987426"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

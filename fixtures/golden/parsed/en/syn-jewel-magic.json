@@ -1,0 +1,645 @@
+{
+ "ok": {
+  "category": "Jewel",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Jewel"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RpbWVsb3N0RGlhbW9uZEpld2VsIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/1f62c0f62a/TimelostDiamondJewel.png",
+   "name": "Time-Lost Diamond",
+   "namespace": "ITEM",
+   "refName": "Time-Lost Diamond",
+   "tags": [
+    "jewel",
+    "not_for_sale",
+    "str_radius_jewel",
+    "dex_radius_jewel",
+    "int_radius_jewel",
+    "radius_jewel"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Jewel"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RpbWVsb3N0RGlhbW9uZEpld2VsIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/1f62c0f62a/TimelostDiamondJewel.png",
+    "name": "Time-Lost Diamond",
+    "namespace": "ITEM",
+    "refName": "Time-Lost Diamond",
+    "tags": [
+     "jewel",
+     "not_for_sale",
+     "str_radius_jewel",
+     "dex_radius_jewel",
+     "int_radius_jewel",
+     "radius_jewel"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 74,
+  "name": "Time-Lost Diamond",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Life",
+      "Attack"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 35,
+       "min": 12,
+       "unscalable": false,
+       "value": 31
+      },
+      "stat": {
+       "better": 1,
+       "id": "maximum_mana_+%",
+       "matchers": [
+        {
+         "string": "#% increased maximum Mana"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced maximum Mana"
+        }
+       ],
+       "ref": "#% increased maximum Mana",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_2748665614"
+         ],
+         "desecrated": [
+          "desecrated.stat_2748665614"
+         ],
+         "explicit": [
+          "explicit.stat_2748665614"
+         ],
+         "fractured": [
+          "fractured.stat_2748665614"
+         ],
+         "implicit": [
+          "implicit.stat_2748665614"
+         ],
+         "rune": [
+          "rune.stat_2748665614"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased maximum Mana"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name17",
+     "tags": [
+      "Mana",
+      "Attribute"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 40,
+       "min": 18,
+       "unscalable": false,
+       "value": 22
+      },
+      "stat": {
+       "better": 1,
+       "id": "mana_regeneration_rate_+%",
+       "matchers": [
+        {
+         "string": "#% increased Mana Regeneration Rate"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Mana Regeneration Rate"
+        }
+       ],
+       "ref": "#% increased Mana Regeneration Rate",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_789117908"
+         ],
+         "desecrated": [
+          "desecrated.stat_789117908"
+         ],
+         "enchant": [
+          "enchant.stat_789117908"
+         ],
+         "explicit": [
+          "explicit.stat_789117908"
+         ],
+         "fractured": [
+          "fractured.stat_789117908"
+         ],
+         "implicit": [
+          "implicit.stat_789117908"
+         ],
+         "rune": [
+          "rune.stat_789117908"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Mana Regeneration Rate"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name72",
+     "tags": [
+      "Attack",
+      "Caster"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 22,
+       "min": 4,
+       "unscalable": false,
+       "value": 16
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_338620903"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "~b/o 40 exalted",
+  "quality": 2,
+  "rarity": "Magic",
+  "rawText": "Item Class: Jewel\nRarity: Magic\nPulsing Time-Lost Diamond of Warmth\n--------\nQuality: +2% (augmented)\n--------\nItem Level: 74\n--------\n{ Implicit Modifier — Life, Attack }\n31(12-35)% increased maximum Mana\n--------\n{ Prefix Modifier \"Name17\" (Tier: 3) — Mana, Attribute }\n22(18-40)% increased Mana Regeneration Rate\n{ Suffix Modifier \"Name72\" (Tier: 7) — Attack, Caster }\nNotable Passive Skills in Radius also grant Gain 16(4-22)% of Damage as Extra Fire Damage\n--------\nNote: ~b/o 40 exalted\n--------\nCorrupted",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 35,
+       "min": 12,
+       "value": 31
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Life",
+         "Attack"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 35,
+          "min": 12,
+          "unscalable": false,
+          "value": 31
+         },
+         "stat": {
+          "better": 1,
+          "id": "maximum_mana_+%",
+          "matchers": [
+           {
+            "string": "#% increased maximum Mana"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced maximum Mana"
+           }
+          ],
+          "ref": "#% increased maximum Mana",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_2748665614"
+            ],
+            "desecrated": [
+             "desecrated.stat_2748665614"
+            ],
+            "explicit": [
+             "explicit.stat_2748665614"
+            ],
+            "fractured": [
+             "fractured.stat_2748665614"
+            ],
+            "implicit": [
+             "implicit.stat_2748665614"
+            ],
+            "rune": [
+             "rune.stat_2748665614"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased maximum Mana"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 35,
+        "min": 12,
+        "unscalable": false,
+        "value": 31
+       },
+       "stat": {
+        "better": 1,
+        "id": "maximum_mana_+%",
+        "matchers": [
+         {
+          "string": "#% increased maximum Mana"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced maximum Mana"
+         }
+        ],
+        "ref": "#% increased maximum Mana",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_2748665614"
+          ],
+          "desecrated": [
+           "desecrated.stat_2748665614"
+          ],
+          "explicit": [
+           "explicit.stat_2748665614"
+          ],
+          "fractured": [
+           "fractured.stat_2748665614"
+          ],
+          "implicit": [
+           "implicit.stat_2748665614"
+          ],
+          "rune": [
+           "rune.stat_2748665614"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased maximum Mana"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "maximum_mana_+%",
+     "matchers": [
+      {
+       "string": "#% increased maximum Mana"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced maximum Mana"
+      }
+     ],
+     "ref": "#% increased maximum Mana",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_2748665614"
+       ],
+       "desecrated": [
+        "desecrated.stat_2748665614"
+       ],
+       "explicit": [
+        "explicit.stat_2748665614"
+       ],
+       "fractured": [
+        "fractured.stat_2748665614"
+       ],
+       "implicit": [
+        "implicit.stat_2748665614"
+       ],
+       "rune": [
+        "rune.stat_2748665614"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 40,
+       "min": 18,
+       "value": 22
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name17",
+        "tags": [
+         "Mana",
+         "Attribute"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 40,
+          "min": 18,
+          "unscalable": false,
+          "value": 22
+         },
+         "stat": {
+          "better": 1,
+          "id": "mana_regeneration_rate_+%",
+          "matchers": [
+           {
+            "string": "#% increased Mana Regeneration Rate"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Mana Regeneration Rate"
+           }
+          ],
+          "ref": "#% increased Mana Regeneration Rate",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_789117908"
+            ],
+            "desecrated": [
+             "desecrated.stat_789117908"
+            ],
+            "enchant": [
+             "enchant.stat_789117908"
+            ],
+            "explicit": [
+             "explicit.stat_789117908"
+            ],
+            "fractured": [
+             "fractured.stat_789117908"
+            ],
+            "implicit": [
+             "implicit.stat_789117908"
+            ],
+            "rune": [
+             "rune.stat_789117908"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Mana Regeneration Rate"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 40,
+        "min": 18,
+        "unscalable": false,
+        "value": 22
+       },
+       "stat": {
+        "better": 1,
+        "id": "mana_regeneration_rate_+%",
+        "matchers": [
+         {
+          "string": "#% increased Mana Regeneration Rate"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Mana Regeneration Rate"
+         }
+        ],
+        "ref": "#% increased Mana Regeneration Rate",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_789117908"
+          ],
+          "desecrated": [
+           "desecrated.stat_789117908"
+          ],
+          "enchant": [
+           "enchant.stat_789117908"
+          ],
+          "explicit": [
+           "explicit.stat_789117908"
+          ],
+          "fractured": [
+           "fractured.stat_789117908"
+          ],
+          "implicit": [
+           "implicit.stat_789117908"
+          ],
+          "rune": [
+           "rune.stat_789117908"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Mana Regeneration Rate"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "mana_regeneration_rate_+%",
+     "matchers": [
+      {
+       "string": "#% increased Mana Regeneration Rate"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Mana Regeneration Rate"
+      }
+     ],
+     "ref": "#% increased Mana Regeneration Rate",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_789117908"
+       ],
+       "desecrated": [
+        "desecrated.stat_789117908"
+       ],
+       "enchant": [
+        "enchant.stat_789117908"
+       ],
+       "explicit": [
+        "explicit.stat_789117908"
+       ],
+       "fractured": [
+        "fractured.stat_789117908"
+       ],
+       "implicit": [
+        "implicit.stat_789117908"
+       ],
+       "rune": [
+        "rune.stat_789117908"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 22,
+       "min": 4,
+       "value": 16
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name72",
+        "tags": [
+         "Attack",
+         "Caster"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 22,
+          "min": 4,
+          "unscalable": false,
+          "value": 16
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_338620903"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 22,
+        "min": 4,
+        "unscalable": false,
+        "value": 16
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_338620903"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_338620903"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

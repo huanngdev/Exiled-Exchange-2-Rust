@@ -1,0 +1,385 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "category": "Wand",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Wand"
+   },
+   "h": 3,
+   "icon": "%NOT_FOUND%",
+   "name": "Runemastered Runic Fork",
+   "namespace": "ITEM",
+   "refName": "Runemastered Runic Fork",
+   "tags": [
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Wand"
+    },
+    "h": 3,
+    "icon": "%NOT_FOUND%",
+    "name": "Runemastered Runic Fork",
+    "namespace": "ITEM",
+    "refName": "Runemastered Runic Fork",
+    "tags": [
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 76,
+  "name": "Runemastered Runic Fork",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name5",
+     "tags": [
+      "Speed",
+      "Attack"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 29.5,
+       "min": 10.7,
+       "unscalable": false,
+       "value": 17.5
+      },
+      "stat": {
+       "better": 1,
+       "id": "allies_in_presence_resist_all_elements_%",
+       "matchers": [
+        {
+         "string": "Allies in your Presence have #% to all Elemental Resistances"
+        }
+       ],
+       "ref": "Allies in your Presence have #% to all Elemental Resistances",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3850614073"
+         ],
+         "explicit": [
+          "explicit.stat_3850614073"
+         ],
+         "fractured": [
+          "fractured.stat_3850614073"
+         ],
+         "rune": [
+          "rune.stat_3850614073"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Allies in your Presence have #% to all Elemental Resistances"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name55",
+     "tags": [
+      "Mana",
+      "Elemental"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 27,
+       "min": 14,
+       "unscalable": false,
+       "value": 14
+      },
+      "stat": {
+       "better": 1,
+       "id": "using_mana_flask_grants_%_recovery_amount_as_guard_for_4s",
+       "matchers": [
+        {
+         "string": "Using a Mana Flask grants Guard equal to #% of Flask's recovery amount for 4 seconds"
+        }
+       ],
+       "ref": "Using a Mana Flask grants Guard equal to #% of Flask's recovery amount for 4 seconds",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2777675751"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Using a Mana Flask grants Guard equal to #% of Flask's recovery amount for 4 seconds"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Item Class: Wand\nRarity: Magic\nReaver's Runemastered Runic Fork of Stunning\n--------\nRequires: Level 43, 40 Intelligence\n--------\nItem Level: 76\n--------\n{ Prefix Modifier \"Name5\" (Tier: 4) — Speed, Attack }\nAllies in your Presence have 17.5(10.7-29.5)% to all Elemental Resistances\n{ Suffix Modifier \"Name55\" (Tier: 3) — Mana, Elemental }\nUsing a Mana Flask grants Guard equal to 14(14-27)% of Flask's recovery amount for 4 seconds",
+  "requires": {
+   "dex": 0,
+   "int": 40,
+   "level": 43,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 29.5,
+       "min": 10.7,
+       "value": 17.5
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name5",
+        "tags": [
+         "Speed",
+         "Attack"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 29.5,
+          "min": 10.7,
+          "unscalable": false,
+          "value": 17.5
+         },
+         "stat": {
+          "better": 1,
+          "id": "allies_in_presence_resist_all_elements_%",
+          "matchers": [
+           {
+            "string": "Allies in your Presence have #% to all Elemental Resistances"
+           }
+          ],
+          "ref": "Allies in your Presence have #% to all Elemental Resistances",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3850614073"
+            ],
+            "explicit": [
+             "explicit.stat_3850614073"
+            ],
+            "fractured": [
+             "fractured.stat_3850614073"
+            ],
+            "rune": [
+             "rune.stat_3850614073"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Allies in your Presence have #% to all Elemental Resistances"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 29.5,
+        "min": 10.7,
+        "unscalable": false,
+        "value": 17.5
+       },
+       "stat": {
+        "better": 1,
+        "id": "allies_in_presence_resist_all_elements_%",
+        "matchers": [
+         {
+          "string": "Allies in your Presence have #% to all Elemental Resistances"
+         }
+        ],
+        "ref": "Allies in your Presence have #% to all Elemental Resistances",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3850614073"
+          ],
+          "explicit": [
+           "explicit.stat_3850614073"
+          ],
+          "fractured": [
+           "fractured.stat_3850614073"
+          ],
+          "rune": [
+           "rune.stat_3850614073"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Allies in your Presence have #% to all Elemental Resistances"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "allies_in_presence_resist_all_elements_%",
+     "matchers": [
+      {
+       "string": "Allies in your Presence have #% to all Elemental Resistances"
+      }
+     ],
+     "ref": "Allies in your Presence have #% to all Elemental Resistances",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3850614073"
+       ],
+       "explicit": [
+        "explicit.stat_3850614073"
+       ],
+       "fractured": [
+        "fractured.stat_3850614073"
+       ],
+       "rune": [
+        "rune.stat_3850614073"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 27,
+       "min": 14,
+       "value": 14
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name55",
+        "tags": [
+         "Mana",
+         "Elemental"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 27,
+          "min": 14,
+          "unscalable": false,
+          "value": 14
+         },
+         "stat": {
+          "better": 1,
+          "id": "using_mana_flask_grants_%_recovery_amount_as_guard_for_4s",
+          "matchers": [
+           {
+            "string": "Using a Mana Flask grants Guard equal to #% of Flask's recovery amount for 4 seconds"
+           }
+          ],
+          "ref": "Using a Mana Flask grants Guard equal to #% of Flask's recovery amount for 4 seconds",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2777675751"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Using a Mana Flask grants Guard equal to #% of Flask's recovery amount for 4 seconds"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 27,
+        "min": 14,
+        "unscalable": false,
+        "value": 14
+       },
+       "stat": {
+        "better": 1,
+        "id": "using_mana_flask_grants_%_recovery_amount_as_guard_for_4s",
+        "matchers": [
+         {
+          "string": "Using a Mana Flask grants Guard equal to #% of Flask's recovery amount for 4 seconds"
+         }
+        ],
+        "ref": "Using a Mana Flask grants Guard equal to #% of Flask's recovery amount for 4 seconds",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2777675751"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Using a Mana Flask grants Guard equal to #% of Flask's recovery amount for 4 seconds"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "using_mana_flask_grants_%_recovery_amount_as_guard_for_4s",
+     "matchers": [
+      {
+       "string": "Using a Mana Flask grants Guard equal to #% of Flask's recovery amount for 4 seconds"
+      }
+     ],
+     "ref": "Using a Mana Flask grants Guard equal to #% of Flask's recovery amount for 4 seconds",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2777675751"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

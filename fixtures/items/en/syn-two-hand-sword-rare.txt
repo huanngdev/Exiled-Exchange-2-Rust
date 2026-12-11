@@ -1,0 +1,28 @@
+Item Class: Two Hand Sword
+Rarity: Rare
+Doom Storm
+Corroded Longsword
+--------
+Quality: +12% (augmented)
+Physical Damage: 26-96 (augmented)
+Elemental Damage: 26-48 (fire), 3-20 (cold)
+Critical Hit Chance: 8.63%
+Attacks per Second: 1.34
+--------
+Requires: Level 33, 76 Dexterity
+--------
+Item Level: 3
+--------
+{ Implicit Modifier — Speed, Defences }
++31(30-47)% increased Runic Ward Regeneration Rate
+--------
+{ Prefix Modifier "Name31" (Tier: 3) — Elemental, Resistance }
++23.4(12.1-37.5)% increased Damage with Warcries
+{ Prefix Modifier "Name6" (Tier: 1) — Elemental, Mana }
+36(27-48)% chance to Avoid Death from Hits
+{ Prefix Modifier "Name62" (Tier: 8) — Attribute, Defences }
+Right ring slot: Projectiles from Spells Chain +14(7-16) times
+{ Suffix Modifier "Name42" (Tier: 2) — Damage }
+Gain +4(4-8)% of Damage as Extra Cold Damage while you are missing Runic Ward
+--------
+Corrupted

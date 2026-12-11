@@ -1,0 +1,49 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "TowerAugment"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRHZW5lcmljIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/4fbc73f060/PrecursorTabletGeneric.png",
+   "name": "방사능 노출 서판",
+   "namespace": "ITEM",
+   "refName": "Irradiated Tablet",
+   "tags": [
+    "tower_augment_generic",
+    "tower_augment"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "TowerAugment"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRHZW5lcmljIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/4fbc73f060/PrecursorTabletGeneric.png",
+    "name": "방사능 노출 서판",
+    "namespace": "ITEM",
+    "refName": "Irradiated Tablet",
+    "tags": [
+     "tower_augment_generic",
+     "tower_augment"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "방사능 노출 서판",
+  "newMods": [],
+  "rawText": "아이템 종류: TowerAugment\n아이템 희귀도: 화폐\n방사능 노출 서판\n--------\n중첩 개수: 2/10\n--------\n지역 레벨: 78\n시련 수: 4\n--------\nUse it somewhere.",
+  "stackSize": {
+   "max": 10,
+   "value": 2
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

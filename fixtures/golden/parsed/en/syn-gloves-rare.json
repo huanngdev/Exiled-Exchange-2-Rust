@@ -1,0 +1,954 @@
+{
+ "ok": {
+  "armourEV": 148,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": null,
+  "baseType": "Stalking Bracers",
+  "category": "Gloves",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ev": [
+     148,
+     148
+    ]
+   },
+   "craftable": {
+    "category": "Gloves"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvQmFzZXR5cGVzL0dsb3Zlc0RleDAyIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/7a62d10b16/GlovesDex02.png",
+   "name": "Stalking Bracers",
+   "namespace": "ITEM",
+   "refName": "Stalking Bracers",
+   "tags": [
+    "dex_armour"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ev": [
+      148,
+      148
+     ]
+    },
+    "craftable": {
+     "category": "Gloves"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvQmFzZXR5cGVzL0dsb3Zlc0RleDAyIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/7a62d10b16/GlovesDex02.png",
+    "name": "Stalking Bracers",
+    "namespace": "ITEM",
+    "refName": "Stalking Bracers",
+    "tags": [
+     "dex_armour"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 84,
+  "name": "Doom Wrap",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attack",
+      "Elemental"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 14,
+       "min": 2,
+       "unscalable": false,
+       "value": 5
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_expedition_artifact_quantity_+%",
+       "matchers": [
+        {
+         "string": "#% increased quantity of Artifacts dropped by Monsters"
+        },
+        {
+         "string": "#% increased quantity of Artifacts dropped by Monsters in your Maps"
+        },
+        {
+         "string": "#% increased quantity of Expedition Artifacts dropped by Monsters in Map"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced quantity of Artifacts dropped by Monsters"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced quantity of Artifacts dropped by Monsters in your Maps"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced quantity of Expedition Artifacts dropped by Monsters in Map"
+        }
+       ],
+       "ref": "#% increased quantity of Expedition Artifacts dropped by Monsters in Map",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_4219583418"
+         ],
+         "implicit": [
+          "implicit.stat_4219583418"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased quantity of Artifacts dropped by Monsters"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name33",
+     "tags": [
+      "Caster",
+      "Damage"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 14,
+       "min": 4,
+       "unscalable": false,
+       "value": 10
+      },
+      "stat": {
+       "better": 1,
+       "id": "heavy_stun_poise_decay_rate_+%",
+       "matchers": [
+        {
+         "string": "Your Heavy Stun buildup empties #% faster"
+        },
+        {
+         "negate": true,
+         "string": "Your Heavy Stun buildup empties #% slower"
+        }
+       ],
+       "ref": "Your Heavy Stun buildup empties #% faster",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_886088880"
+         ],
+         "explicit": [
+          "explicit.stat_886088880"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Your Heavy Stun buildup empties #% faster"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name21",
+     "tags": [
+      "Elemental",
+      "Attack"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 48,
+       "min": 28,
+       "unscalable": false,
+       "value": 37
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_maximum_life_+%_per_rune_or_soul_core",
+       "matchers": [
+        {
+         "string": "#% increased Maximum Life per Socket filled"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Maximum Life per Socket filled"
+        }
+       ],
+       "ref": "#% increased Maximum Life per Socket filled",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2702182380"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Maximum Life per Socket filled"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name40",
+     "tags": [
+      "Defences",
+      "Speed"
+     ],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 49,
+       "min": 29,
+       "unscalable": false,
+       "value": 33
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant #% increased Damage with Crossbows"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Damage with Crossbows",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_517664839"
+         ],
+         "explicit": [
+          "explicit.stat_517664839"
+         ],
+         "fractured": [
+          "fractured.stat_517664839"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant #% increased Damage with Crossbows"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name74",
+     "tags": [
+      "Attack",
+      "Defences"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 25,
+       "min": 23,
+       "unscalable": false,
+       "value": 23
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_incursion_vaal_beacon_extra_packs_+",
+       "matchers": [
+        {
+         "string": "# extra packs of Monsters around Vaal Beacons in Map"
+        },
+        {
+         "string": "# extra pack of Monsters around Vaal Beacons in Map",
+         "value": 1
+        }
+       ],
+       "ref": "# extra pack of Monsters around Vaal Beacons in Map",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3294218801"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# extra packs of Monsters around Vaal Beacons in Map"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: Gloves\nRarity: Rare\nDoom Wrap\nStalking Bracers\n--------\nEvasion Rating: 148\n--------\nRequires: Level 55, 63 Intelligence\n--------\nItem Level: 84\n--------\n{ Implicit Modifier — Attack, Elemental }\n5(2-14)% increased quantity of Artifacts dropped by Monsters\n--------\n{ Prefix Modifier \"Name33\" (Tier: 5) — Caster, Damage }\nYour Heavy Stun buildup empties 10(4-14)% faster\n{ Suffix Modifier \"Name21\" (Tier: 4) — Elemental, Attack }\n+37(28-48)% increased Maximum Life per Socket filled\n{ Suffix Modifier \"Name40\" (Tier: 5) — Defences, Speed }\nSmall Passive Skills in Radius also grant 33(29-49)% increased Damage with Crossbows\n{ Suffix Modifier \"Name74\" (Tier: 9) — Attack, Defences }\n23(23-25) extra packs of Monsters around Vaal Beacons in Map",
+  "requires": {
+   "dex": 0,
+   "int": 63,
+   "level": 55,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 14,
+       "min": 2,
+       "value": 5
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attack",
+         "Elemental"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 14,
+          "min": 2,
+          "unscalable": false,
+          "value": 5
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_expedition_artifact_quantity_+%",
+          "matchers": [
+           {
+            "string": "#% increased quantity of Artifacts dropped by Monsters"
+           },
+           {
+            "string": "#% increased quantity of Artifacts dropped by Monsters in your Maps"
+           },
+           {
+            "string": "#% increased quantity of Expedition Artifacts dropped by Monsters in Map"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced quantity of Artifacts dropped by Monsters"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced quantity of Artifacts dropped by Monsters in your Maps"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced quantity of Expedition Artifacts dropped by Monsters in Map"
+           }
+          ],
+          "ref": "#% increased quantity of Expedition Artifacts dropped by Monsters in Map",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_4219583418"
+            ],
+            "implicit": [
+             "implicit.stat_4219583418"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased quantity of Artifacts dropped by Monsters"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 14,
+        "min": 2,
+        "unscalable": false,
+        "value": 5
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_expedition_artifact_quantity_+%",
+        "matchers": [
+         {
+          "string": "#% increased quantity of Artifacts dropped by Monsters"
+         },
+         {
+          "string": "#% increased quantity of Artifacts dropped by Monsters in your Maps"
+         },
+         {
+          "string": "#% increased quantity of Expedition Artifacts dropped by Monsters in Map"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced quantity of Artifacts dropped by Monsters"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced quantity of Artifacts dropped by Monsters in your Maps"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced quantity of Expedition Artifacts dropped by Monsters in Map"
+         }
+        ],
+        "ref": "#% increased quantity of Expedition Artifacts dropped by Monsters in Map",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_4219583418"
+          ],
+          "implicit": [
+           "implicit.stat_4219583418"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased quantity of Artifacts dropped by Monsters"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_expedition_artifact_quantity_+%",
+     "matchers": [
+      {
+       "string": "#% increased quantity of Artifacts dropped by Monsters"
+      },
+      {
+       "string": "#% increased quantity of Artifacts dropped by Monsters in your Maps"
+      },
+      {
+       "string": "#% increased quantity of Expedition Artifacts dropped by Monsters in Map"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced quantity of Artifacts dropped by Monsters"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced quantity of Artifacts dropped by Monsters in your Maps"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced quantity of Expedition Artifacts dropped by Monsters in Map"
+      }
+     ],
+     "ref": "#% increased quantity of Expedition Artifacts dropped by Monsters in Map",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_4219583418"
+       ],
+       "implicit": [
+        "implicit.stat_4219583418"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 14,
+       "min": 4,
+       "value": 10
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name33",
+        "tags": [
+         "Caster",
+         "Damage"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 14,
+          "min": 4,
+          "unscalable": false,
+          "value": 10
+         },
+         "stat": {
+          "better": 1,
+          "id": "heavy_stun_poise_decay_rate_+%",
+          "matchers": [
+           {
+            "string": "Your Heavy Stun buildup empties #% faster"
+           },
+           {
+            "negate": true,
+            "string": "Your Heavy Stun buildup empties #% slower"
+           }
+          ],
+          "ref": "Your Heavy Stun buildup empties #% faster",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_886088880"
+            ],
+            "explicit": [
+             "explicit.stat_886088880"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Your Heavy Stun buildup empties #% faster"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 14,
+        "min": 4,
+        "unscalable": false,
+        "value": 10
+       },
+       "stat": {
+        "better": 1,
+        "id": "heavy_stun_poise_decay_rate_+%",
+        "matchers": [
+         {
+          "string": "Your Heavy Stun buildup empties #% faster"
+         },
+         {
+          "negate": true,
+          "string": "Your Heavy Stun buildup empties #% slower"
+         }
+        ],
+        "ref": "Your Heavy Stun buildup empties #% faster",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_886088880"
+          ],
+          "explicit": [
+           "explicit.stat_886088880"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Your Heavy Stun buildup empties #% faster"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "heavy_stun_poise_decay_rate_+%",
+     "matchers": [
+      {
+       "string": "Your Heavy Stun buildup empties #% faster"
+      },
+      {
+       "negate": true,
+       "string": "Your Heavy Stun buildup empties #% slower"
+      }
+     ],
+     "ref": "Your Heavy Stun buildup empties #% faster",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_886088880"
+       ],
+       "explicit": [
+        "explicit.stat_886088880"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 48,
+       "min": 28,
+       "value": 37
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name21",
+        "tags": [
+         "Elemental",
+         "Attack"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 48,
+          "min": 28,
+          "unscalable": false,
+          "value": 37
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_maximum_life_+%_per_rune_or_soul_core",
+          "matchers": [
+           {
+            "string": "#% increased Maximum Life per Socket filled"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Maximum Life per Socket filled"
+           }
+          ],
+          "ref": "#% increased Maximum Life per Socket filled",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2702182380"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Maximum Life per Socket filled"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 48,
+        "min": 28,
+        "unscalable": false,
+        "value": 37
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_maximum_life_+%_per_rune_or_soul_core",
+        "matchers": [
+         {
+          "string": "#% increased Maximum Life per Socket filled"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Maximum Life per Socket filled"
+         }
+        ],
+        "ref": "#% increased Maximum Life per Socket filled",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2702182380"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Maximum Life per Socket filled"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_maximum_life_+%_per_rune_or_soul_core",
+     "matchers": [
+      {
+       "string": "#% increased Maximum Life per Socket filled"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Maximum Life per Socket filled"
+      }
+     ],
+     "ref": "#% increased Maximum Life per Socket filled",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2702182380"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 49,
+       "min": 29,
+       "value": 33
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name40",
+        "tags": [
+         "Defences",
+         "Speed"
+        ],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 49,
+          "min": 29,
+          "unscalable": false,
+          "value": 33
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant #% increased Damage with Crossbows"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Damage with Crossbows",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_517664839"
+            ],
+            "explicit": [
+             "explicit.stat_517664839"
+            ],
+            "fractured": [
+             "fractured.stat_517664839"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant #% increased Damage with Crossbows"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 49,
+        "min": 29,
+        "unscalable": false,
+        "value": 33
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant #% increased Damage with Crossbows"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Damage with Crossbows",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_517664839"
+          ],
+          "explicit": [
+           "explicit.stat_517664839"
+          ],
+          "fractured": [
+           "fractured.stat_517664839"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant #% increased Damage with Crossbows"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant #% increased Damage with Crossbows"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Damage with Crossbows",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_517664839"
+       ],
+       "explicit": [
+        "explicit.stat_517664839"
+       ],
+       "fractured": [
+        "fractured.stat_517664839"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 25,
+       "min": 23,
+       "value": 23
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name74",
+        "tags": [
+         "Attack",
+         "Defences"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 25,
+          "min": 23,
+          "unscalable": false,
+          "value": 23
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_incursion_vaal_beacon_extra_packs_+",
+          "matchers": [
+           {
+            "string": "# extra packs of Monsters around Vaal Beacons in Map"
+           },
+           {
+            "string": "# extra pack of Monsters around Vaal Beacons in Map",
+            "value": 1
+           }
+          ],
+          "ref": "# extra pack of Monsters around Vaal Beacons in Map",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3294218801"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# extra packs of Monsters around Vaal Beacons in Map"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 25,
+        "min": 23,
+        "unscalable": false,
+        "value": 23
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_incursion_vaal_beacon_extra_packs_+",
+        "matchers": [
+         {
+          "string": "# extra packs of Monsters around Vaal Beacons in Map"
+         },
+         {
+          "string": "# extra pack of Monsters around Vaal Beacons in Map",
+          "value": 1
+         }
+        ],
+        "ref": "# extra pack of Monsters around Vaal Beacons in Map",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3294218801"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# extra packs of Monsters around Vaal Beacons in Map"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_incursion_vaal_beacon_extra_packs_+",
+     "matchers": [
+      {
+       "string": "# extra packs of Monsters around Vaal Beacons in Map"
+      },
+      {
+       "string": "# extra pack of Monsters around Vaal Beacons in Map",
+       "value": 1
+      }
+     ],
+     "ref": "# extra pack of Monsters around Vaal Beacons in Map",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3294218801"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

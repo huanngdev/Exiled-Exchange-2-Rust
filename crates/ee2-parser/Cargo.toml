@@ -1,0 +1,25 @@
+[package]
+name = "ee2-parser"
+description = "Clipboard item text parser (port of renderer/src/parser)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+ee2-data.workspace = true
+regex = "1.13.2"
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+criterion = "0.8.2"
+similar = "3.2.1"
+
+[[bench]]
+name = "parse_clipboard"
+harness = false

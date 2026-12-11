@@ -1,0 +1,941 @@
+{
+ "ok": {
+  "baseType": "Runengeschmiedeter Streiterkürass",
+  "category": "Body Armour",
+  "influences": [],
+  "info": {
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0JyYXNzRG9tZSIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e2c74f60ea/BrassDome.png",
+   "name": "Messingkuppel",
+   "namespace": "UNIQUE",
+   "refName": "The Brass Dome",
+   "tags": [
+    "str_armour",
+    "runeforged"
+   ],
+   "unique": {
+    "base": "Runeforged Champion Cuirass"
+   },
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL0JyYXNzRG9tZSIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e2c74f60ea/BrassDome.png",
+    "name": "Messingkuppel",
+    "namespace": "UNIQUE",
+    "refName": "The Brass Dome",
+    "tags": [
+     "str_armour",
+     "runeforged"
+    ],
+    "unique": {
+     "base": "Runeforged Champion Cuirass"
+    },
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isFoil": true,
+  "isUnidentified": false,
+  "itemLevel": 65,
+  "name": "Messingkuppel",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Defences"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 23,
+       "min": 18,
+       "unscalable": false,
+       "value": 19
+      },
+      "stat": {
+       "better": 1,
+       "id": "damage_removed_from_spectres_before_life_or_es_%",
+       "matchers": [
+        {
+         "string": "#% des Trefferschadens werden zuerst vom Leben Eurer Schemen abgezogen"
+        }
+       ],
+       "ref": "#% of Damage from Hits is taken from your Spectres' Life before you",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_54812069"
+         ],
+         "desecrated": [
+          "desecrated.stat_54812069"
+         ],
+         "explicit": [
+          "explicit.stat_54812069"
+         ],
+         "fractured": [
+          "fractured.stat_54812069"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% des Trefferschadens werden zuerst vom Leben Eurer Schemen abgezogen"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Caster"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 27,
+       "min": 8,
+       "unscalable": false,
+       "value": 19
+      },
+      "stat": {
+       "better": 1,
+       "id": "chance_to_inflict_incision_on_attack_hit_%",
+       "matchers": [
+        {
+         "string": "#% Chance, dass Angriffstreffer Einschnitt anwenden"
+        },
+        {
+         "string": "Angriffstreffer wenden Einschnitt an",
+         "value": 100
+        }
+       ],
+       "ref": "Attack Hits apply Incision",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_300723956"
+         ],
+         "explicit": [
+          "explicit.stat_300723956"
+         ],
+         "fractured": [
+          "fractured.stat_300723956"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% Chance, dass Angriffstreffer Einschnitt anwenden"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Resistance",
+      "Mana"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 14,
+       "min": 5,
+       "unscalable": false,
+       "value": 5
+      },
+      "stat": {
+       "better": 1,
+       "dp": true,
+       "id": "generate_x_charges_for_charms_per_minute",
+       "matchers": [
+        {
+         "string": "Phiolen erhalten # Füllungen pro Sekunde"
+        },
+        {
+         "string": "Phiolen erhalten # Füllung pro Sekunde",
+         "value": 60
+        }
+       ],
+       "ref": "Charms gain # charge per Second",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_185580205"
+         ],
+         "enchant": [
+          "enchant.stat_185580205"
+         ],
+         "explicit": [
+          "explicit.stat_185580205"
+         ],
+         "rune": [
+          "rune.stat_185580205"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Phiolen erhalten # Füllungen pro Sekunde"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Caster",
+      "Life"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 35,
+       "min": 29,
+       "unscalable": false,
+       "value": 31
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Bedeutende Passive Fertigkeiten im Radius gewähren auch Erhaltet # Rausch bei Nahkampftreffer"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_2969557004"
+         ],
+         "desecrated": [
+          "desecrated.stat_2969557004"
+         ],
+         "explicit": [
+          "explicit.stat_2969557004"
+         ],
+         "fractured": [
+          "fractured.stat_2969557004"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Bedeutende Passive Fertigkeiten im Radius gewähren auch Erhaltet # Rausch bei Nahkampftreffer"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Attack",
+      "Speed"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 44,
+       "min": 21,
+       "unscalable": false,
+       "value": 24
+      },
+      "stat": {
+       "better": 1,
+       "id": "remnant_effect_+%",
+       "matchers": [
+        {
+         "string": "Von Euch erzeugte Überreste haben #% erhöhte Wirkung"
+        },
+        {
+         "negate": true,
+         "string": "Von Euch erzeugte Überreste haben #% verringerte Wirkung"
+        }
+       ],
+       "ref": "Remnants you create have #% increased effect",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1999910726"
+         ],
+         "explicit": [
+          "explicit.stat_1999910726"
+         ],
+         "rune": [
+          "rune.stat_1999910726"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Von Euch erzeugte Überreste haben #% erhöhte Wirkung"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Gegenstandsklasse: Body Armour\nSeltenheit: Einzigartig\nMessingkuppel\nRunengeschmiedeter Streiterkürass\n--------\nGegenstandsstufe: 65\n--------\n{ Einzigartiger Modifikator — Defences }\n19(18-23)% des Trefferschadens werden zuerst vom Leben Eurer Schemen abgezogen\n{ Einzigartiger Modifikator — Caster }\n19(8-27)% Chance, dass Angriffstreffer Einschnitt anwenden\n{ Einzigartiger Modifikator — Resistance, Mana }\nPhiolen erhalten 5(5-14) Füllungen pro Sekunde\n{ Einzigartiger Modifikator — Caster, Life }\nBedeutende Passive Fertigkeiten im Radius gewähren auch Erhaltet +31(29-35) Rausch bei Nahkampftreffer\n{ Einzigartiger Modifikator — Attack, Speed }\nVon Euch erzeugte Überreste haben 24(21-44)% erhöhte Wirkung\n--------\nFoil-Relikt",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 23,
+       "min": 18,
+       "value": 19
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Defences"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 23,
+          "min": 18,
+          "unscalable": false,
+          "value": 19
+         },
+         "stat": {
+          "better": 1,
+          "id": "damage_removed_from_spectres_before_life_or_es_%",
+          "matchers": [
+           {
+            "string": "#% des Trefferschadens werden zuerst vom Leben Eurer Schemen abgezogen"
+           }
+          ],
+          "ref": "#% of Damage from Hits is taken from your Spectres' Life before you",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_54812069"
+            ],
+            "desecrated": [
+             "desecrated.stat_54812069"
+            ],
+            "explicit": [
+             "explicit.stat_54812069"
+            ],
+            "fractured": [
+             "fractured.stat_54812069"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% des Trefferschadens werden zuerst vom Leben Eurer Schemen abgezogen"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 23,
+        "min": 18,
+        "unscalable": false,
+        "value": 19
+       },
+       "stat": {
+        "better": 1,
+        "id": "damage_removed_from_spectres_before_life_or_es_%",
+        "matchers": [
+         {
+          "string": "#% des Trefferschadens werden zuerst vom Leben Eurer Schemen abgezogen"
+         }
+        ],
+        "ref": "#% of Damage from Hits is taken from your Spectres' Life before you",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_54812069"
+          ],
+          "desecrated": [
+           "desecrated.stat_54812069"
+          ],
+          "explicit": [
+           "explicit.stat_54812069"
+          ],
+          "fractured": [
+           "fractured.stat_54812069"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% des Trefferschadens werden zuerst vom Leben Eurer Schemen abgezogen"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "damage_removed_from_spectres_before_life_or_es_%",
+     "matchers": [
+      {
+       "string": "#% des Trefferschadens werden zuerst vom Leben Eurer Schemen abgezogen"
+      }
+     ],
+     "ref": "#% of Damage from Hits is taken from your Spectres' Life before you",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_54812069"
+       ],
+       "desecrated": [
+        "desecrated.stat_54812069"
+       ],
+       "explicit": [
+        "explicit.stat_54812069"
+       ],
+       "fractured": [
+        "fractured.stat_54812069"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 27,
+       "min": 8,
+       "value": 19
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Caster"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 27,
+          "min": 8,
+          "unscalable": false,
+          "value": 19
+         },
+         "stat": {
+          "better": 1,
+          "id": "chance_to_inflict_incision_on_attack_hit_%",
+          "matchers": [
+           {
+            "string": "#% Chance, dass Angriffstreffer Einschnitt anwenden"
+           },
+           {
+            "string": "Angriffstreffer wenden Einschnitt an",
+            "value": 100
+           }
+          ],
+          "ref": "Attack Hits apply Incision",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_300723956"
+            ],
+            "explicit": [
+             "explicit.stat_300723956"
+            ],
+            "fractured": [
+             "fractured.stat_300723956"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% Chance, dass Angriffstreffer Einschnitt anwenden"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 27,
+        "min": 8,
+        "unscalable": false,
+        "value": 19
+       },
+       "stat": {
+        "better": 1,
+        "id": "chance_to_inflict_incision_on_attack_hit_%",
+        "matchers": [
+         {
+          "string": "#% Chance, dass Angriffstreffer Einschnitt anwenden"
+         },
+         {
+          "string": "Angriffstreffer wenden Einschnitt an",
+          "value": 100
+         }
+        ],
+        "ref": "Attack Hits apply Incision",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_300723956"
+          ],
+          "explicit": [
+           "explicit.stat_300723956"
+          ],
+          "fractured": [
+           "fractured.stat_300723956"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% Chance, dass Angriffstreffer Einschnitt anwenden"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "chance_to_inflict_incision_on_attack_hit_%",
+     "matchers": [
+      {
+       "string": "#% Chance, dass Angriffstreffer Einschnitt anwenden"
+      },
+      {
+       "string": "Angriffstreffer wenden Einschnitt an",
+       "value": 100
+      }
+     ],
+     "ref": "Attack Hits apply Incision",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_300723956"
+       ],
+       "explicit": [
+        "explicit.stat_300723956"
+       ],
+       "fractured": [
+        "fractured.stat_300723956"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 14,
+       "min": 5,
+       "value": 5
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Resistance",
+         "Mana"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 14,
+          "min": 5,
+          "unscalable": false,
+          "value": 5
+         },
+         "stat": {
+          "better": 1,
+          "dp": true,
+          "id": "generate_x_charges_for_charms_per_minute",
+          "matchers": [
+           {
+            "string": "Phiolen erhalten # Füllungen pro Sekunde"
+           },
+           {
+            "string": "Phiolen erhalten # Füllung pro Sekunde",
+            "value": 60
+           }
+          ],
+          "ref": "Charms gain # charge per Second",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_185580205"
+            ],
+            "enchant": [
+             "enchant.stat_185580205"
+            ],
+            "explicit": [
+             "explicit.stat_185580205"
+            ],
+            "rune": [
+             "rune.stat_185580205"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Phiolen erhalten # Füllungen pro Sekunde"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 14,
+        "min": 5,
+        "unscalable": false,
+        "value": 5
+       },
+       "stat": {
+        "better": 1,
+        "dp": true,
+        "id": "generate_x_charges_for_charms_per_minute",
+        "matchers": [
+         {
+          "string": "Phiolen erhalten # Füllungen pro Sekunde"
+         },
+         {
+          "string": "Phiolen erhalten # Füllung pro Sekunde",
+          "value": 60
+         }
+        ],
+        "ref": "Charms gain # charge per Second",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_185580205"
+          ],
+          "enchant": [
+           "enchant.stat_185580205"
+          ],
+          "explicit": [
+           "explicit.stat_185580205"
+          ],
+          "rune": [
+           "rune.stat_185580205"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Phiolen erhalten # Füllungen pro Sekunde"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "dp": true,
+     "id": "generate_x_charges_for_charms_per_minute",
+     "matchers": [
+      {
+       "string": "Phiolen erhalten # Füllungen pro Sekunde"
+      },
+      {
+       "string": "Phiolen erhalten # Füllung pro Sekunde",
+       "value": 60
+      }
+     ],
+     "ref": "Charms gain # charge per Second",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_185580205"
+       ],
+       "enchant": [
+        "enchant.stat_185580205"
+       ],
+       "explicit": [
+        "explicit.stat_185580205"
+       ],
+       "rune": [
+        "rune.stat_185580205"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 35,
+       "min": 29,
+       "value": 31
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Caster",
+         "Life"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 35,
+          "min": 29,
+          "unscalable": false,
+          "value": 31
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Bedeutende Passive Fertigkeiten im Radius gewähren auch Erhaltet # Rausch bei Nahkampftreffer"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_2969557004"
+            ],
+            "desecrated": [
+             "desecrated.stat_2969557004"
+            ],
+            "explicit": [
+             "explicit.stat_2969557004"
+            ],
+            "fractured": [
+             "fractured.stat_2969557004"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Bedeutende Passive Fertigkeiten im Radius gewähren auch Erhaltet # Rausch bei Nahkampftreffer"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 35,
+        "min": 29,
+        "unscalable": false,
+        "value": 31
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Bedeutende Passive Fertigkeiten im Radius gewähren auch Erhaltet # Rausch bei Nahkampftreffer"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_2969557004"
+          ],
+          "desecrated": [
+           "desecrated.stat_2969557004"
+          ],
+          "explicit": [
+           "explicit.stat_2969557004"
+          ],
+          "fractured": [
+           "fractured.stat_2969557004"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Bedeutende Passive Fertigkeiten im Radius gewähren auch Erhaltet # Rausch bei Nahkampftreffer"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Bedeutende Passive Fertigkeiten im Radius gewähren auch Erhaltet # Rausch bei Nahkampftreffer"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_2969557004"
+       ],
+       "desecrated": [
+        "desecrated.stat_2969557004"
+       ],
+       "explicit": [
+        "explicit.stat_2969557004"
+       ],
+       "fractured": [
+        "fractured.stat_2969557004"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 44,
+       "min": 21,
+       "value": 24
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attack",
+         "Speed"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 44,
+          "min": 21,
+          "unscalable": false,
+          "value": 24
+         },
+         "stat": {
+          "better": 1,
+          "id": "remnant_effect_+%",
+          "matchers": [
+           {
+            "string": "Von Euch erzeugte Überreste haben #% erhöhte Wirkung"
+           },
+           {
+            "negate": true,
+            "string": "Von Euch erzeugte Überreste haben #% verringerte Wirkung"
+           }
+          ],
+          "ref": "Remnants you create have #% increased effect",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1999910726"
+            ],
+            "explicit": [
+             "explicit.stat_1999910726"
+            ],
+            "rune": [
+             "rune.stat_1999910726"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Von Euch erzeugte Überreste haben #% erhöhte Wirkung"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 44,
+        "min": 21,
+        "unscalable": false,
+        "value": 24
+       },
+       "stat": {
+        "better": 1,
+        "id": "remnant_effect_+%",
+        "matchers": [
+         {
+          "string": "Von Euch erzeugte Überreste haben #% erhöhte Wirkung"
+         },
+         {
+          "negate": true,
+          "string": "Von Euch erzeugte Überreste haben #% verringerte Wirkung"
+         }
+        ],
+        "ref": "Remnants you create have #% increased effect",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1999910726"
+          ],
+          "explicit": [
+           "explicit.stat_1999910726"
+          ],
+          "rune": [
+           "rune.stat_1999910726"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Von Euch erzeugte Überreste haben #% erhöhte Wirkung"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "remnant_effect_+%",
+     "matchers": [
+      {
+       "string": "Von Euch erzeugte Überreste haben #% erhöhte Wirkung"
+      },
+      {
+       "negate": true,
+       "string": "Von Euch erzeugte Überreste haben #% verringerte Wirkung"
+      }
+     ],
+     "ref": "Remnants you create have #% increased effect",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1999910726"
+       ],
+       "explicit": [
+        "explicit.stat_1999910726"
+       ],
+       "rune": [
+        "rune.stat_1999910726"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

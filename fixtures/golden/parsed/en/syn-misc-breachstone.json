@@ -1,0 +1,49 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Breachstone"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQnJlYWNoL0JyZWFjaHN0b25lIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/d60587d724/Breachstone.png",
+   "name": "Breachstone",
+   "namespace": "ITEM",
+   "refName": "Breachstone",
+   "tags": [
+    "breachstone"
+   ],
+   "tradeTag": "breachstone",
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Breachstone"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQnJlYWNoL0JyZWFjaHN0b25lIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/d60587d724/Breachstone.png",
+    "name": "Breachstone",
+    "namespace": "ITEM",
+    "refName": "Breachstone",
+    "tags": [
+     "breachstone"
+    ],
+    "tradeTag": "breachstone",
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Breachstone",
+  "newMods": [],
+  "rawText": "Item Class: Breachstone\nRarity: Currency\nBreachstone\n--------\nStack Size: 1/10\n--------\nArea Level: 74\nNumber of Trials: 4\n--------\nUse it somewhere.",
+  "stackSize": {
+   "max": 10,
+   "value": 1
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

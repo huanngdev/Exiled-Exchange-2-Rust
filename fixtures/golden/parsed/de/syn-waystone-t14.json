@@ -1,0 +1,719 @@
+{
+ "ok": {
+  "baseType": "Wegstein (Level 14)",
+  "category": "Map",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Map"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FbmRnYW1lTWFwcy9FbmRnYW1lTWFwMTQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/6038c7e458/EndgameMap14.png",
+   "map": {
+    "tier": 14
+   },
+   "name": "Wegstein (Level 14)",
+   "namespace": "ITEM",
+   "refName": "Waystone (Tier 14)",
+   "tags": [
+    "high_level_map",
+    "map_key_high"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Map"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FbmRnYW1lTWFwcy9FbmRnYW1lTWFwMTQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/6038c7e458/EndgameMap14.png",
+    "map": {
+     "tier": 14
+    },
+    "name": "Wegstein (Level 14)",
+    "namespace": "ITEM",
+    "refName": "Waystone (Tier 14)",
+    "tags": [
+     "high_level_map",
+     "map_key_high"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 60,
+  "mapDropChance": 53,
+  "mapItemRarity": 18,
+  "mapMagicMonsters": 12,
+  "mapPackSize": 33,
+  "mapRareMonsters": 53,
+  "mapRevives": 0,
+  "mapTier": 14,
+  "name": "Desolate Route",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name55",
+     "tags": [],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 31,
+       "min": 17,
+       "unscalable": false,
+       "value": 24
+      },
+      "stat": {
+       "better": 1,
+       "id": "companions_you_control_gain_damage_+%_against_enemies_marked_by_you",
+       "matchers": [
+        {
+         "string": "Gefährten verursachen #% erhöhten Schaden gegen Eure Maltragenden Ziele"
+        },
+        {
+         "negate": true,
+         "string": "Gefährten verursachen #% verringerten Schaden gegen Eure Maltragenden Ziele"
+        }
+       ],
+       "ref": "Companions deal #% increased damage to your Marked targets",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1067622524"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Gefährten verursachen #% erhöhten Schaden gegen Eure Maltragenden Ziele"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name86",
+     "tags": [],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 28,
+       "min": 19,
+       "unscalable": false,
+       "value": 23
+      },
+      "stat": {
+       "better": 1,
+       "id": "chance_%_to_gain_archon_of_undeath_when_you_create_an_offering",
+       "matchers": [
+        {
+         "string": "#% Chance, Untoter Archon zu erhalten, wenn Ihr ein Opfer erstellt"
+        }
+       ],
+       "ref": "#% to gain Archon of Undeath when you create an Offering",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_933355817"
+         ],
+         "desecrated": [
+          "desecrated.stat_933355817"
+         ],
+         "explicit": [
+          "explicit.stat_933355817"
+         ],
+         "fractured": [
+          "fractured.stat_933355817"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% Chance, Untoter Archon zu erhalten, wenn Ihr ein Opfer erstellt"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name80",
+     "tags": [],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 29,
+       "min": 17,
+       "unscalable": false,
+       "value": 28
+      },
+      "stat": {
+       "better": 1,
+       "id": "non_skill_base_elemental_damage_%_to_gain_as_cold",
+       "matchers": [
+        {
+         "string": "Verursacht #% des Elementarschadens als extra Kälteschaden"
+        }
+       ],
+       "ref": "Gain #% of Elemental Damage as Extra Cold Damage",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_1158842087"
+         ],
+         "explicit": [
+          "explicit.stat_1158842087"
+         ],
+         "fractured": [
+          "fractured.stat_1158842087"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Verursacht #% des Elementarschadens als extra Kälteschaden"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name51",
+     "tags": [],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 35,
+       "min": 29,
+       "unscalable": false,
+       "value": 30
+      },
+      "stat": {
+       "better": 1,
+       "fromAreaMods": true,
+       "id": "map_monsters_%_all_damage_to_gain_as_lightning",
+       "matchers": [
+        {
+         "string": "Monster verursachen #% des Schadens als extra Blitzschaden"
+        }
+       ],
+       "ref": "Monsters deal #% of Damage as Extra Lightning",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_512071314"
+         ],
+         "explicit": [
+          "explicit.stat_512071314"
+         ],
+         "fractured": [
+          "fractured.stat_512071314"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Monster verursachen #% des Schadens als extra Blitzschaden"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Gegenstandsklasse: Waystones\nSeltenheit: Selten\nDesolate Route\nWegstein (Level 14)\n--------\nWiederbelebungen verfügbar: 0 (augmented)\nMonstergruppengröße: +33% (augmented)\nMagische Monster: +12% (augmented)\nSeltene Monster: +53% (augmented)\nChance auf fallen gelassene Wegsteine: +53% (augmented)\nGegenstandsseltenheit: +18% (augmented)\n--------\nGegenstandsstufe: 60\n--------\n{ Präfix-Modifikator \"Name55\" (Level: 9) }\nGefährten verursachen 24(17-31)% erhöhten Schaden gegen Eure Maltragenden Ziele\n{ Präfix-Modifikator \"Name86\" (Level: 5) }\n+23(19-28)% Chance, Untoter Archon zu erhalten, wenn Ihr ein Opfer erstellt\n{ Suffix-Modifikator \"Name80\" (Level: 3) }\nVerursacht 28(17-29)% des Elementarschadens als extra Kälteschaden\n{ Suffix-Modifikator \"Name51\" (Level: 5) }\nMonster verursachen 30(29-35)% des Schadens als extra Blitzschaden",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 31,
+       "min": 17,
+       "value": 24
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name55",
+        "tags": [],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 31,
+          "min": 17,
+          "unscalable": false,
+          "value": 24
+         },
+         "stat": {
+          "better": 1,
+          "id": "companions_you_control_gain_damage_+%_against_enemies_marked_by_you",
+          "matchers": [
+           {
+            "string": "Gefährten verursachen #% erhöhten Schaden gegen Eure Maltragenden Ziele"
+           },
+           {
+            "negate": true,
+            "string": "Gefährten verursachen #% verringerten Schaden gegen Eure Maltragenden Ziele"
+           }
+          ],
+          "ref": "Companions deal #% increased damage to your Marked targets",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1067622524"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Gefährten verursachen #% erhöhten Schaden gegen Eure Maltragenden Ziele"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 31,
+        "min": 17,
+        "unscalable": false,
+        "value": 24
+       },
+       "stat": {
+        "better": 1,
+        "id": "companions_you_control_gain_damage_+%_against_enemies_marked_by_you",
+        "matchers": [
+         {
+          "string": "Gefährten verursachen #% erhöhten Schaden gegen Eure Maltragenden Ziele"
+         },
+         {
+          "negate": true,
+          "string": "Gefährten verursachen #% verringerten Schaden gegen Eure Maltragenden Ziele"
+         }
+        ],
+        "ref": "Companions deal #% increased damage to your Marked targets",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1067622524"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Gefährten verursachen #% erhöhten Schaden gegen Eure Maltragenden Ziele"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "companions_you_control_gain_damage_+%_against_enemies_marked_by_you",
+     "matchers": [
+      {
+       "string": "Gefährten verursachen #% erhöhten Schaden gegen Eure Maltragenden Ziele"
+      },
+      {
+       "negate": true,
+       "string": "Gefährten verursachen #% verringerten Schaden gegen Eure Maltragenden Ziele"
+      }
+     ],
+     "ref": "Companions deal #% increased damage to your Marked targets",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1067622524"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 28,
+       "min": 19,
+       "value": 23
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name86",
+        "tags": [],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 28,
+          "min": 19,
+          "unscalable": false,
+          "value": 23
+         },
+         "stat": {
+          "better": 1,
+          "id": "chance_%_to_gain_archon_of_undeath_when_you_create_an_offering",
+          "matchers": [
+           {
+            "string": "#% Chance, Untoter Archon zu erhalten, wenn Ihr ein Opfer erstellt"
+           }
+          ],
+          "ref": "#% to gain Archon of Undeath when you create an Offering",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_933355817"
+            ],
+            "desecrated": [
+             "desecrated.stat_933355817"
+            ],
+            "explicit": [
+             "explicit.stat_933355817"
+            ],
+            "fractured": [
+             "fractured.stat_933355817"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% Chance, Untoter Archon zu erhalten, wenn Ihr ein Opfer erstellt"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 28,
+        "min": 19,
+        "unscalable": false,
+        "value": 23
+       },
+       "stat": {
+        "better": 1,
+        "id": "chance_%_to_gain_archon_of_undeath_when_you_create_an_offering",
+        "matchers": [
+         {
+          "string": "#% Chance, Untoter Archon zu erhalten, wenn Ihr ein Opfer erstellt"
+         }
+        ],
+        "ref": "#% to gain Archon of Undeath when you create an Offering",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_933355817"
+          ],
+          "desecrated": [
+           "desecrated.stat_933355817"
+          ],
+          "explicit": [
+           "explicit.stat_933355817"
+          ],
+          "fractured": [
+           "fractured.stat_933355817"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% Chance, Untoter Archon zu erhalten, wenn Ihr ein Opfer erstellt"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "chance_%_to_gain_archon_of_undeath_when_you_create_an_offering",
+     "matchers": [
+      {
+       "string": "#% Chance, Untoter Archon zu erhalten, wenn Ihr ein Opfer erstellt"
+      }
+     ],
+     "ref": "#% to gain Archon of Undeath when you create an Offering",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_933355817"
+       ],
+       "desecrated": [
+        "desecrated.stat_933355817"
+       ],
+       "explicit": [
+        "explicit.stat_933355817"
+       ],
+       "fractured": [
+        "fractured.stat_933355817"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 29,
+       "min": 17,
+       "value": 28
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name80",
+        "tags": [],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 29,
+          "min": 17,
+          "unscalable": false,
+          "value": 28
+         },
+         "stat": {
+          "better": 1,
+          "id": "non_skill_base_elemental_damage_%_to_gain_as_cold",
+          "matchers": [
+           {
+            "string": "Verursacht #% des Elementarschadens als extra Kälteschaden"
+           }
+          ],
+          "ref": "Gain #% of Elemental Damage as Extra Cold Damage",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_1158842087"
+            ],
+            "explicit": [
+             "explicit.stat_1158842087"
+            ],
+            "fractured": [
+             "fractured.stat_1158842087"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Verursacht #% des Elementarschadens als extra Kälteschaden"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 29,
+        "min": 17,
+        "unscalable": false,
+        "value": 28
+       },
+       "stat": {
+        "better": 1,
+        "id": "non_skill_base_elemental_damage_%_to_gain_as_cold",
+        "matchers": [
+         {
+          "string": "Verursacht #% des Elementarschadens als extra Kälteschaden"
+         }
+        ],
+        "ref": "Gain #% of Elemental Damage as Extra Cold Damage",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_1158842087"
+          ],
+          "explicit": [
+           "explicit.stat_1158842087"
+          ],
+          "fractured": [
+           "fractured.stat_1158842087"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Verursacht #% des Elementarschadens als extra Kälteschaden"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "non_skill_base_elemental_damage_%_to_gain_as_cold",
+     "matchers": [
+      {
+       "string": "Verursacht #% des Elementarschadens als extra Kälteschaden"
+      }
+     ],
+     "ref": "Gain #% of Elemental Damage as Extra Cold Damage",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_1158842087"
+       ],
+       "explicit": [
+        "explicit.stat_1158842087"
+       ],
+       "fractured": [
+        "fractured.stat_1158842087"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 35,
+       "min": 29,
+       "value": 30
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name51",
+        "tags": [],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 35,
+          "min": 29,
+          "unscalable": false,
+          "value": 30
+         },
+         "stat": {
+          "better": 1,
+          "fromAreaMods": true,
+          "id": "map_monsters_%_all_damage_to_gain_as_lightning",
+          "matchers": [
+           {
+            "string": "Monster verursachen #% des Schadens als extra Blitzschaden"
+           }
+          ],
+          "ref": "Monsters deal #% of Damage as Extra Lightning",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_512071314"
+            ],
+            "explicit": [
+             "explicit.stat_512071314"
+            ],
+            "fractured": [
+             "fractured.stat_512071314"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Monster verursachen #% des Schadens als extra Blitzschaden"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 35,
+        "min": 29,
+        "unscalable": false,
+        "value": 30
+       },
+       "stat": {
+        "better": 1,
+        "fromAreaMods": true,
+        "id": "map_monsters_%_all_damage_to_gain_as_lightning",
+        "matchers": [
+         {
+          "string": "Monster verursachen #% des Schadens als extra Blitzschaden"
+         }
+        ],
+        "ref": "Monsters deal #% of Damage as Extra Lightning",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_512071314"
+          ],
+          "explicit": [
+           "explicit.stat_512071314"
+          ],
+          "fractured": [
+           "fractured.stat_512071314"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Monster verursachen #% des Schadens als extra Blitzschaden"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "fromAreaMods": true,
+     "id": "map_monsters_%_all_damage_to_gain_as_lightning",
+     "matchers": [
+      {
+       "string": "Monster verursachen #% des Schadens als extra Blitzschaden"
+      }
+     ],
+     "ref": "Monsters deal #% of Damage as Extra Lightning",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_512071314"
+       ],
+       "explicit": [
+        "explicit.stat_512071314"
+       ],
+       "fractured": [
+        "fractured.stat_512071314"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

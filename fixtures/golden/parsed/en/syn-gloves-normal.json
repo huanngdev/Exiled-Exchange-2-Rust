@@ -1,0 +1,65 @@
+{
+ "ok": {
+  "armourAR": 130,
+  "basePercentile": null,
+  "category": "Gloves",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ar": [
+     130,
+     130
+    ]
+   },
+   "craftable": {
+    "category": "Gloves"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvQmFzZXR5cGVzL0dsb3Zlc1N0cjAzIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/5a4d47e4f0/GlovesStr03.png",
+   "name": "Elegant Mitts",
+   "namespace": "ITEM",
+   "refName": "Elegant Mitts",
+   "tags": [
+    "str_armour"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ar": [
+      130,
+      130
+     ]
+    },
+    "craftable": {
+     "category": "Gloves"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvQmFzZXR5cGVzL0dsb3Zlc1N0cjAzIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/5a4d47e4f0/GlovesStr03.png",
+    "name": "Elegant Mitts",
+    "namespace": "ITEM",
+    "refName": "Elegant Mitts",
+    "tags": [
+     "str_armour"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 53,
+  "name": "Elegant Mitts",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "Item Class: Gloves\nRarity: Normal\nSuperior Elegant Mitts\n--------\nArmour: 130\n--------\nRequires: Level 23, 146 Dexterity\n--------\nItem Level: 53",
+  "requires": {
+   "dex": 146,
+   "int": 0,
+   "level": 23,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

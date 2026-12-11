@@ -1,0 +1,29 @@
+Item Class: Belt
+Rarity: Rare
+Doom Loop
+Runemastered Heavy Belt
+--------
+Quality: +8% (augmented)
+Charm Slots: 2
+--------
+Item Level: 5
+--------
+{ Implicit Modifier — Mana, Attack }
+35.6(23.2-41.4)% increased Arrow Speed
+--------
+{ Prefix Modifier "Name24" (Tier: 9) — Life, Attack }
+Offerings have 29(24-43)% increased Maximum Life
+{ Prefix Modifier "Name39" (Tier: 9) — Speed, Life }
++23(15-34)% increased Evasion and Energy Shield
+{ Suffix Modifier "Name16" (Tier: 9) — Caster, Defences }
+Area contains 41(29-53) additional packs of Undead
+{ Suffix Modifier "Name3" (Tier: 2) — Resistance, Mana }
+16(5-20)% increased Grenade Damage
+{ Suffix Modifier "Name42" (Tier: 5) — Resistance, Damage }
+21.4(21.6-23.2)% more maximum Life
+{ Fractured Suffix Modifier "Name82" (Tier: 2) — Mana, Life }
+Adds 35(25-45) to 27(13-29) Physical Damage to Attacks
+{ Crafted Suffix Modifier "Name17" (Tier: 8) — Elemental, Mana }
+Minions have +19(11-19)% to all Elemental Resistances
+--------
+Note: ~b/o 44 exalted

@@ -1,0 +1,59 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 1,
+   "empty": 1,
+   "normal": 1
+  },
+  "category": "One Hand Sword",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "One Hand Sword"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL0Jhc2V0eXBlcy8xSFN3b3JkMTIiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/dcf3421daa/1HSword12.png",
+   "name": "指揮官劍",
+   "namespace": "ITEM",
+   "refName": "Commander Sword",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "One Hand Sword"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL0Jhc2V0eXBlcy8xSFN3b3JkMTIiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/dcf3421daa/1HSword12.png",
+    "name": "指揮官劍",
+    "namespace": "ITEM",
+    "refName": "Commander Sword",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 59,
+  "name": "指揮官劍",
+  "newMods": [],
+  "quality": 17,
+  "rarity": "Normal",
+  "rawText": "物品種類: One Hand Sword\n稀有度: 中\n指揮官劍\n--------\n品質: +17% (augmented)\n物理傷害: 23到112\n暴擊率: 5.27%\n每秒攻擊次數: 1.05\n--------\n需求: 等級 69, 47 力量\n--------\n插槽: S\n--------\n物品等級: 59",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 69,
+   "str": 47
+  },
+  "statsByType": [],
+  "unknownModifiers": [],
+  "weaponAS": 1.05,
+  "weaponCRIT": 5.27,
+  "weaponPHYSICAL": 67.5
+ }
+}

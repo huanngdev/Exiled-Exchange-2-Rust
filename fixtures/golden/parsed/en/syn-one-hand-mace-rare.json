@@ -1,0 +1,929 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "baseType": "Jade Club",
+  "category": "One Hand Mace",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "One Hand Mace"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kTWFjZXMvQmFzZXR5cGVzLzFITWFjZTEwIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f681d01e69/1HMace10.png",
+   "name": "Jade Club",
+   "namespace": "ITEM",
+   "refName": "Jade Club",
+   "tags": [
+    "karui_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "One Hand Mace"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kTWFjZXMvQmFzZXR5cGVzLzFITWFjZTEwIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f681d01e69/1HMace10.png",
+    "name": "Jade Club",
+    "namespace": "ITEM",
+    "refName": "Jade Club",
+    "tags": [
+     "karui_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 79,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Defences",
+      "Resistance"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 27,
+       "min": 12,
+       "unscalable": false,
+       "value": 15
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_damage_removed_from_mana_before_life_%",
+       "matchers": [
+        {
+         "string": "#% of Damage is taken from Mana before Life"
+        }
+       ],
+       "ref": "#% of Damage is taken from Mana before Life",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_458438597"
+         ],
+         "desecrated": [
+          "desecrated.stat_458438597"
+         ],
+         "explicit": [
+          "explicit.stat_458438597"
+         ],
+         "fractured": [
+          "fractured.stat_458438597"
+         ],
+         "implicit": [
+          "implicit.stat_458438597"
+         ],
+         "rune": [
+          "rune.stat_458438597"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% of Damage is taken from Mana before Life"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name24",
+     "tags": [
+      "Mana",
+      "Speed"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 29,
+       "min": 16,
+       "unscalable": false,
+       "value": 28
+      },
+      "stat": {
+       "better": 1,
+       "id": "non_skill_base_elemental_damage_%_to_gain_as_lightning",
+       "matchers": [
+        {
+         "string": "Gain #% of Elemental Damage as Extra Lightning Damage"
+        }
+       ],
+       "ref": "Gain #% of Elemental Damage as Extra Lightning Damage",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3550887155"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Gain #% of Elemental Damage as Extra Lightning Damage"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name44",
+     "tags": [
+      "Attack",
+      "Speed"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 34,
+       "min": 24,
+       "unscalable": false,
+       "value": 24
+      },
+      "stat": {
+       "better": 1,
+       "id": "remnant_pickup_range_+%",
+       "matchers": [
+        {
+         "string": "Remnants can be collected from #% further away"
+        }
+       ],
+       "ref": "Remnants can be collected from #% further away",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3482326075"
+         ],
+         "desecrated": [
+          "desecrated.stat_3482326075"
+         ],
+         "explicit": [
+          "explicit.stat_3482326075"
+         ],
+         "fractured": [
+          "fractured.stat_3482326075"
+         ],
+         "rune": [
+          "rune.stat_3482326075"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Remnants can be collected from #% further away"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name50",
+     "tags": [
+      "Speed",
+      "Attack"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 19.7,
+       "min": 9.5,
+       "unscalable": false,
+       "value": 16.6
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% increased Withered Magnitude"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Withered Magnitude",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3936121440"
+         ],
+         "explicit": [
+          "explicit.stat_3936121440"
+         ],
+         "fractured": [
+          "fractured.stat_3936121440"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% increased Withered Magnitude"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name16",
+     "tags": [
+      "Elemental",
+      "Mana"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 41,
+       "min": 17,
+       "unscalable": false,
+       "value": 25
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant #% chance to Blind Enemies on Hit with Attacks"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% chance to Blind Enemies on Hit with Attacks",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2610562860"
+         ],
+         "explicit": [
+          "explicit.stat_2610562860"
+         ],
+         "fractured": [
+          "fractured.stat_2610562860"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant #% chance to Blind Enemies on Hit with Attacks"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 1,
+  "rarity": "Rare",
+  "rawText": "Item Class: One Hand Mace\nRarity: Rare\nDoom Storm\nJade Club\n--------\nQuality: +1% (augmented)\nPhysical Damage: 14-92\nElemental Damage: 20-55 (fire), 7-19 (cold)\nCritical Hit Chance: 6.16%\nAttacks per Second: 1.44\n--------\nRequires: Level 38, 32 Strength\n--------\nItem Level: 79\n--------\n{ Implicit Modifier — Defences, Resistance }\n15(12-27)% of Damage is taken from Mana before Life\n--------\n{ Prefix Modifier \"Name24\" (Tier: 9) — Mana, Speed }\nGain 28(16-29)% of Elemental Damage as Extra Lightning Damage\n{ Suffix Modifier \"Name44\" (Tier: 6) — Attack, Speed }\nRemnants can be collected from +24(24-34)% further away\n{ Suffix Modifier \"Name50\" (Tier: 4) — Speed, Attack }\nNotable Passive Skills in Radius also grant 16.6(9.5-19.7)% increased Withered Magnitude\n{ Suffix Modifier \"Name16\" (Tier: 2) — Elemental, Mana }\nSmall Passive Skills in Radius also grant 25(17-41)% chance to Blind Enemies on Hit with Attacks",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 38,
+   "str": 32
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 27,
+       "min": 12,
+       "value": 15
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Defences",
+         "Resistance"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 27,
+          "min": 12,
+          "unscalable": false,
+          "value": 15
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_damage_removed_from_mana_before_life_%",
+          "matchers": [
+           {
+            "string": "#% of Damage is taken from Mana before Life"
+           }
+          ],
+          "ref": "#% of Damage is taken from Mana before Life",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_458438597"
+            ],
+            "desecrated": [
+             "desecrated.stat_458438597"
+            ],
+            "explicit": [
+             "explicit.stat_458438597"
+            ],
+            "fractured": [
+             "fractured.stat_458438597"
+            ],
+            "implicit": [
+             "implicit.stat_458438597"
+            ],
+            "rune": [
+             "rune.stat_458438597"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% of Damage is taken from Mana before Life"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 27,
+        "min": 12,
+        "unscalable": false,
+        "value": 15
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_damage_removed_from_mana_before_life_%",
+        "matchers": [
+         {
+          "string": "#% of Damage is taken from Mana before Life"
+         }
+        ],
+        "ref": "#% of Damage is taken from Mana before Life",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_458438597"
+          ],
+          "desecrated": [
+           "desecrated.stat_458438597"
+          ],
+          "explicit": [
+           "explicit.stat_458438597"
+          ],
+          "fractured": [
+           "fractured.stat_458438597"
+          ],
+          "implicit": [
+           "implicit.stat_458438597"
+          ],
+          "rune": [
+           "rune.stat_458438597"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% of Damage is taken from Mana before Life"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_damage_removed_from_mana_before_life_%",
+     "matchers": [
+      {
+       "string": "#% of Damage is taken from Mana before Life"
+      }
+     ],
+     "ref": "#% of Damage is taken from Mana before Life",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_458438597"
+       ],
+       "desecrated": [
+        "desecrated.stat_458438597"
+       ],
+       "explicit": [
+        "explicit.stat_458438597"
+       ],
+       "fractured": [
+        "fractured.stat_458438597"
+       ],
+       "implicit": [
+        "implicit.stat_458438597"
+       ],
+       "rune": [
+        "rune.stat_458438597"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 29,
+       "min": 16,
+       "value": 28
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name24",
+        "tags": [
+         "Mana",
+         "Speed"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 29,
+          "min": 16,
+          "unscalable": false,
+          "value": 28
+         },
+         "stat": {
+          "better": 1,
+          "id": "non_skill_base_elemental_damage_%_to_gain_as_lightning",
+          "matchers": [
+           {
+            "string": "Gain #% of Elemental Damage as Extra Lightning Damage"
+           }
+          ],
+          "ref": "Gain #% of Elemental Damage as Extra Lightning Damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3550887155"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Gain #% of Elemental Damage as Extra Lightning Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 29,
+        "min": 16,
+        "unscalable": false,
+        "value": 28
+       },
+       "stat": {
+        "better": 1,
+        "id": "non_skill_base_elemental_damage_%_to_gain_as_lightning",
+        "matchers": [
+         {
+          "string": "Gain #% of Elemental Damage as Extra Lightning Damage"
+         }
+        ],
+        "ref": "Gain #% of Elemental Damage as Extra Lightning Damage",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3550887155"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Gain #% of Elemental Damage as Extra Lightning Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "non_skill_base_elemental_damage_%_to_gain_as_lightning",
+     "matchers": [
+      {
+       "string": "Gain #% of Elemental Damage as Extra Lightning Damage"
+      }
+     ],
+     "ref": "Gain #% of Elemental Damage as Extra Lightning Damage",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3550887155"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 34,
+       "min": 24,
+       "value": 24
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name44",
+        "tags": [
+         "Attack",
+         "Speed"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 34,
+          "min": 24,
+          "unscalable": false,
+          "value": 24
+         },
+         "stat": {
+          "better": 1,
+          "id": "remnant_pickup_range_+%",
+          "matchers": [
+           {
+            "string": "Remnants can be collected from #% further away"
+           }
+          ],
+          "ref": "Remnants can be collected from #% further away",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3482326075"
+            ],
+            "desecrated": [
+             "desecrated.stat_3482326075"
+            ],
+            "explicit": [
+             "explicit.stat_3482326075"
+            ],
+            "fractured": [
+             "fractured.stat_3482326075"
+            ],
+            "rune": [
+             "rune.stat_3482326075"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Remnants can be collected from #% further away"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 34,
+        "min": 24,
+        "unscalable": false,
+        "value": 24
+       },
+       "stat": {
+        "better": 1,
+        "id": "remnant_pickup_range_+%",
+        "matchers": [
+         {
+          "string": "Remnants can be collected from #% further away"
+         }
+        ],
+        "ref": "Remnants can be collected from #% further away",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3482326075"
+          ],
+          "desecrated": [
+           "desecrated.stat_3482326075"
+          ],
+          "explicit": [
+           "explicit.stat_3482326075"
+          ],
+          "fractured": [
+           "fractured.stat_3482326075"
+          ],
+          "rune": [
+           "rune.stat_3482326075"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Remnants can be collected from #% further away"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "remnant_pickup_range_+%",
+     "matchers": [
+      {
+       "string": "Remnants can be collected from #% further away"
+      }
+     ],
+     "ref": "Remnants can be collected from #% further away",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3482326075"
+       ],
+       "desecrated": [
+        "desecrated.stat_3482326075"
+       ],
+       "explicit": [
+        "explicit.stat_3482326075"
+       ],
+       "fractured": [
+        "fractured.stat_3482326075"
+       ],
+       "rune": [
+        "rune.stat_3482326075"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 19.7,
+       "min": 9.5,
+       "value": 16.6
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name50",
+        "tags": [
+         "Speed",
+         "Attack"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 19.7,
+          "min": 9.5,
+          "unscalable": false,
+          "value": 16.6
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% increased Withered Magnitude"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Withered Magnitude",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3936121440"
+            ],
+            "explicit": [
+             "explicit.stat_3936121440"
+            ],
+            "fractured": [
+             "fractured.stat_3936121440"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% increased Withered Magnitude"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 19.7,
+        "min": 9.5,
+        "unscalable": false,
+        "value": 16.6
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% increased Withered Magnitude"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Withered Magnitude",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3936121440"
+          ],
+          "explicit": [
+           "explicit.stat_3936121440"
+          ],
+          "fractured": [
+           "fractured.stat_3936121440"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% increased Withered Magnitude"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% increased Withered Magnitude"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Withered Magnitude",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3936121440"
+       ],
+       "explicit": [
+        "explicit.stat_3936121440"
+       ],
+       "fractured": [
+        "fractured.stat_3936121440"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 41,
+       "min": 17,
+       "value": 25
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name16",
+        "tags": [
+         "Elemental",
+         "Mana"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 41,
+          "min": 17,
+          "unscalable": false,
+          "value": 25
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant #% chance to Blind Enemies on Hit with Attacks"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% chance to Blind Enemies on Hit with Attacks",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2610562860"
+            ],
+            "explicit": [
+             "explicit.stat_2610562860"
+            ],
+            "fractured": [
+             "fractured.stat_2610562860"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant #% chance to Blind Enemies on Hit with Attacks"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 41,
+        "min": 17,
+        "unscalable": false,
+        "value": 25
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant #% chance to Blind Enemies on Hit with Attacks"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% chance to Blind Enemies on Hit with Attacks",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2610562860"
+          ],
+          "explicit": [
+           "explicit.stat_2610562860"
+          ],
+          "fractured": [
+           "fractured.stat_2610562860"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant #% chance to Blind Enemies on Hit with Attacks"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant #% chance to Blind Enemies on Hit with Attacks"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% chance to Blind Enemies on Hit with Attacks",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2610562860"
+       ],
+       "explicit": [
+        "explicit.stat_2610562860"
+       ],
+       "fractured": [
+        "fractured.stat_2610562860"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.44,
+  "weaponCRIT": 6.16,
+  "weaponELEMENTAL": 50.5,
+  "weaponPHYSICAL": 53
+ }
+}

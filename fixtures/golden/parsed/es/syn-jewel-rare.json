@@ -1,0 +1,784 @@
+{
+ "ok": {
+  "baseType": "Rubí",
+  "category": "Jewel",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Jewel"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1J1YnlKZXdlbCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/8ef1a48ec8/RubyJewel.png",
+   "name": "Rubí",
+   "namespace": "ITEM",
+   "refName": "Ruby",
+   "tags": [
+    "jewel",
+    "strjewel"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Jewel"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1J1YnlKZXdlbCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/8ef1a48ec8/RubyJewel.png",
+    "name": "Rubí",
+    "namespace": "ITEM",
+    "refName": "Ruby",
+    "tags": [
+     "jewel",
+     "strjewel"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isFractured": true,
+  "isUnidentified": false,
+  "itemLevel": 57,
+  "name": "Doom Loop",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Defences",
+      "Damage"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 15,
+       "min": 10,
+       "unscalable": false,
+       "value": 15
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_ward",
+       "matchers": [
+        {
+         "string": "# a la barrera rúnica máxima"
+        }
+       ],
+       "ref": "# to maximum Runic Ward",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3336230913"
+         ],
+         "explicit": [
+          "explicit.stat_3336230913",
+          "explicit.stat_774059442"
+         ],
+         "fractured": [
+          "fractured.stat_3336230913"
+         ],
+         "implicit": [
+          "implicit.stat_3336230913",
+          "implicit.stat_774059442"
+         ],
+         "rune": [
+          "rune.stat_774059442"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# a la barrera rúnica máxima"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name2",
+     "tags": [
+      "Resistance",
+      "Attribute"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 4,
+       "min": 3,
+       "unscalable": false,
+       "value": 4
+      },
+      "stat": {
+       "better": 1,
+       "fromAreaMods": true,
+       "id": "map_monster_additional_beasts_packs",
+       "matchers": [
+        {
+         "string": "El área contiene # grupos adicionales de bestias"
+        }
+       ],
+       "ref": "Area contains # additional packs of Beasts",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3757259819"
+         ],
+         "explicit": [
+          "explicit.stat_3757259819"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "El área contiene # grupos adicionales de bestias"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name5",
+     "tags": [
+      "Speed",
+      "Elemental"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 23,
+       "unscalable": false,
+       "value": 26
+      },
+      "stat": {
+       "better": 1,
+       "id": "grenade_skill_cooldown_count_+",
+       "matchers": [
+        {
+         "string": "Las habilidades de granadas tienen +# usos del enfriamiento"
+        },
+        {
+         "string": "Las habilidades de granadas tienen +# uso del enfriamiento",
+         "value": 1
+        }
+       ],
+       "ref": "Grenade Skills have +# Cooldown Use",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2250681686"
+         ],
+         "explicit": [
+          "explicit.stat_2250681686"
+         ],
+         "fractured": [
+          "fractured.stat_2250681686"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Las habilidades de granadas tienen +# usos del enfriamiento"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name50",
+     "tags": [
+      "Defences",
+      "Speed"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 49.3,
+       "min": 29.8,
+       "unscalable": false,
+       "value": 37.9
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Las habilidades pasivas notables dentro del radio también otorgan Ganas # de furia al impactar cuerpo a cuerpo"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_2969557004"
+         ],
+         "desecrated": [
+          "desecrated.stat_2969557004"
+         ],
+         "explicit": [
+          "explicit.stat_2969557004"
+         ],
+         "fractured": [
+          "fractured.stat_2969557004"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Las habilidades pasivas notables dentro del radio también otorgan Ganas # de furia al impactar cuerpo a cuerpo"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name33",
+     "tags": [
+      "Caster",
+      "Speed"
+     ],
+     "tier": 9,
+     "type": "fractured"
+    },
+    "stats": []
+   }
+  ],
+  "quality": 15,
+  "rarity": "Rare",
+  "rawText": "Clase de objeto: Jewel\nRareza: Raro\nDoom Loop\nRubí\n--------\nCalidad: +15% (augmented)\n--------\nNivel de objeto: 57\n--------\n{ Mod. implícito — Defences, Damage }\n15(10-15) a la barrera rúnica máxima\n--------\n{ Mod. de prefijo \"Name2\" (Grado: 4) — Resistance, Attribute }\nEl área contiene 4(3-4) grupos adicionales de bestias\n{ Mod. de prefijo \"Name5\" (Grado: 3) — Speed, Elemental }\nLas habilidades de granadas tienen ++26(23-26) usos del enfriamiento\n{ Mod. de sufijo \"Name50\" (Grado: 8) — Defences, Speed }\nLas habilidades pasivas notables dentro del radio también otorgan Ganas 37.9(29.8-49.3) de furia al impactar cuerpo a cuerpo\n{ fracturado Mod. de sufijo \"Name33\" (Grado: 9) — Caster, Speed }\nLas habilidades pasivas notables dentro del radio también otorgan 41(25-45)% a la resistencia al rayo máxima",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 15,
+       "min": 10,
+       "value": 15
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Defences",
+         "Damage"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 15,
+          "min": 10,
+          "unscalable": false,
+          "value": 15
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_ward",
+          "matchers": [
+           {
+            "string": "# a la barrera rúnica máxima"
+           }
+          ],
+          "ref": "# to maximum Runic Ward",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3336230913"
+            ],
+            "explicit": [
+             "explicit.stat_3336230913",
+             "explicit.stat_774059442"
+            ],
+            "fractured": [
+             "fractured.stat_3336230913"
+            ],
+            "implicit": [
+             "implicit.stat_3336230913",
+             "implicit.stat_774059442"
+            ],
+            "rune": [
+             "rune.stat_774059442"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# a la barrera rúnica máxima"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 15,
+        "min": 10,
+        "unscalable": false,
+        "value": 15
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_ward",
+        "matchers": [
+         {
+          "string": "# a la barrera rúnica máxima"
+         }
+        ],
+        "ref": "# to maximum Runic Ward",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3336230913"
+          ],
+          "explicit": [
+           "explicit.stat_3336230913",
+           "explicit.stat_774059442"
+          ],
+          "fractured": [
+           "fractured.stat_3336230913"
+          ],
+          "implicit": [
+           "implicit.stat_3336230913",
+           "implicit.stat_774059442"
+          ],
+          "rune": [
+           "rune.stat_774059442"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# a la barrera rúnica máxima"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_ward",
+     "matchers": [
+      {
+       "string": "# a la barrera rúnica máxima"
+      }
+     ],
+     "ref": "# to maximum Runic Ward",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3336230913"
+       ],
+       "explicit": [
+        "explicit.stat_3336230913",
+        "explicit.stat_774059442"
+       ],
+       "fractured": [
+        "fractured.stat_3336230913"
+       ],
+       "implicit": [
+        "implicit.stat_3336230913",
+        "implicit.stat_774059442"
+       ],
+       "rune": [
+        "rune.stat_774059442"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 4,
+       "min": 3,
+       "value": 4
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name2",
+        "tags": [
+         "Resistance",
+         "Attribute"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 4,
+          "min": 3,
+          "unscalable": false,
+          "value": 4
+         },
+         "stat": {
+          "better": 1,
+          "fromAreaMods": true,
+          "id": "map_monster_additional_beasts_packs",
+          "matchers": [
+           {
+            "string": "El área contiene # grupos adicionales de bestias"
+           }
+          ],
+          "ref": "Area contains # additional packs of Beasts",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3757259819"
+            ],
+            "explicit": [
+             "explicit.stat_3757259819"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "El área contiene # grupos adicionales de bestias"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 4,
+        "min": 3,
+        "unscalable": false,
+        "value": 4
+       },
+       "stat": {
+        "better": 1,
+        "fromAreaMods": true,
+        "id": "map_monster_additional_beasts_packs",
+        "matchers": [
+         {
+          "string": "El área contiene # grupos adicionales de bestias"
+         }
+        ],
+        "ref": "Area contains # additional packs of Beasts",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3757259819"
+          ],
+          "explicit": [
+           "explicit.stat_3757259819"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "El área contiene # grupos adicionales de bestias"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "fromAreaMods": true,
+     "id": "map_monster_additional_beasts_packs",
+     "matchers": [
+      {
+       "string": "El área contiene # grupos adicionales de bestias"
+      }
+     ],
+     "ref": "Area contains # additional packs of Beasts",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3757259819"
+       ],
+       "explicit": [
+        "explicit.stat_3757259819"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 23,
+       "value": 26
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name5",
+        "tags": [
+         "Speed",
+         "Elemental"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 23,
+          "unscalable": false,
+          "value": 26
+         },
+         "stat": {
+          "better": 1,
+          "id": "grenade_skill_cooldown_count_+",
+          "matchers": [
+           {
+            "string": "Las habilidades de granadas tienen +# usos del enfriamiento"
+           },
+           {
+            "string": "Las habilidades de granadas tienen +# uso del enfriamiento",
+            "value": 1
+           }
+          ],
+          "ref": "Grenade Skills have +# Cooldown Use",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2250681686"
+            ],
+            "explicit": [
+             "explicit.stat_2250681686"
+            ],
+            "fractured": [
+             "fractured.stat_2250681686"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Las habilidades de granadas tienen +# usos del enfriamiento"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 23,
+        "unscalable": false,
+        "value": 26
+       },
+       "stat": {
+        "better": 1,
+        "id": "grenade_skill_cooldown_count_+",
+        "matchers": [
+         {
+          "string": "Las habilidades de granadas tienen +# usos del enfriamiento"
+         },
+         {
+          "string": "Las habilidades de granadas tienen +# uso del enfriamiento",
+          "value": 1
+         }
+        ],
+        "ref": "Grenade Skills have +# Cooldown Use",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2250681686"
+          ],
+          "explicit": [
+           "explicit.stat_2250681686"
+          ],
+          "fractured": [
+           "fractured.stat_2250681686"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Las habilidades de granadas tienen +# usos del enfriamiento"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "grenade_skill_cooldown_count_+",
+     "matchers": [
+      {
+       "string": "Las habilidades de granadas tienen +# usos del enfriamiento"
+      },
+      {
+       "string": "Las habilidades de granadas tienen +# uso del enfriamiento",
+       "value": 1
+      }
+     ],
+     "ref": "Grenade Skills have +# Cooldown Use",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2250681686"
+       ],
+       "explicit": [
+        "explicit.stat_2250681686"
+       ],
+       "fractured": [
+        "fractured.stat_2250681686"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 49.3,
+       "min": 29.8,
+       "value": 37.9
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name50",
+        "tags": [
+         "Defences",
+         "Speed"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 49.3,
+          "min": 29.8,
+          "unscalable": false,
+          "value": 37.9
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Las habilidades pasivas notables dentro del radio también otorgan Ganas # de furia al impactar cuerpo a cuerpo"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_2969557004"
+            ],
+            "desecrated": [
+             "desecrated.stat_2969557004"
+            ],
+            "explicit": [
+             "explicit.stat_2969557004"
+            ],
+            "fractured": [
+             "fractured.stat_2969557004"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Las habilidades pasivas notables dentro del radio también otorgan Ganas # de furia al impactar cuerpo a cuerpo"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 49.3,
+        "min": 29.8,
+        "unscalable": false,
+        "value": 37.9
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Las habilidades pasivas notables dentro del radio también otorgan Ganas # de furia al impactar cuerpo a cuerpo"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_2969557004"
+          ],
+          "desecrated": [
+           "desecrated.stat_2969557004"
+          ],
+          "explicit": [
+           "explicit.stat_2969557004"
+          ],
+          "fractured": [
+           "fractured.stat_2969557004"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Las habilidades pasivas notables dentro del radio también otorgan Ganas # de furia al impactar cuerpo a cuerpo"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Las habilidades pasivas notables dentro del radio también otorgan Ganas # de furia al impactar cuerpo a cuerpo"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_2969557004"
+       ],
+       "desecrated": [
+        "desecrated.stat_2969557004"
+       ],
+       "explicit": [
+        "explicit.stat_2969557004"
+       ],
+       "fractured": [
+        "fractured.stat_2969557004"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [
+   {
+    "text": "Las habilidades pasivas notables dentro del radio también otorgan 41(25-45)% a la resistencia al rayo máxima",
+    "type": "fractured"
+   }
+  ]
+ }
+}

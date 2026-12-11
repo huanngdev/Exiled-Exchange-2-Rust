@@ -1,0 +1,624 @@
+{
+ "ok": {
+  "baseType": "Отражающий посох",
+  "category": "Staff",
+  "influences": [],
+  "info": {
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvVW5pcXVlcy9BdHppcmlTdGFmZiIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/33860266df/AtziriStaff.png",
+   "name": "Закон Атзири",
+   "namespace": "UNIQUE",
+   "refName": "Atziri's Rule",
+   "tags": [],
+   "unique": {
+    "base": "Reflecting Staff"
+   },
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvVW5pcXVlcy9BdHppcmlTdGFmZiIsInciOjEsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/33860266df/AtziriStaff.png",
+    "name": "Закон Атзири",
+    "namespace": "UNIQUE",
+    "refName": "Atziri's Rule",
+    "tags": [],
+    "unique": {
+     "base": "Reflecting Staff"
+    },
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 14,
+  "name": "Закон Атзири",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Caster"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 27,
+       "min": 27,
+       "unscalable": false,
+       "value": 27
+      },
+      "stat": {
+       "better": 1,
+       "id": "non_skill_base_cold_damage_%_to_convert_to_lightning",
+       "matchers": [
+        {
+         "string": "#% урона от холода становится уроном от молнии"
+        }
+       ],
+       "ref": "#% of Cold Damage Converted to Lightning Damage",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1686824704"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% урона от холода становится уроном от молнии"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Elemental",
+      "Speed"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 16.5,
+       "min": 6.5,
+       "unscalable": false,
+       "value": 7.3
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_aggravate_bleeding_on_attack_hit_chance_%",
+       "matchers": [
+        {
+         "string": "#% шанс усугубить кровотечение на врагах, по которым вы наносите удар атаками"
+        }
+       ],
+       "ref": "#% chance to Aggravate Bleeding on targets you Hit with Attacks",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2705185939"
+         ],
+         "explicit": [
+          "explicit.stat_2705185939"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% шанс усугубить кровотечение на врагах, по которым вы наносите удар атаками"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Attribute",
+      "Elemental"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 45,
+       "min": 22,
+       "unscalable": false,
+       "value": 29.5
+      },
+      "stat": {
+       "better": 1,
+       "id": "attack_minimum_added_chaos_damage",
+       "matchers": [
+        {
+         "string": "Добавляет от # до # урона хаосом к атакам"
+        }
+       ],
+       "ref": "Adds # to # Chaos Damage to Attacks",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_674553446"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Добавляет от # до # урона хаосом к атакам"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Attack"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 51,
+       "min": 29,
+       "unscalable": false,
+       "value": 31
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Малые пассивные умения в радиусе также дают: Урон пробивает #% сопротивления молнии"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant Damage Penetrates #% Lightning Resistance",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_868556494"
+         ],
+         "explicit": [
+          "explicit.stat_868556494"
+         ],
+         "fractured": [
+          "fractured.stat_868556494"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Малые пассивные умения в радиусе также дают: Урон пробивает #% сопротивления молнии"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Класс предмета: Staff\nРедкость: Уникальный\nЗакон Атзири\nОтражающий посох\n--------\nУровень предмета: 14\n--------\n{ Уникальное свойство — Caster }\n27(27-27)% урона от холода становится уроном от молнии\n{ Уникальное свойство — Elemental, Speed }\n7.3(6.5-16.5)% шанс усугубить кровотечение на врагах, по которым вы наносите удар атаками\n{ Уникальное свойство — Attribute, Elemental }\nДобавляет от 25(18-39) до +34(26-51) урона хаосом к атакам\n{ Уникальное свойство — Attack }\nМалые пассивные умения в радиусе также дают: Урон пробивает 31(29-51)% сопротивления молнии",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 27,
+       "min": 27,
+       "value": 27
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Caster"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 27,
+          "min": 27,
+          "unscalable": false,
+          "value": 27
+         },
+         "stat": {
+          "better": 1,
+          "id": "non_skill_base_cold_damage_%_to_convert_to_lightning",
+          "matchers": [
+           {
+            "string": "#% урона от холода становится уроном от молнии"
+           }
+          ],
+          "ref": "#% of Cold Damage Converted to Lightning Damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1686824704"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% урона от холода становится уроном от молнии"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 27,
+        "min": 27,
+        "unscalable": false,
+        "value": 27
+       },
+       "stat": {
+        "better": 1,
+        "id": "non_skill_base_cold_damage_%_to_convert_to_lightning",
+        "matchers": [
+         {
+          "string": "#% урона от холода становится уроном от молнии"
+         }
+        ],
+        "ref": "#% of Cold Damage Converted to Lightning Damage",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1686824704"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% урона от холода становится уроном от молнии"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "non_skill_base_cold_damage_%_to_convert_to_lightning",
+     "matchers": [
+      {
+       "string": "#% урона от холода становится уроном от молнии"
+      }
+     ],
+     "ref": "#% of Cold Damage Converted to Lightning Damage",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1686824704"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 16.5,
+       "min": 6.5,
+       "value": 7.3
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Elemental",
+         "Speed"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 16.5,
+          "min": 6.5,
+          "unscalable": false,
+          "value": 7.3
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_aggravate_bleeding_on_attack_hit_chance_%",
+          "matchers": [
+           {
+            "string": "#% шанс усугубить кровотечение на врагах, по которым вы наносите удар атаками"
+           }
+          ],
+          "ref": "#% chance to Aggravate Bleeding on targets you Hit with Attacks",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2705185939"
+            ],
+            "explicit": [
+             "explicit.stat_2705185939"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% шанс усугубить кровотечение на врагах, по которым вы наносите удар атаками"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 16.5,
+        "min": 6.5,
+        "unscalable": false,
+        "value": 7.3
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_aggravate_bleeding_on_attack_hit_chance_%",
+        "matchers": [
+         {
+          "string": "#% шанс усугубить кровотечение на врагах, по которым вы наносите удар атаками"
+         }
+        ],
+        "ref": "#% chance to Aggravate Bleeding on targets you Hit with Attacks",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2705185939"
+          ],
+          "explicit": [
+           "explicit.stat_2705185939"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% шанс усугубить кровотечение на врагах, по которым вы наносите удар атаками"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_aggravate_bleeding_on_attack_hit_chance_%",
+     "matchers": [
+      {
+       "string": "#% шанс усугубить кровотечение на врагах, по которым вы наносите удар атаками"
+      }
+     ],
+     "ref": "#% chance to Aggravate Bleeding on targets you Hit with Attacks",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2705185939"
+       ],
+       "explicit": [
+        "explicit.stat_2705185939"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 45,
+       "min": 22,
+       "value": 29.5
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute",
+         "Elemental"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 45,
+          "min": 22,
+          "unscalable": false,
+          "value": 29.5
+         },
+         "stat": {
+          "better": 1,
+          "id": "attack_minimum_added_chaos_damage",
+          "matchers": [
+           {
+            "string": "Добавляет от # до # урона хаосом к атакам"
+           }
+          ],
+          "ref": "Adds # to # Chaos Damage to Attacks",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_674553446"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Добавляет от # до # урона хаосом к атакам"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 45,
+        "min": 22,
+        "unscalable": false,
+        "value": 29.5
+       },
+       "stat": {
+        "better": 1,
+        "id": "attack_minimum_added_chaos_damage",
+        "matchers": [
+         {
+          "string": "Добавляет от # до # урона хаосом к атакам"
+         }
+        ],
+        "ref": "Adds # to # Chaos Damage to Attacks",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_674553446"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Добавляет от # до # урона хаосом к атакам"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "attack_minimum_added_chaos_damage",
+     "matchers": [
+      {
+       "string": "Добавляет от # до # урона хаосом к атакам"
+      }
+     ],
+     "ref": "Adds # to # Chaos Damage to Attacks",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_674553446"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 51,
+       "min": 29,
+       "value": 31
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attack"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 51,
+          "min": 29,
+          "unscalable": false,
+          "value": 31
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Малые пассивные умения в радиусе также дают: Урон пробивает #% сопротивления молнии"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant Damage Penetrates #% Lightning Resistance",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_868556494"
+            ],
+            "explicit": [
+             "explicit.stat_868556494"
+            ],
+            "fractured": [
+             "fractured.stat_868556494"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Малые пассивные умения в радиусе также дают: Урон пробивает #% сопротивления молнии"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 51,
+        "min": 29,
+        "unscalable": false,
+        "value": 31
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Малые пассивные умения в радиусе также дают: Урон пробивает #% сопротивления молнии"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant Damage Penetrates #% Lightning Resistance",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_868556494"
+          ],
+          "explicit": [
+           "explicit.stat_868556494"
+          ],
+          "fractured": [
+           "fractured.stat_868556494"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Малые пассивные умения в радиусе также дают: Урон пробивает #% сопротивления молнии"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Малые пассивные умения в радиусе также дают: Урон пробивает #% сопротивления молнии"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant Damage Penetrates #% Lightning Resistance",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_868556494"
+       ],
+       "explicit": [
+        "explicit.stat_868556494"
+       ],
+       "fractured": [
+        "fractured.stat_868556494"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

@@ -1,0 +1,15 @@
+Item Class: Sceptres
+Rarity: Rare
+Doom Rod
+Rattling Sceptre
+--------
+Spirit: 100
+--------
+Item Level: 80
+--------
+Grants Skill: Level 18 Cackling Companions
+--------
+45% increased Elemental Damage with Attacks (enchant)
+--------
+{ Enhancement }
+Allocates Core of the Guardian — Unscalable Value

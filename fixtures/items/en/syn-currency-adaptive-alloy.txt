@@ -1,0 +1,7 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Adaptive Alloy
+--------
+Stack Size: 6,2/10
+--------
+Something happens when used.

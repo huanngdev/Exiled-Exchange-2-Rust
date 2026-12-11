@@ -1,0 +1,47 @@
+{
+ "ok": {
+  "category": "Currency",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "MiscMapItem"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2FuY3R1bS9CYWxiYWxhQ29pbjIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/3e8bb78623/BalbalaCoin2.png",
+   "name": "Test of Will Barya",
+   "namespace": "ITEM",
+   "refName": "Test of Will Barya",
+   "tags": [
+    "not_for_sale"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "MiscMapItem"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2FuY3R1bS9CYWxiYWxhQ29pbjIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/3e8bb78623/BalbalaCoin2.png",
+    "name": "Test of Will Barya",
+    "namespace": "ITEM",
+    "refName": "Test of Will Barya",
+    "tags": [
+     "not_for_sale"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "name": "Test of Will Barya",
+  "newMods": [],
+  "rawText": "Item Class: MiscMapItem\nRarity: Currency\nTest of Will Barya\n--------\nStack Size: 2/10\n--------\nArea Level: 69\nNumber of Trials: 2\n--------\nUse it somewhere.",
+  "stackSize": {
+   "max": 10,
+   "value": 2
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

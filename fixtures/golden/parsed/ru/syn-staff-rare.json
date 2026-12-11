@@ -1,0 +1,1305 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 2,
+   "empty": 2,
+   "normal": 2
+  },
+  "baseType": "Ревущий посох",
+  "category": "Staff",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Staff"
+   },
+   "h": 4,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvQmFzZXR5cGVzL1N0YWZmMDEiLCJ3IjoxLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9d50d5c541/Staff01.png",
+   "name": "Ревущий посох",
+   "namespace": "ITEM",
+   "refName": "Roaring Staff",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Staff"
+    },
+    "h": 4,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvQmFzZXR5cGVzL1N0YWZmMDEiLCJ3IjoxLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9d50d5c541/Staff01.png",
+    "name": "Ревущий посох",
+    "namespace": "ITEM",
+    "refName": "Roaring Staff",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 81,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Mana",
+      "Caster"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 23.4,
+       "min": 6.2,
+       "unscalable": false,
+       "value": 21.5
+      },
+      "stat": {
+       "better": 1,
+       "id": "chance_to_fork_extra_projectile_%",
+       "matchers": [
+        {
+         "string": "Снаряды имеют #% шанс выпустить дополнительный снаряд при разветвлении"
+        }
+       ],
+       "ref": "Projectiles have #% chance for an additional Projectile when Forking",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3003542304"
+         ],
+         "explicit": [
+          "explicit.stat_3003542304"
+         ],
+         "fractured": [
+          "fractured.stat_3003542304"
+         ],
+         "implicit": [
+          "implicit.stat_3003542304"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Снаряды имеют #% шанс выпустить дополнительный снаряд при разветвлении"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name54",
+     "tags": [
+      "Caster",
+      "Attribute"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 15,
+       "min": 9,
+       "unscalable": false,
+       "value": 15
+      },
+      "stat": {
+       "better": 1,
+       "id": "cold_damage_taken_goes_to_life_over_4_seconds_%",
+       "matchers": [
+        {
+         "string": "#% полученного урона от холода восполняется в виде здоровья"
+        }
+       ],
+       "ref": "#% of Cold Damage taken Recouped as Life",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3679418014"
+         ],
+         "explicit": [
+          "explicit.stat_3679418014"
+         ],
+         "fractured": [
+          "fractured.stat_3679418014"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% полученного урона от холода восполняется в виде здоровья"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name72",
+     "tags": [
+      "Mana",
+      "Attack"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 28.7,
+       "min": 10.3,
+       "unscalable": false,
+       "value": 10.4
+      },
+      "stat": {
+       "better": 1,
+       "id": "mace_damage_+%",
+       "matchers": [
+        {
+         "string": "#% увеличение урона булавами"
+        },
+        {
+         "negate": true,
+         "string": "#% уменьшение урона булавами"
+        }
+       ],
+       "ref": "#% increased Damage with Maces",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1181419800"
+         ],
+         "explicit": [
+          "explicit.stat_1181419800"
+         ],
+         "fractured": [
+          "fractured.stat_1181419800"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% увеличение урона булавами"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name6",
+     "tags": [
+      "Life",
+      "Attack"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 27.5,
+       "min": 17,
+       "unscalable": false,
+       "value": 22.5
+      },
+      "stat": {
+       "better": 1,
+       "id": "allies_in_presence_attack_minimum_added_fire_damage",
+       "matchers": [
+        {
+         "string": "Союзники в вашем присутствии наносят от # до # дополнительного урона от огня атаками"
+        }
+       ],
+       "ref": "Allies in your Presence deal # to # added Attack Fire Damage",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_849987426"
+         ],
+         "explicit": [
+          "explicit.stat_849987426"
+         ],
+         "fractured": [
+          "fractured.stat_849987426"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Союзники в вашем присутствии наносят от # до # дополнительного урона от огня атаками"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name20",
+     "tags": [
+      "Attribute",
+      "Resistance"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 21,
+       "min": 20,
+       "unscalable": false,
+       "value": 20
+      },
+      "stat": {
+       "better": 1,
+       "id": "chance_to_fork_extra_projectile_%",
+       "matchers": [
+        {
+         "string": "Снаряды имеют #% шанс выпустить дополнительный снаряд при разветвлении"
+        }
+       ],
+       "ref": "Projectiles have #% chance for an additional Projectile when Forking",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3003542304"
+         ],
+         "explicit": [
+          "explicit.stat_3003542304"
+         ],
+         "fractured": [
+          "fractured.stat_3003542304"
+         ],
+         "implicit": [
+          "implicit.stat_3003542304"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Снаряды имеют #% шанс выпустить дополнительный снаряд при разветвлении"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name15",
+     "tags": [
+      "Attribute",
+      "Damage"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 40,
+       "min": 25,
+       "unscalable": false,
+       "value": 30
+      },
+      "stat": {
+       "better": 1,
+       "id": "armour_%_applies_to_fire_cold_lightning_damage",
+       "matchers": [
+        {
+         "string": "#% брони также применяется к получаемому урону от стихий"
+        }
+       ],
+       "ref": "#% of Armour also applies to Elemental Damage",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3362812763"
+         ],
+         "explicit": [
+          "explicit.stat_3362812763"
+         ],
+         "fractured": [
+          "fractured.stat_3362812763"
+         ],
+         "implicit": [
+          "implicit.stat_3362812763"
+         ],
+         "rune": [
+          "rune.stat_3362812763"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% брони также применяется к получаемому урону от стихий"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name12",
+     "tags": [
+      "Speed",
+      "Life"
+     ],
+     "tier": 8,
+     "type": "desecrated"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 28,
+       "min": 28,
+       "unscalable": false,
+       "value": 28
+      },
+      "stat": {
+       "better": 1,
+       "id": "melee_skill_gem_level_+",
+       "matchers": [
+        {
+         "string": "# к уровню всех камней умений ближнего боя"
+        }
+       ],
+       "ref": "# to Level of all Melee Skills",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_9187492"
+         ],
+         "enchant": [
+          "enchant.stat_9187492"
+         ],
+         "explicit": [
+          "explicit.stat_9187492"
+         ],
+         "fractured": [
+          "fractured.stat_9187492"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# к уровню всех камней умений ближнего боя"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Класс предмета: Staff\nРедкость: Редкий\nDoom Storm\nРевущий посох\n--------\nТребуется: Уровень 41, 49 Интеллект\n--------\nГнезда: S S\n--------\nУровень предмета: 81\n--------\n{ Собственное свойство — Mana, Caster }\nСнаряды имеют 21.5(6.2-23.4)% шанс выпустить дополнительный снаряд при разветвлении\n--------\n{ Префикс \"Name54\" (Уровень: 8) — Caster, Attribute }\n+15(9-15)% полученного урона от холода восполняется в виде здоровья\n{ Префикс \"Name72\" (Уровень: 8) — Mana, Attack }\n10.4(10.3-28.7)% увеличение урона булавами\n{ Суффикс \"Name6\" (Уровень: 7) — Life, Attack }\nСоюзники в вашем присутствии наносят от 32(25-36) до 13(9-19) дополнительного урона от огня атаками\n{ Суффикс \"Name20\" (Уровень: 1) — Attribute, Resistance }\nСнаряды имеют 20(20-21)% шанс выпустить дополнительный снаряд при разветвлении\n{ Суффикс \"Name15\" (Уровень: 2) — Attribute, Damage }\n30(25-40)% брони также применяется к получаемому урону от стихий\n{ Очернённое Префикс \"Name12\" (Уровень: 8) — Speed, Life }\n28(28-28) к уровню всех камней умений ближнего боя\n--------\nОсквернено ",
+  "requires": {
+   "dex": 0,
+   "int": 49,
+   "level": 41,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 23.4,
+       "min": 6.2,
+       "value": 21.5
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Mana",
+         "Caster"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 23.4,
+          "min": 6.2,
+          "unscalable": false,
+          "value": 21.5
+         },
+         "stat": {
+          "better": 1,
+          "id": "chance_to_fork_extra_projectile_%",
+          "matchers": [
+           {
+            "string": "Снаряды имеют #% шанс выпустить дополнительный снаряд при разветвлении"
+           }
+          ],
+          "ref": "Projectiles have #% chance for an additional Projectile when Forking",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3003542304"
+            ],
+            "explicit": [
+             "explicit.stat_3003542304"
+            ],
+            "fractured": [
+             "fractured.stat_3003542304"
+            ],
+            "implicit": [
+             "implicit.stat_3003542304"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Снаряды имеют #% шанс выпустить дополнительный снаряд при разветвлении"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 23.4,
+        "min": 6.2,
+        "unscalable": false,
+        "value": 21.5
+       },
+       "stat": {
+        "better": 1,
+        "id": "chance_to_fork_extra_projectile_%",
+        "matchers": [
+         {
+          "string": "Снаряды имеют #% шанс выпустить дополнительный снаряд при разветвлении"
+         }
+        ],
+        "ref": "Projectiles have #% chance for an additional Projectile when Forking",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3003542304"
+          ],
+          "explicit": [
+           "explicit.stat_3003542304"
+          ],
+          "fractured": [
+           "fractured.stat_3003542304"
+          ],
+          "implicit": [
+           "implicit.stat_3003542304"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Снаряды имеют #% шанс выпустить дополнительный снаряд при разветвлении"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "chance_to_fork_extra_projectile_%",
+     "matchers": [
+      {
+       "string": "Снаряды имеют #% шанс выпустить дополнительный снаряд при разветвлении"
+      }
+     ],
+     "ref": "Projectiles have #% chance for an additional Projectile when Forking",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3003542304"
+       ],
+       "explicit": [
+        "explicit.stat_3003542304"
+       ],
+       "fractured": [
+        "fractured.stat_3003542304"
+       ],
+       "implicit": [
+        "implicit.stat_3003542304"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 15,
+       "min": 9,
+       "value": 15
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name54",
+        "tags": [
+         "Caster",
+         "Attribute"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 15,
+          "min": 9,
+          "unscalable": false,
+          "value": 15
+         },
+         "stat": {
+          "better": 1,
+          "id": "cold_damage_taken_goes_to_life_over_4_seconds_%",
+          "matchers": [
+           {
+            "string": "#% полученного урона от холода восполняется в виде здоровья"
+           }
+          ],
+          "ref": "#% of Cold Damage taken Recouped as Life",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3679418014"
+            ],
+            "explicit": [
+             "explicit.stat_3679418014"
+            ],
+            "fractured": [
+             "fractured.stat_3679418014"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% полученного урона от холода восполняется в виде здоровья"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 15,
+        "min": 9,
+        "unscalable": false,
+        "value": 15
+       },
+       "stat": {
+        "better": 1,
+        "id": "cold_damage_taken_goes_to_life_over_4_seconds_%",
+        "matchers": [
+         {
+          "string": "#% полученного урона от холода восполняется в виде здоровья"
+         }
+        ],
+        "ref": "#% of Cold Damage taken Recouped as Life",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3679418014"
+          ],
+          "explicit": [
+           "explicit.stat_3679418014"
+          ],
+          "fractured": [
+           "fractured.stat_3679418014"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% полученного урона от холода восполняется в виде здоровья"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "cold_damage_taken_goes_to_life_over_4_seconds_%",
+     "matchers": [
+      {
+       "string": "#% полученного урона от холода восполняется в виде здоровья"
+      }
+     ],
+     "ref": "#% of Cold Damage taken Recouped as Life",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3679418014"
+       ],
+       "explicit": [
+        "explicit.stat_3679418014"
+       ],
+       "fractured": [
+        "fractured.stat_3679418014"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 28.7,
+       "min": 10.3,
+       "value": 10.4
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name72",
+        "tags": [
+         "Mana",
+         "Attack"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 28.7,
+          "min": 10.3,
+          "unscalable": false,
+          "value": 10.4
+         },
+         "stat": {
+          "better": 1,
+          "id": "mace_damage_+%",
+          "matchers": [
+           {
+            "string": "#% увеличение урона булавами"
+           },
+           {
+            "negate": true,
+            "string": "#% уменьшение урона булавами"
+           }
+          ],
+          "ref": "#% increased Damage with Maces",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1181419800"
+            ],
+            "explicit": [
+             "explicit.stat_1181419800"
+            ],
+            "fractured": [
+             "fractured.stat_1181419800"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% увеличение урона булавами"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 28.7,
+        "min": 10.3,
+        "unscalable": false,
+        "value": 10.4
+       },
+       "stat": {
+        "better": 1,
+        "id": "mace_damage_+%",
+        "matchers": [
+         {
+          "string": "#% увеличение урона булавами"
+         },
+         {
+          "negate": true,
+          "string": "#% уменьшение урона булавами"
+         }
+        ],
+        "ref": "#% increased Damage with Maces",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1181419800"
+          ],
+          "explicit": [
+           "explicit.stat_1181419800"
+          ],
+          "fractured": [
+           "fractured.stat_1181419800"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% увеличение урона булавами"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "mace_damage_+%",
+     "matchers": [
+      {
+       "string": "#% увеличение урона булавами"
+      },
+      {
+       "negate": true,
+       "string": "#% уменьшение урона булавами"
+      }
+     ],
+     "ref": "#% increased Damage with Maces",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1181419800"
+       ],
+       "explicit": [
+        "explicit.stat_1181419800"
+       ],
+       "fractured": [
+        "fractured.stat_1181419800"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 27.5,
+       "min": 17,
+       "value": 22.5
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name6",
+        "tags": [
+         "Life",
+         "Attack"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 27.5,
+          "min": 17,
+          "unscalable": false,
+          "value": 22.5
+         },
+         "stat": {
+          "better": 1,
+          "id": "allies_in_presence_attack_minimum_added_fire_damage",
+          "matchers": [
+           {
+            "string": "Союзники в вашем присутствии наносят от # до # дополнительного урона от огня атаками"
+           }
+          ],
+          "ref": "Allies in your Presence deal # to # added Attack Fire Damage",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_849987426"
+            ],
+            "explicit": [
+             "explicit.stat_849987426"
+            ],
+            "fractured": [
+             "fractured.stat_849987426"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Союзники в вашем присутствии наносят от # до # дополнительного урона от огня атаками"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 27.5,
+        "min": 17,
+        "unscalable": false,
+        "value": 22.5
+       },
+       "stat": {
+        "better": 1,
+        "id": "allies_in_presence_attack_minimum_added_fire_damage",
+        "matchers": [
+         {
+          "string": "Союзники в вашем присутствии наносят от # до # дополнительного урона от огня атаками"
+         }
+        ],
+        "ref": "Allies in your Presence deal # to # added Attack Fire Damage",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_849987426"
+          ],
+          "explicit": [
+           "explicit.stat_849987426"
+          ],
+          "fractured": [
+           "fractured.stat_849987426"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Союзники в вашем присутствии наносят от # до # дополнительного урона от огня атаками"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "allies_in_presence_attack_minimum_added_fire_damage",
+     "matchers": [
+      {
+       "string": "Союзники в вашем присутствии наносят от # до # дополнительного урона от огня атаками"
+      }
+     ],
+     "ref": "Allies in your Presence deal # to # added Attack Fire Damage",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_849987426"
+       ],
+       "explicit": [
+        "explicit.stat_849987426"
+       ],
+       "fractured": [
+        "fractured.stat_849987426"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 21,
+       "min": 20,
+       "value": 20
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name20",
+        "tags": [
+         "Attribute",
+         "Resistance"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 21,
+          "min": 20,
+          "unscalable": false,
+          "value": 20
+         },
+         "stat": {
+          "better": 1,
+          "id": "chance_to_fork_extra_projectile_%",
+          "matchers": [
+           {
+            "string": "Снаряды имеют #% шанс выпустить дополнительный снаряд при разветвлении"
+           }
+          ],
+          "ref": "Projectiles have #% chance for an additional Projectile when Forking",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3003542304"
+            ],
+            "explicit": [
+             "explicit.stat_3003542304"
+            ],
+            "fractured": [
+             "fractured.stat_3003542304"
+            ],
+            "implicit": [
+             "implicit.stat_3003542304"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Снаряды имеют #% шанс выпустить дополнительный снаряд при разветвлении"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 21,
+        "min": 20,
+        "unscalable": false,
+        "value": 20
+       },
+       "stat": {
+        "better": 1,
+        "id": "chance_to_fork_extra_projectile_%",
+        "matchers": [
+         {
+          "string": "Снаряды имеют #% шанс выпустить дополнительный снаряд при разветвлении"
+         }
+        ],
+        "ref": "Projectiles have #% chance for an additional Projectile when Forking",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3003542304"
+          ],
+          "explicit": [
+           "explicit.stat_3003542304"
+          ],
+          "fractured": [
+           "fractured.stat_3003542304"
+          ],
+          "implicit": [
+           "implicit.stat_3003542304"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Снаряды имеют #% шанс выпустить дополнительный снаряд при разветвлении"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "chance_to_fork_extra_projectile_%",
+     "matchers": [
+      {
+       "string": "Снаряды имеют #% шанс выпустить дополнительный снаряд при разветвлении"
+      }
+     ],
+     "ref": "Projectiles have #% chance for an additional Projectile when Forking",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3003542304"
+       ],
+       "explicit": [
+        "explicit.stat_3003542304"
+       ],
+       "fractured": [
+        "fractured.stat_3003542304"
+       ],
+       "implicit": [
+        "implicit.stat_3003542304"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 40,
+       "min": 25,
+       "value": 30
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name15",
+        "tags": [
+         "Attribute",
+         "Damage"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 40,
+          "min": 25,
+          "unscalable": false,
+          "value": 30
+         },
+         "stat": {
+          "better": 1,
+          "id": "armour_%_applies_to_fire_cold_lightning_damage",
+          "matchers": [
+           {
+            "string": "#% брони также применяется к получаемому урону от стихий"
+           }
+          ],
+          "ref": "#% of Armour also applies to Elemental Damage",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3362812763"
+            ],
+            "explicit": [
+             "explicit.stat_3362812763"
+            ],
+            "fractured": [
+             "fractured.stat_3362812763"
+            ],
+            "implicit": [
+             "implicit.stat_3362812763"
+            ],
+            "rune": [
+             "rune.stat_3362812763"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% брони также применяется к получаемому урону от стихий"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 40,
+        "min": 25,
+        "unscalable": false,
+        "value": 30
+       },
+       "stat": {
+        "better": 1,
+        "id": "armour_%_applies_to_fire_cold_lightning_damage",
+        "matchers": [
+         {
+          "string": "#% брони также применяется к получаемому урону от стихий"
+         }
+        ],
+        "ref": "#% of Armour also applies to Elemental Damage",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3362812763"
+          ],
+          "explicit": [
+           "explicit.stat_3362812763"
+          ],
+          "fractured": [
+           "fractured.stat_3362812763"
+          ],
+          "implicit": [
+           "implicit.stat_3362812763"
+          ],
+          "rune": [
+           "rune.stat_3362812763"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% брони также применяется к получаемому урону от стихий"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "armour_%_applies_to_fire_cold_lightning_damage",
+     "matchers": [
+      {
+       "string": "#% брони также применяется к получаемому урону от стихий"
+      }
+     ],
+     "ref": "#% of Armour also applies to Elemental Damage",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3362812763"
+       ],
+       "explicit": [
+        "explicit.stat_3362812763"
+       ],
+       "fractured": [
+        "fractured.stat_3362812763"
+       ],
+       "implicit": [
+        "implicit.stat_3362812763"
+       ],
+       "rune": [
+        "rune.stat_3362812763"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 28,
+       "min": 28,
+       "value": 28
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name12",
+        "tags": [
+         "Speed",
+         "Life"
+        ],
+        "tier": 8,
+        "type": "desecrated"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 28,
+          "min": 28,
+          "unscalable": false,
+          "value": 28
+         },
+         "stat": {
+          "better": 1,
+          "id": "melee_skill_gem_level_+",
+          "matchers": [
+           {
+            "string": "# к уровню всех камней умений ближнего боя"
+           }
+          ],
+          "ref": "# to Level of all Melee Skills",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_9187492"
+            ],
+            "enchant": [
+             "enchant.stat_9187492"
+            ],
+            "explicit": [
+             "explicit.stat_9187492"
+            ],
+            "fractured": [
+             "fractured.stat_9187492"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# к уровню всех камней умений ближнего боя"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 28,
+        "min": 28,
+        "unscalable": false,
+        "value": 28
+       },
+       "stat": {
+        "better": 1,
+        "id": "melee_skill_gem_level_+",
+        "matchers": [
+         {
+          "string": "# к уровню всех камней умений ближнего боя"
+         }
+        ],
+        "ref": "# to Level of all Melee Skills",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_9187492"
+          ],
+          "enchant": [
+           "enchant.stat_9187492"
+          ],
+          "explicit": [
+           "explicit.stat_9187492"
+          ],
+          "fractured": [
+           "fractured.stat_9187492"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# к уровню всех камней умений ближнего боя"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "melee_skill_gem_level_+",
+     "matchers": [
+      {
+       "string": "# к уровню всех камней умений ближнего боя"
+      }
+     ],
+     "ref": "# to Level of all Melee Skills",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_9187492"
+       ],
+       "enchant": [
+        "enchant.stat_9187492"
+       ],
+       "explicit": [
+        "explicit.stat_9187492"
+       ],
+       "fractured": [
+        "fractured.stat_9187492"
+       ]
+      }
+     }
+    },
+    "type": "desecrated"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

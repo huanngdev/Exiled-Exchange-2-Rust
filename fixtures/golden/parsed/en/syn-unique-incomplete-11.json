@@ -1,0 +1,352 @@
+{
+ "ok": {
+  "baseType": "Vampiric Blade",
+  "category": "One Hand Sword",
+  "influences": [],
+  "info": {
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kQXhlcy9CYXNldHlwZXMvMUhBeGUwNCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/14f4c34acd/1HAxe04.png",
+   "name": "INCOMPLETE",
+   "namespace": "UNIQUE",
+   "refName": "INCOMPLETE",
+   "tags": [
+    "ezomyte_basetype"
+   ],
+   "unique": {
+    "base": "Vampiric Blade"
+   },
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kQXhlcy9CYXNldHlwZXMvMUhBeGUwNCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/14f4c34acd/1HAxe04.png",
+    "name": "INCOMPLETE",
+    "namespace": "UNIQUE",
+    "refName": "INCOMPLETE",
+    "tags": [
+     "ezomyte_basetype"
+    ],
+    "unique": {
+     "base": "Vampiric Blade"
+    },
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 20,
+  "name": "INCOMPLETE",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Mana",
+      "Attribute"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 32,
+       "min": 28,
+       "unscalable": false,
+       "value": 28
+      },
+      "stat": {
+       "better": 1,
+       "id": "non_skill_base_lightning_damage_%_to_convert_to_chaos",
+       "matchers": [
+        {
+         "string": "#% of Lightning Damage Converted to Chaos Damage"
+        }
+       ],
+       "ref": "#% of Lightning Damage Converted to Chaos Damage",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2109189637"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% of Lightning Damage Converted to Chaos Damage"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Attribute",
+      "Mana"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 47,
+       "min": 26,
+       "unscalable": false,
+       "value": 47
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_historic_abyss_jewel_conquered_small_passives_grant_energy_shield_+%",
+       "matchers": [
+        {
+         "string": "Conquered Small Passive Skills also grant #% increased Energy Shield"
+        },
+        {
+         "negate": true,
+         "string": "Conquered Small Passive Skills also grant #% reduced Energy Shield"
+        }
+       ],
+       "ref": "Conquered Small Passive Skills also grant #% increased Energy Shield",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2780670304"
+         ],
+         "explicit": [
+          "explicit.stat_2780670304"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Conquered Small Passive Skills also grant #% increased Energy Shield"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "Item Class: One Hand Sword\nRarity: Unique\nINCOMPLETE\nVampiric Blade\n--------\nItem Level: 20\n--------\n{ Unique Modifier — Mana, Attribute }\n28(28-32)% of Lightning Damage Converted to Chaos Damage\n{ Unique Modifier — Attribute, Mana }\nConquered Small Passive Skills also grant 47(26-47)% increased Energy Shield",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 32,
+       "min": 28,
+       "value": 28
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Mana",
+         "Attribute"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 32,
+          "min": 28,
+          "unscalable": false,
+          "value": 28
+         },
+         "stat": {
+          "better": 1,
+          "id": "non_skill_base_lightning_damage_%_to_convert_to_chaos",
+          "matchers": [
+           {
+            "string": "#% of Lightning Damage Converted to Chaos Damage"
+           }
+          ],
+          "ref": "#% of Lightning Damage Converted to Chaos Damage",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2109189637"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% of Lightning Damage Converted to Chaos Damage"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 32,
+        "min": 28,
+        "unscalable": false,
+        "value": 28
+       },
+       "stat": {
+        "better": 1,
+        "id": "non_skill_base_lightning_damage_%_to_convert_to_chaos",
+        "matchers": [
+         {
+          "string": "#% of Lightning Damage Converted to Chaos Damage"
+         }
+        ],
+        "ref": "#% of Lightning Damage Converted to Chaos Damage",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2109189637"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% of Lightning Damage Converted to Chaos Damage"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "non_skill_base_lightning_damage_%_to_convert_to_chaos",
+     "matchers": [
+      {
+       "string": "#% of Lightning Damage Converted to Chaos Damage"
+      }
+     ],
+     "ref": "#% of Lightning Damage Converted to Chaos Damage",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2109189637"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 47,
+       "min": 26,
+       "value": 47
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute",
+         "Mana"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 47,
+          "min": 26,
+          "unscalable": false,
+          "value": 47
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_historic_abyss_jewel_conquered_small_passives_grant_energy_shield_+%",
+          "matchers": [
+           {
+            "string": "Conquered Small Passive Skills also grant #% increased Energy Shield"
+           },
+           {
+            "negate": true,
+            "string": "Conquered Small Passive Skills also grant #% reduced Energy Shield"
+           }
+          ],
+          "ref": "Conquered Small Passive Skills also grant #% increased Energy Shield",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2780670304"
+            ],
+            "explicit": [
+             "explicit.stat_2780670304"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Conquered Small Passive Skills also grant #% increased Energy Shield"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 47,
+        "min": 26,
+        "unscalable": false,
+        "value": 47
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_historic_abyss_jewel_conquered_small_passives_grant_energy_shield_+%",
+        "matchers": [
+         {
+          "string": "Conquered Small Passive Skills also grant #% increased Energy Shield"
+         },
+         {
+          "negate": true,
+          "string": "Conquered Small Passive Skills also grant #% reduced Energy Shield"
+         }
+        ],
+        "ref": "Conquered Small Passive Skills also grant #% increased Energy Shield",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2780670304"
+          ],
+          "explicit": [
+           "explicit.stat_2780670304"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Conquered Small Passive Skills also grant #% increased Energy Shield"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_historic_abyss_jewel_conquered_small_passives_grant_energy_shield_+%",
+     "matchers": [
+      {
+       "string": "Conquered Small Passive Skills also grant #% increased Energy Shield"
+      },
+      {
+       "negate": true,
+       "string": "Conquered Small Passive Skills also grant #% reduced Energy Shield"
+      }
+     ],
+     "ref": "Conquered Small Passive Skills also grant #% increased Energy Shield",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2780670304"
+       ],
+       "explicit": [
+        "explicit.stat_2780670304"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

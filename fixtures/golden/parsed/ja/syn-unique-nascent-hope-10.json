@@ -1,0 +1,926 @@
+{
+ "ok": {
+  "baseType": "解凍のチャーム",
+  "category": "Charm",
+  "influences": [],
+  "info": {
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL1VuaXF1ZXMvVGhhd2luZ1VuaXF1ZUNoYXJtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/310b095659/ThawingUniqueCharm.png",
+   "name": "希望の芽吹き",
+   "namespace": "UNIQUE",
+   "refName": "Nascent Hope",
+   "tags": [],
+   "unique": {
+    "base": "Thawing Charm"
+   },
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ2hhcm1zL1VuaXF1ZXMvVGhhd2luZ1VuaXF1ZUNoYXJtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/310b095659/ThawingUniqueCharm.png",
+    "name": "希望の芽吹き",
+    "namespace": "UNIQUE",
+    "refName": "Nascent Hope",
+    "tags": [],
+    "unique": {
+     "base": "Thawing Charm"
+    },
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 3,
+  "name": "希望の芽吹き",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Elemental",
+      "Attribute"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 6,
+       "unscalable": false,
+       "value": 23
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_ignite_effect_+%",
+       "matchers": [
+        {
+         "string": "発火の強度が#%増加する"
+        },
+        {
+         "negate": true,
+         "string": "発火の強度が#%減少する"
+        }
+       ],
+       "ref": "#% increased Ignite Magnitude",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3791899485"
+         ],
+         "enchant": [
+          "enchant.stat_3791899485"
+         ],
+         "explicit": [
+          "explicit.stat_3791899485"
+         ],
+         "fractured": [
+          "fractured.stat_3791899485"
+         ],
+         "implicit": [
+          "implicit.stat_3791899485"
+         ],
+         "rune": [
+          "rune.stat_3791899485"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "発火の強度が#%増加する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Mana",
+      "Caster"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 21,
+       "min": 2,
+       "unscalable": false,
+       "value": 11
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "範囲内のノータブルパッシブスキルはライフ自動回復レートが#%増加するも付与する"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Life Regeneration rate",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_1185341308"
+         ],
+         "desecrated": [
+          "desecrated.stat_1185341308"
+         ],
+         "explicit": [
+          "explicit.stat_1185341308"
+         ],
+         "fractured": [
+          "fractured.stat_1185341308"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "範囲内のノータブルパッシブスキルはライフ自動回復レートが#%増加するも付与する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Damage",
+      "Elemental"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 32,
+       "min": 18,
+       "unscalable": false,
+       "value": 22
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_strength_requirement_+%",
+       "matchers": [
+        {
+         "string": "筋力の装備条件が#%増加する"
+        },
+        {
+         "negate": true,
+         "string": "筋力の装備条件が#%減少する"
+        },
+        {
+         "string": "筋力の装備条件がない",
+         "value": -100
+        }
+       ],
+       "ref": "#% increased Strength Requirement",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_295075366"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "筋力の装備条件が#%増加する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Attack",
+      "Caster"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 18,
+       "min": 11,
+       "unscalable": false,
+       "value": 15
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_non_unique_item_explicit_prefix_mod_magnitudes_+%",
+       "matchers": [
+        {
+         "string": "プレフィックスの効果が#%増加する"
+        },
+        {
+         "negate": true,
+         "string": "プレフィックスの効果が#%減少する"
+        }
+       ],
+       "ref": "#% increased Effect of Prefixes",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_1443502073"
+         ],
+         "explicit": [
+          "explicit.stat_1443502073"
+         ],
+         "fractured": [
+          "fractured.stat_1443502073"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "プレフィックスの効果が#%増加する"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "tags": [
+      "Life",
+      "Elemental"
+     ],
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 15,
+       "min": 14,
+       "unscalable": false,
+       "value": 15
+      },
+      "stat": {
+       "better": 1,
+       "id": "charms_%_chance_on_use_to_use_another_charm_without_consuming_charges",
+       "matchers": [
+        {
+         "string": "チャームが使用されるときに#%の確率で他のチャームをチャージを消費することなく使用する"
+        }
+       ],
+       "ref": "#% chance when a Charm is used to use another Charm without consuming Charges",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1949851472"
+         ],
+         "explicit": [
+          "explicit.stat_1949851472"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "チャームが使用されるときに#%の確率で他のチャームをチャージを消費することなく使用する"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Unique",
+  "rawText": "アイテムクラス: Charm\nレアリティ: ユニーク\n希望の芽吹き\n解凍のチャーム\n--------\nアイテムレベル: 3\n--------\n{ ユニークモッド — Elemental, Attribute }\n発火の強度が23(6-26)%増加する\n{ ユニークモッド — Mana, Caster }\n範囲内のノータブルパッシブスキルはライフ自動回復レートが+11(2-21)%増加するも付与する\n{ ユニークモッド — Damage, Elemental }\n筋力の装備条件が+22(18-32)%増加する\n{ ユニークモッド — Attack, Caster }\nプレフィックスの効果が+15(11-18)%増加する\n{ ユニークモッド — Life, Elemental }\nチャームが使用されるときに15(14-15)%の確率で他のチャームをチャージを消費することなく使用する",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 6,
+       "value": 23
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Elemental",
+         "Attribute"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 6,
+          "unscalable": false,
+          "value": 23
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_ignite_effect_+%",
+          "matchers": [
+           {
+            "string": "発火の強度が#%増加する"
+           },
+           {
+            "negate": true,
+            "string": "発火の強度が#%減少する"
+           }
+          ],
+          "ref": "#% increased Ignite Magnitude",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3791899485"
+            ],
+            "enchant": [
+             "enchant.stat_3791899485"
+            ],
+            "explicit": [
+             "explicit.stat_3791899485"
+            ],
+            "fractured": [
+             "fractured.stat_3791899485"
+            ],
+            "implicit": [
+             "implicit.stat_3791899485"
+            ],
+            "rune": [
+             "rune.stat_3791899485"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "発火の強度が#%増加する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 6,
+        "unscalable": false,
+        "value": 23
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_ignite_effect_+%",
+        "matchers": [
+         {
+          "string": "発火の強度が#%増加する"
+         },
+         {
+          "negate": true,
+          "string": "発火の強度が#%減少する"
+         }
+        ],
+        "ref": "#% increased Ignite Magnitude",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3791899485"
+          ],
+          "enchant": [
+           "enchant.stat_3791899485"
+          ],
+          "explicit": [
+           "explicit.stat_3791899485"
+          ],
+          "fractured": [
+           "fractured.stat_3791899485"
+          ],
+          "implicit": [
+           "implicit.stat_3791899485"
+          ],
+          "rune": [
+           "rune.stat_3791899485"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "発火の強度が#%増加する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_ignite_effect_+%",
+     "matchers": [
+      {
+       "string": "発火の強度が#%増加する"
+      },
+      {
+       "negate": true,
+       "string": "発火の強度が#%減少する"
+      }
+     ],
+     "ref": "#% increased Ignite Magnitude",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3791899485"
+       ],
+       "enchant": [
+        "enchant.stat_3791899485"
+       ],
+       "explicit": [
+        "explicit.stat_3791899485"
+       ],
+       "fractured": [
+        "fractured.stat_3791899485"
+       ],
+       "implicit": [
+        "implicit.stat_3791899485"
+       ],
+       "rune": [
+        "rune.stat_3791899485"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 21,
+       "min": 2,
+       "value": 11
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Mana",
+         "Caster"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 21,
+          "min": 2,
+          "unscalable": false,
+          "value": 11
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "範囲内のノータブルパッシブスキルはライフ自動回復レートが#%増加するも付与する"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Life Regeneration rate",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_1185341308"
+            ],
+            "desecrated": [
+             "desecrated.stat_1185341308"
+            ],
+            "explicit": [
+             "explicit.stat_1185341308"
+            ],
+            "fractured": [
+             "fractured.stat_1185341308"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "範囲内のノータブルパッシブスキルはライフ自動回復レートが#%増加するも付与する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 21,
+        "min": 2,
+        "unscalable": false,
+        "value": 11
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "範囲内のノータブルパッシブスキルはライフ自動回復レートが#%増加するも付与する"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Life Regeneration rate",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_1185341308"
+          ],
+          "desecrated": [
+           "desecrated.stat_1185341308"
+          ],
+          "explicit": [
+           "explicit.stat_1185341308"
+          ],
+          "fractured": [
+           "fractured.stat_1185341308"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "範囲内のノータブルパッシブスキルはライフ自動回復レートが#%増加するも付与する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "範囲内のノータブルパッシブスキルはライフ自動回復レートが#%増加するも付与する"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Life Regeneration rate",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_1185341308"
+       ],
+       "desecrated": [
+        "desecrated.stat_1185341308"
+       ],
+       "explicit": [
+        "explicit.stat_1185341308"
+       ],
+       "fractured": [
+        "fractured.stat_1185341308"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 32,
+       "min": 18,
+       "value": 22
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Damage",
+         "Elemental"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 32,
+          "min": 18,
+          "unscalable": false,
+          "value": 22
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_strength_requirement_+%",
+          "matchers": [
+           {
+            "string": "筋力の装備条件が#%増加する"
+           },
+           {
+            "negate": true,
+            "string": "筋力の装備条件が#%減少する"
+           },
+           {
+            "string": "筋力の装備条件がない",
+            "value": -100
+           }
+          ],
+          "ref": "#% increased Strength Requirement",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_295075366"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "筋力の装備条件が#%増加する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 32,
+        "min": 18,
+        "unscalable": false,
+        "value": 22
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_strength_requirement_+%",
+        "matchers": [
+         {
+          "string": "筋力の装備条件が#%増加する"
+         },
+         {
+          "negate": true,
+          "string": "筋力の装備条件が#%減少する"
+         },
+         {
+          "string": "筋力の装備条件がない",
+          "value": -100
+         }
+        ],
+        "ref": "#% increased Strength Requirement",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_295075366"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "筋力の装備条件が#%増加する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_strength_requirement_+%",
+     "matchers": [
+      {
+       "string": "筋力の装備条件が#%増加する"
+      },
+      {
+       "negate": true,
+       "string": "筋力の装備条件が#%減少する"
+      },
+      {
+       "string": "筋力の装備条件がない",
+       "value": -100
+      }
+     ],
+     "ref": "#% increased Strength Requirement",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_295075366"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 18,
+       "min": 11,
+       "value": 15
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attack",
+         "Caster"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 18,
+          "min": 11,
+          "unscalable": false,
+          "value": 15
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_non_unique_item_explicit_prefix_mod_magnitudes_+%",
+          "matchers": [
+           {
+            "string": "プレフィックスの効果が#%増加する"
+           },
+           {
+            "negate": true,
+            "string": "プレフィックスの効果が#%減少する"
+           }
+          ],
+          "ref": "#% increased Effect of Prefixes",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_1443502073"
+            ],
+            "explicit": [
+             "explicit.stat_1443502073"
+            ],
+            "fractured": [
+             "fractured.stat_1443502073"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "プレフィックスの効果が#%増加する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 18,
+        "min": 11,
+        "unscalable": false,
+        "value": 15
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_non_unique_item_explicit_prefix_mod_magnitudes_+%",
+        "matchers": [
+         {
+          "string": "プレフィックスの効果が#%増加する"
+         },
+         {
+          "negate": true,
+          "string": "プレフィックスの効果が#%減少する"
+         }
+        ],
+        "ref": "#% increased Effect of Prefixes",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_1443502073"
+          ],
+          "explicit": [
+           "explicit.stat_1443502073"
+          ],
+          "fractured": [
+           "fractured.stat_1443502073"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "プレフィックスの効果が#%増加する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_non_unique_item_explicit_prefix_mod_magnitudes_+%",
+     "matchers": [
+      {
+       "string": "プレフィックスの効果が#%増加する"
+      },
+      {
+       "negate": true,
+       "string": "プレフィックスの効果が#%減少する"
+      }
+     ],
+     "ref": "#% increased Effect of Prefixes",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_1443502073"
+       ],
+       "explicit": [
+        "explicit.stat_1443502073"
+       ],
+       "fractured": [
+        "fractured.stat_1443502073"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 15,
+       "min": 14,
+       "value": 15
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Life",
+         "Elemental"
+        ],
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 15,
+          "min": 14,
+          "unscalable": false,
+          "value": 15
+         },
+         "stat": {
+          "better": 1,
+          "id": "charms_%_chance_on_use_to_use_another_charm_without_consuming_charges",
+          "matchers": [
+           {
+            "string": "チャームが使用されるときに#%の確率で他のチャームをチャージを消費することなく使用する"
+           }
+          ],
+          "ref": "#% chance when a Charm is used to use another Charm without consuming Charges",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1949851472"
+            ],
+            "explicit": [
+             "explicit.stat_1949851472"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "チャームが使用されるときに#%の確率で他のチャームをチャージを消費することなく使用する"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 15,
+        "min": 14,
+        "unscalable": false,
+        "value": 15
+       },
+       "stat": {
+        "better": 1,
+        "id": "charms_%_chance_on_use_to_use_another_charm_without_consuming_charges",
+        "matchers": [
+         {
+          "string": "チャームが使用されるときに#%の確率で他のチャームをチャージを消費することなく使用する"
+         }
+        ],
+        "ref": "#% chance when a Charm is used to use another Charm without consuming Charges",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1949851472"
+          ],
+          "explicit": [
+           "explicit.stat_1949851472"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "チャームが使用されるときに#%の確率で他のチャームをチャージを消費することなく使用する"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "charms_%_chance_on_use_to_use_another_charm_without_consuming_charges",
+     "matchers": [
+      {
+       "string": "チャームが使用されるときに#%の確率で他のチャームをチャージを消費することなく使用する"
+      }
+     ],
+     "ref": "#% chance when a Charm is used to use another Charm without consuming Charges",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1949851472"
+       ],
+       "explicit": [
+        "explicit.stat_1949851472"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

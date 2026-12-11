@@ -1,0 +1,24 @@
+Item Class: Helmet
+Rarity: Rare
+Doom Wrap
+Runeforged Trapper Hood
+--------
+Evasion Rating: 320
+--------
+Requires: Level 55, 51 Intelligence
+--------
+Item Level: 65
+--------
+{ Implicit Modifier — Attribute, Damage }
+27.4(18.1-28.2)% chance for Spell Skills to fire 2 additional Projectiles
+--------
+{ Prefix Modifier "Name8" (Tier: 4) — Attribute, Attack }
+10(3-20)% increased Slowing Potency of Debuffs on You if you've used a Charm Recently
+{ Prefix Modifier "Name15" (Tier: 6) — Attack, Life }
+30(21-32)% increased Movement Speed Penalty from using Skills while moving
+{ Suffix Modifier "Name58" (Tier: 2) — Speed, Life }
+15(9-28) to Level of Temporal Chains Skills
+{ Suffix Modifier "Name7" (Tier: 4) — Resistance, Defences }
+30(28-43)% increased Expedition Monster Rarity in Map
+{ Suffix Modifier "Name8" (Tier: 7) — Mana, Caster }
+Breach Hives in Map have +37(23-38) additional waves of Hiveborn Monsters

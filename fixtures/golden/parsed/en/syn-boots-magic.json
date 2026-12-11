@@ -1,0 +1,626 @@
+{
+ "ok": {
+  "armourAR": 22,
+  "armourEV": 17,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": null,
+  "category": "Boots",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ar": [
+     22,
+     22
+    ],
+    "ev": [
+     17,
+     17
+    ]
+   },
+   "craftable": {
+    "category": "Boots"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9CYXNldHlwZXMvQm9vdHNTdHJEZXgwMSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/a74f14c79f/BootsStrDex01.png",
+   "name": "Mail Sabatons",
+   "namespace": "ITEM",
+   "refName": "Mail Sabatons",
+   "tags": [
+    "str_dex_armour",
+    "ezomyte_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ar": [
+      22,
+      22
+     ],
+     "ev": [
+      17,
+      17
+     ]
+    },
+    "craftable": {
+     "category": "Boots"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9CYXNldHlwZXMvQm9vdHNTdHJEZXgwMSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/a74f14c79f/BootsStrDex01.png",
+    "name": "Mail Sabatons",
+    "namespace": "ITEM",
+    "refName": "Mail Sabatons",
+    "tags": [
+     "str_dex_armour",
+     "ezomyte_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 82,
+  "name": "Mail Sabatons",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Damage"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 5,
+       "min": 3,
+       "unscalable": false,
+       "value": 4
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_expedition_extra_relic_suffix_chance_%",
+       "matchers": [
+        {
+         "string": "Remnants have #% chance to have an additional Suffix Modifier"
+        },
+        {
+         "string": "Remnants in your Maps have #% chance to have an additional Suffix Modifier"
+        }
+       ],
+       "ref": "Remnants have #% chance to have an additional Suffix Modifier",
+       "trade": {
+        "ids": {
+         "implicit": [
+          "implicit.stat_1871805225"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Remnants have #% chance to have an additional Suffix Modifier"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name4",
+     "tags": [
+      "Damage",
+      "Defences"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 37,
+       "min": 25,
+       "unscalable": false,
+       "value": 35
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Small Passive Skills in Radius also grant #% increased Armour"
+        }
+       ],
+       "ref": "Small Passive Skills in Radius also grant #% increased Armour",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3858398337"
+         ],
+         "desecrated": [
+          "desecrated.stat_3858398337"
+         ],
+         "explicit": [
+          "explicit.stat_3858398337"
+         ],
+         "fractured": [
+          "fractured.stat_3858398337"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Small Passive Skills in Radius also grant #% increased Armour"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name7",
+     "tags": [
+      "Life",
+      "Mana"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 23,
+       "min": 20,
+       "unscalable": false,
+       "value": 21
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_strongbox_chance_+%",
+       "matchers": [
+        {
+         "string": "#% increased chance of Strongboxes"
+        },
+        {
+         "string": "Map has #% increased chance to contain Strongboxes"
+        },
+        {
+         "string": "Area has #% increased chance to contain Strongboxes"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced chance of Strongboxes"
+        },
+        {
+         "negate": true,
+         "string": "Map has #% reduced chance to contain Strongboxes"
+        },
+        {
+         "negate": true,
+         "string": "Area has #% reduced chance to contain Strongboxes"
+        }
+       ],
+       "ref": "Map has #% increased chance to contain Strongboxes",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_4279535856"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Area has #% increased chance to contain Strongboxes"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Item Class: Boots\nRarity: Magic\nPulsing Mail Sabatons of Nourishment\n--------\nArmour: 22\nEvasion Rating: 17\n--------\nRequires: Level 1, 83 Strength\n--------\nItem Level: 82\n--------\n{ Implicit Modifier — Damage }\nRemnants have 4(3-5)% chance to have an additional Suffix Modifier\n--------\n{ Prefix Modifier \"Name4\" (Tier: 9) — Damage, Defences }\nSmall Passive Skills in Radius also grant 35(25-37)% increased Armour\n{ Suffix Modifier \"Name7\" (Tier: 4) — Life, Mana }\nArea has 21(20-23)% increased chance to contain Strongboxes",
+  "requires": {
+   "dex": 0,
+   "int": 0,
+   "level": 1,
+   "str": 83
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 5,
+       "min": 3,
+       "value": 4
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Damage"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 5,
+          "min": 3,
+          "unscalable": false,
+          "value": 4
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_expedition_extra_relic_suffix_chance_%",
+          "matchers": [
+           {
+            "string": "Remnants have #% chance to have an additional Suffix Modifier"
+           },
+           {
+            "string": "Remnants in your Maps have #% chance to have an additional Suffix Modifier"
+           }
+          ],
+          "ref": "Remnants have #% chance to have an additional Suffix Modifier",
+          "trade": {
+           "ids": {
+            "implicit": [
+             "implicit.stat_1871805225"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Remnants have #% chance to have an additional Suffix Modifier"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 5,
+        "min": 3,
+        "unscalable": false,
+        "value": 4
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_expedition_extra_relic_suffix_chance_%",
+        "matchers": [
+         {
+          "string": "Remnants have #% chance to have an additional Suffix Modifier"
+         },
+         {
+          "string": "Remnants in your Maps have #% chance to have an additional Suffix Modifier"
+         }
+        ],
+        "ref": "Remnants have #% chance to have an additional Suffix Modifier",
+        "trade": {
+         "ids": {
+          "implicit": [
+           "implicit.stat_1871805225"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Remnants have #% chance to have an additional Suffix Modifier"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_expedition_extra_relic_suffix_chance_%",
+     "matchers": [
+      {
+       "string": "Remnants have #% chance to have an additional Suffix Modifier"
+      },
+      {
+       "string": "Remnants in your Maps have #% chance to have an additional Suffix Modifier"
+      }
+     ],
+     "ref": "Remnants have #% chance to have an additional Suffix Modifier",
+     "trade": {
+      "ids": {
+       "implicit": [
+        "implicit.stat_1871805225"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 37,
+       "min": 25,
+       "value": 35
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name4",
+        "tags": [
+         "Damage",
+         "Defences"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 37,
+          "min": 25,
+          "unscalable": false,
+          "value": 35
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Small Passive Skills in Radius also grant #% increased Armour"
+           }
+          ],
+          "ref": "Small Passive Skills in Radius also grant #% increased Armour",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3858398337"
+            ],
+            "desecrated": [
+             "desecrated.stat_3858398337"
+            ],
+            "explicit": [
+             "explicit.stat_3858398337"
+            ],
+            "fractured": [
+             "fractured.stat_3858398337"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Small Passive Skills in Radius also grant #% increased Armour"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 37,
+        "min": 25,
+        "unscalable": false,
+        "value": 35
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Small Passive Skills in Radius also grant #% increased Armour"
+         }
+        ],
+        "ref": "Small Passive Skills in Radius also grant #% increased Armour",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3858398337"
+          ],
+          "desecrated": [
+           "desecrated.stat_3858398337"
+          ],
+          "explicit": [
+           "explicit.stat_3858398337"
+          ],
+          "fractured": [
+           "fractured.stat_3858398337"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Small Passive Skills in Radius also grant #% increased Armour"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Small Passive Skills in Radius also grant #% increased Armour"
+      }
+     ],
+     "ref": "Small Passive Skills in Radius also grant #% increased Armour",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3858398337"
+       ],
+       "desecrated": [
+        "desecrated.stat_3858398337"
+       ],
+       "explicit": [
+        "explicit.stat_3858398337"
+       ],
+       "fractured": [
+        "fractured.stat_3858398337"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 23,
+       "min": 20,
+       "value": 21
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name7",
+        "tags": [
+         "Life",
+         "Mana"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 23,
+          "min": 20,
+          "unscalable": false,
+          "value": 21
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_strongbox_chance_+%",
+          "matchers": [
+           {
+            "string": "#% increased chance of Strongboxes"
+           },
+           {
+            "string": "Map has #% increased chance to contain Strongboxes"
+           },
+           {
+            "string": "Area has #% increased chance to contain Strongboxes"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced chance of Strongboxes"
+           },
+           {
+            "negate": true,
+            "string": "Map has #% reduced chance to contain Strongboxes"
+           },
+           {
+            "negate": true,
+            "string": "Area has #% reduced chance to contain Strongboxes"
+           }
+          ],
+          "ref": "Map has #% increased chance to contain Strongboxes",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_4279535856"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Area has #% increased chance to contain Strongboxes"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 23,
+        "min": 20,
+        "unscalable": false,
+        "value": 21
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_strongbox_chance_+%",
+        "matchers": [
+         {
+          "string": "#% increased chance of Strongboxes"
+         },
+         {
+          "string": "Map has #% increased chance to contain Strongboxes"
+         },
+         {
+          "string": "Area has #% increased chance to contain Strongboxes"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced chance of Strongboxes"
+         },
+         {
+          "negate": true,
+          "string": "Map has #% reduced chance to contain Strongboxes"
+         },
+         {
+          "negate": true,
+          "string": "Area has #% reduced chance to contain Strongboxes"
+         }
+        ],
+        "ref": "Map has #% increased chance to contain Strongboxes",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_4279535856"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Area has #% increased chance to contain Strongboxes"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_strongbox_chance_+%",
+     "matchers": [
+      {
+       "string": "#% increased chance of Strongboxes"
+      },
+      {
+       "string": "Map has #% increased chance to contain Strongboxes"
+      },
+      {
+       "string": "Area has #% increased chance to contain Strongboxes"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced chance of Strongboxes"
+      },
+      {
+       "negate": true,
+       "string": "Map has #% reduced chance to contain Strongboxes"
+      },
+      {
+       "negate": true,
+       "string": "Area has #% reduced chance to contain Strongboxes"
+      }
+     ],
+     "ref": "Map has #% increased chance to contain Strongboxes",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_4279535856"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

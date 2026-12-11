@@ -1,0 +1,793 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null
+   ],
+   "current": 2,
+   "empty": 2,
+   "normal": 2
+  },
+  "baseType": "Heartwood Shortbow",
+  "category": "Bow",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Bow"
+   },
+   "h": 4,
+   "icon": "%NOT_FOUND%",
+   "name": "Heartwood Shortbow",
+   "namespace": "ITEM",
+   "refName": "Heartwood Shortbow",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Bow"
+    },
+    "h": 4,
+    "icon": "%NOT_FOUND%",
+    "name": "Heartwood Shortbow",
+    "namespace": "ITEM",
+    "refName": "Heartwood Shortbow",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 79,
+  "name": "Doom Storm",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Defences",
+      "Resistance"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 14,
+       "min": 5,
+       "unscalable": false,
+       "value": 5
+      },
+      "stat": {
+       "better": 1,
+       "id": "flask_charges_gained_+%",
+       "matchers": [
+        {
+         "string": "#% increased Flask Charges gained"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Flask Charges gained"
+        }
+       ],
+       "ref": "#% increased Flask Charges gained",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1836676211"
+         ],
+         "explicit": [
+          "explicit.stat_1836676211"
+         ],
+         "fractured": [
+          "fractured.stat_1836676211"
+         ],
+         "implicit": [
+          "implicit.stat_1836676211"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Flask Charges gained"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name13",
+     "tags": [
+      "Mana",
+      "Defences"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 23.5,
+       "min": 11.7,
+       "unscalable": false,
+       "value": 12.1
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_historic_abyss_jewel_conquered_small_passives_grant_armour_rating_+%",
+       "matchers": [
+        {
+         "string": "Conquered Small Passive Skills also grant #% increased Armour"
+        },
+        {
+         "negate": true,
+         "string": "Conquered Small Passive Skills also grant #% reduced Armour"
+        }
+       ],
+       "ref": "Conquered Small Passive Skills also grant #% increased Armour",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_970480050"
+         ],
+         "explicit": [
+          "explicit.stat_970480050"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Conquered Small Passive Skills also grant #% increased Armour"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name32",
+     "tags": [
+      "Attribute",
+      "Resistance"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 19,
+       "min": 3,
+       "unscalable": false,
+       "value": 4
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_monsters_cast_speed_+%",
+       "matchers": [
+        {
+         "string": "#% increased Monster Cast Speed"
+        }
+       ],
+       "ref": "#% increased Monster Cast Speed",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2488361432"
+         ],
+         "explicit": [
+          "explicit.stat_2488361432"
+         ],
+         "fractured": [
+          "fractured.stat_2488361432"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Monster Cast Speed"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name65",
+     "tags": [
+      "Damage"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 32,
+       "min": 25,
+       "unscalable": false,
+       "value": 32
+      },
+      "stat": {
+       "better": 1,
+       "dp": true,
+       "id": "fire_spell_additional_critical_strike_chance_permyriad",
+       "matchers": [
+        {
+         "string": "#% to Fire Spell Critical Hit Chance"
+        }
+       ],
+       "ref": "#% to Fire Spell Critical Hit Chance",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3399401168"
+         ],
+         "desecrated": [
+          "desecrated.stat_3399401168"
+         ],
+         "explicit": [
+          "explicit.stat_3399401168"
+         ],
+         "fractured": [
+          "fractured.stat_3399401168"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% to Fire Spell Critical Hit Chance"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name76",
+     "tags": [
+      "Speed",
+      "Attack"
+     ],
+     "tier": 6,
+     "type": "desecrated"
+    },
+    "stats": []
+   }
+  ],
+  "quality": 9,
+  "rarity": "Rare",
+  "rawText": "Item Class: Bow\nRarity: Rare\nDoom Storm\nHeartwood Shortbow\n--------\nQuality: +9% (augmented)\nPhysical Damage: 24-51\nCritical Hit Chance: 8.26%\nAttacks per Second: 1.59\n--------\nRequires: Level 45, 60 Intelligence\n--------\nSockets: S S\n--------\nItem Level: 79\n--------\n{ Implicit Modifier — Defences, Resistance }\n5(5-14)% increased Flask Charges gained\n--------\n{ Prefix Modifier \"Name13\" (Tier: 2) — Mana, Defences }\nConquered Small Passive Skills also grant +12.1(11.7-23.5)% increased Armour\n{ Prefix Modifier \"Name32\" (Tier: 4) — Attribute, Resistance }\n4(3-19)% increased Monster Cast Speed\n{ Suffix Modifier \"Name65\" (Tier: 2) — Damage }\n32(25-32)% to Fire Spell Critical Hit Chance\n{ Desecrated Prefix Modifier \"Name76\" (Tier: 6) — Speed, Attack }\n13(11-28) to maximum Runic Ward",
+  "requires": {
+   "dex": 0,
+   "int": 60,
+   "level": 45,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 14,
+       "min": 5,
+       "value": 5
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Defences",
+         "Resistance"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 14,
+          "min": 5,
+          "unscalable": false,
+          "value": 5
+         },
+         "stat": {
+          "better": 1,
+          "id": "flask_charges_gained_+%",
+          "matchers": [
+           {
+            "string": "#% increased Flask Charges gained"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Flask Charges gained"
+           }
+          ],
+          "ref": "#% increased Flask Charges gained",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1836676211"
+            ],
+            "explicit": [
+             "explicit.stat_1836676211"
+            ],
+            "fractured": [
+             "fractured.stat_1836676211"
+            ],
+            "implicit": [
+             "implicit.stat_1836676211"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Flask Charges gained"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 14,
+        "min": 5,
+        "unscalable": false,
+        "value": 5
+       },
+       "stat": {
+        "better": 1,
+        "id": "flask_charges_gained_+%",
+        "matchers": [
+         {
+          "string": "#% increased Flask Charges gained"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Flask Charges gained"
+         }
+        ],
+        "ref": "#% increased Flask Charges gained",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1836676211"
+          ],
+          "explicit": [
+           "explicit.stat_1836676211"
+          ],
+          "fractured": [
+           "fractured.stat_1836676211"
+          ],
+          "implicit": [
+           "implicit.stat_1836676211"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Flask Charges gained"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "flask_charges_gained_+%",
+     "matchers": [
+      {
+       "string": "#% increased Flask Charges gained"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Flask Charges gained"
+      }
+     ],
+     "ref": "#% increased Flask Charges gained",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1836676211"
+       ],
+       "explicit": [
+        "explicit.stat_1836676211"
+       ],
+       "fractured": [
+        "fractured.stat_1836676211"
+       ],
+       "implicit": [
+        "implicit.stat_1836676211"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 23.5,
+       "min": 11.7,
+       "value": 12.1
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name13",
+        "tags": [
+         "Mana",
+         "Defences"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 23.5,
+          "min": 11.7,
+          "unscalable": false,
+          "value": 12.1
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_historic_abyss_jewel_conquered_small_passives_grant_armour_rating_+%",
+          "matchers": [
+           {
+            "string": "Conquered Small Passive Skills also grant #% increased Armour"
+           },
+           {
+            "negate": true,
+            "string": "Conquered Small Passive Skills also grant #% reduced Armour"
+           }
+          ],
+          "ref": "Conquered Small Passive Skills also grant #% increased Armour",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_970480050"
+            ],
+            "explicit": [
+             "explicit.stat_970480050"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Conquered Small Passive Skills also grant #% increased Armour"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 23.5,
+        "min": 11.7,
+        "unscalable": false,
+        "value": 12.1
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_historic_abyss_jewel_conquered_small_passives_grant_armour_rating_+%",
+        "matchers": [
+         {
+          "string": "Conquered Small Passive Skills also grant #% increased Armour"
+         },
+         {
+          "negate": true,
+          "string": "Conquered Small Passive Skills also grant #% reduced Armour"
+         }
+        ],
+        "ref": "Conquered Small Passive Skills also grant #% increased Armour",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_970480050"
+          ],
+          "explicit": [
+           "explicit.stat_970480050"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Conquered Small Passive Skills also grant #% increased Armour"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_historic_abyss_jewel_conquered_small_passives_grant_armour_rating_+%",
+     "matchers": [
+      {
+       "string": "Conquered Small Passive Skills also grant #% increased Armour"
+      },
+      {
+       "negate": true,
+       "string": "Conquered Small Passive Skills also grant #% reduced Armour"
+      }
+     ],
+     "ref": "Conquered Small Passive Skills also grant #% increased Armour",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_970480050"
+       ],
+       "explicit": [
+        "explicit.stat_970480050"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 19,
+       "min": 3,
+       "value": 4
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name32",
+        "tags": [
+         "Attribute",
+         "Resistance"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 19,
+          "min": 3,
+          "unscalable": false,
+          "value": 4
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_monsters_cast_speed_+%",
+          "matchers": [
+           {
+            "string": "#% increased Monster Cast Speed"
+           }
+          ],
+          "ref": "#% increased Monster Cast Speed",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2488361432"
+            ],
+            "explicit": [
+             "explicit.stat_2488361432"
+            ],
+            "fractured": [
+             "fractured.stat_2488361432"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Monster Cast Speed"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 19,
+        "min": 3,
+        "unscalable": false,
+        "value": 4
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_monsters_cast_speed_+%",
+        "matchers": [
+         {
+          "string": "#% increased Monster Cast Speed"
+         }
+        ],
+        "ref": "#% increased Monster Cast Speed",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2488361432"
+          ],
+          "explicit": [
+           "explicit.stat_2488361432"
+          ],
+          "fractured": [
+           "fractured.stat_2488361432"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Monster Cast Speed"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_monsters_cast_speed_+%",
+     "matchers": [
+      {
+       "string": "#% increased Monster Cast Speed"
+      }
+     ],
+     "ref": "#% increased Monster Cast Speed",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2488361432"
+       ],
+       "explicit": [
+        "explicit.stat_2488361432"
+       ],
+       "fractured": [
+        "fractured.stat_2488361432"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 32,
+       "min": 25,
+       "value": 32
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name65",
+        "tags": [
+         "Damage"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 32,
+          "min": 25,
+          "unscalable": false,
+          "value": 32
+         },
+         "stat": {
+          "better": 1,
+          "dp": true,
+          "id": "fire_spell_additional_critical_strike_chance_permyriad",
+          "matchers": [
+           {
+            "string": "#% to Fire Spell Critical Hit Chance"
+           }
+          ],
+          "ref": "#% to Fire Spell Critical Hit Chance",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3399401168"
+            ],
+            "desecrated": [
+             "desecrated.stat_3399401168"
+            ],
+            "explicit": [
+             "explicit.stat_3399401168"
+            ],
+            "fractured": [
+             "fractured.stat_3399401168"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% to Fire Spell Critical Hit Chance"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 32,
+        "min": 25,
+        "unscalable": false,
+        "value": 32
+       },
+       "stat": {
+        "better": 1,
+        "dp": true,
+        "id": "fire_spell_additional_critical_strike_chance_permyriad",
+        "matchers": [
+         {
+          "string": "#% to Fire Spell Critical Hit Chance"
+         }
+        ],
+        "ref": "#% to Fire Spell Critical Hit Chance",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3399401168"
+          ],
+          "desecrated": [
+           "desecrated.stat_3399401168"
+          ],
+          "explicit": [
+           "explicit.stat_3399401168"
+          ],
+          "fractured": [
+           "fractured.stat_3399401168"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% to Fire Spell Critical Hit Chance"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "dp": true,
+     "id": "fire_spell_additional_critical_strike_chance_permyriad",
+     "matchers": [
+      {
+       "string": "#% to Fire Spell Critical Hit Chance"
+      }
+     ],
+     "ref": "#% to Fire Spell Critical Hit Chance",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3399401168"
+       ],
+       "desecrated": [
+        "desecrated.stat_3399401168"
+       ],
+       "explicit": [
+        "explicit.stat_3399401168"
+       ],
+       "fractured": [
+        "fractured.stat_3399401168"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [
+   {
+    "text": "13(11-28) to maximum Runic Ward",
+    "type": "desecrated"
+   }
+  ],
+  "weaponAS": 1.59,
+  "weaponCRIT": 8.26,
+  "weaponPHYSICAL": 37.5
+ }
+}

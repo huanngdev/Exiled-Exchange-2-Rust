@@ -1,0 +1,445 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "category": "Flail",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Flail"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9GbGFpbHMvRmxhaWwwOSIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/59b6eff51e/Flail09.png",
+   "name": "Guarded Flail",
+   "namespace": "ITEM",
+   "refName": "Guarded Flail",
+   "tags": [],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Flail"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9GbGFpbHMvRmxhaWwwOSIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/59b6eff51e/Flail09.png",
+    "name": "Guarded Flail",
+    "namespace": "ITEM",
+    "refName": "Guarded Flail",
+    "tags": [],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 15,
+  "name": "Guarded Flail",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name99",
+     "tags": [
+      "Caster",
+      "Elemental"
+     ],
+     "tier": 9,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 18,
+       "min": 11,
+       "unscalable": false,
+       "value": 16
+      },
+      "stat": {
+       "better": 1,
+       "id": "base_cold_damage_resistance_%",
+       "matchers": [
+        {
+         "string": "#% to Cold Resistance"
+        }
+       ],
+       "ref": "#% to Cold Resistance",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_4220027924"
+         ],
+         "desecrated": [
+          "desecrated.stat_4220027924"
+         ],
+         "enchant": [
+          "enchant.stat_4220027924"
+         ],
+         "explicit": [
+          "explicit.stat_4220027924"
+         ],
+         "fractured": [
+          "fractured.stat_4220027924"
+         ],
+         "implicit": [
+          "implicit.stat_4220027924"
+         ],
+         "rune": [
+          "rune.stat_4220027924"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% to Cold Resistance"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name9",
+     "tags": [
+      "Speed",
+      "Mana"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 26,
+       "min": 10,
+       "unscalable": false,
+       "value": 15
+      },
+      "stat": {
+       "better": 1,
+       "id": "mark_skill_gem_level_+",
+       "matchers": [
+        {
+         "string": "# to Level of all Mark Skills"
+        }
+       ],
+       "ref": "# to Level of all Mark Skills",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_1992191903"
+         ],
+         "explicit": [
+          "explicit.stat_1992191903"
+         ],
+         "fractured": [
+          "fractured.stat_1992191903"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to Level of all Mark Skills"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 16,
+  "rarity": "Magic",
+  "rawText": "Item Class: Flail\nRarity: Magic\nReaver's Guarded Flail of Stunning\n--------\nQuality: +16% (augmented)\nPhysical Damage: 8-137\nCritical Hit Chance: 8.71%\nAttacks per Second: 1.24\n--------\nRequires: Level 58, 35 Dexterity\n--------\nItem Level: 15\n--------\n{ Prefix Modifier \"Name99\" (Tier: 9) — Caster, Elemental }\n16(11-18)% to Cold Resistance\n{ Suffix Modifier \"Name9\" (Tier: 8) — Speed, Mana }\n15(10-26) to Level of all Mark Skills",
+  "requires": {
+   "dex": 35,
+   "int": 0,
+   "level": 58,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 18,
+       "min": 11,
+       "value": 16
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name99",
+        "tags": [
+         "Caster",
+         "Elemental"
+        ],
+        "tier": 9,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 18,
+          "min": 11,
+          "unscalable": false,
+          "value": 16
+         },
+         "stat": {
+          "better": 1,
+          "id": "base_cold_damage_resistance_%",
+          "matchers": [
+           {
+            "string": "#% to Cold Resistance"
+           }
+          ],
+          "ref": "#% to Cold Resistance",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_4220027924"
+            ],
+            "desecrated": [
+             "desecrated.stat_4220027924"
+            ],
+            "enchant": [
+             "enchant.stat_4220027924"
+            ],
+            "explicit": [
+             "explicit.stat_4220027924"
+            ],
+            "fractured": [
+             "fractured.stat_4220027924"
+            ],
+            "implicit": [
+             "implicit.stat_4220027924"
+            ],
+            "rune": [
+             "rune.stat_4220027924"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% to Cold Resistance"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 18,
+        "min": 11,
+        "unscalable": false,
+        "value": 16
+       },
+       "stat": {
+        "better": 1,
+        "id": "base_cold_damage_resistance_%",
+        "matchers": [
+         {
+          "string": "#% to Cold Resistance"
+         }
+        ],
+        "ref": "#% to Cold Resistance",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_4220027924"
+          ],
+          "desecrated": [
+           "desecrated.stat_4220027924"
+          ],
+          "enchant": [
+           "enchant.stat_4220027924"
+          ],
+          "explicit": [
+           "explicit.stat_4220027924"
+          ],
+          "fractured": [
+           "fractured.stat_4220027924"
+          ],
+          "implicit": [
+           "implicit.stat_4220027924"
+          ],
+          "rune": [
+           "rune.stat_4220027924"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% to Cold Resistance"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "base_cold_damage_resistance_%",
+     "matchers": [
+      {
+       "string": "#% to Cold Resistance"
+      }
+     ],
+     "ref": "#% to Cold Resistance",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_4220027924"
+       ],
+       "desecrated": [
+        "desecrated.stat_4220027924"
+       ],
+       "enchant": [
+        "enchant.stat_4220027924"
+       ],
+       "explicit": [
+        "explicit.stat_4220027924"
+       ],
+       "fractured": [
+        "fractured.stat_4220027924"
+       ],
+       "implicit": [
+        "implicit.stat_4220027924"
+       ],
+       "rune": [
+        "rune.stat_4220027924"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 26,
+       "min": 10,
+       "value": 15
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name9",
+        "tags": [
+         "Speed",
+         "Mana"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 26,
+          "min": 10,
+          "unscalable": false,
+          "value": 15
+         },
+         "stat": {
+          "better": 1,
+          "id": "mark_skill_gem_level_+",
+          "matchers": [
+           {
+            "string": "# to Level of all Mark Skills"
+           }
+          ],
+          "ref": "# to Level of all Mark Skills",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_1992191903"
+            ],
+            "explicit": [
+             "explicit.stat_1992191903"
+            ],
+            "fractured": [
+             "fractured.stat_1992191903"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Level of all Mark Skills"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 26,
+        "min": 10,
+        "unscalable": false,
+        "value": 15
+       },
+       "stat": {
+        "better": 1,
+        "id": "mark_skill_gem_level_+",
+        "matchers": [
+         {
+          "string": "# to Level of all Mark Skills"
+         }
+        ],
+        "ref": "# to Level of all Mark Skills",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_1992191903"
+          ],
+          "explicit": [
+           "explicit.stat_1992191903"
+          ],
+          "fractured": [
+           "fractured.stat_1992191903"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to Level of all Mark Skills"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "mark_skill_gem_level_+",
+     "matchers": [
+      {
+       "string": "# to Level of all Mark Skills"
+      }
+     ],
+     "ref": "# to Level of all Mark Skills",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_1992191903"
+       ],
+       "explicit": [
+        "explicit.stat_1992191903"
+       ],
+       "fractured": [
+        "fractured.stat_1992191903"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.24,
+  "weaponCRIT": 8.71,
+  "weaponPHYSICAL": 72.5
+ }
+}

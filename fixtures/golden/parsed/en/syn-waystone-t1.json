@@ -1,0 +1,613 @@
+{
+ "ok": {
+  "baseType": "Waystone (Tier 1)",
+  "category": "Map",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Map"
+   },
+   "h": 1,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FbmRnYW1lTWFwcy9FbmRnYW1lTWFwMSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/2a4bc06f7a/EndgameMap1.png",
+   "map": {
+    "tier": 1
+   },
+   "name": "Waystone (Tier 1)",
+   "namespace": "ITEM",
+   "refName": "Waystone (Tier 1)",
+   "tags": [
+    "map_key_low"
+   ],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Map"
+    },
+    "h": 1,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FbmRnYW1lTWFwcy9FbmRnYW1lTWFwMSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/2a4bc06f7a/EndgameMap1.png",
+    "map": {
+     "tier": 1
+    },
+    "name": "Waystone (Tier 1)",
+    "namespace": "ITEM",
+    "refName": "Waystone (Tier 1)",
+    "tags": [
+     "map_key_low"
+    ],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 74,
+  "mapDropChance": 106,
+  "mapItemRarity": 13,
+  "mapMagicMonsters": 27,
+  "mapPackSize": 59,
+  "mapRareMonsters": 38,
+  "mapRevives": 1,
+  "mapTier": 1,
+  "name": "Desolate Route",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name90",
+     "tags": [],
+     "tier": 5,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 14,
+       "min": 11,
+       "unscalable": false,
+       "value": 12
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_inflict_x_stacks_of_gruelling_madness_on_hit",
+       "matchers": [
+        {
+         "string": "Hits with this Weapon inflict # Gruelling Madness"
+        }
+       ],
+       "ref": "Hits with this Weapon inflict # Gruelling Madness",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2526112819"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Hits with this Weapon inflict # Gruelling Madness"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name84",
+     "tags": [],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 35.8,
+       "min": 12.3,
+       "unscalable": false,
+       "value": 21.2
+      },
+      "stat": {
+       "better": 1,
+       "id": "spells_gain_%_of_damage_as_extra_chaos_per_curse_on_target",
+       "matchers": [
+        {
+         "string": "Spell Hits Gain #% of Damage as Extra Chaos Damage per Curse on target"
+        }
+       ],
+       "ref": "Spell Hits Gain #% of Damage as Extra Chaos Damage per Curse on target",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2653175601"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Spell Hits Gain #% of Damage as Extra Chaos Damage per Curse on target"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name70",
+     "tags": [],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 7.1,
+       "min": 5.2,
+       "unscalable": false,
+       "value": 5.5
+      },
+      "stat": {
+       "better": 1,
+       "id": "unique_body_armour_maximum_energy_shield_override_is_%_of_strength",
+       "matchers": [
+        {
+         "string": "Your maximum Energy Shield is equal to #% of your Strength"
+        }
+       ],
+       "ref": "Your maximum Energy Shield is equal to #% of your Strength",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_758226825"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Your maximum Energy Shield is equal to #% of your Strength"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name18",
+     "tags": [],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 35,
+       "min": 19,
+       "unscalable": false,
+       "value": 29
+      },
+      "stat": {
+       "better": 1,
+       "id": "movement_velocity_+%_per_frenzy_charge",
+       "matchers": [
+        {
+         "string": "#% increased Movement Speed per Frenzy Charge"
+        }
+       ],
+       "ref": "#% increased Movement Speed per Frenzy Charge",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1541516339"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Movement Speed per Frenzy Charge"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: Waystones\nRarity: Rare\nDesolate Route\nWaystone (Tier 1)\n--------\nRevives Available: 1 (augmented)\nPack Size: +59% (augmented)\nMagic Monsters: +27% (augmented)\nRare Monsters: +38% (augmented)\nWaystone Drop Chance: +106% (augmented)\nItem Rarity: +13% (augmented)\n--------\nItem Level: 74\n--------\n{ Prefix Modifier \"Name90\" (Tier: 5) }\nHits with this Weapon inflict 12(11-14) Gruelling Madness\n{ Prefix Modifier \"Name84\" (Tier: 2) }\nSpell Hits Gain 21.2(12.3-35.8)% of Damage as Extra Chaos Damage per Curse on target\n{ Suffix Modifier \"Name70\" (Tier: 1) }\nYour maximum Energy Shield is equal to 5.5(5.2-7.1)% of your Strength\n{ Suffix Modifier \"Name18\" (Tier: 2) }\n29(19-35)% increased Movement Speed per Frenzy Charge",
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 14,
+       "min": 11,
+       "value": 12
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name90",
+        "tags": [],
+        "tier": 5,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 14,
+          "min": 11,
+          "unscalable": false,
+          "value": 12
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_inflict_x_stacks_of_gruelling_madness_on_hit",
+          "matchers": [
+           {
+            "string": "Hits with this Weapon inflict # Gruelling Madness"
+           }
+          ],
+          "ref": "Hits with this Weapon inflict # Gruelling Madness",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2526112819"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Hits with this Weapon inflict # Gruelling Madness"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 14,
+        "min": 11,
+        "unscalable": false,
+        "value": 12
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_inflict_x_stacks_of_gruelling_madness_on_hit",
+        "matchers": [
+         {
+          "string": "Hits with this Weapon inflict # Gruelling Madness"
+         }
+        ],
+        "ref": "Hits with this Weapon inflict # Gruelling Madness",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2526112819"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Hits with this Weapon inflict # Gruelling Madness"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_inflict_x_stacks_of_gruelling_madness_on_hit",
+     "matchers": [
+      {
+       "string": "Hits with this Weapon inflict # Gruelling Madness"
+      }
+     ],
+     "ref": "Hits with this Weapon inflict # Gruelling Madness",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2526112819"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 35.8,
+       "min": 12.3,
+       "value": 21.2
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name84",
+        "tags": [],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 35.8,
+          "min": 12.3,
+          "unscalable": false,
+          "value": 21.2
+         },
+         "stat": {
+          "better": 1,
+          "id": "spells_gain_%_of_damage_as_extra_chaos_per_curse_on_target",
+          "matchers": [
+           {
+            "string": "Spell Hits Gain #% of Damage as Extra Chaos Damage per Curse on target"
+           }
+          ],
+          "ref": "Spell Hits Gain #% of Damage as Extra Chaos Damage per Curse on target",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2653175601"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Spell Hits Gain #% of Damage as Extra Chaos Damage per Curse on target"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 35.8,
+        "min": 12.3,
+        "unscalable": false,
+        "value": 21.2
+       },
+       "stat": {
+        "better": 1,
+        "id": "spells_gain_%_of_damage_as_extra_chaos_per_curse_on_target",
+        "matchers": [
+         {
+          "string": "Spell Hits Gain #% of Damage as Extra Chaos Damage per Curse on target"
+         }
+        ],
+        "ref": "Spell Hits Gain #% of Damage as Extra Chaos Damage per Curse on target",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2653175601"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Spell Hits Gain #% of Damage as Extra Chaos Damage per Curse on target"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "spells_gain_%_of_damage_as_extra_chaos_per_curse_on_target",
+     "matchers": [
+      {
+       "string": "Spell Hits Gain #% of Damage as Extra Chaos Damage per Curse on target"
+      }
+     ],
+     "ref": "Spell Hits Gain #% of Damage as Extra Chaos Damage per Curse on target",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2653175601"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 7.1,
+       "min": 5.2,
+       "value": 5.5
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name70",
+        "tags": [],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 7.1,
+          "min": 5.2,
+          "unscalable": false,
+          "value": 5.5
+         },
+         "stat": {
+          "better": 1,
+          "id": "unique_body_armour_maximum_energy_shield_override_is_%_of_strength",
+          "matchers": [
+           {
+            "string": "Your maximum Energy Shield is equal to #% of your Strength"
+           }
+          ],
+          "ref": "Your maximum Energy Shield is equal to #% of your Strength",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_758226825"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Your maximum Energy Shield is equal to #% of your Strength"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 7.1,
+        "min": 5.2,
+        "unscalable": false,
+        "value": 5.5
+       },
+       "stat": {
+        "better": 1,
+        "id": "unique_body_armour_maximum_energy_shield_override_is_%_of_strength",
+        "matchers": [
+         {
+          "string": "Your maximum Energy Shield is equal to #% of your Strength"
+         }
+        ],
+        "ref": "Your maximum Energy Shield is equal to #% of your Strength",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_758226825"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Your maximum Energy Shield is equal to #% of your Strength"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "unique_body_armour_maximum_energy_shield_override_is_%_of_strength",
+     "matchers": [
+      {
+       "string": "Your maximum Energy Shield is equal to #% of your Strength"
+      }
+     ],
+     "ref": "Your maximum Energy Shield is equal to #% of your Strength",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_758226825"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 35,
+       "min": 19,
+       "value": 29
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name18",
+        "tags": [],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 35,
+          "min": 19,
+          "unscalable": false,
+          "value": 29
+         },
+         "stat": {
+          "better": 1,
+          "id": "movement_velocity_+%_per_frenzy_charge",
+          "matchers": [
+           {
+            "string": "#% increased Movement Speed per Frenzy Charge"
+           }
+          ],
+          "ref": "#% increased Movement Speed per Frenzy Charge",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1541516339"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Movement Speed per Frenzy Charge"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 35,
+        "min": 19,
+        "unscalable": false,
+        "value": 29
+       },
+       "stat": {
+        "better": 1,
+        "id": "movement_velocity_+%_per_frenzy_charge",
+        "matchers": [
+         {
+          "string": "#% increased Movement Speed per Frenzy Charge"
+         }
+        ],
+        "ref": "#% increased Movement Speed per Frenzy Charge",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1541516339"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Movement Speed per Frenzy Charge"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "movement_velocity_+%_per_frenzy_charge",
+     "matchers": [
+      {
+       "string": "#% increased Movement Speed per Frenzy Charge"
+      }
+     ],
+     "ref": "#% increased Movement Speed per Frenzy Charge",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1541516339"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

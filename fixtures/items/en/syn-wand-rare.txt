@@ -1,0 +1,28 @@
+Item Class: Wand
+Rarity: Rare
+Doom Storm
+Twisted Wand
+--------
+Requires: Level 74, 98 Dexterity
+--------
+Sockets: S
+--------
+Item Level: 19
+--------
+{ Implicit Modifier — Attribute }
+Grants 19(12-37) Rage on Hit
+--------
+{ Prefix Modifier "Name31" (Tier: 9) — Speed, Caster }
+Inflicts Runefather's Challenge on enemies 21.9(12.2-26.7) metres in front of you when raised, no more than once every 2 seconds
+{ Prefix Modifier "Name3" (Tier: 3) — Mana, Damage }
+36(26-36)% increased Life Regeneration rate while Surrounded
+{ Prefix Modifier "Name59" (Tier: 2) — Defences, Elemental }
+Notable Passive Skills in Radius also grant 15.4(6.2-24.7)% increased Projectile Speed
+{ Suffix Modifier "Name6" (Tier: 1) — Defences, Resistance }
+Notable Passive Skills in Radius also grant 24(22-47)% increased Life Flask Charges gained
+{ Suffix Modifier "Name88" (Tier: 9) — Caster, Damage }
++24(21-24)% Global chance to Blind Enemies on Hit
+{ Suffix Modifier "Name77" (Tier: 9) — Defences, Attribute }
+29(29-29)% chance for Energy Shield Recharge to start when you Kill an Enemy
+{ Desecrated Prefix Modifier "Name71" (Tier: 7) — Elemental }
+17(5-24)% increased Critical Damage Bonus

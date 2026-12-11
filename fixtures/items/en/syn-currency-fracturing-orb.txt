@@ -1,0 +1,7 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Fracturing Orb
+--------
+Stack Size: 82/40
+--------
+Something happens when used.

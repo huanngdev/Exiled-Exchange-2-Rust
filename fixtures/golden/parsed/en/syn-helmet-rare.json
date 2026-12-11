@@ -1,0 +1,1096 @@
+{
+ "ok": {
+  "armourEV": 320,
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 0,
+   "empty": 1,
+   "normal": 1
+  },
+  "basePercentile": null,
+  "baseType": "Runeforged Trapper Hood",
+  "category": "Helmet",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ev": [
+     320,
+     320
+    ]
+   },
+   "craftable": {
+    "category": "Helmet"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0Jhc2V0eXBlcy9IZWxtZXREZXgwNSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/367615d8a8/HelmetDex05.png",
+   "name": "Runeforged Trapper Hood",
+   "namespace": "ITEM",
+   "refName": "Runeforged Trapper Hood",
+   "tags": [
+    "dex_armour",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ev": [
+      320,
+      320
+     ]
+    },
+    "craftable": {
+     "category": "Helmet"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0Jhc2V0eXBlcy9IZWxtZXREZXgwNSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/367615d8a8/HelmetDex05.png",
+    "name": "Runeforged Trapper Hood",
+    "namespace": "ITEM",
+    "refName": "Runeforged Trapper Hood",
+    "tags": [
+     "dex_armour",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 65,
+  "name": "Doom Wrap",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Attribute",
+      "Damage"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 28.2,
+       "min": 18.1,
+       "unscalable": false,
+       "value": 27.4
+      },
+      "stat": {
+       "better": 1,
+       "id": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+       "matchers": [
+        {
+         "string": "#% chance for Spell Skills to fire 2 additional Projectiles"
+        }
+       ],
+       "ref": "#% chance for Spell Skills to fire 2 additional Projectiles",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2910761524"
+         ],
+         "explicit": [
+          "explicit.stat_2910761524"
+         ],
+         "implicit": [
+          "implicit.stat_2910761524"
+         ],
+         "rune": [
+          "rune.stat_2910761524"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% chance for Spell Skills to fire 2 additional Projectiles"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name8",
+     "tags": [
+      "Attribute",
+      "Attack"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 20,
+       "min": 3,
+       "unscalable": false,
+       "value": 10
+      },
+      "stat": {
+       "better": 1,
+       "id": "slow_potency_+%_if_you_have_used_a_charm_recently",
+       "matchers": [
+        {
+         "string": "#% increased Slowing Potency of Debuffs on You if you've used a Charm Recently"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Slowing Potency of Debuffs on You if you've used a Charm Recently"
+        }
+       ],
+       "ref": "#% reduced Slowing Potency of Debuffs on You if you've used a Charm Recently",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3839676903"
+         ],
+         "explicit": [
+          "explicit.stat_3839676903"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Slowing Potency of Debuffs on You if you've used a Charm Recently"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name15",
+     "tags": [
+      "Attack",
+      "Life"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 32,
+       "min": 21,
+       "unscalable": false,
+       "value": 30
+      },
+      "stat": {
+       "better": -1,
+       "id": "movement_speed_penalty_+%_while_performing_action",
+       "matchers": [
+        {
+         "string": "#% increased Movement Speed Penalty from using Skills while moving"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Movement Speed Penalty from using Skills while moving"
+        }
+       ],
+       "ref": "#% increased Movement Speed Penalty from using Skills while moving",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_2590797182"
+         ],
+         "explicit": [
+          "explicit.stat_2590797182"
+         ],
+         "implicit": [
+          "implicit.stat_2590797182"
+         ],
+         "rune": [
+          "rune.stat_2590797182"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Movement Speed Penalty from using Skills while moving"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name58",
+     "tags": [
+      "Speed",
+      "Life"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 28,
+       "min": 9,
+       "unscalable": false,
+       "value": 15
+      },
+      "stat": {
+       "better": 1,
+       "id": "temporal_chains_gem_level_+",
+       "matchers": [
+        {
+         "string": "# to Level of Temporal Chains Skills"
+        }
+       ],
+       "ref": "# to Level of Temporal Chains Skills",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_1042153418"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to Level of Temporal Chains Skills"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name7",
+     "tags": [
+      "Resistance",
+      "Defences"
+     ],
+     "tier": 4,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 43,
+       "min": 28,
+       "unscalable": false,
+       "value": 30
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_expedition_number_of_magic_and_rare_packs_+%_and_rare_monster_modifiers_chance_%",
+       "matchers": [
+        {
+         "string": "#% increased Expedition Monster Rarity in Map"
+        }
+       ],
+       "ref": "#% increased Expedition Monster Rarity in Map",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2905096233"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Expedition Monster Rarity in Map"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name8",
+     "tags": [
+      "Mana",
+      "Caster"
+     ],
+     "tier": 7,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 38,
+       "min": 23,
+       "unscalable": false,
+       "value": 37
+      },
+      "stat": {
+       "better": 1,
+       "id": "map_breach_hives_additional_waves_+",
+       "matchers": [
+        {
+         "string": "Breach Hives have # additional waves of Hiveborn Monsters"
+        },
+        {
+         "string": "Breach Hives in Map have # additional waves of Hiveborn Monsters"
+        },
+        {
+         "string": "Breach Hives have an additional wave of Hiveborn Monsters",
+         "value": 1
+        },
+        {
+         "string": "Breach Hives in Map have an additional wave of Hiveborn Monsters",
+         "value": 1
+        }
+       ],
+       "ref": "Breach Hives in Map have an additional wave of Hiveborn Monsters",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_2734787892"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Breach Hives in Map have # additional waves of Hiveborn Monsters"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Rare",
+  "rawText": "Item Class: Helmet\nRarity: Rare\nDoom Wrap\nRuneforged Trapper Hood\n--------\nEvasion Rating: 320\n--------\nRequires: Level 55, 51 Intelligence\n--------\nItem Level: 65\n--------\n{ Implicit Modifier — Attribute, Damage }\n27.4(18.1-28.2)% chance for Spell Skills to fire 2 additional Projectiles\n--------\n{ Prefix Modifier \"Name8\" (Tier: 4) — Attribute, Attack }\n10(3-20)% increased Slowing Potency of Debuffs on You if you've used a Charm Recently\n{ Prefix Modifier \"Name15\" (Tier: 6) — Attack, Life }\n30(21-32)% increased Movement Speed Penalty from using Skills while moving\n{ Suffix Modifier \"Name58\" (Tier: 2) — Speed, Life }\n15(9-28) to Level of Temporal Chains Skills\n{ Suffix Modifier \"Name7\" (Tier: 4) — Resistance, Defences }\n30(28-43)% increased Expedition Monster Rarity in Map\n{ Suffix Modifier \"Name8\" (Tier: 7) — Mana, Caster }\nBreach Hives in Map have +37(23-38) additional waves of Hiveborn Monsters",
+  "requires": {
+   "dex": 0,
+   "int": 51,
+   "level": 55,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 28.2,
+       "min": 18.1,
+       "value": 27.4
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Attribute",
+         "Damage"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 28.2,
+          "min": 18.1,
+          "unscalable": false,
+          "value": 27.4
+         },
+         "stat": {
+          "better": 1,
+          "id": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+          "matchers": [
+           {
+            "string": "#% chance for Spell Skills to fire 2 additional Projectiles"
+           }
+          ],
+          "ref": "#% chance for Spell Skills to fire 2 additional Projectiles",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2910761524"
+            ],
+            "explicit": [
+             "explicit.stat_2910761524"
+            ],
+            "implicit": [
+             "implicit.stat_2910761524"
+            ],
+            "rune": [
+             "rune.stat_2910761524"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% chance for Spell Skills to fire 2 additional Projectiles"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 28.2,
+        "min": 18.1,
+        "unscalable": false,
+        "value": 27.4
+       },
+       "stat": {
+        "better": 1,
+        "id": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+        "matchers": [
+         {
+          "string": "#% chance for Spell Skills to fire 2 additional Projectiles"
+         }
+        ],
+        "ref": "#% chance for Spell Skills to fire 2 additional Projectiles",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2910761524"
+          ],
+          "explicit": [
+           "explicit.stat_2910761524"
+          ],
+          "implicit": [
+           "implicit.stat_2910761524"
+          ],
+          "rune": [
+           "rune.stat_2910761524"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% chance for Spell Skills to fire 2 additional Projectiles"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "spell_skills_fire_2_additional_projectiles_final_chance_%",
+     "matchers": [
+      {
+       "string": "#% chance for Spell Skills to fire 2 additional Projectiles"
+      }
+     ],
+     "ref": "#% chance for Spell Skills to fire 2 additional Projectiles",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2910761524"
+       ],
+       "explicit": [
+        "explicit.stat_2910761524"
+       ],
+       "implicit": [
+        "implicit.stat_2910761524"
+       ],
+       "rune": [
+        "rune.stat_2910761524"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 20,
+       "min": 3,
+       "value": 10
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name8",
+        "tags": [
+         "Attribute",
+         "Attack"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 20,
+          "min": 3,
+          "unscalable": false,
+          "value": 10
+         },
+         "stat": {
+          "better": 1,
+          "id": "slow_potency_+%_if_you_have_used_a_charm_recently",
+          "matchers": [
+           {
+            "string": "#% increased Slowing Potency of Debuffs on You if you've used a Charm Recently"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Slowing Potency of Debuffs on You if you've used a Charm Recently"
+           }
+          ],
+          "ref": "#% reduced Slowing Potency of Debuffs on You if you've used a Charm Recently",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3839676903"
+            ],
+            "explicit": [
+             "explicit.stat_3839676903"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Slowing Potency of Debuffs on You if you've used a Charm Recently"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 20,
+        "min": 3,
+        "unscalable": false,
+        "value": 10
+       },
+       "stat": {
+        "better": 1,
+        "id": "slow_potency_+%_if_you_have_used_a_charm_recently",
+        "matchers": [
+         {
+          "string": "#% increased Slowing Potency of Debuffs on You if you've used a Charm Recently"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Slowing Potency of Debuffs on You if you've used a Charm Recently"
+         }
+        ],
+        "ref": "#% reduced Slowing Potency of Debuffs on You if you've used a Charm Recently",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3839676903"
+          ],
+          "explicit": [
+           "explicit.stat_3839676903"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Slowing Potency of Debuffs on You if you've used a Charm Recently"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "slow_potency_+%_if_you_have_used_a_charm_recently",
+     "matchers": [
+      {
+       "string": "#% increased Slowing Potency of Debuffs on You if you've used a Charm Recently"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Slowing Potency of Debuffs on You if you've used a Charm Recently"
+      }
+     ],
+     "ref": "#% reduced Slowing Potency of Debuffs on You if you've used a Charm Recently",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3839676903"
+       ],
+       "explicit": [
+        "explicit.stat_3839676903"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 32,
+       "min": 21,
+       "value": 30
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name15",
+        "tags": [
+         "Attack",
+         "Life"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 32,
+          "min": 21,
+          "unscalable": false,
+          "value": 30
+         },
+         "stat": {
+          "better": -1,
+          "id": "movement_speed_penalty_+%_while_performing_action",
+          "matchers": [
+           {
+            "string": "#% increased Movement Speed Penalty from using Skills while moving"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Movement Speed Penalty from using Skills while moving"
+           }
+          ],
+          "ref": "#% increased Movement Speed Penalty from using Skills while moving",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_2590797182"
+            ],
+            "explicit": [
+             "explicit.stat_2590797182"
+            ],
+            "implicit": [
+             "implicit.stat_2590797182"
+            ],
+            "rune": [
+             "rune.stat_2590797182"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Movement Speed Penalty from using Skills while moving"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 32,
+        "min": 21,
+        "unscalable": false,
+        "value": 30
+       },
+       "stat": {
+        "better": -1,
+        "id": "movement_speed_penalty_+%_while_performing_action",
+        "matchers": [
+         {
+          "string": "#% increased Movement Speed Penalty from using Skills while moving"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Movement Speed Penalty from using Skills while moving"
+         }
+        ],
+        "ref": "#% increased Movement Speed Penalty from using Skills while moving",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_2590797182"
+          ],
+          "explicit": [
+           "explicit.stat_2590797182"
+          ],
+          "implicit": [
+           "implicit.stat_2590797182"
+          ],
+          "rune": [
+           "rune.stat_2590797182"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Movement Speed Penalty from using Skills while moving"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": -1,
+     "id": "movement_speed_penalty_+%_while_performing_action",
+     "matchers": [
+      {
+       "string": "#% increased Movement Speed Penalty from using Skills while moving"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Movement Speed Penalty from using Skills while moving"
+      }
+     ],
+     "ref": "#% increased Movement Speed Penalty from using Skills while moving",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_2590797182"
+       ],
+       "explicit": [
+        "explicit.stat_2590797182"
+       ],
+       "implicit": [
+        "implicit.stat_2590797182"
+       ],
+       "rune": [
+        "rune.stat_2590797182"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 28,
+       "min": 9,
+       "value": 15
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name58",
+        "tags": [
+         "Speed",
+         "Life"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 28,
+          "min": 9,
+          "unscalable": false,
+          "value": 15
+         },
+         "stat": {
+          "better": 1,
+          "id": "temporal_chains_gem_level_+",
+          "matchers": [
+           {
+            "string": "# to Level of Temporal Chains Skills"
+           }
+          ],
+          "ref": "# to Level of Temporal Chains Skills",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_1042153418"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Level of Temporal Chains Skills"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 28,
+        "min": 9,
+        "unscalable": false,
+        "value": 15
+       },
+       "stat": {
+        "better": 1,
+        "id": "temporal_chains_gem_level_+",
+        "matchers": [
+         {
+          "string": "# to Level of Temporal Chains Skills"
+         }
+        ],
+        "ref": "# to Level of Temporal Chains Skills",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_1042153418"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to Level of Temporal Chains Skills"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "temporal_chains_gem_level_+",
+     "matchers": [
+      {
+       "string": "# to Level of Temporal Chains Skills"
+      }
+     ],
+     "ref": "# to Level of Temporal Chains Skills",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_1042153418"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 43,
+       "min": 28,
+       "value": 30
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name7",
+        "tags": [
+         "Resistance",
+         "Defences"
+        ],
+        "tier": 4,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 43,
+          "min": 28,
+          "unscalable": false,
+          "value": 30
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_expedition_number_of_magic_and_rare_packs_+%_and_rare_monster_modifiers_chance_%",
+          "matchers": [
+           {
+            "string": "#% increased Expedition Monster Rarity in Map"
+           }
+          ],
+          "ref": "#% increased Expedition Monster Rarity in Map",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2905096233"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Expedition Monster Rarity in Map"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 43,
+        "min": 28,
+        "unscalable": false,
+        "value": 30
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_expedition_number_of_magic_and_rare_packs_+%_and_rare_monster_modifiers_chance_%",
+        "matchers": [
+         {
+          "string": "#% increased Expedition Monster Rarity in Map"
+         }
+        ],
+        "ref": "#% increased Expedition Monster Rarity in Map",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2905096233"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Expedition Monster Rarity in Map"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_expedition_number_of_magic_and_rare_packs_+%_and_rare_monster_modifiers_chance_%",
+     "matchers": [
+      {
+       "string": "#% increased Expedition Monster Rarity in Map"
+      }
+     ],
+     "ref": "#% increased Expedition Monster Rarity in Map",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2905096233"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 38,
+       "min": 23,
+       "value": 37
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name8",
+        "tags": [
+         "Mana",
+         "Caster"
+        ],
+        "tier": 7,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 38,
+          "min": 23,
+          "unscalable": false,
+          "value": 37
+         },
+         "stat": {
+          "better": 1,
+          "id": "map_breach_hives_additional_waves_+",
+          "matchers": [
+           {
+            "string": "Breach Hives have # additional waves of Hiveborn Monsters"
+           },
+           {
+            "string": "Breach Hives in Map have # additional waves of Hiveborn Monsters"
+           },
+           {
+            "string": "Breach Hives have an additional wave of Hiveborn Monsters",
+            "value": 1
+           },
+           {
+            "string": "Breach Hives in Map have an additional wave of Hiveborn Monsters",
+            "value": 1
+           }
+          ],
+          "ref": "Breach Hives in Map have an additional wave of Hiveborn Monsters",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_2734787892"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Breach Hives in Map have # additional waves of Hiveborn Monsters"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 38,
+        "min": 23,
+        "unscalable": false,
+        "value": 37
+       },
+       "stat": {
+        "better": 1,
+        "id": "map_breach_hives_additional_waves_+",
+        "matchers": [
+         {
+          "string": "Breach Hives have # additional waves of Hiveborn Monsters"
+         },
+         {
+          "string": "Breach Hives in Map have # additional waves of Hiveborn Monsters"
+         },
+         {
+          "string": "Breach Hives have an additional wave of Hiveborn Monsters",
+          "value": 1
+         },
+         {
+          "string": "Breach Hives in Map have an additional wave of Hiveborn Monsters",
+          "value": 1
+         }
+        ],
+        "ref": "Breach Hives in Map have an additional wave of Hiveborn Monsters",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_2734787892"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Breach Hives in Map have # additional waves of Hiveborn Monsters"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "map_breach_hives_additional_waves_+",
+     "matchers": [
+      {
+       "string": "Breach Hives have # additional waves of Hiveborn Monsters"
+      },
+      {
+       "string": "Breach Hives in Map have # additional waves of Hiveborn Monsters"
+      },
+      {
+       "string": "Breach Hives have an additional wave of Hiveborn Monsters",
+       "value": 1
+      },
+      {
+       "string": "Breach Hives in Map have an additional wave of Hiveborn Monsters",
+       "value": 1
+      }
+     ],
+     "ref": "Breach Hives in Map have an additional wave of Hiveborn Monsters",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_2734787892"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

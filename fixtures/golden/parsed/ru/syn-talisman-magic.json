@@ -1,0 +1,376 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null,
+    null,
+    null
+   ],
+   "current": 3,
+   "empty": 3,
+   "normal": 2
+  },
+  "category": "Talisman",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Talisman"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9UYWxpc21hbnMvVmljaW91c1RhbGlzbWFuIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/10e044a5b7/ViciousTalisman.png",
+   "name": "Жестокий талисман",
+   "namespace": "ITEM",
+   "refName": "Cruel Talisman",
+   "tags": [
+    "vaal_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Talisman"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9UYWxpc21hbnMvVmljaW91c1RhbGlzbWFuIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/10e044a5b7/ViciousTalisman.png",
+    "name": "Жестокий талисман",
+    "namespace": "ITEM",
+    "refName": "Cruel Talisman",
+    "tags": [
+     "vaal_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 2,
+  "name": "Жестокий талисман",
+  "newMods": [
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name94",
+     "tags": [
+      "Attack",
+      "Life"
+     ],
+     "tier": 6,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 25.7,
+       "min": 15.5,
+       "unscalable": false,
+       "value": 15.8
+      },
+      "stat": {
+       "better": 1,
+       "id": "cold_and_chaos_damage_resistance_%",
+       "matchers": [
+        {
+         "string": "#% к сопротивлениям холоду и хаосу"
+        }
+       ],
+       "ref": "#% to Cold and Chaos Resistances",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3393628375"
+         ],
+         "explicit": [
+          "explicit.stat_3393628375"
+         ],
+         "fractured": [
+          "fractured.stat_3393628375"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% к сопротивлениям холоду и хаосу"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name54",
+     "tags": [
+      "Elemental"
+     ],
+     "tier": 8,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 24,
+       "min": 13,
+       "unscalable": false,
+       "value": 20
+      },
+      "stat": {
+       "better": -1,
+       "id": "receive_bleeding_chance_%_when_hit",
+       "matchers": [
+        {
+         "string": "#% шанс получить кровотечение при получении удара"
+        }
+       ],
+       "ref": "#% chance to be inflicted with Bleeding when Hit",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3423694372"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% шанс получить кровотечение при получении удара"
+      }
+     }
+    ]
+   }
+  ],
+  "rarity": "Magic",
+  "rawText": "Класс предмета: Talisman\nРедкость: Волшебный\nReaver's Жестокий талисман of Stunning\n--------\nФизический урон: 32-88 (augmented)\nШанс крит. попадания: 9.70%\nАтак в секунду: 1.10\n--------\nТребуется: Уровень 29, 52 Ловкость\n--------\nГнезда: S S S\n--------\nУровень предмета: 2\n--------\n{ Префикс \"Name94\" (Уровень: 6) — Attack, Life }\n+15.8(15.5-25.7)% к сопротивлениям холоду и хаосу\n{ Суффикс \"Name54\" (Уровень: 8) — Elemental }\n20(13-24)% шанс получить кровотечение при получении удара\n--------\nОсквернено ",
+  "requires": {
+   "dex": 52,
+   "int": 0,
+   "level": 29,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 25.7,
+       "min": 15.5,
+       "value": 15.8
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name94",
+        "tags": [
+         "Attack",
+         "Life"
+        ],
+        "tier": 6,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 25.7,
+          "min": 15.5,
+          "unscalable": false,
+          "value": 15.8
+         },
+         "stat": {
+          "better": 1,
+          "id": "cold_and_chaos_damage_resistance_%",
+          "matchers": [
+           {
+            "string": "#% к сопротивлениям холоду и хаосу"
+           }
+          ],
+          "ref": "#% to Cold and Chaos Resistances",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3393628375"
+            ],
+            "explicit": [
+             "explicit.stat_3393628375"
+            ],
+            "fractured": [
+             "fractured.stat_3393628375"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% к сопротивлениям холоду и хаосу"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 25.7,
+        "min": 15.5,
+        "unscalable": false,
+        "value": 15.8
+       },
+       "stat": {
+        "better": 1,
+        "id": "cold_and_chaos_damage_resistance_%",
+        "matchers": [
+         {
+          "string": "#% к сопротивлениям холоду и хаосу"
+         }
+        ],
+        "ref": "#% to Cold and Chaos Resistances",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3393628375"
+          ],
+          "explicit": [
+           "explicit.stat_3393628375"
+          ],
+          "fractured": [
+           "fractured.stat_3393628375"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% к сопротивлениям холоду и хаосу"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "cold_and_chaos_damage_resistance_%",
+     "matchers": [
+      {
+       "string": "#% к сопротивлениям холоду и хаосу"
+      }
+     ],
+     "ref": "#% to Cold and Chaos Resistances",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3393628375"
+       ],
+       "explicit": [
+        "explicit.stat_3393628375"
+       ],
+       "fractured": [
+        "fractured.stat_3393628375"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 24,
+       "min": 13,
+       "value": 20
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name54",
+        "tags": [
+         "Elemental"
+        ],
+        "tier": 8,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 24,
+          "min": 13,
+          "unscalable": false,
+          "value": 20
+         },
+         "stat": {
+          "better": -1,
+          "id": "receive_bleeding_chance_%_when_hit",
+          "matchers": [
+           {
+            "string": "#% шанс получить кровотечение при получении удара"
+           }
+          ],
+          "ref": "#% chance to be inflicted with Bleeding when Hit",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3423694372"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% шанс получить кровотечение при получении удара"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 24,
+        "min": 13,
+        "unscalable": false,
+        "value": 20
+       },
+       "stat": {
+        "better": -1,
+        "id": "receive_bleeding_chance_%_when_hit",
+        "matchers": [
+         {
+          "string": "#% шанс получить кровотечение при получении удара"
+         }
+        ],
+        "ref": "#% chance to be inflicted with Bleeding when Hit",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3423694372"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% шанс получить кровотечение при получении удара"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": -1,
+     "id": "receive_bleeding_chance_%_when_hit",
+     "matchers": [
+      {
+       "string": "#% шанс получить кровотечение при получении удара"
+      }
+     ],
+     "ref": "#% chance to be inflicted with Bleeding when Hit",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3423694372"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": [],
+  "weaponAS": 1.1,
+  "weaponCRIT": 9.7,
+  "weaponPHYSICAL": 60
+ }
+}

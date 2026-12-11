@@ -1,0 +1,67 @@
+{
+ "ok": {
+  "armourEV": 42,
+  "basePercentile": null,
+  "category": "Gloves",
+  "influences": [],
+  "info": {
+   "armour": {
+    "ev": [
+     42,
+     42
+    ]
+   },
+   "craftable": {
+    "category": "Gloves"
+   },
+   "h": 2,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvQmFzZXR5cGVzL0dsb3Zlc0RleDAzIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/431643ec14/GlovesDex03.png",
+   "name": "Обмотанные наручи",
+   "namespace": "ITEM",
+   "refName": "Bound Bracers",
+   "tags": [
+    "dex_armour",
+    "maraketh_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "ev": [
+      42,
+      42
+     ]
+    },
+    "craftable": {
+     "category": "Gloves"
+    },
+    "h": 2,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvQmFzZXR5cGVzL0dsb3Zlc0RleDAzIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/431643ec14/GlovesDex03.png",
+    "name": "Обмотанные наручи",
+    "namespace": "ITEM",
+    "refName": "Bound Bracers",
+    "tags": [
+     "dex_armour",
+     "maraketh_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 66,
+  "name": "Обмотанные наручи",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "Класс предмета: Gloves\nРедкость: Обычный\nSuperior Обмотанные наручи\n--------\nУклонение: 42\n--------\nТребуется: Уровень 13, 17 Интеллект\n--------\nУровень предмета: 66",
+  "requires": {
+   "dex": 0,
+   "int": 17,
+   "level": 13,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": []
+ }
+}

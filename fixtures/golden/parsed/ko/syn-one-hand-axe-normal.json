@@ -1,0 +1,63 @@
+{
+ "ok": {
+  "augmentSockets": {
+   "augments": [
+    null
+   ],
+   "current": 1,
+   "empty": 1,
+   "normal": 1
+  },
+  "category": "One Hand Axe",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "One Hand Axe"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kQXhlcy9CYXNldHlwZXMvMUhBeGUwOCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3995fe89e5/1HAxe08.png",
+   "name": "희생의 도끼",
+   "namespace": "ITEM",
+   "refName": "Sacrificial Axe",
+   "tags": [
+    "vaal_basetype"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "One Hand Axe"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kQXhlcy9CYXNldHlwZXMvMUhBeGUwOCIsInciOjIsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3995fe89e5/1HAxe08.png",
+    "name": "희생의 도끼",
+    "namespace": "ITEM",
+    "refName": "Sacrificial Axe",
+    "tags": [
+     "vaal_basetype"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 5,
+  "name": "희생의 도끼",
+  "newMods": [],
+  "rarity": "Normal",
+  "rawText": "아이템 종류: One Hand Axe\n아이템 희귀도: 일반\n희생의 도끼\n--------\n물리 피해: 37-83\n원소 피해: 20-59 (fire), 6-11 (cold)\n치명타 명중 확률: 6.74%\n초당 공격 횟수: 1.62\n--------\n요구 사항: 레벨 6, 57 지능\n--------\n홈: S\n--------\n아이템 레벨: 5",
+  "requires": {
+   "dex": 0,
+   "int": 57,
+   "level": 6,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": [],
+  "weaponAS": 1.62,
+  "weaponCRIT": 6.74,
+  "weaponELEMENTAL": 48,
+  "weaponPHYSICAL": 60
+ }
+}

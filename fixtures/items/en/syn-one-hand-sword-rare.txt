@@ -1,0 +1,29 @@
+Item Class: One Hand Sword
+Rarity: Rare
+Doom Storm
+Messer
+--------
+Physical Damage: 18-80 (augmented)
+Elemental Damage: 9-57 (fire), 5-19 (cold)
+Critical Hit Chance: 6.72%
+Attacks per Second: 1.48
+--------
+Requires: Level 76, 124 Dexterity
+--------
+Sockets: S S
+--------
+Item Level: 74
+--------
+{ Implicit Modifier — Attack, Life }
+9(7-9) Life Regeneration per second
+--------
+{ Prefix Modifier "Name30" (Tier: 7) — Speed, Mana }
+22(16-24)% maximum Player Resistances
+{ Prefix Modifier "Name47" (Tier: 3) — Attribute, Life }
+Enemies in your Presence count as having +16(15-30)% more Power
+{ Prefix Modifier "Name56" (Tier: 1) — Damage, Attribute }
+11(11-16)% of damage taken from enemies with an Open Weakness Recouped as Life
+{ Suffix Modifier "Name9" (Tier: 9) — Attack, Resistance }
+23(23-26)% increased Movement Speed while affected by an Ailment
+{ Desecrated Prefix Modifier "Name49" (Tier: 2) — Attribute, Attack }
++32.9(28.5-48.2)% increased Evasion Rating from Equipped Body Armour

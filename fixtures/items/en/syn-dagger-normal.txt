@@ -1,0 +1,13 @@
+Item Class: Dagger
+Rarity: Normal
+Cinquedea
+--------
+Quality: +16% (augmented)
+Physical Damage: 29-96 (augmented)
+Elemental Damage: 18-48 (fire), 7-10 (cold)
+Critical Hit Chance: 5.78%
+Attacks per Second: 1.47
+--------
+Requires: Level 68, 70 Intelligence
+--------
+Item Level: 28

@@ -1,0 +1,903 @@
+{
+ "ok": {
+  "armourES": 19,
+  "basePercentile": 0,
+  "baseType": "Runemastered Tonal Focus",
+  "category": "Focus",
+  "influences": [],
+  "info": {
+   "armour": {
+    "es": [
+     19,
+     19
+    ]
+   },
+   "craftable": {
+    "category": "Focus"
+   },
+   "h": 3,
+   "icon": "%NOT_FOUND%",
+   "name": "Runemastered Tonal Focus",
+   "namespace": "ITEM",
+   "refName": "Runemastered Tonal Focus",
+   "tags": [
+    "int_armour",
+    "maraketh_basetype",
+    "runeforged"
+   ],
+   "w": 2
+  },
+  "infoVariants": [
+   {
+    "armour": {
+     "es": [
+      19,
+      19
+     ]
+    },
+    "craftable": {
+     "category": "Focus"
+    },
+    "h": 3,
+    "icon": "%NOT_FOUND%",
+    "name": "Runemastered Tonal Focus",
+    "namespace": "ITEM",
+    "refName": "Runemastered Tonal Focus",
+    "tags": [
+     "int_armour",
+     "maraketh_basetype",
+     "runeforged"
+    ],
+    "w": 2
+   }
+  ],
+  "isCorrupted": true,
+  "isUnidentified": false,
+  "itemLevel": 11,
+  "name": "Doom Grip",
+  "newMods": [
+   {
+    "info": {
+     "tags": [
+      "Caster",
+      "Damage"
+     ],
+     "type": "implicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 31,
+       "min": 6,
+       "unscalable": false,
+       "value": 24
+      },
+      "stat": {
+       "better": 1,
+       "id": "local_ward",
+       "matchers": [
+        {
+         "string": "# to maximum Runic Ward"
+        }
+       ],
+       "ref": "# to maximum Runic Ward",
+       "trade": {
+        "ids": {
+         "crafted": [
+          "crafted.stat_3336230913"
+         ],
+         "explicit": [
+          "explicit.stat_3336230913",
+          "explicit.stat_774059442"
+         ],
+         "fractured": [
+          "fractured.stat_3336230913"
+         ],
+         "implicit": [
+          "implicit.stat_3336230913",
+          "implicit.stat_774059442"
+         ],
+         "rune": [
+          "rune.stat_774059442"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to maximum Runic Ward"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name96",
+     "tags": [
+      "Attack",
+      "Speed"
+     ],
+     "tier": 1,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 43,
+       "min": 25,
+       "unscalable": false,
+       "value": 36
+      },
+      "stat": {
+       "better": 1,
+       "id": "all_skill_gem_level_+",
+       "matchers": [
+        {
+         "string": "# to Level of all Skills"
+        }
+       ],
+       "ref": "# to Level of all Skills",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_4283407333"
+         ],
+         "enchant": [
+          "enchant.stat_4283407333"
+         ],
+         "explicit": [
+          "explicit.stat_4283407333"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to Level of all Skills"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "prefix",
+     "name": "Name60",
+     "tags": [
+      "Defences",
+      "Life"
+     ],
+     "tier": 3,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": false,
+       "max": 24,
+       "min": 9,
+       "unscalable": false,
+       "value": 17
+      },
+      "stat": {
+       "better": 1,
+       "id": "poison_duration_+%_if_consumed_frenzy_charge_recently",
+       "matchers": [
+        {
+         "string": "#% increased Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently"
+        },
+        {
+         "negate": true,
+         "string": "#% reduced Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently"
+        }
+       ],
+       "ref": "#% increased Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_3841138199"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "#% increased Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name85",
+     "tags": [
+      "Caster",
+      "Speed"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 43.3,
+       "min": 24.9,
+       "unscalable": false,
+       "value": 32.3
+      },
+      "stat": {
+       "better": 1,
+       "matchers": [
+        {
+         "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Bows"
+        }
+       ],
+       "ref": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Bows",
+       "trade": {
+        "ids": {
+         "desecrated": [
+          "desecrated.stat_3641543553"
+         ],
+         "explicit": [
+          "explicit.stat_3641543553"
+         ],
+         "fractured": [
+          "fractured.stat_3641543553"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Bows"
+      }
+     }
+    ]
+   },
+   {
+    "info": {
+     "generation": "suffix",
+     "name": "Name70",
+     "tags": [
+      "Defences",
+      "Elemental"
+     ],
+     "tier": 2,
+     "type": "explicit"
+    },
+    "stats": [
+     {
+      "roll": {
+       "dp": true,
+       "max": 23.8,
+       "min": 11.7,
+       "unscalable": false,
+       "value": 22.1
+      },
+      "stat": {
+       "better": 1,
+       "id": "number_of_additional_totems_allowed",
+       "matchers": [
+        {
+         "string": "# to maximum number of Summoned Totems"
+        }
+       ],
+       "ref": "# to maximum number of Summoned Totems",
+       "trade": {
+        "ids": {
+         "explicit": [
+          "explicit.stat_429867172"
+         ]
+        }
+       }
+      },
+      "translation": {
+       "string": "# to maximum number of Summoned Totems"
+      }
+     }
+    ]
+   }
+  ],
+  "quality": 16,
+  "rarity": "Rare",
+  "rawText": "Item Class: Focus\nRarity: Rare\nDoom Grip\nRunemastered Tonal Focus\n--------\nQuality: +16% (augmented)\nEnergy Shield: 19\n--------\nRequires: Level 26, 30 Intelligence\n--------\nItem Level: 11\n--------\n{ Implicit Modifier — Caster, Damage }\n24(6-31) to maximum Runic Ward\n--------\n{ Prefix Modifier \"Name96\" (Tier: 1) — Attack, Speed }\n+36(25-43) to Level of all Skills\n{ Prefix Modifier \"Name60\" (Tier: 3) — Defences, Life }\n17(9-24)% increased Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently\n{ Suffix Modifier \"Name85\" (Tier: 2) — Caster, Speed }\nNotable Passive Skills in Radius also grant +32.3(24.9-43.3)% increased Attack Speed with Bows\n{ Suffix Modifier \"Name70\" (Tier: 2) — Defences, Elemental }\n+22.1(11.7-23.8) to maximum number of Summoned Totems\n--------\nCorrupted",
+  "requires": {
+   "dex": 0,
+   "int": 30,
+   "level": 26,
+   "str": 0
+  },
+  "statsByType": [
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 31,
+       "min": 6,
+       "value": 24
+      },
+      "modifier": {
+       "info": {
+        "tags": [
+         "Caster",
+         "Damage"
+        ],
+        "type": "implicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 31,
+          "min": 6,
+          "unscalable": false,
+          "value": 24
+         },
+         "stat": {
+          "better": 1,
+          "id": "local_ward",
+          "matchers": [
+           {
+            "string": "# to maximum Runic Ward"
+           }
+          ],
+          "ref": "# to maximum Runic Ward",
+          "trade": {
+           "ids": {
+            "crafted": [
+             "crafted.stat_3336230913"
+            ],
+            "explicit": [
+             "explicit.stat_3336230913",
+             "explicit.stat_774059442"
+            ],
+            "fractured": [
+             "fractured.stat_3336230913"
+            ],
+            "implicit": [
+             "implicit.stat_3336230913",
+             "implicit.stat_774059442"
+            ],
+            "rune": [
+             "rune.stat_774059442"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to maximum Runic Ward"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 31,
+        "min": 6,
+        "unscalable": false,
+        "value": 24
+       },
+       "stat": {
+        "better": 1,
+        "id": "local_ward",
+        "matchers": [
+         {
+          "string": "# to maximum Runic Ward"
+         }
+        ],
+        "ref": "# to maximum Runic Ward",
+        "trade": {
+         "ids": {
+          "crafted": [
+           "crafted.stat_3336230913"
+          ],
+          "explicit": [
+           "explicit.stat_3336230913",
+           "explicit.stat_774059442"
+          ],
+          "fractured": [
+           "fractured.stat_3336230913"
+          ],
+          "implicit": [
+           "implicit.stat_3336230913",
+           "implicit.stat_774059442"
+          ],
+          "rune": [
+           "rune.stat_774059442"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to maximum Runic Ward"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "local_ward",
+     "matchers": [
+      {
+       "string": "# to maximum Runic Ward"
+      }
+     ],
+     "ref": "# to maximum Runic Ward",
+     "trade": {
+      "ids": {
+       "crafted": [
+        "crafted.stat_3336230913"
+       ],
+       "explicit": [
+        "explicit.stat_3336230913",
+        "explicit.stat_774059442"
+       ],
+       "fractured": [
+        "fractured.stat_3336230913"
+       ],
+       "implicit": [
+        "implicit.stat_3336230913",
+        "implicit.stat_774059442"
+       ],
+       "rune": [
+        "rune.stat_774059442"
+       ]
+      }
+     }
+    },
+    "type": "implicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 43,
+       "min": 25,
+       "value": 36
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name96",
+        "tags": [
+         "Attack",
+         "Speed"
+        ],
+        "tier": 1,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 43,
+          "min": 25,
+          "unscalable": false,
+          "value": 36
+         },
+         "stat": {
+          "better": 1,
+          "id": "all_skill_gem_level_+",
+          "matchers": [
+           {
+            "string": "# to Level of all Skills"
+           }
+          ],
+          "ref": "# to Level of all Skills",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_4283407333"
+            ],
+            "enchant": [
+             "enchant.stat_4283407333"
+            ],
+            "explicit": [
+             "explicit.stat_4283407333"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to Level of all Skills"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 43,
+        "min": 25,
+        "unscalable": false,
+        "value": 36
+       },
+       "stat": {
+        "better": 1,
+        "id": "all_skill_gem_level_+",
+        "matchers": [
+         {
+          "string": "# to Level of all Skills"
+         }
+        ],
+        "ref": "# to Level of all Skills",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_4283407333"
+          ],
+          "enchant": [
+           "enchant.stat_4283407333"
+          ],
+          "explicit": [
+           "explicit.stat_4283407333"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to Level of all Skills"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "all_skill_gem_level_+",
+     "matchers": [
+      {
+       "string": "# to Level of all Skills"
+      }
+     ],
+     "ref": "# to Level of all Skills",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_4283407333"
+       ],
+       "enchant": [
+        "enchant.stat_4283407333"
+       ],
+       "explicit": [
+        "explicit.stat_4283407333"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 24,
+       "min": 9,
+       "value": 17
+      },
+      "modifier": {
+       "info": {
+        "generation": "prefix",
+        "name": "Name60",
+        "tags": [
+         "Defences",
+         "Life"
+        ],
+        "tier": 3,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": false,
+          "max": 24,
+          "min": 9,
+          "unscalable": false,
+          "value": 17
+         },
+         "stat": {
+          "better": 1,
+          "id": "poison_duration_+%_if_consumed_frenzy_charge_recently",
+          "matchers": [
+           {
+            "string": "#% increased Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently"
+           },
+           {
+            "negate": true,
+            "string": "#% reduced Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently"
+           }
+          ],
+          "ref": "#% increased Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_3841138199"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "#% increased Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": false,
+        "max": 24,
+        "min": 9,
+        "unscalable": false,
+        "value": 17
+       },
+       "stat": {
+        "better": 1,
+        "id": "poison_duration_+%_if_consumed_frenzy_charge_recently",
+        "matchers": [
+         {
+          "string": "#% increased Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently"
+         },
+         {
+          "negate": true,
+          "string": "#% reduced Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently"
+         }
+        ],
+        "ref": "#% increased Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_3841138199"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "#% increased Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "poison_duration_+%_if_consumed_frenzy_charge_recently",
+     "matchers": [
+      {
+       "string": "#% increased Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently"
+      },
+      {
+       "negate": true,
+       "string": "#% reduced Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently"
+      }
+     ],
+     "ref": "#% increased Duration of Poisons you inflict when you've consumed a Frenzy Charge Recently",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_3841138199"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 43.3,
+       "min": 24.9,
+       "value": 32.3
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name85",
+        "tags": [
+         "Caster",
+         "Speed"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 43.3,
+          "min": 24.9,
+          "unscalable": false,
+          "value": 32.3
+         },
+         "stat": {
+          "better": 1,
+          "matchers": [
+           {
+            "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Bows"
+           }
+          ],
+          "ref": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Bows",
+          "trade": {
+           "ids": {
+            "desecrated": [
+             "desecrated.stat_3641543553"
+            ],
+            "explicit": [
+             "explicit.stat_3641543553"
+            ],
+            "fractured": [
+             "fractured.stat_3641543553"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Bows"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 43.3,
+        "min": 24.9,
+        "unscalable": false,
+        "value": 32.3
+       },
+       "stat": {
+        "better": 1,
+        "matchers": [
+         {
+          "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Bows"
+         }
+        ],
+        "ref": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Bows",
+        "trade": {
+         "ids": {
+          "desecrated": [
+           "desecrated.stat_3641543553"
+          ],
+          "explicit": [
+           "explicit.stat_3641543553"
+          ],
+          "fractured": [
+           "fractured.stat_3641543553"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Bows"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "matchers": [
+      {
+       "string": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Bows"
+      }
+     ],
+     "ref": "Notable Passive Skills in Radius also grant #% increased Attack Speed with Bows",
+     "trade": {
+      "ids": {
+       "desecrated": [
+        "desecrated.stat_3641543553"
+       ],
+       "explicit": [
+        "explicit.stat_3641543553"
+       ],
+       "fractured": [
+        "fractured.stat_3641543553"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   },
+   {
+    "sources": [
+     {
+      "contributes": {
+       "max": 23.8,
+       "min": 11.7,
+       "value": 22.1
+      },
+      "modifier": {
+       "info": {
+        "generation": "suffix",
+        "name": "Name70",
+        "tags": [
+         "Defences",
+         "Elemental"
+        ],
+        "tier": 2,
+        "type": "explicit"
+       },
+       "stats": [
+        {
+         "roll": {
+          "dp": true,
+          "max": 23.8,
+          "min": 11.7,
+          "unscalable": false,
+          "value": 22.1
+         },
+         "stat": {
+          "better": 1,
+          "id": "number_of_additional_totems_allowed",
+          "matchers": [
+           {
+            "string": "# to maximum number of Summoned Totems"
+           }
+          ],
+          "ref": "# to maximum number of Summoned Totems",
+          "trade": {
+           "ids": {
+            "explicit": [
+             "explicit.stat_429867172"
+            ]
+           }
+          }
+         },
+         "translation": {
+          "string": "# to maximum number of Summoned Totems"
+         }
+        }
+       ]
+      },
+      "stat": {
+       "roll": {
+        "dp": true,
+        "max": 23.8,
+        "min": 11.7,
+        "unscalable": false,
+        "value": 22.1
+       },
+       "stat": {
+        "better": 1,
+        "id": "number_of_additional_totems_allowed",
+        "matchers": [
+         {
+          "string": "# to maximum number of Summoned Totems"
+         }
+        ],
+        "ref": "# to maximum number of Summoned Totems",
+        "trade": {
+         "ids": {
+          "explicit": [
+           "explicit.stat_429867172"
+          ]
+         }
+        }
+       },
+       "translation": {
+        "string": "# to maximum number of Summoned Totems"
+       }
+      }
+     }
+    ],
+    "stat": {
+     "better": 1,
+     "id": "number_of_additional_totems_allowed",
+     "matchers": [
+      {
+       "string": "# to maximum number of Summoned Totems"
+      }
+     ],
+     "ref": "# to maximum number of Summoned Totems",
+     "trade": {
+      "ids": {
+       "explicit": [
+        "explicit.stat_429867172"
+       ]
+      }
+     }
+    },
+    "type": "explicit"
+   }
+  ],
+  "unknownModifiers": []
+ }
+}

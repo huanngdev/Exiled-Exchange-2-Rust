@@ -1,0 +1,52 @@
+{
+ "ok": {
+  "category": "Dagger",
+  "influences": [],
+  "info": {
+   "craftable": {
+    "category": "Dagger"
+   },
+   "h": 3,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9EYWdnZXJzL0Jhc2V0eXBlcy9EYWdnZXIxMyIsInciOjEsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/6bb4f89a78/Dagger13.png",
+   "name": "Cinquedea",
+   "namespace": "ITEM",
+   "refName": "Cinquedea",
+   "tags": [],
+   "w": 1
+  },
+  "infoVariants": [
+   {
+    "craftable": {
+     "category": "Dagger"
+    },
+    "h": 3,
+    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9EYWdnZXJzL0Jhc2V0eXBlcy9EYWdnZXIxMyIsInciOjEsImgiOjMsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/6bb4f89a78/Dagger13.png",
+    "name": "Cinquedea",
+    "namespace": "ITEM",
+    "refName": "Cinquedea",
+    "tags": [],
+    "w": 1
+   }
+  ],
+  "isCorrupted": false,
+  "isUnidentified": false,
+  "itemLevel": 28,
+  "name": "Cinquedea",
+  "newMods": [],
+  "quality": 16,
+  "rarity": "Normal",
+  "rawText": "Item Class: Dagger\nRarity: Normal\nCinquedea\n--------\nQuality: +16% (augmented)\nPhysical Damage: 29-96 (augmented)\nElemental Damage: 18-48 (fire), 7-10 (cold)\nCritical Hit Chance: 5.78%\nAttacks per Second: 1.47\n--------\nRequires: Level 68, 70 Intelligence\n--------\nItem Level: 28",
+  "requires": {
+   "dex": 0,
+   "int": 70,
+   "level": 68,
+   "str": 0
+  },
+  "statsByType": [],
+  "unknownModifiers": [],
+  "weaponAS": 1.47,
+  "weaponCRIT": 5.78,
+  "weaponELEMENTAL": 41.5,
+  "weaponPHYSICAL": 62.5
+ }
+}

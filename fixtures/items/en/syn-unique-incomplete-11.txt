@@ -1,0 +1,11 @@
+Item Class: One Hand Sword
+Rarity: Unique
+INCOMPLETE
+Vampiric Blade
+--------
+Item Level: 20
+--------
+{ Unique Modifier — Mana, Attribute }
+28(28-32)% of Lightning Damage Converted to Chaos Damage
+{ Unique Modifier — Attribute, Mana }
+Conquered Small Passive Skills also grant 47(26-47)% increased Energy Shield
