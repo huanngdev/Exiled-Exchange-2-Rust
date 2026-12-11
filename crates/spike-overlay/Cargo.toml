@@ -1,0 +1,28 @@
+[package]
+name = "spike-overlay"
+description = "Phase 0 spike: validates the overlay state machine (plan section 5) on Windows"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[features]
+default = ["glow"]
+glow = ["eframe/glow"]
+wgpu = ["eframe/wgpu"]
+
+[dependencies]
+ee2-ipc.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+ee2-win.workspace = true
+anyhow.workspace = true
+crossbeam-channel.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+raw-window-handle = "0.6"
+eframe = { version = "0.38", default-features = false, features = ["default_fonts"] }
+
+[lints]
+workspace = true

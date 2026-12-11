@@ -1,0 +1,15 @@
+[package]
+name = "ee2-ipc"
+description = "Shared types between the UI and the Windows host (port of ipc/types.ts, ipc/KeyToCode.ts)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true
